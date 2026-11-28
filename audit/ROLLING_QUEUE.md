@@ -55,8 +55,9 @@ validation and complete witnesses, and reconciliation of lag 21 with R71.
 | **P8. done (R116, L204):** order-1 linear-recurrence keys with two free alphabets EXCL (DROP) for K4; order 2: 668/676 excluded, 8 OPEN; orders 3-4 WEAK | Tyler 28 Nov | — |
 | **P9. done (R118, L206):** one respelling SENSITIVE for S105 (-72.5 points) and R59's solver (-75); the registered telegram-style transform shows little observed loss with the true setting/convention supplied. This does not certify full blind masked-search coverage; see 28 Nov review | Tyler 28 Nov | — |
 | **P10. Decide R116's 8 OPEN order-2 vectors exactly** by a complete feasibility search (enumerate the crib system's solution space with injectivity) on those 8 fixed vectors | R116 | approval |
-| **P11. Orthography-aware blind scorer** (R118's development target): a letter or word model trained on registered respelling rules, validated as R114, before any repeat blind K4 run of S105 or R59's solver | R118 | approval |
+| **P11 (superseded by P13). Orthography-aware blind scorer** (R118's development target): a letter or word model trained on registered respelling rules, validated as R114, before any repeat blind K4 run of S105 or R59's solver | R118 | approval |
 | **P12. F2 ranks 2–3 on L161's routes, corrected encryption order:** route then Slidefair, `C = SF(pi(P))` (crib pairs move; report pair counts), and two-free-alphabet autokey then route, `C = pi(S3b(P))` (R102's test). The old F2 verbal names were reversed relative to their equations | F2, R119; 28 Nov scope correction | approval |
+| **P13. S120 solver work order** (`audit/reviews/S120_SOLVER_WORK_ORDER_DRAFT_20261128.md`): bounded synthetic improvement of S105's scoring (documented-provenance and class-folded quadgrams) and pruning (same per-plant budget), exact polish and complete witnesses; dev on dev texts, paired validation on three never-used books with a held-out mask; any K4 run only after a pass, separately approved. Answers review section 6 item 3; supersedes P11 | R114, R118, 28 Nov review | approval |
 
 ## Fallback tasks (independent of everything above)
 | Item | Status |
