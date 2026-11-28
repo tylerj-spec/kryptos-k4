@@ -1,0 +1,14 @@
+{
+  "reviewed_commit": "0a8539a404c8de72de5cfcbb88f759c0e553b228",
+  "status": "PASS",
+  "scope": "Synthetic base-pair equations and recurrence forms; no target replay or complete engine verification.",
+  "R117_independent_pair_generator": {
+    "cases": 70304,
+    "same_column": 2704,
+    "equation_or_selfmap_failures": 0
+  },
+  "R116_recurrence_forms_against_explicit_key": {
+    "form_evaluations": 11520,
+    "failures": 0
+  }
+}

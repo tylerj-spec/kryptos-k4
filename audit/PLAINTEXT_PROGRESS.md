@@ -1,0 +1,94 @@
+# Plaintext progress — 28 November 2026
+
+This is the live, plain-language scorecard requested by Tyler: how much actual K4 plaintext recovery has been
+demonstrated, alongside the tests that make a recovery claim credible.
+
+**Evaluation material only.** This file contains post-freeze information. Do not mount it into a blind generator
+or use its counts, candidate comparisons or exclusions to tune a future search. The binding rules remain
+`r53/BLIND_RULES.md`, `audit/FUTURE_TEST_GUARDRAILS.md` and `audit/RESEARCH_CHARTER.md`.
+
+## Current result
+
+| Question | Current answer | Evidence |
+|---|---|---|
+| Latest blind attempt on K4 | R111, original ciphertext, 20 registered settings | `r111/PREREGISTRATION.md` |
+| Known letters in the correct positions for the candidate chosen before checking them | **1/24** | `r111/k4/CLUE_CHECK.json`, `top_cell.agreement` |
+| Highest agreement found afterward among all 20 frozen outputs | **5/24**, secondary diagnostic; a different candidate | Same file, `max_agreement_any_cell` |
+| Was the primary candidate's language score unusual against the identical search on shuffles? | **No: 9/15 shuffles scored at least as highly** | `r111/k4/EVALUATION.json` |
+| Registered outcome | **NO_SIGNAL**, provisional on the R105 audit | `r111/RESULT.md` |
+| Does the five-letter maximum have a matched empirical letter-agreement baseline? | **Not in the frozen evidence.** Null texts were not saved | `r111/PREREGISTRATION.md`, target output contract |
+| Did R112–R119 recover new K4 plaintext? | **No.** They are synthetic studies or exact exclusions | Their registrations and results |
+| Independently verified K4 solution | **None** | Research charter answer criteria; current audit status |
+
+This is the latest-attempt scorecard, not a claim about the largest historical match from every past search.
+It does not establish a rising trend in K4 recovery. The difference between 1/24 and 5/24 reflects two selection
+rules applied to one run; it is not a sequence of improvements.
+
+## Capability on practice messages
+
+These figures describe synthetic ciphertexts with known test truth. They are not K4 letter counts.
+
+| R114 task | At least 90/97 correct | At least 95/97 correct | Exactly 97/97 correct |
+|---|---:|---:|---:|
+| Carter panel, true setting supplied | 167/200 | 133/200 | **90/200 (45%)** |
+| K1–K3 panel, true setting supplied | 33/40 | 19/40 | **12/40 (30%)** |
+| Full search across 20 settings | 12/12 | 10/12 | **6/12 (50%)** |
+
+These are useful measured capabilities, with source/freshness, sample-size, witness and model-provenance
+qualifications in the [28 November review](reviews/R115_R119_CHATGPT_REVIEW_20261128.md).
+R114 does not independently verify R105's original GO. R106 remains blocked on that substantive review.
+
+R118 found that one strong respelling substantially hurts both tested solvers. For S105, >=90 recovery changes
+from 33/40 to 4/40 and exact recovery from 16/40 to 0/40. One registered telegram-style transformation showed
+little observed loss. Both arms supplied the true setting/convention; this is conditional robustness evidence,
+not proof that K4 is masked or a full blind masked-search qualification.
+
+## Reporting convention for future work
+
+Every result should open with these three separate answers:
+
+1. **Actual K4 agreement:** on the complete candidate selected by the rule fixed before reveal, how many of
+   the 24 known positions agree? If no plaintext was generated, say so.
+2. **Demonstrated solver capability:** what fraction of fresh hidden synthetic messages are recovered exactly,
+   at >=95/97 and at >=90/97, with valid full witnesses? State which settings, keys or family were supplied.
+3. **Coverage gained:** which precise construction and error model were excluded, or remain OPEN? State the
+   substantive audit status.
+
+For a registered blind attempt, the complete report additionally records:
+
+| Field | Reporting rule |
+|---|---|
+| Candidate choice | Freeze the scoring rule and tie-breaking before execution; choose the primary without known-letter information |
+| Exact-position agreement | Evaluate after the complete outputs and method/key are frozen and pushed |
+| Retrospective maximum | Label separately; report how many outputs were checked; never silently substitute it for the primary |
+| Null comparison | Compare the same statistic after the same full search, settings, restarts and budget on registered controls; say "not calibrated" when the required outputs were not retained |
+| Full witness | Independently reproduce all 97 ciphertext positions, including primer and state; invalid witnesses cannot enter ranking or calibration |
+| Attempt history | Record all versions, candidate counts and budgets; a growing best-ever maximum alone does not demonstrate improvement |
+| Whole-text quality | Preserve and assess the raw 97 letters using independently chosen criteria; do not edit text to match clues |
+| Review | Distinguish builder replay, partial independent review and substantive different-model/person verification |
+
+Future registrations must specify how null outputs or isolated evaluator results support any proposed
+known-position statistic. This convention does not authorize retrospective generation of missing null plaintexts
+for R111 or a new target run. Position maps, if reported, stay in the evaluator's records and outside generator
+inputs. Published clue information must not become a feedback signal through successive agent prompts.
+The same 24 published positions are not a fresh holdout on each round. Matched per-run null calibration does
+not by itself correct the project's repeated or adaptive testing history; keep that history and limitation visible.
+
+## What a higher count would mean
+
+A high count on one independently generated, fully specified candidate is worth investigating under the
+registered validation procedure. It is not a fraction of the solution completed. A wrong candidate can match
+letters accidentally; more attempts can raise the best match; a wrong key in a feedback cipher can spoil many
+positions at once. A genuine recovery need not improve one letter at a time.
+
+Do not add matched positions across incompatible candidates. A single method and key must explain them together.
+Under the current owner rule, a mismatch rejects that exact key/configuration. Partial matches remain diagnostics.
+
+**All 24 agreeing is a major checkpoint.** Acceptance still requires coherent, independently recovered raw text
+at the other 73 positions, a genuinely derived key, exact independent forward encryption and a substantive
+different-model/person rederivation. A flexible key fitted to a desired message can reproduce ciphertext without
+establishing the intended solution.
+
+Develop improvements using complete synthetic truth; validate them on fresh concealed controls; then evaluate
+an independently justified K4 run only after its freeze. This lets the project pursue better recovery while
+preserving the quality of the experiment.

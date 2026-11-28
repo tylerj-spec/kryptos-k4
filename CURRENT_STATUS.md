@@ -1,4 +1,40 @@
-# Current K4 research status — 27 November 2026 quality review
+# Current K4 research status — 28 November 2026 review
+
+**No independently verified K4 solution. The latest blind K4 winner remains 1/24 known-position matches (R111).**
+Its retrospective maximum across 20 frozen outputs is 5/24, a different statistic, and 9/15 shuffles scored at
+least as highly as K4. The newer R112–R119 work produced synthetic measurements and exact exclusions, not new
+K4 plaintext. See the live scorecard: [audit/PLAINTEXT_PROGRESS.md](audit/PLAINTEXT_PROGRESS.md).
+
+PR #132 merged R116–R119. ChatGPT reviewed the latest work at `0a8539a` in
+[the 28 November report](audit/reviews/R115_R119_CHATGPT_REVIEW_20261128.md), including independent synthetic
+equation checks, 36 reconstructed running-key controls and their full forward witnesses, saved-count recounts,
+manifest hashes and Git ancestry. **Review status: PARTIAL**; no full target replay or ledger promotion.
+
+| Area | Current supported outcome |
+|---|---|
+| Actual K4 recovery, R111 | NO_SIGNAL; primary 1/24, retrospective best 5/24 among 20; provisional on R105 audit |
+| S105 practice recovery, R114 | Carter: 167/200 at >=90, **90/200 exact**; K1–K3: 33/40 at >=90, **12/40 exact**; full-search sample: 12/12 at >=90, **6/12 exact** |
+| Recurrence keys, R116 | Order 1 excluded with one observation dropped; order 2: 668/676 excluded, 8 OPEN |
+| Free-alphabet Slidefair, R117 | All 768 cells excluded with exact same-column handling; 356 also with one bad pair; stated rule and crib assumptions apply |
+| Masking robustness, R118 | One respelling sharply reduces conditional recovery; one telegram-style transform shows little observed loss. Neither is new K4 recovery |
+| Layered scope, R119 | **Slidefair encryption followed by a route**, `C = route(Slidefair(P))`: 8/26 routes wholly excluded; periods 1, 2, 4 excluded for all routes |
+
+**Corrections to carry forward:** R119/F2's verbal layer names reverse their actual equations; use the explicit
+encryption order above. R118's conventional running-key medians are 82.5/42/77.5 (U/G/T); the frozen upper-middle
+values change no main label. Its "covers telegraphese" phrase is broader than the conditional test establishes.
+R114's full-witness checks cover A1–A3 and the selected A4 winner, not every decoy or nonwinning output. Its A3
+drop is exactly 15 points: the inclusive arithmetic bar passes at the boundary while frozen floating code says
+FAIL. These qualifications do not verify R105's original GO.
+
+**Next dependency:** complete the substantive R102–R105 review before R106. Audit batches A, B and C remain open;
+the 13 rounds in C are grouped into C1–C3 in [the queue](audit/ROLLING_QUEUE.md). Approved independent work may
+continue under the rolling procedure. Improve blind recovery using synthetic truth and fresh acceptance controls;
+K4 known-letter counts remain post-freeze evaluation, never a search feedback signal.
+
+Earlier dated updates below are historical snapshots. This section and the live queue supersede their pending
+tasks, including the old claim that general Slidefair same-column handling is still untested.
+
+# Historical snapshot — 27 November 2026 quality review
 
 **No independently verified K4 solution.** PR #125 merged R108–R111. The current work queue is
 `audit/ROLLING_QUEUE.md`; full audit batches A, B and C remain open.

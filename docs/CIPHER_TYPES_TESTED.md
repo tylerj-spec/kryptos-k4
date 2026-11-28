@@ -243,8 +243,15 @@ chance.** The most important open items are in §17.
   and periods 1–47 over pairs or any key: **all 768 labelled settings are excluded conditional on correct crib
   letters and no same-column crib pair** (L196). Allowing at most one erroneous or same-column pair, 372 settings
   remain excluded: every convention at p 1–5, 7, 19, 21, and 4–12 of the 16 elsewhere (4 with any key).
-  General handling of two or more same-column/error pairs remains OPEN; this is not an unconditional exclusion
-  of ordinary Slidefair. See `audit/reviews/R108_R111_CHATGPT_QUALITY_REVIEW_20261127.md` (partial review).
+  **R117 / L205 supersedes that same-column limitation:** its exact check permits any number of same-column
+  pairs under the specified one-column-advance rule, with free alphabets and the same 768 labelled settings.
+  All 768 are excluded on the exact observations; 356 remain excluded with one bad pair. Two bad pairs,
+  other same-column rules and additional layers remain outside this result. ChatGPT's 28 Nov review is PARTIAL,
+  with independent synthetic equation checks but no full independent target replay.
+  **R119 / L207** tests Slidefair **followed by** one of 26 routes, `C = route(Slidefair(P))`: eight routes are
+  excluded in every cell, and periods 1, 2 and 4 for all routes. This corrects reversed verbal layer names in the
+  original report; route **followed by** Slidefair remains a separate proposed experiment. See
+  `audit/reviews/R115_R119_CHATGPT_REVIEW_20261128.md` for scope and review limits.
 - **Playfair, two-square, four-square:** **EXCL** (L88).
   - These use 25-letter squares, but K4 has all 26 letters.
   - Playfair also cannot encrypt a doubled letter within a pair.
