@@ -1,0 +1,195 @@
+{
+  "R111": {
+    "K4_score": -459.2648,
+    "cells": 20,
+    "decision": "NO_SIGNAL",
+    "limitation": "These are independently recounted published score/count fields, not fresh candidate or null-plaintext agreement calculations",
+    "nulls": 15,
+    "nulls_at_or_above": 9,
+    "retrospective_max_of_20": 5,
+    "selected_candidate_agreement": 1
+  },
+  "R114": {
+    "A3_boundary": {
+      "alternate_count_of_100": 70,
+      "drop_percentage_points": 15,
+      "frozen_float_bar": false,
+      "inclusive_integer_bar": true,
+      "inherited_count_of_100": 85
+    },
+    "A5_max_score": -455.5282,
+    "arms": {
+      "A1": {
+        "exact": 90,
+        "ge90": 167,
+        "ge95": 133,
+        "misses_by_reported_stage": {
+          "scorer": 14,
+          "stage1": 1,
+          "stage2": 3,
+          "stage3": 15
+        },
+        "n": 200,
+        "witness_flag_failures": 0
+      },
+      "A2": {
+        "exact": 12,
+        "ge90": 33,
+        "ge95": 19,
+        "misses_by_reported_stage": {
+          "annealer": 3,
+          "stage3": 4
+        },
+        "n": 40,
+        "witness_flag_failures": 0
+      },
+      "A3": {
+        "exact": 38,
+        "ge90": 70,
+        "ge95": 55,
+        "misses_by_reported_stage": {
+          "annealer": 7,
+          "scorer": 6,
+          "stage3": 17
+        },
+        "n": 100,
+        "witness_flag_failures": 0
+      },
+      "A4": {
+        "exact": 6,
+        "ge90": 12,
+        "ge95": 10,
+        "min_score": -404.3044,
+        "n": 12,
+        "right_cell": 12,
+        "witness_flag_failures": 0
+      }
+    },
+    "minimum_A1_cell_ge90": 5,
+    "witness_limitation": "Full re-encryption is in source for A1-A3 and A4 winner only; saved S105 rows do not retain complete candidate witnesses, and no fresh optimization was performed"
+  },
+  "R118": {
+    "R_arm": {
+      "G": {
+        "exact_plaintext_stream": 0,
+        "frozen_upper_median": 43,
+        "n": 12,
+        "pair_ge60": 2,
+        "standard_median": 42.0
+      },
+      "T": {
+        "exact_plaintext_stream": 1,
+        "frozen_upper_median": 80,
+        "n": 12,
+        "pair_ge60": 11,
+        "standard_median": 77.5
+      },
+      "U": {
+        "exact_plaintext_stream": 2,
+        "frozen_upper_median": 83,
+        "n": 12,
+        "pair_ge60": 11,
+        "standard_median": 82.5
+      }
+    },
+    "R_endpoint_row_mismatches": 0,
+    "R_full_97_position_witnesses_checked": 36,
+    "R_input_mismatches": 0,
+    "R_synthetic_inputs_reconstructed": 36,
+    "R_witness_failures": 0,
+    "S_arm_saved_row_recount": {
+      "G": {
+        "exact": 0,
+        "ge90": 4,
+        "mean_letters": 79.6,
+        "median_letters": 83.0,
+        "misses_by_reported_stage": {
+          "annealer": 0,
+          "scorer": 35,
+          "stage1": 0,
+          "stage2": 0,
+          "stage3": 1
+        },
+        "n": 40,
+        "witness_flag_failures": 0
+      },
+      "T": {
+        "exact": 16,
+        "ge90": 32,
+        "mean_letters": 89.375,
+        "median_letters": 94.5,
+        "misses_by_reported_stage": {
+          "annealer": 1,
+          "scorer": 7,
+          "stage1": 0,
+          "stage2": 0,
+          "stage3": 0
+        },
+        "n": 40,
+        "witness_flag_failures": 0
+      },
+      "U": {
+        "exact": 16,
+        "ge90": 33,
+        "mean_letters": 85.7,
+        "median_letters": 96.0,
+        "misses_by_reported_stage": {
+          "annealer": 0,
+          "scorer": 3,
+          "stage1": 1,
+          "stage2": 0,
+          "stage3": 3
+        },
+        "n": 40,
+        "witness_flag_failures": 0
+      }
+    },
+    "paired_comparisons": {
+      "R": {
+        "G": {
+          "drop_percentage_points": 75.0,
+          "gained": 0,
+          "lost": 9
+        },
+        "T": {
+          "drop_percentage_points": 0.0,
+          "gained": 1,
+          "lost": 1
+        }
+      },
+      "S": {
+        "G": {
+          "drop_percentage_points": 72.5,
+          "gained": 1,
+          "lost": 30
+        },
+        "T": {
+          "drop_percentage_points": 2.5,
+          "gained": 1,
+          "lost": 2
+        }
+      }
+    },
+    "scope_limit": "Both arms supply the true setting/convention; these data do not validate full blind masked selection or show that K4 is masked"
+  },
+  "new_K4_runs": 0,
+  "read_input_sha256": {
+    "r111/k4/CLUE_CHECK.json": "1886521609880c3fa26531bb77488cfbdb585b3f98642fc9ebb601bfe429e116",
+    "r111/k4/EVALUATION.json": "c70562087eee858ab25e599a8059a1599a4901385143a0caf94fdc93c6258d1c",
+    "r114/run_v1/RESULTS_JOB1.json": "4b0eff1bd470ab638ac842e482ce84ee94229c600e3ad8c5ff41c915a16fbe87",
+    "r114/run_v1/RESULTS_JOB2.json": "9dac4d7929272d9930bb08413fad88f0c0493b49c981f213a4ceccac6a379cd3",
+    "r118/run_v1/RESULTS_R.json": "75412d1dac28321d2e12a51a2a8911df6b1a735730cdfa24ecccd79ef06c37d2",
+    "r118/run_v1/RESULTS_S.json": "efcbc9396fbf718e99c4d149016743457537f5f7dc7a62c1708a2e7a1e99e70c",
+    "r118/run_v1/work_R/in_AZ_BEAU.tsv": "e3d38cdadb8e5d62d969593515a1cd34478a5d33595679ffd461e6aa86ab7070",
+    "r118/run_v1/work_R/in_AZ_VIG.tsv": "f0f894e2796b2184f6d448d37e90d3c2a5915e516b2e4ba311af9a088194d7f7",
+    "r118/run_v1/work_R/in_KRY_BEAU.tsv": "83d593c4528505f53babf6dcff127fac95822517e9bc598298c41d847bcada2c",
+    "r118/run_v1/work_R/in_KRY_VIG.tsv": "9b7b795cfa622040ab5377ad7f95c24dc7bee5a3f813d890e71e1596ad71d6ea",
+    "r118/run_v1/work_R/out_AZ_BEAU.jsonl": "7ee3b231bae1abdb65728ab1dd1039e200733dbd276c5e11832558a57f9840f1",
+    "r118/run_v1/work_R/out_AZ_VIG.jsonl": "64c4433a0ed7adcdc5a2c00114fde4c87761cb7a34878ee5c11e7deba49b5f8d",
+    "r118/run_v1/work_R/out_KRY_BEAU.jsonl": "dfeb263d30eab3bd0d688be03478857dc256104a004a8c1f50a80d32793e63f7",
+    "r118/run_v1/work_R/out_KRY_VIG.jsonl": "5236ebf9f82c04d2a8b7a997c849a4610d5e9c0a628aa55367af2bd5dc141ead",
+    "r33/data/source_carter_mace_1923_google_ocr.txt": "0e408f298b4d0953b7f797dc098c1109ca8f7ace7ddeb5503969b48bd1aa7401"
+  },
+  "reviewed_commit": "0a8539a404c8de72de5cfcbb88f759c0e553b228",
+  "scope": "PARTIAL: frozen arithmetic, synthetic R118 R-arm input reconstruction and saved full witnesses; no optimizer replay"
+}

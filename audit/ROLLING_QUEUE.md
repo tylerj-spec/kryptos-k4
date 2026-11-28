@@ -8,7 +8,18 @@ kept in git history.
 |---|---|---|---|
 | A | R98, R99, R100, R101 (L187–L190) | ChatGPT | **assigned 25 Nov 2026; in progress** |
 | B | R102, R103, R104, R105 (L191–L194) | ChatGPT | **ready for audit (26 Nov 2026)**; R106 waits on it |
-| C | R107–R119 (L195–L207) | ChatGPT | **ready for audit (28 Nov 2026)**, after batch B |
+| C1 | R107–R111 (L195–L199) | ChatGPT | **ready for substantive audit**, after batch B; partial reviews do not close the group |
+| C2 | R112–R115 (L200–L203) | ChatGPT | **ready for substantive audit**; checker equations, validation and scorer scope |
+| C3 | R116–R119 (L204–L207) | ChatGPT | **ready for substantive audit**; retain B/C2 code and result dependencies |
+
+**28 Nov review and reporting:** `audit/reviews/R115_R119_CHATGPT_REVIEW_20261128.md` records a PARTIAL review with
+independent synthetic equations, reconstructed R118 controls and full witnesses, artifact arithmetic and scope
+corrections. `audit/PLAINTEXT_PROGRESS.md` is the live recovery scorecard: R111's primary candidate is 1/24; the
+retrospective best among 20 is 5/24. R112–R119 produced no K4 plaintext.
+
+**Cadence:** C1–C3 subdivide the previous 13-round batch C into groups of 5, 4 and 4, without changing experiment
+authorization or dependencies. There are 21 rounds across A/B/C awaiting substantive batch closeout. Prioritize
+the batch-B gate needed by R106; a partial review does not reset the adopted 4–6-experiment audit cadence.
 
 **Audit readiness index (27 Nov):** `audit/reviews/AUDIT_READINESS_20261127.md` lists R98–R113 by batch, with each claim, what to check first, the known independence gaps and what waits on the review.
 
@@ -42,16 +53,16 @@ validation and complete witnesses, and reconciliation of lag 21 with R71.
 | **P6. done (R117, L205):** free-alphabet Slidefair EXCL for K4 in all 768 cells with exact same-column handling (356 at DROP); brute-force cross-check 0/768 | Tyler 28 Nov: 'I approve all of them' | — |
 | **P7. S105 validation: done (R114, L202).** 4/5 bars pass; bar 3 (quadgram sensitivity) exactly at its 15-point limit, recorded FAIL by the frozen code's float rounding, PASS on the integer reading: for the reviewer. About 83% at >= 90 letters, 30-45% exact | — | — |
 | **P8. done (R116, L204):** order-1 linear-recurrence keys with two free alphabets EXCL (DROP) for K4; order 2: 668/676 excluded, 8 OPEN; orders 3-4 WEAK | Tyler 28 Nov | — |
-| **P9. done (R118, L206):** Germanic/Dutch-like respelling SENSITIVE for S105 (-72.5) and R59's solver (-75); telegraphese ROBUST. Qualifies L149 and L199 | Tyler 28 Nov | — |
+| **P9. done (R118, L206):** one respelling SENSITIVE for S105 (-72.5 points) and R59's solver (-75); the registered telegram-style transform shows little observed loss with the true setting/convention supplied. This does not certify full blind masked-search coverage; see 28 Nov review | Tyler 28 Nov | — |
 | **P10. Decide R116's 8 OPEN order-2 vectors exactly** by a complete feasibility search (enumerate the crib system's solution space with injectivity) on those 8 fixed vectors | R116 | approval |
 | **P11. Orthography-aware blind scorer** (R118's development target): a letter or word model trained on registered respelling rules, validated as R114, before any repeat blind K4 run of S105 or R59's solver | R118 | approval |
-| **P12. F2 ranks 2–3 on L161's routes:** Slidefair, then a route (crib pairs move; report pair counts per route), and a route, then the two-free-alphabet autokey (R102's test) | F2, R119 | approval |
+| **P12. F2 ranks 2–3 on L161's routes, corrected encryption order:** route then Slidefair, `C = SF(pi(P))` (crib pairs move; report pair counts), and two-free-alphabet autokey then route, `C = pi(S3b(P))` (R102's test). The old F2 verbal names were reversed relative to their equations | F2, R119; 28 Nov scope correction | approval |
 
 ## Fallback tasks (independent of everything above)
 | Item | Status |
 |---|---|
 | F1 reversible language masking, as concrete mechanisms with predictions | **done (28 Nov):** `audit/reviews/F1_LANGUAGE_MASKING_CATALOGUE_20261128.md`. It adds a masking-scope sentence for exact rounds, and P9 |
-| F2 layered simple constructions, as a G0 catalogue | **done (27 Nov).** Rank 1 run as **R119 (L207)**, approved by Tyler on 28 Nov: 8 of 26 routes excluded in every cell; periods 1, 2 and 4 excluded for all. Ranks 2–3 not yet run |
+| F2 layered simple constructions, as a G0 catalogue | **done (27 Nov).** Rank 1 is **Slidefair then route**, `C = pi(SF(P))`, run as **R119 (L207)**: 8 of 26 routes excluded in every cell; periods 1, 2 and 4 excluded for all. Ranks 2–3 not yet run; use corrected encryption orders in P12 |
 | F3 non-repeating deterministic key generation | **done (28 Nov):** `audit/reviews/F3_KEYGEN_CATALOGUE_20261128.md`. Rank 1 became R115 (L203) and P8 |
 
 ## Standing parallel research priorities
@@ -63,4 +74,4 @@ validation and complete witnesses, and reconciliation of lag 21 with R71.
 | Historical cryptographic methods | high |
 | Non-repeating key generation | medium |
 | Rotor solver | low (only with a materially different strategy) |
-| Unrestricted free-alphabet Slidefair | R108 gives conditional exclusions; general same-column handling remains open. Derive and validate any broader exact test on synthetic data before target work |
+| Unrestricted free-alphabet Slidefair | R117 handles the specified same-column rule exactly and reports all 768 cells excluded, 356 with one bad pair. Substantive independent target audit remains open; other same-column rules and layered constructions retain their stated limits |
