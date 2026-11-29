@@ -1,0 +1,25 @@
+{
+  "schema": "k4-qa-v2",
+  "mode": "crib_assisted",
+  "stage": "preregistered",
+  "hypothesis": "Synthetic solver development (no K4 input): a quadgram model trained on R59's 14 pinned train books respelled by random combinations of 15 registered word-level operations (never the exact R118 mask G combination) lets S105's search recover G-respelled development plaintexts (>= 20/40 at >= 90/97) while keeping unmasked recovery near S105's (>= 31/40 at >= 90, >= 13/40 exact).",
+  "not_excluded": "Nothing is excluded and no K4 claim is made. Development texts are seen texts; acceptance on fresh books and held-out masks is R123's job.",
+  "preregistration_path": "r122/PREREGISTRATION.md",
+  "preregistration_commit": "PENDING",
+  "preregistration_sha256": "75e30799912bba6e47786fcdf9e38380cb33f045335323a139d4910c8c67da72",
+  "synthetic_gate_path": "r122/dev/SELECTION.json",
+  "gate_verdict": "PENDING",
+  "gate_type": "SOLVER_DEVELOPMENT",
+  "blind_recovery_certified": false,
+  "resource_budget": {
+    "max_wall_seconds": 3600,
+    "max_cpu_seconds": 10800,
+    "max_ram_mb": 3072,
+    "max_candidates": 1,
+    "max_retries": 0
+  },
+  "resource_semantics": "audit/run_bounded_agg.py; one job per configuration (r122/budgets/CONFIG_BUDGET.json) and Phase 0 within this budget; aggregate over 3 worker processes; zero retries.",
+  "notes": "P14, from the 29 Nov 2026 review ('In parallel, Claude can investigate a new spelling-aware language model using genuinely separate training and acceptance texts') under Tyler's standing instruction ('Please always go with recommended'). Mode field per the R96/R97 convention for synthetic rounds.",
+  "independent_execution_review": "NONE",
+  "protocol_manifest_path": "r122/PROTOCOL.sha256"
+}
