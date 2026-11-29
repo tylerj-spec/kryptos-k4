@@ -1,0 +1,28 @@
+{
+  "schema": "k4-qa-v2",
+  "mode": "crib_assisted",
+  "stage": "gate",
+  "hypothesis": "Synthetic solver development (no K4 input): on 40 fresh development windows (seed 1230901; no 20-letter overlap with R120's plants) in forms U and G, running both S105 (inherited table) and S120 with R122's spelling-aware table QV per plant and picking the witnessed output with the higher score under a fixed judge table (P1: R122's D4 probability mixture; P2: QV) recovers G-respelled plaintexts at >= 90/97 for at least max(20, S105's + 10) of 40 while keeping unmasked recovery within 2 of S105's at >= 90 and exact.",
+  "not_excluded": "Nothing is excluded and no K4 claim is made. Development texts are seen texts; acceptance on fresh books and held-out masks is the later validation round's job (R122 section 4 elements).",
+  "preregistration_path": "r123/PREREGISTRATION.md",
+  "preregistration_commit": "0b2bf5c96ed85dfac24882194c747be5a43492ec",
+  "preregistration_sha256": "1a16346ceb72fa457cf952b9028149c90fa2f42db1971c2c2c9a944efb292318",
+  "synthetic_gate_path": "r123/dev/SELECTION.json",
+  "gate_verdict": "GO",
+  "gate_type": "SOLVER_DEVELOPMENT",
+  "blind_recovery_certified": false,
+  "resource_budget": {
+    "max_wall_seconds": 3600,
+    "max_cpu_seconds": 10800,
+    "max_ram_mb": 3072,
+    "max_candidates": 1,
+    "max_retries": 0
+  },
+  "resource_semantics": "audit/run_bounded_agg.py; one job for all 80 plants and both searches (r123/budgets/DEV_BUDGET.json); aggregate over 3 worker processes; zero retries.",
+  "notes": "P15, proposed by R122 (L210), under the 29 Nov 2026 review ('In parallel, Claude can investigate a new spelling-aware language model using genuinely separate training and acceptance texts') and Tyler's standing instruction ('Please always go with recommended'). Mode field per the R96/R97 convention for synthetic rounds. The number R123 was reserved by R122 section 4 for a validation round that R122's NO_DEV_PASS cancelled.",
+  "independent_execution_review": "NONE",
+  "protocol_manifest_path": "r123/PROTOCOL.sha256",
+  "source_manifest_path": "r123/SOURCE.sha256",
+  "outputs_manifest_path": "r123/dev/OUTPUTS.sha256",
+  "verdict": "DEV_PASS: selected P1 (S105 + S120 under QV, picked by R122's D4 table; frozen as S123) U exact 17/40 (S105 17), U >= 90 35 (34), G >= 90 25/40 (2); all targets met; P2 ineligible; fresh windows of seen dev texts, cell supplied; validation R124 to be registered; synthetic, no K4 claim"
+}

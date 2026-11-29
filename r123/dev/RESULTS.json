@@ -1,0 +1,2980 @@
+{
+ "round": "R123",
+ "seeds": {
+  "plants": 1230901,
+  "A": 1230902,
+  "B": 1230903
+ },
+ "windows_rejected": 0,
+ "rows": [
+  {
+   "plant": 0,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "AZ",
+   "L": 1,
+   "sigma": 1,
+   "pt": "SOUNDOBTRUDEDUPONGREATNATURESMEDITATIONBEADEDDEWDROPSSTOODUPONTHELEAVESANDGRASSESAWHITELAYEROFASH",
+   "truth_judge": {
+    "D4": -410.5603,
+    "QV": -413.7733
+   },
+   "A": {
+    "plaintext": "SOUNDOFTRUDEDUPONGREATNATURESWEDITATIONFEADEDDECDROPSSTOODUPONTHELEAVESANDGRASSESACHITELAYEROMASH",
+    "letters": 91,
+    "witness_ok": true,
+    "own_score": -408.5103,
+    "true_own_score": -414.5547,
+    "lost_at": null,
+    "judge": {
+     "D4": -415.0615,
+     "QV": -418.5724
+    }
+   },
+   "B_": {
+    "plaintext": "SOUNDOFTRUDEDUPONGREATNATURESHEDITATIONFEADEDDEYDROPSSTOODUPONTLEMEAVESANDGRASSESAYLITEMAKEROWASL",
+    "letters": 85,
+    "witness_ok": true,
+    "own_score": -408.4455,
+    "true_own_score": -413.7733,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -405.98,
+     "QV": -408.4455
+    }
+   }
+  },
+  {
+   "plant": 1,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "AZ",
+   "L": 1,
+   "sigma": 1,
+   "pt": "SOUNDOBTRUDEDUPONGREATNATURESMEDITATIONBEADEDDEVDROPSSTOEDUPONTHELEAVESANDGRASSESAVHITELAIJEROFAS",
+   "truth_judge": {
+    "D4": -411.4051,
+    "QV": -407.991
+   },
+   "A": {
+    "plaintext": "SOUNDOFTRUDEDUPONGREATNATURESWEDITATIONFEADEDDECDROPSSTOEDUPONTHEMEACESANDGRASSESACHITEMAILEROBAS",
+    "letters": 87,
+    "witness_ok": true,
+    "own_score": -409.8059,
+    "true_own_score": -432.8053,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -416.8671,
+     "QV": -419.5279
+    }
+   },
+   "B_": {
+    "plaintext": "SOUNDOVTRUDEDUPONGREATNATURESKEDITATIONVEADEDDELDROPSSTOEDUPONTHEMEALESANDGRASSESALHITEMAIJEROFAS",
+    "letters": 89,
+    "witness_ok": true,
+    "own_score": -405.6226,
+    "true_own_score": -407.991,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -409.8724,
+     "QV": -405.6226
+    }
+   }
+  },
+  {
+   "plant": 2,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "AZ",
+   "L": 1,
+   "sigma": 1,
+   "pt": "ALLOWEDINENGLANDINFACTHISWASTHETHIRDMOTORREGISTEREDINTHISCOUNTRYAFTERTHEREPEALOFTHEACTMAKINGITOBL",
+   "truth_judge": {
+    "D4": -383.6713,
+    "QV": -390.0971
+   },
+   "A": {
+    "plaintext": "ALLOWEDINENGLANDINFACTHISWASTHETHIRDMOTORREGISTEREDINTHISCOUNTRYAFTERTHEREVEALOFTHEACTMAKINGITOPL",
+    "letters": 95,
+    "witness_ok": true,
+    "own_score": -369.316,
+    "true_own_score": -370.8515,
+    "lost_at": null,
+    "judge": {
+     "D4": -382.1093,
+     "QV": -388.1166
+    }
+   },
+   "B_": {
+    "plaintext": "ALLOVEDINENGLANDINFACTHISVASTHETHIRDMOTORREGISTEREDINTHISCOUNTRYAFTERTHEREBEALOFTHEACTMAKINGITOPL",
+    "letters": 93,
+    "witness_ok": true,
+    "own_score": -387.3331,
+    "true_own_score": -390.0971,
+    "lost_at": null,
+    "judge": {
+     "D4": -383.4651,
+     "QV": -387.3331
+    }
+   }
+  },
+  {
+   "plant": 3,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "AZ",
+   "L": 1,
+   "sigma": 1,
+   "pt": "ALLOVEDINENGLANDINVAKTHISVASTHETHIRDMOTORREGISTEREDINTHISKOUNTRIJAFTERTHEREPEALOFTHEAKTMAKINGITOB",
+   "truth_judge": {
+    "D4": -388.3641,
+    "QV": -384.8076
+   },
+   "A": {
+    "plaintext": "ALLOWEDINENGLANDINWACTHISWASTHETHIRDPOTORREGISTEREDINTHISCOUNTRIMAFTERTHEREVEALOFTHEACTPACINGITOB",
+    "letters": 86,
+    "witness_ok": true,
+    "own_score": -379.1162,
+    "true_own_score": -406.1414,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -395.658,
+     "QV": -403.714
+    }
+   },
+   "B_": {
+    "plaintext": "ALLOVEDINENGLANDINVAKTHISVASTHETHIRDBOTORREGISTEREDINTHISKOUNTRIJAFTERTHEREMEALOFTHEAKTBAKINGITOP",
+    "letters": 93,
+    "witness_ok": true,
+    "own_score": -384.5419,
+    "true_own_score": -384.8076,
+    "lost_at": null,
+    "judge": {
+     "D4": -388.5439,
+     "QV": -384.5419
+    }
+   }
+  },
+  {
+   "plant": 4,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "AZ",
+   "L": 1,
+   "sigma": -1,
+   "pt": "HIDDENINTHEGLOOMHUCKCLOSEDUPANDSHORTENEDHISDISTANCENOWFORTHEYWOULDNEVERBEABLETOSEEHIMHETROTTEDALO",
+   "truth_judge": {
+    "D4": -387.6643,
+    "QV": -395.1523
+   },
+   "A": {
+    "plaintext": "HIDDENINTHEGLOOMHUCKCLOSEDUPANDSHORTENEDHISDISTANCENOWFORTHEYWOULDNEVERBEABLETOSEEHIMHETROTTEDALO",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -403.5034,
+    "true_own_score": -403.5034,
+    "lost_at": null,
+    "judge": {
+     "D4": -387.6643,
+     "QV": -395.1523
+    }
+   },
+   "B_": {
+    "plaintext": "HIDDENINTHEGLOOMHUCKCLOSEDUPANDSHORTENEDHISDISTANCENOWFORTHEYWOULDNEVERBEABLETOSEEHIMHETROTTEDALO",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -395.1523,
+    "true_own_score": -395.1523,
+    "lost_at": null,
+    "judge": {
+     "D4": -387.6643,
+     "QV": -395.1523
+    }
+   }
+  },
+  {
+   "plant": 5,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "AZ",
+   "L": 1,
+   "sigma": -1,
+   "pt": "HIDDENINTHEGLOEMHUKKLOSEDUPANDSJORTENEDHISDISTANZENOVVORTHEIJVOULDNEVERBEABLETOSEEHIMHETROTTEDALO",
+   "truth_judge": {
+    "D4": -403.5826,
+    "QV": -397.6562
+   },
+   "A": {
+    "plaintext": "HIDDENINTHEFLOECHUGGLOSEDUPANDSMORTENEDHISDISTANKENOWWORTHEIMWOULDNEWERBEABLETOSEEHICHETROTTEDALO",
+    "letters": 85,
+    "witness_ok": true,
+    "own_score": -411.4797,
+    "true_own_score": -458.739,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -407.5956,
+     "QV": -413.6552
+    }
+   },
+   "B_": {
+    "plaintext": "HIDDENINTHEFLOEKHUGGLOSEDUPANDSMORTENEDHISDISTANZENOVVORTHEIMVOULDNEVERBEABLETOSEEHIKHETROTTEDALO",
+    "letters": 90,
+    "witness_ok": true,
+    "own_score": -396.052,
+    "true_own_score": -397.6562,
+    "lost_at": null,
+    "judge": {
+     "D4": -399.7351,
+     "QV": -396.052
+    }
+   }
+  },
+  {
+   "plant": 6,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "AZ",
+   "L": 1,
+   "sigma": -1,
+   "pt": "OFFUNERARYMATERIALWHICHSEEMEDDEFINITELYTOCONNECTTUTANKHAMENWITHTHISPARTICULARPARTOFTHEVALLEYTOTHE",
+   "truth_judge": {
+    "D4": -402.1304,
+    "QV": -408.3171
+   },
+   "A": {
+    "plaintext": "OFFUNERARYMATERIALWHICHSEEMEDDEFINITELYTOCONNECTTUTANGHAMENWITHTHISPARTICULARPARTOFTHEBALLEYTOTHE",
+    "letters": 95,
+    "witness_ok": true,
+    "own_score": -392.6573,
+    "true_own_score": -396.8439,
+    "lost_at": null,
+    "judge": {
+     "D4": -404.1207,
+     "QV": -412.2001
+    }
+   },
+   "B_": {
+    "plaintext": "OFFUNERARSVATERIALWHICHMEEVEDDEFINITELSTOCONNECTTUTANYHAVENWITHTHIMPARTICULARPARTOFTHEKALLESTOTHE",
+    "letters": 87,
+    "witness_ok": true,
+    "own_score": -407.7135,
+    "true_own_score": -408.3171,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -404.5843,
+     "QV": -407.7135
+    }
+   }
+  },
+  {
+   "plant": 7,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "AZ",
+   "L": 1,
+   "sigma": -1,
+   "pt": "OFVUNERARIJMATERIALVHIKHSEEMEDDEFINITELIJTOKONNEKTTUTANKHAMENVITHTHISPARTIKULARPARTOFTHEVALLEIJTO",
+   "truth_judge": {
+    "D4": -416.4483,
+    "QV": -404.6126
+   },
+   "A": {
+    "plaintext": "OFWUNERARISVATERIALWHICHMEEVEDDEFINITELISTOCONNECTTUTANCHAVENWITHTHIMPARTICULARPARTOFTHEWALLEISTO",
+    "letters": 80,
+    "witness_ok": true,
+    "own_score": -405.7278,
+    "true_own_score": -486.337,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -410.0003,
+     "QV": -416.7269
+    }
+   },
+   "B_": {
+    "plaintext": "OFVUNERARIJMATERIALVHICHSEEMEDDEFINITELIJTOCONNECTTUTANCHAMENVITHTHISPARTICULARPARTOFTHEVALLEIJTO",
+    "letters": 92,
+    "witness_ok": true,
+    "own_score": -404.1715,
+    "true_own_score": -404.6126,
+    "lost_at": null,
+    "judge": {
+     "D4": -407.9429,
+     "QV": -404.1715
+    }
+   }
+  },
+  {
+   "plant": 8,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "AZ",
+   "L": 2,
+   "sigma": 1,
+   "pt": "LEDBYTHEBACKOFHISAUNTSCOWSTABLEHEPRESENTLYGOTSAFELYBEYONDTHEREACHOFCAPTUREANDPUNISHMENTANDHASTENE",
+   "truth_judge": {
+    "D4": -393.2266,
+    "QV": -401.2199
+   },
+   "A": {
+    "plaintext": "LEDBYTHEBACKOFHISAUNTSCOWSTABLEHEPRESENTLYGOTSAFELYBEYONDTHEREACHOFCAPTUREANDPUNISHMENTANDHASTENE",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -392.0666,
+    "true_own_score": -392.0666,
+    "lost_at": null,
+    "judge": {
+     "D4": -393.2266,
+     "QV": -401.2199
+    }
+   },
+   "B_": {
+    "plaintext": "LEDBYTHEBACKOFHISAUNTSCOVSTABLEHEPRESENTLYGOTSAFELYBEYONDTHEREACHOFCAPTUREANDPUNISHMENTANDHASTENE",
+    "letters": 96,
+    "witness_ok": true,
+    "own_score": -399.416,
+    "true_own_score": -401.2199,
+    "lost_at": null,
+    "judge": {
+     "D4": -393.2672,
+     "QV": -399.416
+    }
+   }
+  },
+  {
+   "plant": 9,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "AZ",
+   "L": 2,
+   "sigma": 1,
+   "pt": "LEDBIJTHEBAKOFHISAUNTSKOVSTABLEHEPRESENTLIJGOTSAFELIJBEIJONDTHEREAKHOFKAPTUREANDPUNISJMENTANDHAST",
+   "truth_judge": {
+    "D4": -417.3662,
+    "QV": -409.2655
+   },
+   "A": {
+    "plaintext": "LEDBIMTHEBACOFHISAUNTSCOWSTABLEHEPRESENTLIMGOTSAFELIMBEIMONDTHEREACHOFCAPTUREANDPUNISMYENTANDHAST",
+    "letters": 86,
+    "witness_ok": true,
+    "own_score": -419.5375,
+    "true_own_score": -474.9516,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -422.3185,
+     "QV": -427.0823
+    }
+   },
+   "B_": {
+    "plaintext": "LEDBIJTHEBAKOFHISAUNTSKOMSTABLEHEPRESENTLIJGOTSAFELIJBEIJONDTHEREAKHOFKAPTUREANDPUNISJVENTANDHAST",
+    "letters": 95,
+    "witness_ok": true,
+    "own_score": -408.3483,
+    "true_own_score": -409.2655,
+    "lost_at": null,
+    "judge": {
+     "D4": -416.017,
+     "QV": -408.3483
+    }
+   }
+  },
+  {
+   "plant": 10,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "AZ",
+   "L": 2,
+   "sigma": 1,
+   "pt": "DOWNPOURSOFRAINWHICHVISITLUXOROCCASIONALLYMAYHAVEFLOODEDOUTTHELOWERTOMBANDSUGGESTEDTOTHOTHMESTHAT",
+   "truth_judge": {
+    "D4": -414.6719,
+    "QV": -423.2276
+   },
+   "A": {
+    "plaintext": "DOWNJOURSOFRAINWHICHVISITLUBOROCCASIONALLYMAYHAVEFLOODEDOUTTHELOWERTOMPANDSUGGESTEDTOTHOTHMESTHAT",
+    "letters": 94,
+    "witness_ok": true,
+    "own_score": -404.7556,
+    "true_own_score": -408.7751,
+    "lost_at": null,
+    "judge": {
+     "D4": -408.0284,
+     "QV": -413.6386
+    }
+   },
+   "B_": {
+    "plaintext": "DOWNJOURSOFRAINWHIKHVISITLUPOROKKASIONALLYMAYHAVEFLOODEDOUTTHELOWERTOMBANDSUGGESTEDTOTHOTHMESTHAT",
+    "letters": 92,
+    "witness_ok": true,
+    "own_score": -411.6055,
+    "true_own_score": -423.2276,
+    "lost_at": null,
+    "judge": {
+     "D4": -410.1042,
+     "QV": -411.6055
+    }
+   }
+  },
+  {
+   "plant": 11,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "AZ",
+   "L": 2,
+   "sigma": 1,
+   "pt": "DOVNPOURSOFRAINVHIKHVISITLUKSOROKKASIONALLIJMAIJHAVEVLOEDEDOUTTHELOVERTOMBANDSUGGESTEDTOTHOTHMEST",
+   "truth_judge": {
+    "D4": -417.9191,
+    "QV": -409.1392
+   },
+   "A": {
+    "plaintext": "DOWNFOULSOPLAINWHICHWISITBUCSOLOCCASIONABBIGRAIGHAWEWBOEDEDOUTTHEBOWELTORYANDSUMMESTEDTOTHOTHREST",
+    "letters": 68,
+    "witness_ok": true,
+    "own_score": -433.604,
+    "true_own_score": -484.8259,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -449.6913,
+     "QV": -457.7499
+    }
+   },
+   "B_": {
+    "plaintext": "DOVNYOURSOFRAINVHIKHVISITLUKSOROKKASIONALLIJMAIJHAVEVLOEDEDOUTTHELOVERTOMPANDSUGGESTEDTOTHOTHMEST",
+    "letters": 95,
+    "witness_ok": true,
+    "own_score": -404.88,
+    "true_own_score": -409.1392,
+    "lost_at": null,
+    "judge": {
+     "D4": -413.3062,
+     "QV": -404.88
+    }
+   }
+  },
+  {
+   "plant": 12,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "AZ",
+   "L": 2,
+   "sigma": -1,
+   "pt": "ITSAVEITWHATFORWHYSOASTOHAVESOMETHINGTOLIVEONBYANDBYOHTHATAINTANYUSEPAPWOULDCOMEBACKTOTHISHYERTOW",
+   "truth_judge": {
+    "D4": -403.6391,
+    "QV": -414.1037
+   },
+   "A": {
+    "plaintext": "ITSAVEITWHATFORWHYSOASTOHAVESOMETHINGTOLIVEONBYANDBYOHTHATAINTANYUSEPAPWOULDCOMEBACKTOTHISHYERTOW",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -414.4098,
+    "true_own_score": -414.4098,
+    "lost_at": null,
+    "judge": {
+     "D4": -403.6391,
+     "QV": -414.1037
+    }
+   },
+   "B_": {
+    "plaintext": "ITSAVEITWHATFORWHYSOASTOHAVESOMETHINGTOLIVEONBYANDBYOHTHATAINTANYUSEPAPWOULDCOMEBACKTOTHISHYERTOW",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -414.1037,
+    "true_own_score": -414.1037,
+    "lost_at": null,
+    "judge": {
+     "D4": -403.6391,
+     "QV": -414.1037
+    }
+   }
+  },
+  {
+   "plant": 13,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "AZ",
+   "L": 2,
+   "sigma": -1,
+   "pt": "ITSAVEITVHATVORVHIJSOASTOHAVESOMETHINGTOLIVEONBIJANDBIJOHTHATAINTANIJUSEPAPVOULDKOMEBAKTOTHISJJER",
+   "truth_judge": {
+    "D4": -418.9729,
+    "QV": -410.1769
+   },
+   "A": {
+    "plaintext": "ITRACEITCHATCOMCHISROARTOHACEROVETHINGTOLICEONWISANDWISOHTHATAINTANISUREPAPCOULDYOVEWAYTOTHIRSSEM",
+    "letters": 69,
+    "witness_ok": true,
+    "own_score": -425.4937,
+    "true_own_score": -494.1049,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -424.7605,
+     "QV": -437.3373
+    }
+   },
+   "B_": {
+    "plaintext": "ITSAVEITVHATVORVHIJSOASTOHAVESOMETHINGTOLIVEONBIJANDBIJOHTHATAINTANIJUSEPAPVOULDKOMEBAKTOTHISJJER",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -410.1769,
+    "true_own_score": -410.1769,
+    "lost_at": null,
+    "judge": {
+     "D4": -418.9729,
+     "QV": -410.1769
+    }
+   }
+  },
+  {
+   "plant": 14,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "AZ",
+   "L": 2,
+   "sigma": -1,
+   "pt": "AWHOLETERMATETONINHISDESKWHENHEHADAFEWSHILLINGSTOSPAREBLUEANDWHITECUPSORSPECIMENSOFCOTTAGECHINAWO",
+   "truth_judge": {
+    "D4": -414.6882,
+    "QV": -423.0648
+   },
+   "A": {
+    "plaintext": "AWHOLETERMATETONINHISDESKWHENHEHADAFEWSHILLINGSTOSPAREBLUEANDWHITECUPSORSPECIMENSOFCOTTAGECHINAWO",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -412.9399,
+    "true_own_score": -412.9399,
+    "lost_at": null,
+    "judge": {
+     "D4": -414.6882,
+     "QV": -423.0648
+    }
+   },
+   "B_": {
+    "plaintext": "AWHOLETEMVATETONINHISDESKWHENHEHADAFEWSHILLINGSTOSPAMEBLUEANDWHITERUPSOMSPERIVENSOFROTTAGERHINAWO",
+    "letters": 88,
+    "witness_ok": true,
+    "own_score": -421.2147,
+    "true_own_score": -423.0648,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -419.2604,
+     "QV": -421.2147
+    }
+   }
+  },
+  {
+   "plant": 15,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "AZ",
+   "L": 2,
+   "sigma": -1,
+   "pt": "AVHOLETERMATETONINHISDESKVHENHEHADAVEVSJILLINGSTOSPAREBLUEANDVHITEKUPSORSPEZIMENSOFKOTTAGEKHINAVO",
+   "truth_judge": {
+    "D4": -438.4056,
+    "QV": -430.2329
+   },
+   "A": {
+    "plaintext": "AWHOLEMERCAMEMONINHISDESTWHENHEHADAWEWSKILLINGSMOSPAREBLUEANDWHIMETUPSORSPEVICENSOFTOMMAGETHINAWO",
+    "letters": 76,
+    "witness_ok": true,
+    "own_score": -419.3907,
+    "true_own_score": -475.4714,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -426.4315,
+     "QV": -432.3994
+    }
+   },
+   "B_": {
+    "plaintext": "AVHOLETERMATETONINHISDESKVHENHEHADAVEVSBILLINGSTOSPARECLUEANDVHITEKUPSORSPEZIMENSOFKOTTAGEKHINAVO",
+    "letters": 95,
+    "witness_ok": true,
+    "own_score": -421.9797,
+    "true_own_score": -430.2329,
+    "lost_at": null,
+    "judge": {
+     "D4": -429.7746,
+     "QV": -421.9797
+    }
+   }
+  },
+  {
+   "plant": 16,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "AZ",
+   "L": 3,
+   "sigma": 1,
+   "pt": "ANDTHEYGETSLATHERSOFMONEYMOSTADOLLARADAYBENROGERSSAYSSAYBECKYWASYOUEVERENGAGEDWHATSTHATWHYENGAGED",
+   "truth_judge": {
+    "D4": -420.5465,
+    "QV": -432.5301
+   },
+   "A": {
+    "plaintext": "ANDTHEYGETSLATHERSOFMONEYMOSTADOLLARADAYBENROGERSSAYSSAYBECKYWASYOUEVERENGAGEDWHATSTHATWHYENGAGED",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -416.2056,
+    "true_own_score": -416.2056,
+    "lost_at": null,
+    "judge": {
+     "D4": -420.5465,
+     "QV": -432.5301
+    }
+   },
+   "B_": {
+    "plaintext": "EVDRIASHARTLERIANTOUGOVASGOTREDOLLENEDESPAVNOHANTTESTTESPACKSBETSOFAMANAVHEHADBIERTRIERBISAVHEHAD",
+    "letters": 16,
+    "witness_ok": true,
+    "own_score": -430.8351,
+    "true_own_score": -432.5301,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -438.3557,
+     "QV": -430.8351
+    }
+   }
+  },
+  {
+   "plant": 17,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "AZ",
+   "L": 3,
+   "sigma": 1,
+   "pt": "ANDTHEIJGETSLATHERSOFMONEIJMOSTADOLLARADAIJBENROGERSSAIJSSAIJBEKIJVASJOUEVERENGAGEDVHATSTHATVHIJE",
+   "truth_judge": {
+    "D4": -423.8507,
+    "QV": -413.4953
+   },
+   "A": {
+    "plaintext": "ADLTHEINPETSCATHERSOFMODEINMOSTALOCCARALAINBEDROPERSSAINSSAINBEGINWASNOVEWEREDPAPELWHATSTHATWHINE",
+    "letters": 68,
+    "witness_ok": true,
+    "own_score": -413.5583,
+    "true_own_score": -512.2334,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -420.9586,
+     "QV": -426.2753
+    }
+   },
+   "B_": {
+    "plaintext": "ANDTHEIJGETSPATHERSOFMONEIJMOSTADOPPARADAIJBENROGERSSAIJSSAIJBELIJVASJOUEVERENGAGEDVHATSTHATVHIJE",
+    "letters": 93,
+    "witness_ok": true,
+    "own_score": -408.2517,
+    "true_own_score": -413.4953,
+    "lost_at": null,
+    "judge": {
+     "D4": -418.3609,
+     "QV": -408.2517
+    }
+   }
+  },
+  {
+   "plant": 18,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "AZ",
+   "L": 3,
+   "sigma": 1,
+   "pt": "WHEREHEWRITESINHISREPLYANDYOUCANSEEHIMPATTINGHIMSELFONTHEBACKFORHISSHREWDNESSISTHESONOFTHELATEKIN",
+   "truth_judge": {
+    "D4": -383.6963,
+    "QV": -390.6753
+   },
+   "A": {
+    "plaintext": "WHEREHEWRITESINHISREPLYANDYOUCANSEEHIMPATTINGHIMSELFONTHEBACKFORHISSHREWDNESSISTHESONOFTHELATEKIN",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -390.398,
+    "true_own_score": -390.398,
+    "lost_at": null,
+    "judge": {
+     "D4": -383.6963,
+     "QV": -390.6753
+    }
+   },
+   "B_": {
+    "plaintext": "WHEREHEWRITESINHISREPLYANDYOUCANSEEHIMPATTINGHIMSELFONTHEBACKFORHISSHREWDNESSISTHESONOFTHELATEKIN",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -390.6753,
+    "true_own_score": -390.6753,
+    "lost_at": null,
+    "judge": {
+     "D4": -383.6963,
+     "QV": -390.6753
+    }
+   }
+  },
+  {
+   "plant": 19,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "AZ",
+   "L": 3,
+   "sigma": 1,
+   "pt": "VHEREHEVRITESINHISREPLIJANDJOUKANSEEHIMPATTINGHIMSELFONTHEBAKVORHISSJREVDNESSISTHESONOFTHELATEKIN",
+   "truth_judge": {
+    "D4": -404.8807,
+    "QV": -400.6916
+   },
+   "A": {
+    "plaintext": "CHASAHEDNATANEIRESSABLEUMIGBOXYLINAARECULTWEIGHEDSALROFTHEPLYDOSHENSUSADVIANSENTHESOFORWHALLTEJEF",
+    "letters": 30,
+    "witness_ok": true,
+    "own_score": -441.5206,
+    "true_own_score": -442.6338,
+    "lost_at": "stage3",
+    "judge": {
+     "D4": -457.0974,
+     "QV": -461.4037
+    }
+   },
+   "B_": {
+    "plaintext": "CHASAHERNATANEIMESSABLEUPIJBODYLINAAMECULTWEIJHERSALMOFTHEKLYROSHENSUSARGIANSENTHESOFOMWHALLTEVEF",
+    "letters": 29,
+    "witness_ok": true,
+    "own_score": -442.5352,
+    "true_own_score": -400.6916,
+    "lost_at": "stage3",
+    "judge": {
+     "D4": -442.5916,
+     "QV": -442.5352
+    }
+   }
+  },
+  {
+   "plant": 20,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "AZ",
+   "L": 3,
+   "sigma": -1,
+   "pt": "HIMUPTHETICKESCAPEDFROMTOMPRESENTLYANDCROSSEDTHEEQUATORJOEHARASSEDHIMAWHILEANDTHENHEGOTAWAYANDCRO",
+   "truth_judge": {
+    "D4": -394.9987,
+    "QV": -402.4786
+   },
+   "A": {
+    "plaintext": "HIMUPTHETICKESCAPEDFROMTOMPRESENTLYANDCROSSEDTHEEQUATORJOEHARASSEDHIMAWHILEANDTHENHEGOTAWAYANDCRO",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -399.5184,
+    "true_own_score": -399.5184,
+    "lost_at": null,
+    "judge": {
+     "D4": -394.9987,
+     "QV": -402.4786
+    }
+   },
+   "B_": {
+    "plaintext": "HIMUPTHETICKESCAPEDFROMTOMPRESENTLYANDCROSSEDTHEEQUATORJOEHARASSEDHIMAVHILEANDTHENHEGOTAVAYANDCRO",
+    "letters": 95,
+    "witness_ok": true,
+    "own_score": -402.1484,
+    "true_own_score": -402.4786,
+    "lost_at": null,
+    "judge": {
+     "D4": -398.2339,
+     "QV": -402.1484
+    }
+   }
+  },
+  {
+   "plant": 21,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "AZ",
+   "L": 3,
+   "sigma": -1,
+   "pt": "HIMUPTHETIKESKAPEDVROMTOMPRESENTLIJANDKROSSEDTHEEKVATORJOEHARASSEDHIMAVHILEANDTHENHEGOTAVAIJANDKR",
+   "truth_judge": {
+    "D4": -405.1353,
+    "QV": -397.0222
+   },
+   "A": {
+    "plaintext": "HIMBYTHETICESCAYEDPROMTOMYRESENTLIGANDCROSSEDTHEECPATORGOEHARASSEDHIMAPHILEANDTHENHEWOTAPAIGANDCR",
+    "letters": 80,
+    "witness_ok": true,
+    "own_score": -415.8063,
+    "true_own_score": -460.7209,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -427.2374,
+     "QV": -435.66
+    }
+   },
+   "B_": {
+    "plaintext": "HIMUPTHETIKESKAPEDVROMTOMPRESENTLIJANDKROSSEDTHEEKVATORJOEHARASSEDHIMAVHILEANDTHENHEGOTAVAIJANDKR",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -397.0222,
+    "true_own_score": -397.0222,
+    "lost_at": null,
+    "judge": {
+     "D4": -405.1353,
+     "QV": -397.0222
+    }
+   }
+  },
+  {
+   "plant": 22,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "AZ",
+   "L": 3,
+   "sigma": -1,
+   "pt": "STATEMENTSUPONITSIMPRESSIVEHISTORYASWELLASTORECORDCERTAINUNEXPECTEDEVENTSTOWHICHTHEDISCOVERYGAVER",
+   "truth_judge": {
+    "D4": -385.0714,
+    "QV": -394.0994
+   },
+   "A": {
+    "plaintext": "STATEMENTSUPONITSIMPRESSIVEHISTORYASWELLASTORECORDCERTAINUNEXPECTEDEVENTSTOWHICHTHEDISCOVERYGAVER",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -380.066,
+    "true_own_score": -380.066,
+    "lost_at": null,
+    "judge": {
+     "D4": -385.0714,
+     "QV": -394.0994
+    }
+   },
+   "B_": {
+    "plaintext": "STATEMENTSUPONITSIMPRESSIVEHISTORYASWELLASTOREKORDKERTAINUNEXPEKTEDEVENTSTOWHIKHTHEDISKOVERYGAVER",
+    "letters": 92,
+    "witness_ok": true,
+    "own_score": -392.8667,
+    "true_own_score": -394.0994,
+    "lost_at": null,
+    "judge": {
+     "D4": -395.0363,
+     "QV": -392.8667
+    }
+   }
+  },
+  {
+   "plant": 23,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "AZ",
+   "L": 3,
+   "sigma": -1,
+   "pt": "STATEMENTSUPONITSIMPRESSIVEHISTORIJASVELLASTOREKORDZERTAINUNEKSPEKTEDEVENTSTOVHIKHTHEDISKOVERIJGA",
+   "truth_judge": {
+    "D4": -398.262,
+    "QV": -387.2402
+   },
+   "A": {
+    "plaintext": "STATEMENTSUPONITSIMPRESSIVEHISTORIGASVELLASTORECORDBERTAINUNECSPECTEDEVENTSTOVHICHTHEDISCOVERIGWA",
+    "letters": 88,
+    "witness_ok": true,
+    "own_score": -403.822,
+    "true_own_score": -457.1326,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -400.0247,
+     "QV": -400.2876
+    }
+   },
+   "B_": {
+    "plaintext": "STATEMENTSUPONITSIMPRESSIVEHISTORIJASVELLASTOREKORDBERTAINUNEKSPEKTEDEVENTSTOVHIKHTHEDISKOVERIJWA",
+    "letters": 95,
+    "witness_ok": true,
+    "own_score": -383.2495,
+    "true_own_score": -387.2402,
+    "lost_at": null,
+    "judge": {
+     "D4": -393.096,
+     "QV": -383.2495
+    }
+   }
+  },
+  {
+   "plant": 24,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "AZ",
+   "L": 4,
+   "sigma": 1,
+   "pt": "INTHESLOWDRAGGINGAGESFORMEDALACEDANDRUFFLEDNIAGARAINGLEAMINGANDIMPERISHABLESTONETOMSQUEEZEDHISSMA",
+   "truth_judge": {
+    "D4": -415.5341,
+    "QV": -420.1782
+   },
+   "A": {
+    "plaintext": "INTHESLOWDRAGGINGAGESFORMEDALACEDANDRUFFLEDNIAGARAINGLEAMINGANDIMPERISHABLESTONETOMSQUEEVEDHISSMA",
+    "letters": 96,
+    "witness_ok": true,
+    "own_score": -412.5445,
+    "true_own_score": -415.0643,
+    "lost_at": null,
+    "judge": {
+     "D4": -413.7328,
+     "QV": -418.3687
+    }
+   },
+   "B_": {
+    "plaintext": "INCHESTOLDRAGGINGAGESFORMEDATAKEDANDRUFFTEDNIAGARAINGTEAMINGANDIMBERISHAPTESCONECOMSQUEEVEDHISSMA",
+    "letters": 84,
+    "witness_ok": true,
+    "own_score": -417.3121,
+    "true_own_score": -420.1782,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -417.409,
+     "QV": -417.3121
+    }
+   }
+  },
+  {
+   "plant": 25,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "AZ",
+   "L": 4,
+   "sigma": 1,
+   "pt": "INTHESLOVDRAGGINGAGESVORMEDALAZEDANDRUFFLEDNIAGARAINGLEAMINGANDIMPERISJABLESTONETOMSKVEEZEDHISSMA",
+   "truth_judge": {
+    "D4": -427.8581,
+    "QV": -423.8061
+   },
+   "A": {
+    "plaintext": "INCHESLOFDRATTINTATESFORMEDALAVEDANDRUGGLEDNIATARAINTLEAMINTANDIMPERISKABLESCONECOMSYFEEVEDHISSMA",
+    "letters": 78,
+    "witness_ok": true,
+    "own_score": -419.594,
+    "true_own_score": -448.086,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -423.5655,
+     "QV": -426.3824
+    }
+   },
+   "B_": {
+    "plaintext": "INTHESLOVDRAGGINGAGESVORMEDALAZEDANDRUBBLEDNIAGARAINGLEAMINGANDIMPERISFACLESTONETOMSKVEEZEDHISSMA",
+    "letters": 93,
+    "witness_ok": true,
+    "own_score": -418.2859,
+    "true_own_score": -423.8061,
+    "lost_at": null,
+    "judge": {
+     "D4": -421.1314,
+     "QV": -418.2859
+    }
+   }
+  },
+  {
+   "plant": 26,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "AZ",
+   "L": 4,
+   "sigma": 1,
+   "pt": "THELITTLEBARKROWEDBYACOUPLEOFSTALWARTFISHERMENSUDDENLYWHENFARREMOVEDFROMLANDANDEQUALLYDISTANTFROM",
+   "truth_judge": {
+    "D4": -408.9377,
+    "QV": -416.9271
+   },
+   "A": {
+    "plaintext": "THELITTLEBARGROWEDBYACOUPLEOFSTALWARTFISHERMENSUDDENLYWHENFARREMOVEDFROMLANDANDEQUALLYDISTANTFROM",
+    "letters": 96,
+    "witness_ok": true,
+    "own_score": -403.7915,
+    "true_own_score": -406.9598,
+    "lost_at": null,
+    "judge": {
+     "D4": -407.3514,
+     "QV": -415.9312
+    }
+   },
+   "B_": {
+    "plaintext": "THELITTLEBARGROWEDBYACOUPLEOFSTALWARTFISHERMENSUDDENLYWHENFARREMOVEDFROMLANDANDEQUALLYDISTANTFROM",
+    "letters": 96,
+    "witness_ok": true,
+    "own_score": -415.9312,
+    "true_own_score": -416.9271,
+    "lost_at": null,
+    "judge": {
+     "D4": -407.3514,
+     "QV": -415.9312
+    }
+   }
+  },
+  {
+   "plant": 27,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "AZ",
+   "L": 4,
+   "sigma": 1,
+   "pt": "THELITTLEBARKROVEDBIJAKOUPLEOFSTALVARTVISJERMENSUDDENLIJVHENVARREMOVEDVROMLANDANDEKVALLIJDISTANTV",
+   "truth_judge": {
+    "D4": -423.7817,
+    "QV": -413.0745
+   },
+   "A": {
+    "plaintext": "CHELICCLEWARPROTEDWIFAPOUGLEOBSCALTARCTISFERMENSUDDENLIFTHENTARREMOTEDTROMLANDANDEPTALLIFDISCANCT",
+    "letters": 70,
+    "witness_ok": true,
+    "own_score": -437.4514,
+    "true_own_score": -491.5672,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -445.4908,
+     "QV": -447.7104
+    }
+   },
+   "B_": {
+    "plaintext": "THELITTLEBARKROVEDBIJAKOUPLEOFSTALVARTVISJERMENSUDDENLIJVHENVARREMOVEDVROMLANDANDEKVALLIJDISTANTV",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -413.0745,
+    "true_own_score": -413.0745,
+    "lost_at": null,
+    "judge": {
+     "D4": -423.7817,
+     "QV": -413.0745
+    }
+   }
+  },
+  {
+   "plant": 28,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "AZ",
+   "L": 4,
+   "sigma": -1,
+   "pt": "FIRETALKCHAPTERXIVCAMPLIFEASENSATIONTOMSTEALSAWAYFROMCAMPCHAPTERXVTOMRECONNOITERSLEARNSTHESITUATI",
+   "truth_judge": {
+    "D4": -438.2356,
+    "QV": -445.6387
+   },
+   "A": {
+    "plaintext": "FIRETALDCHAPTERBIGCAMPLIFEASENSATIONTOMSTEALSAWAYFROMCAMPCHAPTERBGTOMRECONNOITERSLEARNSTHESITUATI",
+    "letters": 92,
+    "witness_ok": true,
+    "own_score": -426.2084,
+    "true_own_score": -443.776,
+    "lost_at": null,
+    "judge": {
+     "D4": -435.4496,
+     "QV": -439.2355
+    }
+   },
+   "B_": {
+    "plaintext": "VORETAMYKHADTERBOUKANDMOVEASELSATOILTINSTEAMSAPAGVRINKANDKHADTERBUTINREKILLIOTERSMEARLSTHESOTWATO",
+    "letters": 50,
+    "witness_ok": true,
+    "own_score": -432.4157,
+    "true_own_score": -445.6387,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -438.7624,
+     "QV": -432.4157
+    }
+   }
+  },
+  {
+   "plant": 29,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "AZ",
+   "L": 4,
+   "sigma": -1,
+   "pt": "VIRETALKKHAPTERKSIVKAMPLIFEASENSATIONTOMSTEALSAVAIJVROMKAMPKHAPTERKSVTOMREKONNOITERSLEARNSTHESITU",
+   "truth_judge": {
+    "D4": -447.2026,
+    "QV": -437.1588
+   },
+   "A": {
+    "plaintext": "CORRATUSSILVARYSEOPSTHEBOUNTERTETAXPLACHEANTBEACTOFCDPISTHISITEARDEECACHDREPLLCOARREBRADLETIREMAJ",
+    "letters": 5,
+    "witness_ok": true,
+    "own_score": -445.6712,
+    "true_own_score": -492.0062,
+    "lost_at": "stage3",
+    "judge": {
+     "D4": -477.0138,
+     "QV": -483.0287
+    }
+   },
+   "B_": {
+    "plaintext": "DASFREVENWERRISEHADDEPLYAMINHITTERAGTROKHRINVHENEAGUSOPEEPLDWELLISNODROKSINGTTOBRISOVIEVTHREIHALF",
+    "letters": 4,
+    "witness_ok": true,
+    "own_score": -454.1799,
+    "true_own_score": -437.1588,
+    "lost_at": "stage3",
+    "judge": {
+     "D4": -456.5998,
+     "QV": -454.1799
+    }
+   }
+  },
+  {
+   "plant": 30,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "AZ",
+   "L": 4,
+   "sigma": -1,
+   "pt": "CALIFORNIAONHISWAYTHITHERHEPAUSEDINNEWYORKWHEREHEHADPROMISEDAFRIENDHEWOULDTRYTOOBTAININFORMATIONR",
+   "truth_judge": {
+    "D4": -401.6714,
+    "QV": -408.6202
+   },
+   "A": {
+    "plaintext": "PALIFORNIAONHISWAYTHITHERHECAUSEDINNEWYORKWHEREHEHADCROMISEDAFRIENDHEWOULDTRYTOOBTAININFORMATIONR",
+    "letters": 94,
+    "witness_ok": true,
+    "own_score": -394.0763,
+    "true_own_score": -394.6492,
+    "lost_at": null,
+    "judge": {
+     "D4": -403.9284,
+     "QV": -412.4364
+    }
+   },
+   "B_": {
+    "plaintext": "CALIFORNIAONHISVAYTHITHERHEPAUSEDINNEVYORKVHEREHEHADPROMISEDAFRIENDHEVOULDTRYTOOBTAININFORMATIONR",
+    "letters": 93,
+    "witness_ok": true,
+    "own_score": -406.6421,
+    "true_own_score": -408.6202,
+    "lost_at": null,
+    "judge": {
+     "D4": -407.4744,
+     "QV": -406.6421
+    }
+   }
+  },
+  {
+   "plant": 31,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "AZ",
+   "L": 4,
+   "sigma": -1,
+   "pt": "KALIVORNIAONHISVAIJTHITHERHEPAUSEDINNEVJORKVHEREHEHADPROMISEDAVRIENDHEVOULDTRIJTOOBTAININFORMATIO",
+   "truth_judge": {
+    "D4": -413.9635,
+    "QV": -406.7734
+   },
+   "A": {
+    "plaintext": "YALIWORNIAONHISWAIFTHITHERHECAUSEDINNEWFORYWHEREHEHADCROMISEDAWRIENDHEWOULDTRIFTOOBTAININGORMATIO",
+    "letters": 83,
+    "witness_ok": true,
+    "own_score": -417.5387,
+    "true_own_score": -470.7632,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -417.8719,
+     "QV": -425.5338
+    }
+   },
+   "B_": {
+    "plaintext": "KALIVORNIAONHISVAIJTHITHERHEPAUSEDINNEVJORKVHEREHEHADPROMISEDAVRIENDHEVOULDTRIJTOOBTAININFORMATIO",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -406.7734,
+    "true_own_score": -406.7734,
+    "lost_at": null,
+    "judge": {
+     "D4": -413.9635,
+     "QV": -406.7734
+    }
+   }
+  },
+  {
+   "plant": 32,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "AZ",
+   "L": 5,
+   "sigma": 1,
+   "pt": "LEFTFORSCHOOLANDTHEOLDLADYTOCALLONMRSHARPERANDVANQUISHHERREALISMWITHTOMSMARVELLOUSDREAMSIDHADBETT",
+   "truth_judge": {
+    "D4": -414.842,
+    "QV": -419.7755
+   },
+   "A": {
+    "plaintext": "ONISITOAINTLOOSEINGTOBOOEPITIMOUTYWRENORUNROSESMYCHRAWNDORGMORAELYINSTWEWORKNOFTHEELDMPATENCEADVI",
+    "letters": 5,
+    "witness_ok": true,
+    "own_score": -458.7983,
+    "true_own_score": -422.5737,
+    "lost_at": "stage2",
+    "judge": {
+     "D4": -473.7156,
+     "QV": -482.7579
+    }
+   },
+   "B_": {
+    "plaintext": "HGBOBELMISEERSVISSTOHIRSATSOITHHOHULKSSIDGISVINTHECAMESGLITTHAMPWASSOOFKUSINGRUOCKANDOFMYABOARDSS",
+    "letters": 6,
+    "witness_ok": true,
+    "own_score": -468.3752,
+    "true_own_score": -419.7755,
+    "lost_at": "stage2",
+    "judge": {
+     "D4": -467.942,
+     "QV": -468.3752
+    }
+   }
+  },
+  {
+   "plant": 33,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "AZ",
+   "L": 5,
+   "sigma": 1,
+   "pt": "LEFTVORSKHOELANDTHEOLDLADIJTOKALLONMRSHARPERANDVANKVISJHERREALISMVITHTOMSMARVELLOUSDREAMSIDHADBET",
+   "truth_judge": {
+    "D4": -433.9013,
+    "QV": -426.2747
+   },
+   "A": {
+    "plaintext": "LEFTWORSCHOELANDTHEOLDLADIPTOCALLONMRSHARGERANDWANCWISPHERREALISMWITHTOMSMARWELLOUSDREAMSIDHADBET",
+    "letters": 86,
+    "witness_ok": true,
+    "own_score": -434.2113,
+    "true_own_score": -478.883,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -434.7895,
+     "QV": -438.7943
+    }
+   },
+   "B_": {
+    "plaintext": "RICKHOLETDOITENSKVIORSTESAYNOTERTONVLEDELFULENSWENTHOMYDIPLIEROMVHANDKOVEVELHURROBESLIESMASDRSUIK",
+    "letters": 11,
+    "witness_ok": true,
+    "own_score": -452.1385,
+    "true_own_score": -426.2747,
+    "lost_at": "annealer",
+    "judge": {
+     "D4": -457.6721,
+     "QV": -452.1385
+    }
+   }
+  },
+  {
+   "plant": 34,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "AZ",
+   "L": 5,
+   "sigma": 1,
+   "pt": "WHICHFORBEINGRATHEROBLIQUELYDELIVEREDWASNONETHELESSEFFECTIVEINTHEWARHAVINGOCCASIONTOGOTOONEOFTHEC",
+   "truth_judge": {
+    "D4": -386.2736,
+    "QV": -395.0651
+   },
+   "A": {
+    "plaintext": "WHICHFORBEINGRATHEROBLIQUELYDELIVEREDWASNONETHELESSEFFECTIVEINTHEWARHAVINGOCCASIONTOGOTOONEOFTHEC",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -383.9317,
+    "true_own_score": -383.9317,
+    "lost_at": null,
+    "judge": {
+     "D4": -386.2736,
+     "QV": -395.0651
+    }
+   },
+   "B_": {
+    "plaintext": "WHICHFORBEINGRATHEROBLIJMELYDELIVEREDWASNONETHELESSEFFECTIVEINTHEWARHAVINGOCCASIONTOGOTOONEOFTHEC",
+    "letters": 95,
+    "witness_ok": true,
+    "own_score": -391.2321,
+    "true_own_score": -395.0651,
+    "lost_at": null,
+    "judge": {
+     "D4": -383.9641,
+     "QV": -391.2321
+    }
+   }
+  },
+  {
+   "plant": 35,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "AZ",
+   "L": 5,
+   "sigma": 1,
+   "pt": "VHIKHVORBEINGRATHEROBLIKVELIJDELIVEREDVASNONETHELESSEFVEKTIVEINTHEVARHAVINGOKKASIONTOGOTOONEOFTHE",
+   "truth_judge": {
+    "D4": -403.6304,
+    "QV": -396.6622
+   },
+   "A": {
+    "plaintext": "RHISHROCUEINGCATHECOUDISREDIMPEDIRECEPRALNONETHEDELLEFRESTIREINTHERACHARINGOSSALIONTOGOTOONEOFTHE",
+    "letters": 65,
+    "witness_ok": true,
+    "own_score": -405.3651,
+    "true_own_score": -457.742,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -422.1101,
+     "QV": -429.3515
+    }
+   },
+   "B_": {
+    "plaintext": "VHIKHVORBEINGRATHEROBLIKVELIJDELIVEREDVASNONETHELESSEFVEKTIVEINTHEVARHAVINGOKKASIONTOGOTOONEOFTHE",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -396.6622,
+    "true_own_score": -396.6622,
+    "lost_at": null,
+    "judge": {
+     "D4": -403.6304,
+     "QV": -396.6622
+    }
+   }
+  },
+  {
+   "plant": 36,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "AZ",
+   "L": 5,
+   "sigma": -1,
+   "pt": "TOMYOUCANBETTHERESAGHOSTMIGHTYCLOSEBEHINDITITSTANDSTOREASONBECUZYOUKNOWTHATTHEYDONTANYBODYBUTGHOS",
+   "truth_judge": {
+    "D4": -404.4456,
+    "QV": -410.3902
+   },
+   "A": {
+    "plaintext": "TOFYOUCANBETTHERESAGHOSTFIGHTYCLOSEBEHINDITITSTANDSTOREASONBECUPYOUKNOWTHATTHEYDONTANYBODYBUTGHOS",
+    "letters": 94,
+    "witness_ok": true,
+    "own_score": -404.0183,
+    "true_own_score": -412.9477,
+    "lost_at": null,
+    "judge": {
+     "D4": -400.8766,
+     "QV": -409.0208
+    }
+   },
+   "B_": {
+    "plaintext": "ETMETOPREVIETHIMISANKTEAHUNDSSPRATIVIDCALUTSEBERELBEAWIFBEEVIPIJSTOGETDEYVEEKOULTATVASVERSVOTIKTB",
+    "letters": 8,
+    "witness_ok": true,
+    "own_score": -451.2834,
+    "true_own_score": -410.3902,
+    "lost_at": "stage3",
+    "judge": {
+     "D4": -460.1458,
+     "QV": -451.2834
+    }
+   }
+  },
+  {
+   "plant": 37,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "AZ",
+   "L": 5,
+   "sigma": -1,
+   "pt": "TOMJOUKANBETTHERESAGHOSTMIGHTIJKLOSEBEHINDITITSTANDSTOREASONBEKUZJOUKNOVTHATTHEIJDONTANIJBODIJBUT",
+   "truth_judge": {
+    "D4": -413.3118,
+    "QV": -404.3697
+   },
+   "A": {
+    "plaintext": "TOWNOUGARBETTHELESACHOSTWICHTINGPOSEBEHIRDITITSTARDSTOLEASORBEGUYNOUGROMTHATTHEINDORTARINBODINBUT",
+    "letters": 71,
+    "witness_ok": true,
+    "own_score": -414.7506,
+    "true_own_score": -485.8129,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -424.3219,
+     "QV": -428.2242
+    }
+   },
+   "B_": {
+    "plaintext": "TOMJOUKANBETTHERESAGHOSTMIGHTIJKLOSEBEHINDITITSTANDSTOREASONBEKUPJOUKNOWTHATTHEIJDONTANIJBODIJBUT",
+    "letters": 95,
+    "witness_ok": true,
+    "own_score": -396.6164,
+    "true_own_score": -404.3697,
+    "lost_at": null,
+    "judge": {
+     "D4": -403.7763,
+     "QV": -396.6164
+    }
+   }
+  },
+  {
+   "plant": 38,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "AZ",
+   "L": 5,
+   "sigma": -1,
+   "pt": "DETERMINETHEIRPUNISHMENTINSPITEOFTHISTRIALANDANUMBEROFOTHERSOFABREASTEDANCIENTRECORDSOFEGYPTVOLIV",
+   "truth_judge": {
+    "D4": -400.2399,
+    "QV": -402.2195
+   },
+   "A": {
+    "plaintext": "DETERMINETHEIRPUNISHMENTINSPITEOFTHISTRIALANDANUMBEROFOTHERSOFABREASTEDANCIENTRECORDSOFEGYPTWOLIW",
+    "letters": 95,
+    "witness_ok": true,
+    "own_score": -386.6038,
+    "true_own_score": -388.3594,
+    "lost_at": null,
+    "judge": {
+     "D4": -402.521,
+     "QV": -407.8119
+    }
+   },
+   "B_": {
+    "plaintext": "DETERMINETHEIRPUNISHMENTINSPITEOFTHISTRIALANDANUMBEROFOTHERSOFABREASTEDANCIENTRECORDSOFEGYPTVOLIV",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -402.2195,
+    "true_own_score": -402.2195,
+    "lost_at": null,
+    "judge": {
+     "D4": -400.2399,
+     "QV": -402.2195
+    }
+   }
+  },
+  {
+   "plant": 39,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "AZ",
+   "L": 5,
+   "sigma": -1,
+   "pt": "DETERMINETHEIRPUNISJMENTINSPITEOFTHISTRIALANDANUMBEROFOTHERSOFABREASTEDANZIENTREKORDSOFEGIJPTVOLI",
+   "truth_judge": {
+    "D4": -419.3405,
+    "QV": -415.9305
+   },
+   "A": {
+    "plaintext": "DETERMINETHEIRPUNISKMENTINSPITEOFTHISTRIALANDANUMBEROFOTHERSOFABREASTEDANCIENTREGORDSOFEVIKPTWOLI",
+    "letters": 91,
+    "witness_ok": true,
+    "own_score": -400.3339,
+    "true_own_score": -426.2518,
+    "lost_at": null,
+    "judge": {
+     "D4": -412.4705,
+     "QV": -413.8467
+    }
+   },
+   "B_": {
+    "plaintext": "DETERMINETHEIRPUNISKMENTINSPITEOFTHISTRIAGANDANUMBEROFOTHERSOFABREASTEDANZIENTREVORDSOFELIKPTWOGI",
+    "letters": 90,
+    "witness_ok": true,
+    "own_score": -408.5811,
+    "true_own_score": -415.9305,
+    "lost_at": null,
+    "judge": {
+     "D4": -410.0877,
+     "QV": -408.5811
+    }
+   }
+  },
+  {
+   "plant": 40,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "KRY",
+   "L": 1,
+   "sigma": 1,
+   "pt": "HECONSIDEREDADDITIONSUNFAIRANDSCOUNDRELLYINTHEMIDSTOFTHEPRAYERAFLYHADLITONTHEBACKOFTHEPEWINFRONTO",
+   "truth_judge": {
+    "D4": -390.696,
+    "QV": -398.7852
+   },
+   "A": {
+    "plaintext": "HECONSIDEREDADDITIONSUNFAIRANDSCOUNDRELLYINTHEMIDSTOFTHEBRAYERAFLYHADLITONTHEPACKOFTHEBEGINFRONTO",
+    "letters": 93,
+    "witness_ok": true,
+    "own_score": -378.3563,
+    "true_own_score": -379.2242,
+    "lost_at": null,
+    "judge": {
+     "D4": -391.458,
+     "QV": -398.2277
+    }
+   },
+   "B_": {
+    "plaintext": "HECONSIDEREDADDITIONSUNFAIRANDSCOUNDRELLYINTHEMIDSTOFTHEPRAYERAFLYHADLITONTHEBACKOFTHEPEVINFRONTO",
+    "letters": 96,
+    "witness_ok": true,
+    "own_score": -398.1114,
+    "true_own_score": -398.7852,
+    "lost_at": null,
+    "judge": {
+     "D4": -391.8607,
+     "QV": -398.1114
+    }
+   }
+  },
+  {
+   "plant": 41,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "KRY",
+   "L": 1,
+   "sigma": 1,
+   "pt": "HEKONSIDEREDADDITIONSUNFAIRANDSKOUNDRELLIJINTHEMIDSTOFTHEPRAIJERAVLIJHADLITONTHEBAKOFTHEPEVINVRON",
+   "truth_judge": {
+    "D4": -399.6165,
+    "QV": -393.6633
+   },
+   "A": {
+    "plaintext": "HECONSIDEREDADDITIONSUNFAIRANDSCOUNDREWWILINTHEMIDSTOFTHEBRAILERAGWILHADWITONTHEPACOFTHEBEGINGRON",
+    "letters": 81,
+    "witness_ok": true,
+    "own_score": -388.4374,
+    "true_own_score": -441.3925,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -397.1035,
+     "QV": -401.2978
+    }
+   },
+   "B_": {
+    "plaintext": "HEKONSIDEREDADDITIONSUNFAIRANDSKOUNDRELLIJINTHEMIDSTOFTHEBRAIJERAGLIJHADLITONTHEVAKOFTHEBEGINGRON",
+    "letters": 91,
+    "witness_ok": true,
+    "own_score": -391.8426,
+    "true_own_score": -393.6633,
+    "lost_at": null,
+    "judge": {
+     "D4": -396.1717,
+     "QV": -391.8426
+    }
+   }
+  },
+  {
+   "plant": 42,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "KRY",
+   "L": 1,
+   "sigma": 1,
+   "pt": "ENLIGHTENEDMEUPONTHEHISTORICALDATAANDEVIDENCEOFTHESEALIMPRESSIONSONTHEFOURSEALEDDOORWAYSFOUNDINVA",
+   "truth_judge": {
+    "D4": -383.494,
+    "QV": -390.2618
+   },
+   "A": {
+    "plaintext": "ENLIGHTENEDMEUPONTHEHISTORICALDATAANDEVIDENCEOFTHESEALIMPRESSIONSONTHEFOURSEALEDDOORWAYSFOUNDINVA",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -377.8392,
+    "true_own_score": -377.8392,
+    "lost_at": null,
+    "judge": {
+     "D4": -383.494,
+     "QV": -390.2618
+    }
+   },
+   "B_": {
+    "plaintext": "ENLIGHTENEDMEUPONTHEHISTORICALDATAANDEVIDENCEOFTHESEALIMPRESSIONSONTHEFOURSEALEDDOORWAYSFOUNDINVA",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -390.2618,
+    "true_own_score": -390.2618,
+    "lost_at": null,
+    "judge": {
+     "D4": -383.494,
+     "QV": -390.2618
+    }
+   }
+  },
+  {
+   "plant": 43,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "KRY",
+   "L": 1,
+   "sigma": 1,
+   "pt": "ENLIGHTENEDMEUPONTHEHISTORIKALDATAANDEVIDENZEOFTHESEALIMPRESSIONSONTHEVOURSEALEDDOERVAIJSVOUNDINV",
+   "truth_judge": {
+    "D4": -389.402,
+    "QV": -384.6393
+   },
+   "A": {
+    "plaintext": "ENLIGHTENEDMEUPONTHEHISTORIVALDATAANDECIDENBEOFTHESEALIMPRESSIONSONTHECOURSEALEDDOERCAIKSCOUNDINC",
+    "letters": 89,
+    "witness_ok": true,
+    "own_score": -394.671,
+    "true_own_score": -424.5023,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -402.6169,
+     "QV": -404.9441
+    }
+   },
+   "B_": {
+    "plaintext": "ENLIGHTENEDMEUPONTHEHISTORICALDATAANDEVIDENZEOFTHESEALIMPRESSIONSONTHEVOURSEALEDDOERVAIJSVOUNDINV",
+    "letters": 96,
+    "witness_ok": true,
+    "own_score": -384.2141,
+    "true_own_score": -384.6393,
+    "lost_at": null,
+    "judge": {
+     "D4": -387.5574,
+     "QV": -384.2141
+    }
+   }
+  },
+  {
+   "plant": 44,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "KRY",
+   "L": 1,
+   "sigma": -1,
+   "pt": "HUNDREDANDFIFTYYARDSOFFJIMNEVERGOTBACKWITHABUCKETOFWATERUNDERANHOURANDEVENTHENSOMEBODYGENERALLYHA",
+   "truth_judge": {
+    "D4": -405.1568,
+    "QV": -409.8091
+   },
+   "A": {
+    "plaintext": "HUNDREDANDFIFTYYARDSOFFJIMNEVERGOTBACKWITHABUCKETOFWATERUNDERANHOURANDEVENTHENSOMEBODYGENERALLYHA",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -409.7751,
+    "true_own_score": -409.7751,
+    "lost_at": null,
+    "judge": {
+     "D4": -405.1568,
+     "QV": -409.8091
+    }
+   },
+   "B_": {
+    "plaintext": "HUNDREDANDFIFTYYARDSOFFJIMNEVERGOTBACKWITHABUCKETOFWATERUNDERANHOURANDEVENTHENSOMEBODYGENERALLYHA",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -409.8091,
+    "true_own_score": -409.8091,
+    "lost_at": null,
+    "judge": {
+     "D4": -405.1568,
+     "QV": -409.8091
+    }
+   }
+  },
+  {
+   "plant": 45,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "KRY",
+   "L": 1,
+   "sigma": -1,
+   "pt": "HUNDREDANDVIFTIJJARDSOFFJIMNEVERGOTBAKVITHABUKETOFVATERUNDERANHOURANDEVENTHENSOMEBODIJGENERALLIJH",
+   "truth_judge": {
+    "D4": -413.7564,
+    "QV": -406.6245
+   },
+   "A": {
+    "plaintext": "HUNDREDANDWIFTISSARDCOFFSIMNEWERPOTBAYWITHABUYETOFWATERUNDERANHOURANDEWENTHENCOMEBODISPENERALLISH",
+    "letters": 81,
+    "witness_ok": true,
+    "own_score": -416.6312,
+    "true_own_score": -461.0549,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -419.3993,
+     "QV": -424.584
+    }
+   },
+   "B_": {
+    "plaintext": "HUNDREDANDVIFTIJJARDSOFFJIMNEVERGOTBAKVITHABUKETOFVATERUNDERANHOURANDEVENTHENSOMEBODIJGENERALLIJH",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -406.6245,
+    "true_own_score": -406.6245,
+    "lost_at": null,
+    "judge": {
+     "D4": -413.7564,
+     "QV": -406.6245
+    }
+   }
+  },
+  {
+   "plant": 46,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "KRY",
+   "L": 1,
+   "sigma": -1,
+   "pt": "MORESUCCESSFULTHANTHOSEWHOKNEWTHETHINCHALKSOILDAREDTOHOPETHETOMBOFTUTANENWHILEALONEONONEOFHISPERI",
+   "truth_judge": {
+    "D4": -410.4097,
+    "QV": -418.7855
+   },
+   "A": {
+    "plaintext": "MORESUCCESSFULTHANTHOSEWHOKNEWTHETHINCHALKSOILDAREDTOHOPETHETOMYOFTUTANENWHILEALONEONONEOFHISPERI",
+    "letters": 96,
+    "witness_ok": true,
+    "own_score": -405.0768,
+    "true_own_score": -407.7303,
+    "lost_at": null,
+    "judge": {
+     "D4": -406.9675,
+     "QV": -416.0151
+    }
+   },
+   "B_": {
+    "plaintext": "MORESUGGESSFULTHANTHOSEWHOKNEWTHETHINGHALKSOILDAREDTOHOVETHETOMYOFTUTANENWHILEALONEONONEOFHISVERI",
+    "letters": 91,
+    "witness_ok": true,
+    "own_score": -410.6297,
+    "true_own_score": -418.7855,
+    "lost_at": null,
+    "judge": {
+     "D4": -405.5084,
+     "QV": -410.6297
+    }
+   }
+  },
+  {
+   "plant": 47,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "KRY",
+   "L": 1,
+   "sigma": -1,
+   "pt": "MORESUKZESSFULTHANTHOSEVHOKNEVTHETHINKHALKSOILDAREDTOHOPETHETOMBOFTUTANENVHILEALONEONONEOFHISPERI",
+   "truth_judge": {
+    "D4": -417.5185,
+    "QV": -415.6173
+   },
+   "A": {
+    "plaintext": "CORESUDBESSFULTHANTHOSEWHODNEWTHETHINDHALDSOILPAREPTOHOMETHETOCKOFTUTANENWHILEALONEONONEOFHISMERI",
+    "letters": 82,
+    "witness_ok": true,
+    "own_score": -415.087,
+    "true_own_score": -456.4302,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -422.4303,
+     "QV": -428.0891
+    }
+   },
+   "B_": {
+    "plaintext": "CALESODYESSMONTHURTHASEVHADREVTHETHIRDHUNDSAINFULEFTAHABETHETACKAMTOTURERVHINEUNAREARAREAMHISBELI",
+    "letters": 46,
+    "witness_ok": true,
+    "own_score": -431.6633,
+    "true_own_score": -415.6173,
+    "lost_at": "annealer",
+    "judge": {
+     "D4": -431.7765,
+     "QV": -431.6633
+    }
+   }
+  },
+  {
+   "plant": 48,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "KRY",
+   "L": 2,
+   "sigma": 1,
+   "pt": "DONTITMAKESMYFLESHCRAWLTOHEARYOUTOMWHATISTHEMATTERIFORGIVEYOUEVERYTHINGSIDGROANEVERYTHINGYOUVEEVE",
+   "truth_judge": {
+    "D4": -399.2032,
+    "QV": -405.2493
+   },
+   "A": {
+    "plaintext": "DONTITMAKESMYCLESHPRAWLTOHEARYOUTOMWHATISTHEMATTERICORGIVEYOUEVERYTHINGSIDGROANEVERYTHINGYOUVEEVE",
+    "letters": 94,
+    "witness_ok": true,
+    "own_score": -416.7748,
+    "true_own_score": -418.2743,
+    "lost_at": null,
+    "judge": {
+     "D4": -404.8582,
+     "QV": -410.8695
+    }
+   },
+   "B_": {
+    "plaintext": "DONTITMAKESMYFLESHBRAWLTOHEARYOUTOMWHATISTHEMATTERIFORGIVEYOUEVERYTHINGSIDGROANEVERYTHINGYOUVEEVE",
+    "letters": 96,
+    "witness_ok": true,
+    "own_score": -405.1719,
+    "true_own_score": -405.2493,
+    "lost_at": null,
+    "judge": {
+     "D4": -399.6636,
+     "QV": -405.1719
+    }
+   }
+  },
+  {
+   "plant": 49,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "KRY",
+   "L": 2,
+   "sigma": 1,
+   "pt": "DONTITMAKESMIJVLESJKRAVLTOHEARJOUTOMVHATISTHEMATTERIVORGIVEJOUEVERIJTHINGSIDGROANEVERIJTHINGJOUVE",
+   "truth_judge": {
+    "D4": -420.2526,
+    "QV": -409.9363
+   },
+   "A": {
+    "plaintext": "DONTITMAPERMISCKERSPLACKTOHEALSOFTOMCHATIRTHEMATTELICOLGICESOFECELISTHINGRIDGLOANECELISTHINGSOFCE",
+    "letters": 64,
+    "witness_ok": true,
+    "own_score": -422.5494,
+    "true_own_score": -501.1687,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -438.3691,
+     "QV": -444.5559
+    }
+   },
+   "B_": {
+    "plaintext": "JONTITMAKEDMISVLEDSKRAVLTOHEARSOFTOMVHATIDTHEMATTERIVORGIVESOFEVERISTHINGDIJGROANEVERISTHINGSOFVE",
+    "letters": 81,
+    "witness_ok": true,
+    "own_score": -400.8593,
+    "true_own_score": -409.9363,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -407.8336,
+     "QV": -400.8593
+    }
+   }
+  },
+  {
+   "plant": 50,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "KRY",
+   "L": 2,
+   "sigma": 1,
+   "pt": "ALLOWTHESUPPOSEDDESPERADOTOENTERHISPRESENCELOVERSOFHISTORYLIKECARNARVONAREANXIOUSTOCOMEFACETOFACE",
+   "truth_judge": {
+    "D4": -402.3665,
+    "QV": -409.6701
+   },
+   "A": {
+    "plaintext": "ALLOWTHESUPPOSEGGESPERAGOTOENTERHISPRESENCELOBERSOFHISTORYLIVECARNARBONAREANDIOUSTOCOMEFACETOFACE",
+    "letters": 90,
+    "witness_ok": true,
+    "own_score": -394.9295,
+    "true_own_score": -398.6498,
+    "lost_at": null,
+    "judge": {
+     "D4": -405.1103,
+     "QV": -413.2917
+    }
+   },
+   "B_": {
+    "plaintext": "ALLOFTHESUPPOSEGGESPERAGOTOENTERHISPRESENDELOWERSOMHISTORYLIKEDARNARWONAREANXIOUSTODOVEMADETOMADE",
+    "letters": 82,
+    "witness_ok": true,
+    "own_score": -403.5552,
+    "true_own_score": -409.6701,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -400.8226,
+     "QV": -403.5552
+    }
+   }
+  },
+  {
+   "plant": 51,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "KRY",
+   "L": 2,
+   "sigma": 1,
+   "pt": "ALLOVTHESUPPOSEDDESPERADOTOENTERHISPRESENZELOVERSOFHISTORIJLIKEKARNARVONAREANKSIOUSTOKOMEVAZETOVA",
+   "truth_judge": {
+    "D4": -415.5315,
+    "QV": -405.6705
+   },
+   "A": {
+    "plaintext": "ACCOMTHESUPPOSELLESPERALOTOENTERHISPRESENBECOMERSOFHISTORIGCIDEDARNARMONAREANDSIOUSTODOVEMABETOMA",
+    "letters": 77,
+    "witness_ok": true,
+    "own_score": -398.9275,
+    "true_own_score": -450.2573,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -409.8995,
+     "QV": -411.1997
+    }
+   },
+   "B_": {
+    "plaintext": "AKKOMTHESUPPOSELLESPERALOTOENTERHISPRESENGEKOMERSOFHISTORIJKIDEDARNARMONAREANDSIOUSTODOVEMAGETOMA",
+    "letters": 78,
+    "witness_ok": true,
+    "own_score": -402.7029,
+    "true_own_score": -405.6705,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -405.9684,
+     "QV": -402.7029
+    }
+   }
+  },
+  {
+   "plant": 52,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "KRY",
+   "L": 2,
+   "sigma": -1,
+   "pt": "WHYYESIDIDAREYOUSUREYOUDIDTOMWHYYESIDIDAUNTIECERTAINSUREWHATDIDYOUKISSMEFORTOMBECAUSEILOVEDYOUSOA",
+   "truth_judge": {
+    "D4": -413.7643,
+    "QV": -420.1562
+   },
+   "A": {
+    "plaintext": "BUDDEMANANCREDTOMOREDTONANITYBUDDEMANANCOLIAESERICALMOREBUCINANDTOGAMMYEXTRITYPESCOMEAFTHENDTOMTC",
+    "letters": 16,
+    "witness_ok": true,
+    "own_score": -417.7029,
+    "true_own_score": -441.3594,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -445.498,
+     "QV": -453.6901
+    }
+   },
+   "B_": {
+    "plaintext": "BUDDELININTVEDSOLOVEDSONINASHBUDDELININTOMAIEREVATIMLOVEBUTANINDSOFILLHEKSVASHWERTOLEIJSPENDSOLST",
+    "letters": 21,
+    "witness_ok": true,
+    "own_score": -424.3827,
+    "true_own_score": -420.1562,
+    "lost_at": "annealer",
+    "judge": {
+     "D4": -428.8776,
+     "QV": -424.3827
+    }
+   }
+  },
+  {
+   "plant": 53,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "KRY",
+   "L": 2,
+   "sigma": -1,
+   "pt": "VHIJJESIDIDAREJOUSUREJOUDIDTOMVHIJJESIDIDAUNTIEZERTAINSUREVHATDIDJOUKISSMEVORTOMBEKAUSEILOVEDJOUS",
+   "truth_judge": {
+    "D4": -435.3093,
+    "QV": -423.5303
+   },
+   "A": {
+    "plaintext": "SHADDEMANANCREDTOMOREDTONANITYSHADDEMANANCOLIAEVERICALMORESHCINANDTOBAMMYESTRITYWEBCOMEAFTSENDTOM",
+    "letters": 19,
+    "witness_ok": true,
+    "own_score": -414.525,
+    "true_own_score": -517.8143,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -437.6547,
+     "QV": -443.3984
+    }
+   },
+   "B_": {
+    "plaintext": "RBIDDELININSVEDTOLOVEDTONINATMRBIDDELININSOFAIEHEVASIFLOVERBSANINDTOKILLMERTVATMYEKSOLEIJTRENDTOL",
+    "letters": 28,
+    "witness_ok": true,
+    "own_score": -421.2641,
+    "true_own_score": -423.5303,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -427.7184,
+     "QV": -421.2641
+    }
+   }
+  },
+  {
+   "plant": 54,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "KRY",
+   "L": 2,
+   "sigma": -1,
+   "pt": "REASONABLYSECUREPLUNDERINGONABIGSCALEWOULDBEIMPOSSIBLEWITHOUTTHECONNIVANCEOFTHEOFFICIALSCONCERNED",
+   "truth_judge": {
+    "D4": -392.3202,
+    "QV": -403.4051
+   },
+   "A": {
+    "plaintext": "REASONABLYSECUREPLUNDERINGONABIGSCALEWOULDBEIMPOSSIBLEWITHOUTTHECONNIVANCEOFTHEOFFICIALSCONCERNED",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -379.8077,
+    "true_own_score": -379.8077,
+    "lost_at": null,
+    "judge": {
+     "D4": -392.3202,
+     "QV": -403.4051
+    }
+   },
+   "B_": {
+    "plaintext": "REASONABLYSECUREPLUNDERINGONABIGSCALEVOULDBEIMPOSSIBLEVITHOUTTHECONNIJANCEOFTHEOFFICIALSCONCERNED",
+    "letters": 94,
+    "witness_ok": true,
+    "own_score": -402.3758,
+    "true_own_score": -403.4051,
+    "lost_at": null,
+    "judge": {
+     "D4": -395.9453,
+     "QV": -402.3758
+    }
+   }
+  },
+  {
+   "plant": 55,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "KRY",
+   "L": 2,
+   "sigma": -1,
+   "pt": "REASONABLIJSEKUREPLUNDERINGONABIGSKALEVOULDBEIMPOSSIBLEVITHOUTTHEKONNIVANZEOFTHEOFFIZIALSKONZERNE",
+   "truth_judge": {
+    "D4": -408.6824,
+    "QV": -399.5544
+   },
+   "A": {
+    "plaintext": "REASONABLIKSECUREPLUNDERINGONABIGSCALEWOULDBEIMPOSSIBLEWITHOUTTHECONNIWANVEOFTHEOFFIVIALSCONVERNE",
+    "letters": 86,
+    "witness_ok": true,
+    "own_score": -404.8353,
+    "true_own_score": -453.7223,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -411.963,
+     "QV": -416.3792
+    }
+   },
+   "B_": {
+    "plaintext": "REASONABLIJSECUREPLUNDERINGONABIGSCALEVOULDBEIMPOSSIBLEVITHOUTTHECONNIVANZEOFTHEOFFIZIALSCONZERNE",
+    "letters": 93,
+    "witness_ok": true,
+    "own_score": -397.7758,
+    "true_own_score": -399.5544,
+    "lost_at": null,
+    "judge": {
+     "D4": -401.0913,
+     "QV": -397.7758
+    }
+   }
+  },
+  {
+   "plant": 56,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "KRY",
+   "L": 3,
+   "sigma": 1,
+   "pt": "NIGHTLYHEWISHEDHEHADSEALEDUPHISTONGUEHALFTHETIMETOMWASAFRAIDINJUNJOEWOULDNEVERBECAPTUREDTHEOTHERH",
+   "truth_judge": {
+    "D4": -390.8508,
+    "QV": -395.9583
+   },
+   "A": {
+    "plaintext": "NIGHTLYHEWISHEDHEHADSEALEDUPHISTONGUEHALFTHETIMETOMWASAFRAIDINJUNJOEWOULDNEVERBECAPTUREDTHEOTHERH",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -405.8087,
+    "true_own_score": -405.8087,
+    "lost_at": null,
+    "judge": {
+     "D4": -390.8508,
+     "QV": -395.9583
+    }
+   },
+   "B_": {
+    "plaintext": "NIGHTLYHEWISHEDHEHADSEALEDUPHISTONGUEHALFTHETIMETOMWASAFRAIDINJUNJOEWOULDNEVERBECAPTUREDTHEOTHERH",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -395.9583,
+    "true_own_score": -395.9583,
+    "lost_at": null,
+    "judge": {
+     "D4": -390.8508,
+     "QV": -395.9583
+    }
+   }
+  },
+  {
+   "plant": 57,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "KRY",
+   "L": 3,
+   "sigma": 1,
+   "pt": "NIGHTLIJHEVISJEDHEHADSEALEDUPHISTONGUEHALFTHETIMETOMVASAFRAIDINJUNJOEVOULDNEVERBEKAPTUREDTHEOTHER",
+   "truth_judge": {
+    "D4": -406.881,
+    "QV": -402.8188
+   },
+   "A": {
+    "plaintext": "NIGHTLIPHEWISPEDHEHADSEALEDUCHISTONGUEHALFTHETIMETOMWASAFRAIDINPUNPOEWOULDNEWERVEBACTUREDTHEOTHER",
+    "letters": 85,
+    "witness_ok": true,
+    "own_score": -419.5727,
+    "true_own_score": -448.8687,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -418.9484,
+     "QV": -424.1196
+    }
+   },
+   "B_": {
+    "plaintext": "NIGHTLIKHEVISKEDHEHADSEALEDUPHISTONGUEHALFTHETIMETOMVASAFRAIDINKUNKOEVOULDNEVERBECAPTUREDTHEOTHER",
+    "letters": 92,
+    "witness_ok": true,
+    "own_score": -399.8749,
+    "true_own_score": -402.8188,
+    "lost_at": null,
+    "judge": {
+     "D4": -401.9921,
+     "QV": -399.8749
+    }
+   }
+  },
+  {
+   "plant": 58,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "KRY",
+   "L": 3,
+   "sigma": 1,
+   "pt": "AREINEVERYWAYPURELATEEIGHTEENTHDYNASTYEGYPTIANTHATTHISDISCOVERYISTHEREALTOMBOFTUTANKHAMENTHERECAN",
+   "truth_judge": {
+    "D4": -426.1328,
+    "QV": -431.7147
+   },
+   "A": {
+    "plaintext": "AREINEVERYWAYPURELATEEIGHTEENTHBYNASTYEGYPTIANTHATTHISBISMOVERYISTHEREALTOCKOFTUTANDHACENTHEREMAN",
+    "letters": 89,
+    "witness_ok": true,
+    "own_score": -404.6343,
+    "true_own_score": -406.1954,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -426.2019,
+     "QV": -436.4419
+    }
+   },
+   "B_": {
+    "plaintext": "AREINEVERYWAYPUREDATEEIGHTEENTHMYNASTYEGYPTIANTHATTHISMISCOVERYISTHEREADTOBLOFTUTANKHABENTHERECAN",
+    "letters": 90,
+    "witness_ok": true,
+    "own_score": -426.3305,
+    "true_own_score": -431.7147,
+    "lost_at": null,
+    "judge": {
+     "D4": -420.0572,
+     "QV": -426.3305
+    }
+   }
+  },
+  {
+   "plant": 59,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "KRY",
+   "L": 3,
+   "sigma": 1,
+   "pt": "AREINEVERIJVAIJPURELATEEIGHTEENTHDIJNASTIJEGIJPTIANTHATTHISDISKOVERIJISTHEREALTOMBOFTUTANKHAMENTH",
+   "truth_judge": {
+    "D4": -430.7123,
+    "QV": -423.0112
+   },
+   "A": {
+    "plaintext": "AREILEVERINVAINDPREMATEEIGHTEELTHWINLASTINEGINDTIALTHATTHISWISCOVERINISTHEREAMTOFYOUTPTALCHAFELTH",
+    "letters": 71,
+    "witness_ok": true,
+    "own_score": -413.8532,
+    "true_own_score": -480.5299,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -422.4569,
+     "QV": -425.3895
+    }
+   },
+   "B_": {
+    "plaintext": "AREILEVERIJVAIJSUREDATEEIGHTEELTHMIJLANTIJEGIJSTIALTHATTHINMINKOVERIJINTHEREADTOFBOYTUTALKHAFELTH",
+    "letters": 78,
+    "witness_ok": true,
+    "own_score": -416.4569,
+    "true_own_score": -423.0112,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -423.8247,
+     "QV": -416.4569
+    }
+   }
+  },
+  {
+   "plant": 60,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "KRY",
+   "L": 3,
+   "sigma": -1,
+   "pt": "TOMFELTHAPPYINHISSUCCESSFORHEKNEWITWASTHEBOATSLASTTRIPFORTHENIGHTATTHEENDOFALONGTWELVEORFIFTEENMI",
+   "truth_judge": {
+    "D4": -402.8391,
+    "QV": -411.36
+   },
+   "A": {
+    "plaintext": "TOMFELTHAPPYINHISSUCCESSFORHEKNEWITWASTHEBOATSLASTTRIPFORTHENIGHTATTHEENDOFALONGTWELVEORFIFTEENMI",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -407.8153,
+    "true_own_score": -407.8153,
+    "lost_at": null,
+    "judge": {
+     "D4": -402.8391,
+     "QV": -411.36
+    }
+   },
+   "B_": {
+    "plaintext": "TOMFELTHAPPYINHISSUCCESSFORHEKNEWITWASTHEBOATSLASTTRIPFORTHENIGHTATTHEENDOFALONGTWELVEORFIFTEENMI",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -411.36,
+    "true_own_score": -411.36,
+    "lost_at": null,
+    "judge": {
+     "D4": -402.8391,
+     "QV": -411.36
+    }
+   }
+  },
+  {
+   "plant": 61,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "KRY",
+   "L": 3,
+   "sigma": -1,
+   "pt": "TOMVELTHAPPIJINHISSUKZESSVORHEKNEVITVASTHEBOATSLASTTRIPVORTHENIGHTATTHEENDOFALONGTVELVEORVIFTEENM",
+   "truth_judge": {
+    "D4": -411.4717,
+    "QV": -402.836
+   },
+   "A": {
+    "plaintext": "TOPLECTHADDIMINHISSURVESSLOWHERNELITLASTHEBOATSCASTTWIDLOWTHENIGHTATTHEENYOFACONGTLECLEOWLIFTEENP",
+    "letters": 71,
+    "witness_ok": true,
+    "own_score": -423.6446,
+    "true_own_score": -472.3418,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -418.5673,
+     "QV": -424.0681
+    }
+   },
+   "B_": {
+    "plaintext": "TOMVELTHAPPIJINHISSUKZESSVORHEKNEVITVASTHEBOATSLASTTRIPVORTHENIGHTATTHEENDOFALONGTVELVEORVIFTEENM",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -402.836,
+    "true_own_score": -402.836,
+    "lost_at": null,
+    "judge": {
+     "D4": -411.4717,
+     "QV": -402.836
+    }
+   }
+  },
+  {
+   "plant": 62,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "KRY",
+   "L": 3,
+   "sigma": -1,
+   "pt": "THEACTMAKINGITOBLIGATORYFORALLMACHINEPROPELLEDCARRIAGESTOBEPRECEDEDONTHEHIGHROADBYAMANCARRYINGARE",
+   "truth_judge": {
+    "D4": -411.9701,
+    "QV": -421.7777
+   },
+   "A": {
+    "plaintext": "THEACTMAKINGITOBLIGATORYFORALLMACHINEPROPELLEDCARRIAGESTOBEPRECEDEDONTHEHIGHROADBYAMANCARRYINGARE",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -398.8314,
+    "true_own_score": -398.8314,
+    "lost_at": null,
+    "judge": {
+     "D4": -411.9701,
+     "QV": -421.7777
+    }
+   },
+   "B_": {
+    "plaintext": "THEASTVAKINGITOBLIGATORYFORALLVASHINEPROPELLEDSARRIAGEMTOBEPRESEDEDONTHEHIGHROADBYAVANSARRYINGARE",
+    "letters": 88,
+    "witness_ok": true,
+    "own_score": -415.3098,
+    "true_own_score": -421.7777,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -414.5994,
+     "QV": -415.3098
+    }
+   }
+  },
+  {
+   "plant": 63,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "KRY",
+   "L": 3,
+   "sigma": -1,
+   "pt": "THEAKTMAKINGITOBLIGATORIJVORALLMAKHINEPROPELLEDKARRIAGESTOBEPREZEDEDONTHEHIGHROADBIJAMANKARRIJING",
+   "truth_judge": {
+    "D4": -416.8964,
+    "QV": -409.8045
+   },
+   "A": {
+    "plaintext": "THEASTWASINCITOBLICATORIGFORALLWASHINEPROPELLEMSARRIACEDTOBEPREVEMEMONTHEHICHROAMBIGAWANSARRIGINC",
+    "letters": 74,
+    "witness_ok": true,
+    "own_score": -408.3979,
+    "true_own_score": -457.3122,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -433.4223,
+     "QV": -442.0637
+    }
+   },
+   "B_": {
+    "plaintext": "THEAKTMAKINGITOBLIGATORIJFORALLMAKHINEPROPELLEDKARRIAGESTOBEPREVEDEDONTHEHIGHROADBIJAMANKARRIJING",
+    "letters": 95,
+    "witness_ok": true,
+    "own_score": -409.1447,
+    "true_own_score": -409.8045,
+    "lost_at": null,
+    "judge": {
+     "D4": -414.871,
+     "QV": -409.1447
+    }
+   }
+  },
+  {
+   "plant": 64,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "KRY",
+   "L": 4,
+   "sigma": 1,
+   "pt": "BEDWILDEYEDWHATWHATWASITLIQUORANDTHEPLACEHASBEENSHUTUPLIEDOWNCHILDWHATATURNYOUDIDGIVEMEONLYTELLME",
+   "truth_judge": {
+    "D4": -406.4278,
+    "QV": -417.2108
+   },
+   "A": {
+    "plaintext": "BANTERNALANTHISTHISTIMESREJUDGIONSHAPRICAHIMBAAOMHUSUPREANDTOCHERNTHISISUGOLDUNENFEWAYADORLSARRYA",
+    "letters": 18,
+    "witness_ok": true,
+    "own_score": -439.7999,
+    "true_own_score": -419.3553,
+    "lost_at": "annealer",
+    "judge": {
+     "D4": -469.4639,
+     "QV": -474.2512
+    }
+   },
+   "B_": {
+    "plaintext": "BEDWILDEYEDWHATWHATWASITLIGUORANDTHEPLAKEHASBEENSHUTUPLIEDOWNKHILDWHATATURNYOUDIDMIJEVEONLYTELLVE",
+    "letters": 90,
+    "witness_ok": true,
+    "own_score": -415.2407,
+    "true_own_score": -417.2108,
+    "lost_at": null,
+    "judge": {
+     "D4": -412.5923,
+     "QV": -415.2407
+    }
+   }
+  },
+  {
+   "plant": 65,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "KRY",
+   "L": 4,
+   "sigma": 1,
+   "pt": "BEDVILDEIJEDVHATVHATVASITLIKVORANDTHEPLAZEHASBEENSJUTUPLIEDOVNKHILDVHATATURNJOUDIDGIVEMEONLIJTELL",
+   "truth_judge": {
+    "D4": -425.9556,
+    "QV": -413.8691
+   },
+   "A": {
+    "plaintext": "KENTARNEALENTHISTHISTICASRAFTDBIONSHEPRIVEHICKEEOCLUSUPRAENDTOFHARNTHISISUBOLDUNANGATEMEDORALSERR",
+    "letters": 25,
+    "witness_ok": true,
+    "own_score": -441.7169,
+    "true_own_score": -518.2274,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -467.6624,
+     "QV": -470.7765
+    }
+   },
+   "B_": {
+    "plaintext": "PTSHINSTIJAVEADDEADDEENORNEKEMBEAVTANCOEKTHESSATARKIRIGNITSMELLAINSHOETERIBLDMYVIVMOETUTFLOODDANZ",
+    "letters": 11,
+    "witness_ok": true,
+    "own_score": -457.7981,
+    "true_own_score": -413.8691,
+    "lost_at": "stage3",
+    "judge": {
+     "D4": -463.5208,
+     "QV": -457.7981
+    }
+   }
+  },
+  {
+   "plant": 66,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "KRY",
+   "L": 4,
+   "sigma": 1,
+   "pt": "HEDIDWEARESTILLSADLYTOSEEKTHEREISNOTHINGYETTOGIVEUSTHEEXACTLENGTHOFHISREIGNSIXYEARSWEKNEWBEFOREAS",
+   "truth_judge": {
+    "D4": -405.2863,
+    "QV": -414.3894
+   },
+   "A": {
+    "plaintext": "HEDIDWEARESTILLSADLYTOSEEKTHEREISNOTHINGYETTOGIVEUSTHEEXACTLENGTHOFHISREIGNSIXYEARSWEKNEWBEFOREAS",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -406.1136,
+    "true_own_score": -406.1136,
+    "lost_at": null,
+    "judge": {
+     "D4": -405.2863,
+     "QV": -414.3894
+    }
+   },
+   "B_": {
+    "plaintext": "RONONYORSOTEIDDLANDUKETTOUKHOSOOTLEERILIHOKEEBIJOFTEROOVACKPOLBEREVHITSTIBLLIGHTASTWOULTYMOMESORT",
+    "letters": 13,
+    "witness_ok": true,
+    "own_score": -459.6064,
+    "true_own_score": -414.3894,
+    "lost_at": "stage3",
+    "judge": {
+     "D4": -463.5841,
+     "QV": -459.6064
+    }
+   }
+  },
+  {
+   "plant": 67,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "KRY",
+   "L": 4,
+   "sigma": 1,
+   "pt": "HEDIDVEARESTILLSADLIJTOSEEKTHEREISNOTHINGJETTOGIVEUSTHEEKSAKTLENGTHOFHISREIGNSIKSJEARSVEKNEVBEFOR",
+   "truth_judge": {
+    "D4": -414.4482,
+    "QV": -408.778
+   },
+   "A": {
+    "plaintext": "HECICMEARESTILLSACLIPTOSEEDTHEREISNOTHINGPETTOGIMEWSTHEEDSADTLENGTHOFHISREIGNSIDSPEARSMEDNEMBEFOR",
+    "letters": 81,
+    "witness_ok": true,
+    "own_score": -423.4488,
+    "true_own_score": -463.7229,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -438.0012,
+     "QV": -445.1667
+    }
+   },
+   "B_": {
+    "plaintext": "IENTOMEDTEIRDSSIENSTFROIKEARIEYEDILONKTLYVERNOWTHEHINKEESIDANSELYRKOUKTITETWAITAGVEDTIMESLEMBEFOT",
+    "letters": 23,
+    "witness_ok": true,
+    "own_score": -450.4456,
+    "true_own_score": -408.778,
+    "lost_at": "stage3",
+    "judge": {
+     "D4": -455.2579,
+     "QV": -450.4456
+    }
+   }
+  },
+  {
+   "plant": 68,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "KRY",
+   "L": 4,
+   "sigma": -1,
+   "pt": "BEENAFRUITLESSEFFORTMERELYBECAUSETHEDROWNINGMUSTHAVEOCCURREDINMIDCHANNELSINCETHEBOYSBEINGGOODSWIM",
+   "truth_judge": {
+    "D4": -407.9738,
+    "QV": -418.8106
+   },
+   "A": {
+    "plaintext": "BEENAFRUITLESSEFFORTMERELYBECAUSETHEDROWNINGMUSTHAVEOCCURREDINMIDCHANNELSINCETHEBOYSBEINGGOODSWIM",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -400.0721,
+    "true_own_score": -400.0721,
+    "lost_at": null,
+    "judge": {
+     "D4": -407.9738,
+     "QV": -418.8106
+    }
+   },
+   "B_": {
+    "plaintext": "BEENAFRUITLESSEFFORTMERELYBECAUSETHEDROWNINGMUSTHAVEOCCURREDINMIDCHANNELSINCETHEBOYSBEINGGOODSWIM",
+    "letters": 97,
+    "witness_ok": true,
+    "own_score": -418.8106,
+    "true_own_score": -418.8106,
+    "lost_at": null,
+    "judge": {
+     "D4": -407.9738,
+     "QV": -418.8106
+    }
+   }
+  },
+  {
+   "plant": 69,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "KRY",
+   "L": 4,
+   "sigma": -1,
+   "pt": "BEENAVRUITLESSEFFORTMERELIJBEKAUSETHEDROVNINGMUSTHAVEOKKURREDINMIDKHANNELSINZETHEBOIJSBEINGGOEDSV",
+   "truth_judge": {
+    "D4": -422.0756,
+    "QV": -414.8146
+   },
+   "A": {
+    "plaintext": "BEENAPRUITWESSEFFORTMEREWILBECAUSETHEDROPNINGMUSTHAPEOCCURREDINMIDCHANNEWSINVETHEBOILSBEINGGOEDSP",
+    "letters": 83,
+    "witness_ok": true,
+    "own_score": -426.6731,
+    "true_own_score": -479.1493,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -439.253,
+     "QV": -445.0163
+    }
+   },
+   "B_": {
+    "plaintext": "MEIRATLLEDJEGOEDDONDMILIJUSTEAALOERSEPLYTRERKHFORSUNEYHALLNEVERHEVASACRIJGERBIDWITYUPOTIERZKOIVOT",
+    "letters": 14,
+    "witness_ok": true,
+    "own_score": -466.4197,
+    "true_own_score": -414.8146,
+    "lost_at": "stage3",
+    "judge": {
+     "D4": -472.6341,
+     "QV": -466.4197
+    }
+   }
+  },
+  {
+   "plant": 70,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "KRY",
+   "L": 4,
+   "sigma": -1,
+   "pt": "CASESOFDOUBTFULORWEAKSUCCESSIONTOPAYPARTICULARATTENTIONTOTHEMOVEMENTSOFTHEMOSTPOWERFULCOURTOFFICI",
+   "truth_judge": {
+    "D4": -393.2681,
+    "QV": -400.6668
+   },
+   "A": {
+    "plaintext": "IRLOFETPRKHEAWASCHSTUNDAIELDREVERYINTANEXTCREDSETEDEREVERSPOWECOMEDEFETEUEUSFORSEEKINTESPLASARIAX",
+    "letters": 9,
+    "witness_ok": true,
+    "own_score": -445.8084,
+    "true_own_score": -384.5584,
+    "lost_at": "stage2",
+    "judge": {
+     "D4": -463.6688,
+     "QV": -464.6207
+    }
+   },
+   "B_": {
+    "plaintext": "HICOMENDIFEETWENCASSVUPTHECLIEBEIJJUSTMEGSVIELOESEREIEBEINBOWEROBEREMENEVEKNMOTNEEDHUSANDRINTISTG",
+    "letters": 10,
+    "witness_ok": true,
+    "own_score": -448.1093,
+    "true_own_score": -400.6668,
+    "lost_at": "stage2",
+    "judge": {
+     "D4": -449.7134,
+     "QV": -448.1093
+    }
+   }
+  },
+  {
+   "plant": 71,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "KRY",
+   "L": 4,
+   "sigma": -1,
+   "pt": "KASESOFDOUBTFULORVEAKSUKZESSIONTOPAIJPARTIKULARATTENTIONTOTHEMOVEMENTSOFTHEMOSTPOVERFULKOURTOFFIZ",
+   "truth_judge": {
+    "D4": -400.2708,
+    "QV": -394.5286
+   },
+   "A": {
+    "plaintext": "CASESOFYOUBTFULORVEACSUCKESSIONTOPAIDPARTICULARATTENTIONTOTHEMOVEMENTSOFTHEMOSTPOVERFULCOURTOFFIK",
+    "letters": 88,
+    "witness_ok": true,
+    "own_score": -398.9224,
+    "true_own_score": -438.9134,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -401.8685,
+     "QV": -403.5789
+    }
+   },
+   "B_": {
+    "plaintext": "KASESOFYOUBTFULORVEAKSUKZESSIONTODAIJDARTIKULARATTENTIONTOTHEMOVEMENTSOFTHEMOSTDOVERFULKOURTOFFIZ",
+    "letters": 93,
+    "witness_ok": true,
+    "own_score": -391.5702,
+    "true_own_score": -394.5286,
+    "lost_at": null,
+    "judge": {
+     "D4": -396.8965,
+     "QV": -391.5702
+    }
+   }
+  },
+  {
+   "plant": 72,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "KRY",
+   "L": 5,
+   "sigma": 1,
+   "pt": "SHEWILLTHEPICNICSFORMESHELLLETANYBODYCOMETHATIWANTANDIWANTYOUTHATSEVERSONICEWHENISITGOINGTOBEBYAN",
+   "truth_judge": {
+    "D4": -390.4664,
+    "QV": -400.0532
+   },
+   "A": {
+    "plaintext": "CVEWAPONHEUPTSATMFORBACHEPOPENINGDOLDTOBEEHINATISNINLAWINNGOVEHINCAMERCHSATETHESAMANYOPSYNOREDGIN",
+    "letters": 29,
+    "witness_ok": true,
+    "own_score": -439.8073,
+    "true_own_score": -396.4753,
+    "lost_at": "stage3",
+    "judge": {
+     "D4": -465.9786,
+     "QV": -472.1067
+    }
+   },
+   "B_": {
+    "plaintext": "SHEWILLTHEPIKNIKSFORMESHELLLETANYBODYKOMETHATIWANTANDIWANTYOUTHATSEVERSONIKEWHENISITGOINGTOBEBYAN",
+    "letters": 93,
+    "witness_ok": true,
+    "own_score": -399.8018,
+    "true_own_score": -400.0532,
+    "lost_at": null,
+    "judge": {
+     "D4": -395.726,
+     "QV": -399.8018
+    }
+   }
+  },
+  {
+   "plant": 73,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "KRY",
+   "L": 5,
+   "sigma": 1,
+   "pt": "SJEVILLTHEPIKNIKSVORMESJELLLETANIJBODIJKOMETHATIVANTANDIVANTJOUTHATSEVERSONIZEVHENISITGOINGTOBEBI",
+   "truth_judge": {
+    "D4": -414.4576,
+    "QV": -405.1414
+   },
+   "A": {
+    "plaintext": "RSECILLTHEWIMNIMRCOUVERSELLLETANISBODISMOVETHATICANTANDICANTSOFTHATRECEURONIZECHENIRITGOINGTOBEBI",
+    "letters": 71,
+    "witness_ok": true,
+    "own_score": -419.3118,
+    "true_own_score": -469.7362,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -433.478,
+     "QV": -440.0916
+    }
+   },
+   "B_": {
+    "plaintext": "SJEVILLTHEPIKNIKSVORMESJELLLETANIJBODIJKOMETHATIVANTANDIVANTJOUTHATSEVERSONIFEVHENISITGOINGTOBEBI",
+    "letters": 96,
+    "witness_ok": true,
+    "own_score": -404.3602,
+    "true_own_score": -405.1414,
+    "lost_at": null,
+    "judge": {
+     "D4": -413.2333,
+     "QV": -404.3602
+    }
+   }
+  },
+  {
+   "plant": 74,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "KRY",
+   "L": 5,
+   "sigma": 1,
+   "pt": "WASAFTERWARDSAPPROPRIATEDBYTHETHEBANOFFICIALSENNEFERWEHADNOWDUGINTHEVALLEYFORSEVERALSEASONSWITHEX",
+   "truth_judge": {
+    "D4": -405.8389,
+    "QV": -414.3808
+   },
+   "A": {
+    "plaintext": "WASAFTERWARDSAPPROPRIATEDBYTHETHEBANOFFICIALSENNEFERWEHADNOWDUMINTHEVALLEYFORSEVERALSEASONSWITHEG",
+    "letters": 95,
+    "witness_ok": true,
+    "own_score": -387.7628,
+    "true_own_score": -390.5214,
+    "lost_at": null,
+    "judge": {
+     "D4": -401.0972,
+     "QV": -409.8758
+    }
+   },
+   "B_": {
+    "plaintext": "MWHARNBYMAYSHALLDILYOWNEVBRNDENIEBATMRROUCASHELTEREDMEDASTIMVEGOTNIEKASHEPRIDHEKEDASHEWHITHJONDEA",
+    "letters": 24,
+    "witness_ok": true,
+    "own_score": -447.979,
+    "true_own_score": -414.3808,
+    "lost_at": "stage3",
+    "judge": {
+     "D4": -448.716,
+     "QV": -447.979
+    }
+   }
+  },
+  {
+   "plant": 75,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "KRY",
+   "L": 5,
+   "sigma": 1,
+   "pt": "VASAFTERVARDSAPPROPRIATEDBIJTHETHEBANOFFIZIALSENNEFERVEHADNOVDUGINTHEVALLEIJVORSEVERALSEASONSVITH",
+   "truth_judge": {
+    "D4": -412.211,
+    "QV": -406.1359
+   },
+   "A": {
+    "plaintext": "WASAFTERWARDSAPPROPRIATEDBIGTHETHEBANOFFICIALSENNEFERWEHADNOWDUMINTHEWALLEIGWORSEWERALSEASONSWITH",
+    "letters": 85,
+    "witness_ok": true,
+    "own_score": -402.932,
+    "true_own_score": -451.1632,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -417.6899,
+     "QV": -426.5138
+    }
+   },
+   "B_": {
+    "plaintext": "VASAFTERVARDSAPPROPRIATEDMIJTHETHEMANOFFIZIALSENNEFERVEHADNOVDBYINTHEVALLEIJVORSEVERALSEASONSVITH",
+    "letters": 93,
+    "witness_ok": true,
+    "own_score": -401.924,
+    "true_own_score": -406.1359,
+    "lost_at": null,
+    "judge": {
+     "D4": -407.3034,
+     "QV": -401.924
+    }
+   }
+  },
+  {
+   "plant": 76,
+   "source": "tom_sawyer",
+   "form": "U",
+   "B": "KRY",
+   "L": 5,
+   "sigma": -1,
+   "pt": "AGAINLONGBEFORESHEWASTHROUGHHEHADTOKEEPSTILLLONGAFTERSHEWENTTOBEDFORSHEKEPTMAKINGBROKENHEARTEDEJA",
+   "truth_judge": {
+    "D4": -378.5339,
+    "QV": -381.0969
+   },
+   "A": {
+    "plaintext": "AGAINLONGBEFORESHEWASTHROUGHHEHADTOKEEPSTILLLONGAFTERSHEWENTTOBEDFORSHEKEPTMAKINGBROKENHEARTEDECA",
+    "letters": 96,
+    "witness_ok": true,
+    "own_score": -391.7698,
+    "true_own_score": -395.287,
+    "lost_at": null,
+    "judge": {
+     "D4": -375.8183,
+     "QV": -378.626
+    }
+   },
+   "B_": {
+    "plaintext": "AGAINLONGBEFORESHEVASTHROUGHHEHADTOKEEPSTILLLONGAFTERSHEVENTTOBEDFORSHEKEPTMAKINGBROKENHEARTEDECA",
+    "letters": 94,
+    "witness_ok": true,
+    "own_score": -376.9173,
+    "true_own_score": -381.0969,
+    "lost_at": null,
+    "judge": {
+     "D4": -377.0204,
+     "QV": -376.9173
+    }
+   }
+  },
+  {
+   "plant": 77,
+   "source": "tom_sawyer",
+   "form": "G",
+   "B": "KRY",
+   "L": 5,
+   "sigma": -1,
+   "pt": "AGAINLONGBEFORESJEVASTHROUGHHEHADTOKEEPSTILLLONGAFTERSJEVENTTOBEDVORSJEKEPTMAKINGBROKENHEARTEDEJA",
+   "truth_judge": {
+    "D4": -408.1034,
+    "QV": -405.3877
+   },
+   "A": {
+    "plaintext": "AGAINLONGBEFORESWECASTHROUGHHEHADTOKEEPSTILLLONGAFTERSWECENTTOBEDCORSWEKEPTMAKINGBROKENHEARTEDEWA",
+    "letters": 90,
+    "witness_ok": true,
+    "own_score": -406.8347,
+    "true_own_score": -431.4643,
+    "lost_at": null,
+    "judge": {
+     "D4": -399.0423,
+     "QV": -403.9534
+    }
+   },
+   "B_": {
+    "plaintext": "AGAINLONGBEFORESVEMASTHROUGHHEHADTOKEEPSTILLLONGAFTERSVEMENTTOBEDMORSVEKEPTWAKINGBROKENHEARTEDEVA",
+    "letters": 89,
+    "witness_ok": true,
+    "own_score": -392.7963,
+    "true_own_score": -405.3877,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -394.0755,
+     "QV": -392.7963
+    }
+   }
+  },
+  {
+   "plant": 78,
+   "source": "carter_first_half",
+   "form": "U",
+   "B": "KRY",
+   "L": 5,
+   "sigma": -1,
+   "pt": "OFHISPREDECESSORSANDSUCCESSORSINTHEVALLEYOFTHEKINGSWILLITHINKSHOWTHISFROMITSSTYLEOFWORKANDCERTAIN",
+   "truth_judge": {
+    "D4": -390.7903,
+    "QV": -401.6846
+   },
+   "A": {
+    "plaintext": "OFHISPREDECESSORSANDSUCCESSORSINTHEBALLEYOFTHEKINGSWILLITHINKSHOWTHISFROMITSSTYLEOFWORKANDCERTAIN",
+    "letters": 96,
+    "witness_ok": true,
+    "own_score": -377.4725,
+    "true_own_score": -379.8182,
+    "lost_at": null,
+    "judge": {
+     "D4": -391.5315,
+     "QV": -403.6754
+    }
+   },
+   "B_": {
+    "plaintext": "OFHISPREDEMESSORSANDSUMMESSORSINTHECALLEYOFTHEKINGSVILLITHINKSHOVTHISFROWITSSTYLEOFVORKANDMERTAIN",
+    "letters": 88,
+    "witness_ok": true,
+    "own_score": -399.6956,
+    "true_own_score": -401.6846,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -397.4117,
+     "QV": -399.6956
+    }
+   }
+  },
+  {
+   "plant": 79,
+   "source": "carter_first_half",
+   "form": "G",
+   "B": "KRY",
+   "L": 5,
+   "sigma": -1,
+   "pt": "OFHISPREDEZESSORSANDSUKZESSORSINTHEVALLEIJOFTHEKINGSVILLITHINKSJOVTHISVROMITSSTIJLEOFVORKANDZERTA",
+   "truth_judge": {
+    "D4": -414.6244,
+    "QV": -404.4375
+   },
+   "A": {
+    "plaintext": "OFHISPREDEVESSORSANDSUKVESSORSINTHEWALLEICOFTHEKINGSWILLITHINKSCOWTHISWROMITSSTICLEOFWORKANDVERTA",
+    "letters": 86,
+    "witness_ok": true,
+    "own_score": -403.7703,
+    "true_own_score": -471.875,
+    "lost_at": "scorer",
+    "judge": {
+     "D4": -405.0142,
+     "QV": -412.9158
+    }
+   },
+   "B_": {
+    "plaintext": "SCHISBLEPEDESSAYSUNPOORBEASALSENTHERUFFEEVACTMERINGSWIFTITHIMRSVARTHISVLAMILSSTIJFEACRALRUMPBELLU",
+    "letters": 44,
+    "witness_ok": true,
+    "own_score": -449.3267,
+    "true_own_score": -404.4375,
+    "lost_at": "stage3",
+    "judge": {
+     "D4": -449.2929,
+     "QV": -449.3267
+    }
+   }
+  }
+ ],
+ "wall_s": 379.79,
+ "judge_sha256": {
+  "D4": "a109fdb6cb0eb2f277e6261b339971782376496ef871ed40d572e79c14e0dab6",
+  "QV": "80f63fd779e95499a15518d16ebb91c9ae6b79f488c1247f7d53ff0390e96304"
+ },
+ "source_sha256": {
+  "dev123.py": "c70710f7710cc57b49d17f7cf52a5c625b4db614fe879dd515992a804fff23be",
+  "select123.py": "dd99773eb1223e2cfb2be3431d9b10213b0ea9907c6fac1d1cf03d50419d23d0"
+ }
+}
