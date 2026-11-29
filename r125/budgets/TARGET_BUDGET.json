@@ -1,0 +1,9 @@
+{
+  "resource_budget": {
+    "max_wall_seconds": 4500,
+    "max_cpu_seconds": 13500,
+    "max_ram_mb": 3072,
+    "max_candidates": 20,
+    "max_retries": 0
+  }
+}
