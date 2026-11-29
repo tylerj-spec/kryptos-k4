@@ -1,0 +1,79 @@
+{
+ "configs": {
+  "A": {
+   "U": {
+    "plants": 40,
+    "ge90": 34,
+    "exact": 17,
+    "picked_B": 0,
+    "none_witnessed": 0
+   },
+   "G": {
+    "plants": 40,
+    "ge90": 2,
+    "exact": 0,
+    "picked_B": 0,
+    "none_witnessed": 0
+   }
+  },
+  "B_": {
+   "U": {
+    "plants": 40,
+    "ge90": 25,
+    "exact": 9,
+    "picked_B": 40,
+    "none_witnessed": 0
+   },
+   "G": {
+    "plants": 40,
+    "ge90": 26,
+    "exact": 7,
+    "picked_B": 40,
+    "none_witnessed": 0
+   }
+  },
+  "P1": {
+   "U": {
+    "plants": 40,
+    "ge90": 35,
+    "exact": 17,
+    "picked_B": 12,
+    "none_witnessed": 0
+   },
+   "G": {
+    "plants": 40,
+    "ge90": 25,
+    "exact": 7,
+    "picked_B": 33,
+    "none_witnessed": 0
+   },
+   "eligible": true,
+   "dev_score": 42
+  },
+  "P2": {
+   "U": {
+    "plants": 40,
+    "ge90": 28,
+    "exact": 10,
+    "picked_B": 28,
+    "none_witnessed": 0
+   },
+   "G": {
+    "plants": 40,
+    "ge90": 26,
+    "exact": 7,
+    "picked_B": 35,
+    "none_witnessed": 0
+   },
+   "eligible": false,
+   "dev_score": 36
+  }
+ },
+ "selected": "P1",
+ "targets": {
+  "G_ge90_at_least_max(20,A+10)": true,
+  "U_ge90_at_least_A-2": true,
+  "U_exact_at_least_A-2": true
+ },
+ "verdict": "DEV_PASS"
+}
