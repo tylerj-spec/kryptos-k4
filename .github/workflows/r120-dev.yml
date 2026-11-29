@@ -1,0 +1,52 @@
+name: R120 S120 development (hash checks, selection recompute, paired re-solve)
+on:
+  pull_request:
+    paths:
+      - "r120/**"
+      - ".github/workflows/r120-dev.yml"
+permissions:
+  contents: read
+jobs:
+  r120-recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python3 -m pip install "numpy>=1.26,<3"
+      - name: "Registration, source, table and output manifests"
+        run: |
+          sha256sum -c r120/PROTOCOL.sha256
+          sha256sum -c r120/SOURCE.sha256
+          sha256sum -c r120/dev/OUTPUTS.sha256
+          python3 -I - <<'PY'
+          import hashlib, json
+          m = json.load(open("r120/data/CORPUS_MANIFEST.json"))
+          for n, h in m["sha256"].items():
+              assert hashlib.sha256(open(f"r120/data/{n}", "rb").read()).hexdigest() == h, n
+          print("tables match the corpus manifest")
+          PY
+      - name: "Recompute the selection, and re-solve the first 4 plants under V1 and C2"
+        run: |
+          python3 -I r120/select120.py /tmp/SEL.json
+          cmp /tmp/SEL.json r120/dev/SELECTION.json
+          python3 -I - <<'PY'
+          import json, sys
+          sys.path[:0] = ["r120"]
+          import dev120 as D, solve120 as S2
+          ps = D.plants()
+          for cid, w in (("V1", None), ("C2", 0.5)):
+              want = {r["plant"]: r for r in json.load(open(f"r120/dev/RESULTS_{cid}.json"))["rows"]}
+              D.CFG.update({"config": cid, "w": w, "k3": 10, "r4": 6, "polish": False})
+              if cid != "V1":
+                  qp, qf = S2.load_tables()
+                  D.TABLE = S2.combined_table(qp, qf, w)
+              for i in range(4):
+                  assert D.solve_one((i, ps[i])) == want[i], (cid, i)
+          print("R120: selection recomputed; 4 plants re-solved identically under V1 and C2")
+          PY

@@ -1,14 +1,14 @@
 {
   "schema": "k4-qa-v2",
   "mode": "crib_assisted",
-  "stage": "preregistered",
+  "stage": "gate",
   "hypothesis": "Synthetic solver development (no K4 input): on development texts only, a quadgram scorer with documented provenance (R59's 14 pinned train books) and a class-folded mixture, with stage-3 retention traded against stage-4 restarts at equal cost and an optional exact polish, raises S105's exact recovery on unmasked plants and its >=90 recovery under R118's respelling, without losing more than 5 points of unmasked >=90 recovery.",
   "not_excluded": "Nothing is excluded and no K4 claim is made. Development texts are seen texts; acceptance is R121's job.",
   "preregistration_path": "r120/PREREGISTRATION.md",
-  "preregistration_commit": "PENDING",
+  "preregistration_commit": "4cfcc5aed5716415d197468ab6ddcb75e304ad7e",
   "preregistration_sha256": "ff969d5ac3ccd1107a65475efdaae4428a4dfb473e14596191cfb476fe642759",
   "synthetic_gate_path": "r120/dev/SELECTION.json",
-  "gate_verdict": "PENDING",
+  "gate_verdict": "NO-GO",
   "gate_type": "SOLVER_DEVELOPMENT",
   "blind_recovery_certified": false,
   "resource_budget": {
@@ -21,5 +21,8 @@
   "resource_semantics": "audit/run_bounded_agg.py; one job per configuration (3,600 s wall / 10,800 s CPU / 3,072 MiB, budgets in r120/budgets/) and one Phase 1b job within this manifest's budget; aggregate over 3 worker processes; zero retries.",
   "notes": "P13 (audit/reviews/S120_SOLVER_WORK_ORDER_DRAFT_20261128.md), approved by Tyler 28 Nov 2026 ('P13 solver work (Recommended), Please always go with recommended so you are not waiting on me'). Mode field per the R96/R97 convention for synthetic rounds.",
   "independent_execution_review": "NONE",
-  "protocol_manifest_path": "r120/PROTOCOL.sha256"
+  "protocol_manifest_path": "r120/PROTOCOL.sha256",
+  "source_manifest_path": "r120/SOURCE.sha256",
+  "outputs_manifest_path": "r120/dev/OUTPUTS.sha256",
+  "verdict": "NO_DEV_PASS: best eligible C2 (QC(0.5), 10x6) U exact 17/40 vs V1 15 (target 19), U >=90 31 vs 33, G >=90 4/40 (target 20); Phase 1b and R121 not run; synthetic, no K4 claim"
 }
