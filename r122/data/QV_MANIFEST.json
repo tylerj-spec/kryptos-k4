@@ -1,0 +1,288 @@
+{
+ "books": [
+  {
+   "repo": "Moby-Dick--Or-The-Whale_2701",
+   "sha256": "baf9b04fcf6e0008f30eaaa6697277751448c1070b20175e0082f28cbb161fd3",
+   "tokens": 227044
+  },
+  {
+   "repo": "A-Tale-of-Two-Cities_98",
+   "sha256": "2fcfa071498b30724bd1bd714ba89e38477d632b86d74e87559f6259d3917e36",
+   "tokens": 145009
+  },
+  {
+   "repo": "The-Adventures-of-Sherlock-Holmes_1661",
+   "sha256": "2a0ce5568625a304f54fbb6bfdeeadf527a1437254b5f0e06b5a9e233d4784a2",
+   "tokens": 112124
+  },
+  {
+   "repo": "Great-Expectations_1400",
+   "sha256": "b58ce42c630e06314f2442d5937fa8a8556b6e3c5c16f4713c7332a4bb50b420",
+   "tokens": 197475
+  },
+  {
+   "repo": "Dracula_345",
+   "sha256": "c802711470ddb2aaca81432fc101ed29c154e7c3d32df4172478695c33f68eae",
+   "tokens": 171712
+  },
+  {
+   "repo": "Adventures-of-Huckleberry-Finn_76",
+   "sha256": "cd9931183257a850178225bd5e25e4f2df0cbac544dfe9a49cd0ea5a210c24d9",
+   "tokens": 122747
+  },
+  {
+   "repo": "Jane-Eyre_1260",
+   "sha256": "bc74b04ec70c9283323f5043f3305c4b08e70650a96ca5a9e1c5e5c5b4c0aa9a",
+   "tokens": 197877
+  },
+  {
+   "repo": "Emma_158",
+   "sha256": "89b601ce13c21eca31766bdd1a554842fc9ecb7d3638cc769f41712a523e24cf",
+   "tokens": 170870
+  },
+  {
+   "repo": "Little-Women_514",
+   "sha256": "b20d98130841548c2137476e18fb1fe3bc7d666202985cafa09b5e02e54f7d7f",
+   "tokens": 200139
+  },
+  {
+   "repo": "Wuthering-Heights_768",
+   "sha256": "2ff1cd2fa12ecff82da679e889ca7645e132e7bcfd55768ea42a955abe12c1e1",
+   "tokens": 124554
+  },
+  {
+   "repo": "Sense-and-Sensibility_161",
+   "sha256": "9109bd8aabe8f36d0814bd6f5afad1e278b1369d66c0d3846667f0659e119d27",
+   "tokens": 125669
+  },
+  {
+   "repo": "Alice-s-Adventures-in-Wonderland_11",
+   "sha256": "49a0b2726606e1290ac03a63978fa1dd1bd38a8d805704d98265f393533ea094",
+   "tokens": 28344
+  },
+  {
+   "repo": "Pride-and-Prejudice_1342",
+   "sha256": "48e0522844402a86a3ea98f0947ba85ea54838db3c59022299298ed968a5a163",
+   "tokens": 129014
+  },
+  {
+   "repo": "Frankenstein_84",
+   "sha256": "c29a4f56dd91aa894a3f17d5f96b356ccb499e3e2c5a27964de911845e39efab",
+   "tokens": 78286
+  }
+ ],
+ "tokens": 2030864,
+ "letters": 7866391,
+ "seed": 1220901,
+ "block_subsets": [
+  [],
+  [
+   "O8",
+   "O10",
+   "O11",
+   "O12",
+   "O15"
+  ],
+  [
+   "O1",
+   "O6",
+   "O7",
+   "O8",
+   "O11"
+  ],
+  [
+   "O3",
+   "O4",
+   "O6",
+   "O9",
+   "O10",
+   "O14"
+  ],
+  [
+   "O1",
+   "O4",
+   "O6",
+   "O7",
+   "O10",
+   "O11",
+   "O13"
+  ],
+  [
+   "O3",
+   "O4",
+   "O11"
+  ],
+  [
+   "O1",
+   "O2",
+   "O5",
+   "O6",
+   "O14",
+   "O15"
+  ],
+  [
+   "O4",
+   "O5",
+   "O9",
+   "O11",
+   "O13",
+   "O14"
+  ],
+  [
+   "O8",
+   "O9",
+   "O10",
+   "O12",
+   "O13",
+   "O14"
+  ],
+  [
+   "O1",
+   "O2",
+   "O3",
+   "O5",
+   "O6",
+   "O9",
+   "O10",
+   "O12",
+   "O15"
+  ],
+  [
+   "O2",
+   "O3",
+   "O4",
+   "O5",
+   "O6",
+   "O7",
+   "O9",
+   "O11",
+   "O14"
+  ],
+  [
+   "O3",
+   "O4",
+   "O7",
+   "O12",
+   "O13"
+  ],
+  [
+   "O4",
+   "O5",
+   "O7",
+   "O9",
+   "O10",
+   "O11",
+   "O13"
+  ],
+  [
+   "O3",
+   "O4",
+   "O5",
+   "O6",
+   "O7",
+   "O9",
+   "O13"
+  ],
+  [
+   "O5",
+   "O7",
+   "O8",
+   "O13",
+   "O14"
+  ],
+  [
+   "O2",
+   "O3",
+   "O4",
+   "O8",
+   "O10",
+   "O14",
+   "O15"
+  ],
+  [
+   "O2",
+   "O3",
+   "O5",
+   "O6",
+   "O7",
+   "O9",
+   "O11",
+   "O12"
+  ],
+  [
+   "O1",
+   "O3",
+   "O4",
+   "O5",
+   "O10",
+   "O12",
+   "O14"
+  ],
+  [
+   "O9",
+   "O11"
+  ],
+  [
+   "O2",
+   "O3",
+   "O4",
+   "O6",
+   "O8",
+   "O9",
+   "O11",
+   "O12",
+   "O13"
+  ],
+  [
+   "O3",
+   "O5",
+   "O6",
+   "O7",
+   "O8",
+   "O9",
+   "O10",
+   "O11",
+   "O12",
+   "O13"
+  ],
+  [
+   "O3",
+   "O4",
+   "O6",
+   "O7",
+   "O11",
+   "O12",
+   "O14"
+  ],
+  [
+   "O10",
+   "O15"
+  ],
+  [
+   "O1",
+   "O4",
+   "O5",
+   "O7",
+   "O8",
+   "O9",
+   "O10",
+   "O13",
+   "O14",
+   "O15"
+  ],
+  [
+   "O1",
+   "O2",
+   "O4",
+   "O6",
+   "O8",
+   "O9",
+   "O10",
+   "O11",
+   "O12",
+   "O13",
+   "O14"
+  ]
+ ],
+ "QV_sha256": "99c74fa5b4c6e147291debef876886bcec40ddc2c69d1e1ab0dac11850f7637b"
+}
