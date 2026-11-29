@@ -1,0 +1,139 @@
+{
+ "configs": {
+  "V1": {
+   "config": {
+    "config": "V1",
+    "w": null,
+    "k3": 10,
+    "r4": 6,
+    "polish": false
+   },
+   "U_exact": 15,
+   "U_ge90": 33,
+   "G_ge90": 6,
+   "G_exact": 0,
+   "dev_score": 21,
+   "eligible": true,
+   "witness_failures": 0
+  },
+  "C0": {
+   "config": {
+    "config": "C0",
+    "w": null,
+    "k3": 10,
+    "r4": 6,
+    "polish": false
+   },
+   "U_exact": 12,
+   "U_ge90": 28,
+   "G_ge90": 3,
+   "G_exact": 0,
+   "dev_score": 15,
+   "eligible": false,
+   "witness_failures": 0
+  },
+  "C1": {
+   "config": {
+    "config": "C1",
+    "w": 0.25,
+    "k3": 10,
+    "r4": 6,
+    "polish": false
+   },
+   "U_exact": 13,
+   "U_ge90": 24,
+   "G_ge90": 5,
+   "G_exact": 0,
+   "dev_score": 18,
+   "eligible": false,
+   "witness_failures": 0
+  },
+  "C2": {
+   "config": {
+    "config": "C2",
+    "w": 0.5,
+    "k3": 10,
+    "r4": 6,
+    "polish": false
+   },
+   "U_exact": 17,
+   "U_ge90": 31,
+   "G_ge90": 4,
+   "G_exact": 0,
+   "dev_score": 21,
+   "eligible": true,
+   "witness_failures": 0
+  },
+  "C3": {
+   "config": {
+    "config": "C3",
+    "w": 0.5,
+    "k3": 30,
+    "r4": 2,
+    "polish": false
+   },
+   "U_exact": 14,
+   "U_ge90": 21,
+   "G_ge90": 2,
+   "G_exact": 0,
+   "dev_score": 16,
+   "eligible": false,
+   "witness_failures": 0
+  },
+  "C4": {
+   "config": {
+    "config": "C4",
+    "w": 0.5,
+    "k3": 30,
+    "r4": 2,
+    "polish": true
+   },
+   "U_exact": 14,
+   "U_ge90": 21,
+   "G_ge90": 2,
+   "G_exact": 0,
+   "dev_score": 16,
+   "eligible": false,
+   "witness_failures": 0
+  },
+  "C5": {
+   "config": {
+    "config": "C5",
+    "w": 0.75,
+    "k3": 10,
+    "r4": 6,
+    "polish": false
+   },
+   "U_exact": 14,
+   "U_ge90": 30,
+   "G_ge90": 3,
+   "G_exact": 0,
+   "dev_score": 17,
+   "eligible": false,
+   "witness_failures": 0
+  },
+  "C6": {
+   "config": {
+    "config": "C6",
+    "w": 0.5,
+    "k3": 15,
+    "r4": 4,
+    "polish": false
+   },
+   "U_exact": 16,
+   "U_ge90": 29,
+   "G_ge90": 4,
+   "G_exact": 0,
+   "dev_score": 20,
+   "eligible": false,
+   "witness_failures": 0
+  }
+ },
+ "selected": "C2",
+ "targets": {
+  "U_exact_plus_10_points": false,
+  "G_ge90_at_least_50pct": false,
+  "U_ge90_within_5_points": true
+ },
+ "verdict": "NO_DEV_PASS"
+}
