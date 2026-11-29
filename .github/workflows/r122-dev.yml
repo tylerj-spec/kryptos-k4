@@ -1,0 +1,59 @@
+name: R122 spelling-aware table development (hash checks, selection recompute, paired re-solve)
+on:
+  pull_request:
+    paths:
+      - "r122/**"
+      - ".github/workflows/r122-dev.yml"
+permissions:
+  contents: read
+jobs:
+  r122-recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python3 -m pip install "numpy>=1.26,<3"
+      - name: "Registration, source, table and output manifests"
+        run: |
+          sha256sum -c r122/PROTOCOL.sha256
+          sha256sum -c r122/SOURCE.sha256
+          sha256sum -c r122/dev/OUTPUTS.sha256
+          python3 -I - <<'PY'
+          import hashlib, json
+          m = json.load(open("r122/data/QV_MANIFEST.json"))
+          assert hashlib.sha256(open("r122/data/QV.npy", "rb").read()).hexdigest() == m["QV_sha256"]
+          g10 = {f"O{i}" for i in range(1, 11)}
+          subs = m["block_subsets"]
+          assert len(subs) == 25 and subs[0] == [] and all(s and set(s) != g10 for s in subs[1:])
+          print("QV matches its manifest; block 0 standard; no block uses G's exact subset or an empty subset")
+          PY
+      - name: "Recompute the selection, and re-solve the first 4 plants under D1 and D4"
+        run: |
+          python3 -I r122/select122.py /tmp/SEL.json
+          cmp /tmp/SEL.json r122/dev/SELECTION.json
+          python3 -I - <<'PY'
+          import json, sys
+          import numpy as np
+          sys.path[:0] = ["r122", "r120"]
+          import dev120 as D
+          import dev122_d4 as D4
+          ps = D.plants()
+          qp = np.load("r120/data/QP.npy").astype(np.int64)
+          qv = np.load("r122/data/QV.npy").astype(np.int64)
+          tables = {"D1": np.round(0.0 * qp + 1.0 * qv).astype(np.int64),
+                    "D4": D4.prob_mixture(qp.astype(np.float64), qv.astype(np.float64))}
+          for cid, T in tables.items():
+              want = {r["plant"]: r for r in json.load(open(f"r122/dev/RESULTS_{cid}.json"))["rows"]}
+              D.TABLE = T
+              D.CFG.clear()
+              D.CFG.update({"config": cid, "k3": 10, "r4": 6, "polish": False})
+              for i in range(4):
+                  assert D.solve_one((i, ps[i])) == want[i], (cid, i)
+          print("R122: selection recomputed; 4 plants re-solved identically under D1 and D4")
+          PY
