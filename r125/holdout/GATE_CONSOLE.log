@@ -1,0 +1,2 @@
+{"gate_verdict": "NO-GO", "checks": {"plants_top_true_cell_ge90_above_theta": false, "nulls_below_theta": true, "picked_outputs_witnessed": true}, "summary": [["plant", -436.0236, ["AZ", 2, -1], 86], ["plant", -426.7988, ["KRY", 4, 1], 84], ["random", -459.4547, ["AZ", 5, -1], null], ["shuffle", -464.1985, ["KRY", 5, -1], null]]}
+COMPLETE: 548.539 s wall, 1075.63 s CPU, aggregate peak 1053.1 MB

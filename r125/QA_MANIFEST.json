@@ -1,0 +1,33 @@
+{
+  "schema": "k4-qa-v2",
+  "mode": "blind",
+  "stage": "gate",
+  "hypothesis": "K4 is in R111's family (two-free-alphabet plaintext autokey with F = A: B^-1(C_i) = s1*A^-1(P_i) + s2*A^-1(P_{i-L}) + c; A free, B in {AZ, KRY}, L 1-5) with English or library-type respelled English plaintext; R124's validated S123, run blind on all 20 cells, finds a plaintext whose D4 score reaches R124's theta (-434.9493) and out-scores the identical search on 30 letter-shuffles of K4.",
+  "not_excluded": "Nothing is excluded: S123 recovers about 95% of unmasked and 50-60% of respelled unseen plants with the cell supplied, so NO_SIGNAL is not an exclusion. Not covered: B outside the list, lags above 5, F other than A, transposition or other layers, non-English plaintext, respellings outside R124's scope.",
+  "preregistration_path": "r125/PREREGISTRATION.md",
+  "preregistration_commit": "3577fd34f2c13a695c42d0f918a2d20742966892",
+  "preregistration_sha256": "7cd0299900a9f278b755d555947c393d9c08bf7c168155893788a20d16863b8e",
+  "synthetic_gate_path": "r125/holdout/GATE.json",
+  "gate_verdict": "NO-GO",
+  "gate_type": "BLIND_SOLVER_RECOVERY",
+  "blind_recovery_certified": false,
+  "solver_inputs": [
+    "r39/ic_gate/k4_ciphertext.txt"
+  ],
+  "resource_budget": {
+    "max_wall_seconds": 6900,
+    "max_cpu_seconds": 19500,
+    "max_ram_mb": 3072,
+    "max_candidates": 20,
+    "max_retries": 0
+  },
+  "resource_semantics": "audit/run_bounded_agg.py; three jobs (r125/budgets/: gate, target, evaluation and clue check) whose budgets sum to this manifest's; aggregate over 3 worker processes; zero retries.",
+  "notes": "P17, named by R124 (L212) as its next step and the 29 Nov 2026 review's milestone test, under Tyler's standing instruction ('Please always go with recommended'). Provisional on the batch-B audit of R105 (S105 is S123's component A). Clue check only after the K4 freeze and evaluation are pushed. No external submission.",
+  "independent_execution_review": "NONE",
+  "protocol_manifest_path": "r125/PROTOCOL.sha256",
+  "source_manifest_path": "r125/SOURCE.sha256",
+  "gate_freeze_path": "r125/holdout/GATE_FROZEN.sha256",
+  "gate_resource_log": "r125/holdout/GATE_RESOURCE_LOG.json",
+  "gate_budget_path": "r125/budgets/GATE_BUDGET.json",
+  "verdict": "GATE NO-GO: both positive-control plants had the true cell on top but 86/97 (U, Tom Sawyer dialect; its true plaintext scores -443.06, below theta) and 84/97 (G, Carter) letters right; both nulls below theta; 0 witness failures. K4 NOT run; nothing is recorded about K4. Stop condition 1 (missed positive control): awaiting review"
+}

@@ -1,0 +1,1695 @@
+{
+ "round": "R125",
+ "status": "COMPLETE",
+ "theta": -434.9493,
+ "checks": {
+  "plants_top_true_cell_ge90_above_theta": false,
+  "nulls_below_theta": true,
+  "picked_outputs_witnessed": true
+ },
+ "gate_verdict": "NO-GO",
+ "witness_failures_any_search": 0,
+ "source_sha256": {
+  "common125.py": "a1e6911d86ef746ae433249560399a0fa0eb3afce17784f890eb24bd450688c2",
+  "gate125.py": "53d95a857df05fd89d157566c124d847899efcffa372c736ccea8951bf6eb80c",
+  "run_target125.py": "3252b2221894aeef63944043aaa7b855f521116a4cbad02715285e40a658c9d6",
+  "evaluate125.py": "3ddadc911714f6624dcbe9c918f0dfbfb9007556221ec3b4fcb40da85a31b225",
+  "cluecheck125.py": "3479006221f7d24095daa34722b94d1b89cfe98de0f2f34baa1e2e14e788f958"
+ },
+ "rows": [
+  {
+   "item": 0,
+   "kind": "plant",
+   "form": "U",
+   "source": "tom_sawyer",
+   "B": "AZ",
+   "L": 2,
+   "sigma": -1,
+   "pt": "YOUBADANDHUCKLEBERRYBEGANTOSNUFFLETOOCONSOUNDITTOMSAWYERYOUREJUSTOLDPIELONGSIDEOWHATIAMOHLORDYLOR",
+   "ct": "DOGYQSFITYESVUNKLLPCLYAIQWOROLVRMJCCQITDUOLOENKPQGUPSVACYGGGTUTIHUCNNMKECAVPUOBNADXAYWIZTFDSNCZPS",
+   "T": -436.0236,
+   "top_cell": [
+    "AZ",
+    2,
+    -1
+   ],
+   "cells": [
+    {
+     "B": "AZ",
+     "L": 1,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "JHSERUKSLYCHESQUOBEGLYVERBIRKHEASSTMTNFROMITINTYWHICHEWYIDGUESLBONDETRANDFICULFWAZURDJAPATPRSTBEJ",
+      "witness_ok": true,
+      "own_score": -509.311,
+      "d4": -547.287,
+      "letters": 4
+     },
+     "srchB": {
+      "plaintext": "SONNOUGIMMRMCHPOWODENNSURSOFTYFROILFIEBEDJUSBADNONZELRPKKONBIJVREDESHWHATINHEIPCASTIITFULYGESPLMO",
+      "witness_ok": true,
+      "own_score": -518.9228,
+      "d4": -520.7542,
+      "letters": 9
+     },
+     "pick": "B",
+     "score": -520.7542
+    },
+    {
+     "B": "AZ",
+     "L": 1,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "URSMOSPAYUNNBLOOKOFPROUSYRUTPREIDBABWWICKLYMRGAZVIOFLSSINDNDTHUSGXEMEFXWHERTHAMEHOPLAKEDTNGHISBYI",
+      "witness_ok": true,
+      "own_score": -528.1358,
+      "d4": -554.0903,
+      "letters": 3
+     },
+     "srchB": {
+      "plaintext": "TANDSERVECALPOSTVTZHUTTEEATPRAISWIFIJMBJVOEDUZFBXSSKHENSANANGYTEMFIDIKKMORUPOVCROTROFGINGLMYBEPUB",
+      "witness_ok": true,
+      "own_score": -532.9611,
+      "d4": -540.0851,
+      "letters": 5
+     },
+     "pick": "B",
+     "score": -540.0851
+    },
+    {
+     "B": "AZ",
+     "L": 2,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "ABUTAYBELOUSSYTHTHEVEDAYSZFSESUENCHARKAGCRCULKMMINGANWEMONJDMACKSINFOCKLYDOUTOKAPROTERFIXAFTWOOLS",
+      "witness_ok": true,
+      "own_score": -494.4307,
+      "d4": -530.2674,
+      "letters": 8
+     },
+     "srchB": {
+      "plaintext": "OHVHOMHELEVIIMPAHOUBEBADIFTIEKVENNOOKRAZSINTLRDMYSLONCUMUSYWMANCIJSVUNRLDBETHEROFIEHEITYGATHREELI",
+      "witness_ok": true,
+      "own_score": -505.2526,
+      "d4": -507.7917,
+      "letters": 4
+     },
+     "pick": "B",
+     "score": -507.7917
+    },
+    {
+     "B": "AZ",
+     "L": 2,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "YOUHADANDBUCKLEHERRYHEGANTOSNUPPLETOOCONSOUNDITTOMSAWYERYOUREJUSTOLDFIELONGSIDEOWBATIAMOBLORDYLOR",
+      "witness_ok": true,
+      "own_score": -445.3674,
+      "d4": -439.6372,
+      "letters": 88
+     },
+     "srchB": {
+      "plaintext": "YOUHADANDBUCKLEHERRYHEGANTOSNUPPLETOOCONSOUNDITTOMSAFYERYOUREJUSTOLDVIELONGSIDEOFBATIAMOBLORDYLOR",
+      "witness_ok": true,
+      "own_score": -438.1377,
+      "d4": -436.0236,
+      "letters": 86
+     },
+     "pick": "B",
+     "score": -436.0236
+    },
+    {
+     "B": "AZ",
+     "L": 3,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "XGMSBORICWEVESALSAREAWORKEANRAYSISEDUCAAASASTMMAPROFBLANQNXISGOANDCREDTHOFRHEASTKNUBULITINJURYTIZ",
+      "witness_ok": true,
+      "own_score": -479.9062,
+      "d4": -529.7322,
+      "letters": 4
+     },
+     "srchB": {
+      "plaintext": "KBYTTEVIKHAVNLSALSVASHERWASORSGLITADEKSISLILOLYSUREXTMINGOWITBEINDDRAMOFCHRPASTOJOUTEMIRINJURGOIF",
+      "witness_ok": true,
+      "own_score": -476.5978,
+      "d4": -481.6488,
+      "letters": 6
+     },
+     "pick": "B",
+     "score": -481.6488
+    },
+    {
+     "B": "AZ",
+     "L": 3,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "ZZLESMTOENARASHIMONGHTFLKMUSHYDIOXXBYANNSPRIGHASPRAVENSATERUMORDTOLICLANDJABIBUTEASBYWIDDGEDWAYKW",
+      "witness_ok": true,
+      "own_score": -490.3928,
+      "d4": -517.6817,
+      "letters": 7
+     },
+     "srchB": {
+      "plaintext": "VNGTEPLESERSALAMALSTACZAWJPYJWHOFAHEDIZEEDJOUKROOKOUNTGIVTIMBERRYLCOMORTHROPLEEMSDEEDHERXXYANDBYM",
+      "witness_ok": true,
+      "own_score": -499.5542,
+      "d4": -501.6017,
+      "letters": 4
+     },
+     "pick": "B",
+     "score": -501.6017
+    },
+    {
+     "B": "AZ",
+     "L": 4,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "HOWAPANOTHEASWEDARYGVERFENCHSLIKEMPMMITTHAWOSAKDJUBINEXPOTSFEELSOLDSOFTUNTSOCOROMHALKTOTOGHIOEDEA",
+      "witness_ok": true,
+      "own_score": -478.2551,
+      "d4": -506.7056,
+      "letters": 10
+     },
+     "srchB": {
+      "plaintext": "KNITALLALOFTICKJSMSUKESPAYBRINGEAKKMYTRSKWIBILDJUSTOMETLEADSBEOVEILEVARDHADBRISAROMANBUSETVOVEWWS",
+      "witness_ok": true,
+      "own_score": -484.0578,
+      "d4": -488.3301,
+      "letters": 3
+     },
+     "pick": "B",
+     "score": -488.3301
+    },
+    {
+     "B": "AZ",
+     "L": 4,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "RUZAANKEIINOTUELYWITTLICTEDFABLCACTERTNDRACILURESPRISSOMEROFFRYFORPSVENTHGRUMOFANIALIBEHASDIUAGEN",
+      "witness_ok": true,
+      "own_score": -477.82,
+      "d4": -505.3557,
+      "letters": 5
+     },
+     "srchB": {
+      "plaintext": "KVISTYWHOEMMORNUPTCLOCORLYSITHERSHONGSTSKOROURKHASGOBEMENIZIALPAMIJANDTORRGHEVITTETECHNKSPSOFJXHT",
+      "witness_ok": true,
+      "own_score": -488.0485,
+      "d4": -492.8184,
+      "letters": 2
+     },
+     "pick": "B",
+     "score": -492.8184
+    },
+    {
+     "B": "AZ",
+     "L": 5,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "EGFEREDSTALDIMPRYHEOFPUISTTILDREAMIXCERTINGESBLICTSHITHFOROFCUPPLETEEDVSAWHOODURFEBYATIVEFLISARHI",
+      "witness_ok": true,
+      "own_score": -469.348,
+      "d4": -502.9426,
+      "letters": 3
+     },
+     "srchB": {
+      "plaintext": "ELSEDETANUPTELIOFHEMAINTANVEPTORULEDGROVTOLEAVBEKVWHENHAMDISKNIJBEVRETCAUGHIMTXDARYMUNEZESPEARDFE",
+      "witness_ok": true,
+      "own_score": -474.6359,
+      "d4": -481.3556,
+      "letters": 3
+     },
+     "pick": "B",
+     "score": -481.3556
+    },
+    {
+     "B": "AZ",
+     "L": 5,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "SSAMACHISONOTGOTTOFPOSSSYBYRYINEFFHESSTARYAWKBBROSTMYFORCHAMPPDIDCONETHRELILEAREEONJUMUSILLISHPHU",
+      "witness_ok": true,
+      "own_score": -468.3911,
+      "d4": -493.4798,
+      "letters": 4
+     },
+     "srchB": {
+      "plaintext": "LEIJINANNODOVHOTVOAGREETSUSPINDTRIAREELIFSICCUMPHECKSIOMBARKHGUEUNOFEVEPTONGTISTVOFFLILEDHANERGHL",
+      "witness_ok": true,
+      "own_score": -478.818,
+      "d4": -484.1099,
+      "letters": 5
+     },
+     "pick": "B",
+     "score": -484.1099
+    },
+    {
+     "B": "KRY",
+     "L": 1,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "ALOSAWORVESTONCZEWEDLYBEITFOXATRUMSEIGOONGUPFSPINTVSTOLKTECLEAKIRDYWHYRGRATHSUNCEERACHBIXLLMAIDFR",
+      "witness_ok": true,
+      "own_score": -513.727,
+      "d4": -546.4266,
+      "letters": 8
+     },
+     "srchB": {
+      "plaintext": "ILOSIVORWESTONGJEVEMLYFEATKOZITRUPSEABOONBUCKSCANTWSTOLDTEGLEIDARMYVHYRBRITHSUNGEERIGHFAZLLPIAMKR",
+      "witness_ok": true,
+      "own_score": -513.8137,
+      "d4": -516.3452,
+      "letters": 7
+     },
+     "pick": "B",
+     "score": -516.3452
+    },
+    {
+     "B": "KRY",
+     "L": 1,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "UYYOUTFLIKEDVECHTHINGMYKWWITSIEUIBABSJASSTHONDBYPROTUSHRELELIGEAGINDNESPOWLVEEXPICTREZZFRASKLUMED",
+      "witness_ok": true,
+      "own_score": -507.3371,
+      "d4": -522.1797,
+      "letters": 4
+     },
+     "srchB": {
+      "plaintext": "UYYOUTGRIPEDBEJVTVINKZYPMMITSIEUILALSWASSTVONDLYCHOTUSVHERERIKEAKINDNESCOMRBEEXCIJTHEFFGHASPRUZED",
+      "witness_ok": true,
+      "own_score": -503.8313,
+      "d4": -505.9809,
+      "letters": 5
+     },
+     "pick": "B",
+     "score": -505.9809
+    },
+    {
+     "B": "KRY",
+     "L": 2,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "CFTFPORTSTOSWHEGOKJAMALSTIMENOTBYTHWCZARKVILLINTEDABGNTOTEDFORCCULLIICHESMESAWHERNEDENDMOOGABEFIO",
+      "witness_ok": true,
+      "own_score": -483.48,
+      "d4": -510.645,
+      "letters": 6
+     },
+     "srchB": {
+      "plaintext": "KBDBYENDSDESCHAMEGWIVILSDOVAREDJQDHCKPINGFOLLORDATIJMRDEDATBENKKULLOOKHASVASICHANRATARTVEEMIJABOE",
+      "witness_ok": true,
+      "own_score": -491.6884,
+      "d4": -495.9537,
+      "letters": 10
+     },
+     "pick": "B",
+     "score": -495.9537
+    },
+    {
+     "B": "KRY",
+     "L": 2,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "MPOFROMCEARSXXPDOGTHBYSTICKYINOPUREWTVINROUNGBYCASANSEBUGHRUNDRECKCWLTITALBLYJIMFUMWWAVELOFFADEVC",
+      "witness_ok": true,
+      "own_score": -520.6479,
+      "d4": -552.5695,
+      "letters": 6
+     },
+     "srchB": {
+      "plaintext": "FFUSINFORYIMMONJUSTILTODEBYBEQUUGCRATEELINGLAZDOVHVLOVLEARIEZIICHWHAPPEDVULTDMENKAFASYWCPNKSVIRYH",
+      "witness_ok": true,
+      "own_score": -527.754,
+      "d4": -527.3445,
+      "letters": 4
+     },
+     "pick": "B",
+     "score": -527.3445
+    },
+    {
+     "B": "KRY",
+     "L": 3,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "ROOPEARLMPALTETORSMABSAINGTHESETUMINISBYJAMCCFMALUESBUSCRRICKROUNDNWOGINSIVERSDISSOSYWANENTYWINYF",
+      "witness_ok": true,
+      "own_score": -478.9139,
+      "d4": -516.0909,
+      "letters": 3
+     },
+     "srchB": {
+      "plaintext": "PHICHOPUTCLUDISIFAMORELTENSVHAIDNTMETAROWOMYBUTOUGHERGAYFFMYSPINAREBIGMEATKHFARTEEIALBLAHEDLYMALQ",
+      "witness_ok": true,
+      "own_score": -482.8002,
+      "d4": -483.8329,
+      "letters": 4
+     },
+     "pick": "B",
+     "score": -483.8329
+    },
+    {
+     "B": "KRY",
+     "L": 3,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "ATWEREMNCHISWINIHESONYDRISEEUNTRLIBLYBUNNSEDSOMILLIARAMBELSQUOFOACHFTASTPRETHROUSFARBANDSATCFGAMO",
+      "witness_ok": true,
+      "own_score": -475.1192,
+      "d4": -500.7219,
+      "letters": 7
+     },
+     "srchB": {
+      "plaintext": "ULPIEDMTOSSANSTERDEFTOHERADIKTYEMEIMLIKHTAKHARGSOMSPENMIDGAZWFURNOFULPALBEDVRECKANNEDNTWANYOUUNGC",
+      "witness_ok": true,
+      "own_score": -482.3276,
+      "d4": -486.1536,
+      "letters": 8
+     },
+     "pick": "B",
+     "score": -486.1536
+    },
+    {
+     "B": "KRY",
+     "L": 4,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "ISTAGERSDOSERIUSCBEHIMINGAPUSOOKOOVICATAGELECHMULEDESPETWHYCSFARFUMBARJUMPLEDGOHERLLOWTHEBUTHAWPT",
+      "witness_ok": true,
+      "own_score": -476.2159,
+      "d4": -502.2996,
+      "letters": 2
+     },
+     "srchB": {
+      "plaintext": "AANDSFUSTOWASGDAYSOLVENTERSCUMPARACLINGROSSTRISUIANKREEIJLLACKINICEOFZERNTHEMGANZITERMIJBEBUPDEKE",
+      "witness_ok": true,
+      "own_score": -476.1385,
+      "d4": -478.1576,
+      "letters": 4
+     },
+     "pick": "B",
+     "score": -478.1576
+    },
+    {
+     "B": "KRY",
+     "L": 4,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "KJZALEPUTTOLDHERDREADSSUIOGINGRUCKANVIOLANGEIATEDTHEWDAFOOTSALLBEOSBOTHEONEELINOLCOMICQBSTARYVANZ",
+      "witness_ok": true,
+      "own_score": -467.1534,
+      "d4": -486.5469,
+      "letters": 13
+     },
+     "srchB": {
+      "plaintext": "XXPENGWITEANDJOLDJOEDWHIUNRUMBLIZIEMJEANEPROUTTODESOFVECANTHEANVONHVAYSOAPOONEMANKAGURKVHEELBLEMP",
+      "witness_ok": true,
+      "own_score": -475.2052,
+      "d4": -481.1288,
+      "letters": 7
+     },
+     "pick": "B",
+     "score": -481.1288
+    },
+    {
+     "B": "KRY",
+     "L": 5,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "BOLOWEDALUTOTHAMYCAAGASHEAVEDSTBLISTOAMLOCRAVIGDEACHOFFCONDDUEFRYDERJUSTRUNTOMPTEASTHOHIRIANSROLA",
+      "witness_ok": true,
+      "own_score": -463.4303,
+      "d4": -487.6821,
+      "letters": 5
+     },
+     "srchB": {
+      "plaintext": "RKOMYKLAZESSSUKHEETTOBEFAHONNWIRYGREERESTIJINELOWETRUEESPICCRFBTRAIMEINVHERSSMADSOIANCASIDHEVELYD",
+      "witness_ok": true,
+      "own_score": -478.2023,
+      "d4": -480.0721,
+      "letters": 7
+     },
+     "pick": "B",
+     "score": -480.0721
+    },
+    {
+     "B": "KRY",
+     "L": 5,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "MXISOPROPENDSOFUSDNTQVWHICHEVIVINUANTHACYBYRDJORSTANDOEIWTOMESHINGBAKEAMINALUNTHRODECHIFILMFEANTI",
+      "witness_ok": true,
+      "own_score": -476.0058,
+      "d4": -497.9257,
+      "letters": 5
+     },
+     "srchB": {
+      "plaintext": "EZEINGUNCAPTINGLITSOULDMEMMALEHESHYDOMYFIRBUTHNUIOKSTNAKDONKLIMESERYJAKKESYOHSOMANTAFTEGEVEGAYSWE",
+      "witness_ok": true,
+      "own_score": -477.7891,
+      "d4": -478.697,
+      "letters": 4
+     },
+     "pick": "B",
+     "score": -478.697
+    }
+   ],
+   "witness_failures": 0,
+   "top_letters": 86,
+   "right_cell": true
+  },
+  {
+   "item": 1,
+   "kind": "plant",
+   "form": "G",
+   "source": "carter_first_half",
+   "B": "KRY",
+   "L": 4,
+   "sigma": 1,
+   "pt": "KINGSKOULDHARDLIJPASSUNNOTIZEDANDINTHEIIIVZENTURIESADVEVINDAKOLONIJOFANKHORITESINVULLPOSSESSIONTH",
+   "ct": "LWETVGFVKZHOZTNLPDQOHSANRXHAUYLRNKAQBNHXVVWNQPWAHGNZBVMXKGNDGFWIESXTLLPICISUYUGTHVIREAJBBCATPGNCF",
+   "T": -426.7988,
+   "top_cell": [
+    "KRY",
+    4,
+    1
+   ],
+   "cells": [
+    {
+     "B": "AZ",
+     "L": 1,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "NPICIORKNBUITSRNMANDYBCAFATWWFULJOANYNESTUDERAZIGCARSTRIPHYSPELVECHEAMSAINOOPPHENFLIXPTOBEQUEGUNC",
+      "witness_ok": true,
+      "own_score": -509.3192,
+      "d4": -551.5601,
+      "letters": 5
+     },
+     "srchB": {
+      "plaintext": "CCARTLYSUPGHVHKSESHAVEVURIMOVOURSULAPTEHELLRZNNSKMADHERIJTOFWOOKEDWQGPINGUITITLDSOKFULBIDMONDOWNB",
+      "witness_ok": true,
+      "own_score": -523.3789,
+      "d4": -524.7165,
+      "letters": 2
+     },
+     "pick": "B",
+     "score": -524.7165
+    },
+    {
+     "B": "AZ",
+     "L": 1,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "BNRDINGWEYMODRUMCANWHJJZYKDCUTEXAKISHECOPOOLDVERLYSTOPLEWAXINGTHCGALSLZEIVAMENICEJUSERYBYFLAFURBU",
+      "witness_ok": true,
+      "own_score": -527.6776,
+      "d4": -549.0263,
+      "letters": 5
+     },
+     "srchB": {
+      "plaintext": "QNRKINGDEYPOKRUPLANDBJJWYZKLUMEVAZISBELOFOOTKHERTYSMOFTEDAVINGMBLGATSTWEIHAPENILEJUSERYQYCTACURQU",
+      "witness_ok": true,
+      "own_score": -541.0865,
+      "d4": -543.5498,
+      "letters": 4
+     },
+     "pick": "B",
+     "score": -543.5498
+    },
+    {
+     "B": "AZ",
+     "L": 2,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "WATHEWHOSLLERGUALYBREVMJZASKNXGETCONSALEDAVICHTPAGIENAREASIMPPEALLFORDMYGOWINCORKSBOSHSTUDYMATIDA",
+      "witness_ok": true,
+      "own_score": -498.5573,
+      "d4": -518.8012,
+      "letters": 4
+     },
+     "srchB": {
+      "plaintext": "MESAIMAORDDINKWEDLYNIGUFZERCVXKISHOVREDIBEGTHASPEKTIVENIERTUPPIEDDJONBULKOMTVHONCRYORARSWBLUESTBE",
+      "witness_ok": true,
+      "own_score": -515.7181,
+      "d4": -519.1551,
+      "letters": 7
+     },
+     "pick": "A",
+     "score": -518.8012
+    },
+    {
+     "B": "AZ",
+     "L": 2,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "SNVGCALMIGHRECTARYEPUTUEOFFCDNEXTEMREDUSLYAVIDEBUCKINTWOPIANGOOOKACHASNINSDAMSPULLKBODHJRGONWHICF",
+      "witness_ok": true,
+      "own_score": -505.9185,
+      "d4": -536.6775,
+      "letters": 6
+     },
+     "srchB": {
+      "plaintext": "QFFWHINZEBRICOLANDOEKTSHTMADAFORRYWICESGODESEEOFKOMYSTILIKETUPULDIJOMAPYSAYALAKVORMFTERKNBUTJVVDB",
+      "witness_ok": true,
+      "own_score": -510.2571,
+      "d4": -511.2755,
+      "letters": 7
+     },
+     "pick": "B",
+     "score": -511.2755
+    },
+    {
+     "B": "AZ",
+     "L": 3,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "KUSPONSEWINLYHHDOUBREWALYNUNDIEIKSHURCEYNCZUREJANCOOLEITSOFKMTHAVINGREXTRUSLICSSAVETHITEDMIRIOGAA",
+      "witness_ok": true,
+      "own_score": -492.7389,
+      "d4": -523.4369,
+      "letters": 7
+     },
+     "srchB": {
+      "plaintext": "GRINREBRILPMVEETAMPLANDOFASEJGRIJWAKHOELOEKQFMWEARDSYDISTERIHERSBLETURGRCKLYVOTISTPARTMYLIGHBOURY",
+      "witness_ok": true,
+      "own_score": -496.795,
+      "d4": -500.9516,
+      "letters": 3
+     },
+     "pick": "B",
+     "score": -500.9516
+    },
+    {
+     "B": "AZ",
+     "L": 3,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "HAGREABAUTHYBROUISTIMSDALCHESONLYVESJUMPICTKNOSUPSEWHAINUELFICILYHADYFARONGINGEIBALPREFDTOIMTEAYK",
+      "witness_ok": true,
+      "own_score": -482.927,
+      "d4": -511.6233,
+      "letters": 5
+     },
+     "srchB": {
+      "plaintext": "HEMVIEKEDTHSKVODALTAFLUENCHILORNSWILYDFGACTPROLDGLIJHEARDINBACANSHEUSBEVORMARMIAKENGVIBUTOAFTIESP",
+      "witness_ok": true,
+      "own_score": -488.0623,
+      "d4": -493.1827,
+      "letters": 2
+     },
+     "pick": "B",
+     "score": -493.1827
+    },
+    {
+     "B": "AZ",
+     "L": 4,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "FNPWITICASINJUNGATEMARKSYNKRISFINITUINTCHDDTSPULSBERMEDNDHIPOFEARSTEDBYREPLANESENALCAVIOSMOTTRCIA",
+      "witness_ok": true,
+      "own_score": -475.9895,
+      "d4": -516.7337,
+      "letters": 6
+     },
+     "srchB": {
+      "plaintext": "PFLIJGONVLYPITYADDENZANNIJDEADISASUDESATRACTLPSSIDSKVBOEKROKMEALEIJTHOHANHOVHIJGUNTOMENTYBEYGREAT",
+      "witness_ok": true,
+      "own_score": -477.7615,
+      "d4": -485.3681,
+      "letters": 8
+     },
+     "pick": "B",
+     "score": -485.3681
+    },
+    {
+     "B": "AZ",
+     "L": 4,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "EXFTHOUGABOOKUOFORSSUNAMAGAZMALLSHIVWHEEMELYPTEDLBYJORUPMMPARESWEATESLEOBTATIONIEDBYRYANCASMANMCD",
+      "witness_ok": true,
+      "own_score": -483.1606,
+      "d4": -523.2278,
+      "letters": 6
+     },
+     "srchB": {
+      "plaintext": "VHUACROPAIELLVLUBURNVAKVARTHEYWILKOFICEHOVITSTENCILSROODOODKOUNGVAZEDMEEISTABRIOVTATONKSFARBYABJT",
+      "witness_ok": true,
+      "own_score": -493.035,
+      "d4": -496.1601,
+      "letters": 7
+     },
+     "pick": "B",
+     "score": -496.1601
+    },
+    {
+     "B": "AZ",
+     "L": 5,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "YPSEOFSHYDRILLNEIVERBUMMKETSTHANDMEOWNGITOFCSTROKEXCSFOSSEQUELDTETDULATEMBLISTSTEHAUBUSIONAVICTST",
+      "witness_ok": true,
+      "own_score": -472.6926,
+      "d4": -501.1998,
+      "letters": 12
+     },
+     "srchB": {
+      "plaintext": "GFIESKIMGODALLBEAVEDUPTTHENINMYBOTESZBCANSKRINDSHEWRIKSIIEXPELONENOPLYNETULAININEMYPUPIASBYVARNIN",
+      "witness_ok": true,
+      "own_score": -481.1209,
+      "d4": -481.1331,
+      "letters": 9
+     },
+     "pick": "B",
+     "score": -481.1331
+    },
+    {
+     "B": "AZ",
+     "L": 5,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "SPSCOMEAVALLOMPRISBTTOLOFLOSGOREENTHESELUDTSUSIODGERCEABSYSDTHEYTAPHWINGTHOLDCLUMERGINAGREMCKASAD",
+      "witness_ok": true,
+      "own_score": -470.6843,
+      "d4": -507.0169,
+      "letters": 2
+     },
+     "srchB": {
+      "plaintext": "VOVSLFRETDOUBLIJTOBLEDONSICONANELOTTROFMYGETVOTSIFLKWARNMUKHEPLYTEUTERKVEDLIVHATTENWHALMSSTTHQUEV",
+      "witness_ok": true,
+      "own_score": -483.5159,
+      "d4": -488.0417,
+      "letters": 7
+     },
+     "pick": "B",
+     "score": -488.0417
+    },
+    {
+     "B": "KRY",
+     "L": 1,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "VDOFVIDUCKPEPSUORCRLASMAJUXFEEYCONZERPLOSTCOPHTHGAILYLSATMANCHTRYTYBRADLUNFEETMRWISHFIERITHEVINGJ",
+      "witness_ok": true,
+      "own_score": -518.6079,
+      "d4": -540.7978,
+      "letters": 4
+     },
+     "srchB": {
+      "plaintext": "GFNWGHFRIJDEDURNLILOSUBSQRXWEEKINTVELDONUAINDMAMYSHOKOUSABSTIMALKAKPLSFORTWEEABLCHUMWHELHAMEGHTYQ",
+      "witness_ok": true,
+      "own_score": -530.6575,
+      "d4": -532.7769,
+      "letters": 5
+     },
+     "pick": "B",
+     "score": -532.7769
+    },
+    {
+     "B": "KRY",
+     "L": 1,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "RYCRUNKWBRZNJOYDMWALLTISEIFUXICPUTINWHOLDLEGONSWPRAULDGRVISTMATERSJOKONGFCHABOWIFETYCAPEPOEMDARMA",
+      "witness_ok": true,
+      "own_score": -526.2168,
+      "d4": -550.0948,
+      "letters": 5
+     },
+     "srchB": {
+      "plaintext": "ICLINDBYPIXDJACHMYEKKTORSOUNGOLVNTODYWAKHKSFADRYVIENKHFIZORTMETSIRJABADFULWEPAYOUSTCLEVSVASMHEIME",
+      "witness_ok": true,
+      "own_score": -529.7772,
+      "d4": -532.6878,
+      "letters": 5
+     },
+     "pick": "B",
+     "score": -532.6878
+    },
+    {
+     "B": "KRY",
+     "L": 2,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "TRSONGIADWINHHETIARYPTPMMANAVIDPARAISKRYTHHEAINITSMFURIEDOARCHJIAZBBSSTMEBYOFFENCODEWESALLLEYOUKP",
+      "witness_ok": true,
+      "own_score": -499.4803,
+      "d4": -542.7296,
+      "letters": 2
+     },
+     "srchB": {
+      "plaintext": "BSVIFANKLSSMYUWCWPUSHUNGVHINGCELOWIUZGCHTEKOROLISAVERSTREJOWERIEFTKANDNAPOILSETBRIEDLUMBEHALADIJT",
+      "witness_ok": true,
+      "own_score": -498.6023,
+      "d4": -504.0886,
+      "letters": 10
+     },
+     "pick": "B",
+     "score": -504.0886
+    },
+    {
+     "B": "KRY",
+     "L": 2,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "AGULEITYNCABORPOPEEDSTMRLYYXFTWAYEXPROGNALLUBREASKITHJASEOCEDTHSCHITTIVORINISIONFLEMESIDHFFANKDUR",
+      "witness_ok": true,
+      "own_score": -501.5584,
+      "d4": -533.8256,
+      "letters": 2
+     },
+     "srchB": {
+      "plaintext": "AIUFNETMRAKEVRYVHOODITNOFBBYSTHAMOFHOMIRASSPEROAIDELUCKINMANDTVITVELLEGVOEXZIEMRSSOWNJEDUPPARDLPO",
+      "witness_ok": true,
+      "own_score": -501.7593,
+      "d4": -507.4866,
+      "letters": 5
+     },
+     "pick": "B",
+     "score": -507.4866
+    },
+    {
+     "B": "KRY",
+     "L": 3,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "HKTHEDFRYRIGNIZEOUTIORATHDERTSANNOTJAANDFARBYUASOWNGRAMBOPOLIVENTILTHCHEDEITSPDSJUVESBBITUATTWAYG",
+      "witness_ok": true,
+      "own_score": -475.9705,
+      "d4": -516.6852,
+      "letters": 3
+     },
+     "srchB": {
+      "plaintext": "BLTRKTHEASMIJSELLYTEDLIJWOOBUIIMERGRAMLUCKYBDUESZEDEGROHIONKOFMRVISEDWBESSPERMEDAVEBRIPATTWHOWNMG",
+      "witness_ok": true,
+      "own_score": -496.3096,
+      "d4": -499.2985,
+      "letters": 5
+     },
+     "pick": "B",
+     "score": -499.2985
+    },
+    {
+     "B": "KRY",
+     "L": 3,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "NATEDVAAUSINALLPUBINGNOSHBTHEUXTPMMILEACKDTHHISHASKSBEYOSBODYCEDIGULFOUNGUILTMFORWAGERDREVANJULYW",
+      "witness_ok": true,
+      "own_score": -493.6835,
+      "d4": -535.8483,
+      "letters": 5
+     },
+     "srchB": {
+      "plaintext": "NDSVISADPOERATVHALVURTSVLMSAYBHFFIKNOKMYHAPSGKCMANZOROFHEGSAFEWMEISTYJARTJONMUCHIELIEALLYSAUNDWHY",
+      "witness_ok": true,
+      "own_score": -510.0652,
+      "d4": -513.8355,
+      "letters": 3
+     },
+     "pick": "B",
+     "score": -513.8355
+    },
+    {
+     "B": "KRY",
+     "L": 4,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "CINGSCOULDHARDLIFPASSUNNOTIVEDANDINTHEIIIMVENTURIESADMEMINDACOLONIFOBANCHORITESINMULLPOSSESSIONTH",
+      "witness_ok": true,
+      "own_score": -415.5064,
+      "d4": -426.7988,
+      "letters": 84
+     },
+     "srchB": {
+      "plaintext": "JMINEORANDVILDNSMEPTESIURNOBADPUTMIJVHOSORULINKDOHEITRAGOFTIJANEIMMESTIKVALSHHESIRKONERTEHETOAIJV",
+      "witness_ok": true,
+      "own_score": -467.1633,
+      "d4": -475.0654,
+      "letters": 4
+     },
+     "pick": "A",
+     "score": -426.7988
+    },
+    {
+     "B": "KRY",
+     "L": 4,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "UCLEARUSPAUDSAINAVELOPOSMYAGGAMENPLIEEHISSSUKAHNETRONTEONAPPYWIFTHINGEDAQUAKISTTMEDCHOOLOREOFCPRE",
+      "witness_ok": true,
+      "own_score": -472.2368,
+      "d4": -485.8647,
+      "letters": 4
+     },
+     "srchB": {
+      "plaintext": "BWORTPRESTQBOOMSOIJCASTEYNEVKOLLAZOYVHADNORDBOASHEKOUREPATCUNDMORPITKHHATHEIGNOVYVULPETTESJOFMYCH",
+      "witness_ok": true,
+      "own_score": -483.6193,
+      "d4": -489.8629,
+      "letters": 8
+     },
+     "pick": "A",
+     "score": -485.8647
+    },
+    {
+     "B": "KRY",
+     "L": 5,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "XNEFEASEDACLATEMPLAYSSHEGOEKBUTTOATALICIALSNTONFORICTONYBRIVEZDECOLTCMLONGEMMLTSSMOODFORROWNAKILS",
+      "witness_ok": true,
+      "own_score": -471.836,
+      "d4": -492.4433,
+      "letters": 4
+     },
+     "srchB": {
+      "plaintext": "TIESSEKSONOFNULAVISHTRODOKINGEMELYDOERCAMSLTRAVAROEMAALLGMEXTLWITJONLYSHOBURIJUPITETROVETUNDTEHOV",
+      "witness_ok": true,
+      "own_score": -481.3319,
+      "d4": -488.1326,
+      "letters": 5
+     },
+     "pick": "B",
+     "score": -488.1326
+    },
+    {
+     "B": "KRY",
+     "L": 5,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "EMISWHETECCFMUZBOORTOTINASPOHIMEETONTOPSAIGHLYINCOURSEKLYTOROVYDETCLEDBALLYSIPOLITINDONKSHICUTPER",
+      "witness_ok": true,
+      "own_score": -472.0946,
+      "d4": -489.5477,
+      "letters": 2
+     },
+     "srchB": {
+      "plaintext": "AWORDSADAMMYMUPBOTKNONOVIRGTSTWAYNOVNTGRITTSHETOMOUKEACHEDOKOFCLANMYALBIJHERTLOHTNOVLOVERSTMINGAK",
+      "witness_ok": true,
+      "own_score": -478.9472,
+      "d4": -481.6509,
+      "letters": 4
+     },
+     "pick": "B",
+     "score": -481.6509
+    }
+   ],
+   "witness_failures": 0,
+   "top_letters": 84,
+   "right_cell": true
+  },
+  {
+   "item": 2,
+   "kind": "random",
+   "ct": "KNSRTNRPWAWFQWEXOFSKAQJKMLNPQFVFRZDGDUHZXTKWSFNGTRSICZVMFOMAXNXXZNGFKZJYRHJUPJGMFVPIBUUHTYKNIJMUX",
+   "T": -459.4547,
+   "top_cell": [
+    "AZ",
+    5,
+    -1
+   ],
+   "cells": [
+    {
+     "B": "AZ",
+     "L": 1,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "DJLTCMCGRUSKYWARDFALBIGQUESACOFSEMAYPTEMIXUSHBORNGOTTISTANVIZARKSWEPSFOSEDCBUAYCOFTHEINOLYNTHFIND",
+      "witness_ok": true,
+      "own_score": -511.7307,
+      "d4": -564.7586
+     },
+     "srchB": {
+      "plaintext": "VOFLYSGUNUNKEAYUSEDIKERTRAMYOUEVENIJSPAHASCUTYSNOPLSTABLFIDOBQLKLAIMHERRYMADROYWHOMTEOWNOOKTVWIXN",
+      "witness_ok": true,
+      "own_score": -523.9712,
+      "d4": -525.7193
+     },
+     "pick": "B",
+     "score": -525.7193
+    },
+    {
+     "B": "AZ",
+     "L": 1,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "OFPLLDINGYZANGLICWITDSTIMSCANDRIDJPMWERPEDBEOOFJUXMLKBAUPBYGOFSFAMPUSSTNERROSTLOOKTHEWERNTIQVCHVA",
+      "witness_ok": true,
+      "own_score": -535.0326,
+      "d4": -576.1167
+     },
+     "srchB": {
+      "plaintext": "LSHOONAMBYJUMBOADVARNERAKEDUMNTANCHKVITHINGILLSCPQKOFGUPHGYBLSESUKHPEERMITTLEROLLFRXIVITMRAZWDXWU",
+      "witness_ok": true,
+      "own_score": -541.0024,
+      "d4": -542.5119
+     },
+     "pick": "B",
+     "score": -542.5119
+    },
+    {
+     "B": "AZ",
+     "L": 2,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "KCALOFCABDJEDLOWNAUBRIGHWHORMSYTHETIMMESTELLSCHENDUPEAKSMICKATPRAETHLQUIVAFEARTODUKDEVULARBEFRYZE",
+      "witness_ok": true,
+      "own_score": -499.1944,
+      "d4": -519.6817
+     },
+     "srchB": {
+      "plaintext": "NKOLAMKOVSJESLAWYOUVRIGHWHARPDFTHETIPPEDTELLDKHEYSUBEONDPIKNOTBROETHLQUICOMEORTASUNSECULORVEMRFZE",
+      "witness_ok": true,
+      "own_score": -505.3669,
+      "d4": -507.6677
+     },
+     "pick": "B",
+     "score": -507.6677
+    },
+    {
+     "B": "AZ",
+     "L": 2,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "ZVRTHEIMFWICZUDETOPPENFCBARBYJMBUDYOURORTHSTETTLYBAONMOSEXAHWHALICKWALSOCURSPAYEVENINGHERBERICVEK",
+      "witness_ok": true,
+      "own_score": -501.2185,
+      "d4": -541.6046
+     },
+     "srchB": {
+      "plaintext": "ZBTMREIJUPINZYLEMAKKEDUNHOTHVQJHYLVAYTATMRSMEMMFVHOADJASECORPROFINGPOFSANYTSKOVEBEDIDWRETHETINBEG",
+      "witness_ok": true,
+      "own_score": -514.5994,
+      "d4": -517.9319
+     },
+     "pick": "B",
+     "score": -517.9319
+    },
+    {
+     "B": "AZ",
+     "L": 3,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "NEWHILDCHUROGAINGECADDYLYEEANTESWEDBAKFAIRONEMBROSEWEEIFTHERRYBBYGLIALAPALFJUSTOPUBLAERLITSVORMCB",
+      "witness_ok": true,
+      "own_score": -481.5819,
+      "d4": -493.0061
+     },
+     "srchB": {
+      "plaintext": "LTFUNUHMYAREWILLWOMIKHSUSTOILDTOFTHAIJMINICLOFGICOOKTONZDUTIRSAGSBENHEITIEMPANYCTAGUITIENDOVERFRG",
+      "witness_ok": true,
+      "own_score": -496.7265,
+      "d4": -498.5415
+     },
+     "pick": "A",
+     "score": -493.0061
+    },
+    {
+     "B": "AZ",
+     "L": 3,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "BCDJPYBOXTOPROWITHMLYMECPSFOLLIFICHANCOOMMUNIQUARDAYITWEENIFSTUNANDSALWEILLIMEAPTUOHESCHISHTUPSYK",
+      "witness_ok": true,
+      "own_score": -479.0308,
+      "d4": -506.7714
+     },
+     "srchB": {
+      "plaintext": "LONGJELMYLOKFMMTIRDICICJTTTAMVORSETOGOBAYWHESUNOFFIZEBULDDEPENADVIKTICHSOIFTYSWHERORITVHELANANDER",
+      "witness_ok": true,
+      "own_score": -496.8943,
+      "d4": -499.2974
+     },
+     "pick": "B",
+     "score": -499.2974
+    },
+    {
+     "B": "AZ",
+     "L": 4,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "SBYVERNBEUNGGUDCITSOMOMJULDMEDUNCHFORPLISWIINASKKONPRILLBYARICTSTINISTIALENIXFOREIRAWHENRIAMANYAT",
+      "witness_ok": true,
+      "own_score": -476.5934,
+      "d4": -503.8408
+     },
+     "srchB": {
+      "plaintext": "CHQNINFAZEVEYKIRAVYMYOUOVERLOFLADTVHATEDWATSTEONAIJSIKSESBEDFAROTSANDVLCREMCCAPTOTELTTEGANTUROSUD",
+      "witness_ok": true,
+      "own_score": -487.3472,
+      "d4": -493.863
+     },
+     "pick": "B",
+     "score": -493.863
+    },
+    {
+     "B": "AZ",
+     "L": 4,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "RZAHCHOLSDESDAYPFRUGSYMPHILIKEBEENETBACKWEDBEIRDARTICSSIONHANUEVENTDREDMICTHPGESMAJAYNBUSHINARIAV",
+      "witness_ok": true,
+      "own_score": -477.8503,
+      "d4": -521.6025
+     },
+     "srchB": {
+      "plaintext": "BEIRROULKINGTHMIEVHYDREIPROBUTASITNEIHPVGOLDANZHAVEBRENOTTRIMBSGITELYTHEYWERNISNOFMIJPARKMBWSDOCR",
+      "witness_ok": true,
+      "own_score": -490.4213,
+      "d4": -490.3271
+     },
+     "pick": "B",
+     "score": -490.3271
+    },
+    {
+     "B": "AZ",
+     "L": 5,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "AMODEENTDREWEDSQUAREGALVICEUSFMABUTKIDEAROLEGORTWEAISEFFFRIKEIGHTHENGARYAILYPLESXCUSHAVEAMWASLAPB",
+      "witness_ok": true,
+      "own_score": -465.361,
+      "d4": -489.5596
+     },
+     "srchB": {
+      "plaintext": "AVGFEEDOFTEBEFICHATENALMRWEHISVAZHOURFEATGLENGTOBEARIESSSTRUERNKOKEDNATYARLYPLEIJWHIKAMEAVBAILAPZ",
+      "witness_ok": true,
+      "own_score": -471.4528,
+      "d4": -474.7385
+     },
+     "pick": "B",
+     "score": -474.7385
+    },
+    {
+     "B": "AZ",
+     "L": 5,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "GHECTOPPINKINCETONPANSJOHASASEXRAVESIRETHELDDERBLOGODFLYASREECHRTREELETOWABOUSTCANYMORIRAELYOFMYE",
+      "witness_ok": true,
+      "own_score": -452.3165,
+      "d4": -480.2638
+     },
+     "srchB": {
+      "plaintext": "WMEDTOHHANZANDETONHINSCOMISISEPRIJESARETMELFFERVLOWOFULYISREEDMRTREELETOGIVOKSTDINYBORARIELYOUBYE",
+      "witness_ok": true,
+      "own_score": -458.8275,
+      "d4": -459.4547
+     },
+     "pick": "B",
+     "score": -459.4547
+    },
+    {
+     "B": "KRY",
+     "L": 1,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "PONDPOAVLCALSOFKBYHOUTMASITHINOBLYNSAIIDRDSONEPIXFRELYCZWFMICJUGHUNEVARGEENTHERUSTHRJEFFAMANUPTWE",
+      "witness_ok": true,
+      "own_score": -515.1247,
+      "d4": -560.2095
+     },
+     "srchB": {
+      "plaintext": "FGZNWSXSESERIVTISBACKWIEJSKVBLAMILYFEASIDEDAVYDGURWOPSLBLIFVARTILJOUGTHHASANZONINTYHEANDEEDBIJTLQ",
+      "witness_ok": true,
+      "own_score": -521.6577,
+      "d4": -525.2762
+     },
+     "pick": "B",
+     "score": -525.2762
+    },
+    {
+     "B": "KRY",
+     "L": 1,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "ESPPMBYUSHAIMCURTEDOXWALEMBERSIASCIZEORDSTHAGHUANDEHOULETRYAVIOINGVQINOWRONJIXELOFFPOEORKLAKUTCHZ",
+      "witness_ok": true,
+      "own_score": -521.6958,
+      "d4": -563.2277
+     },
+     "srchB": {
+      "plaintext": "EALLDBYSAGONDUSTREVIZJOHEDBETANOAUNCEITVARGOXGSOMVEGISHERTYOFNINMXFQNMIJTIMKNZEHIPPLIEITWHOWSRUGC",
+      "witness_ok": true,
+      "own_score": -516.6617,
+      "d4": -518.5839
+     },
+     "pick": "B",
+     "score": -518.5839
+    },
+    {
+     "B": "KRY",
+     "L": 2,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "SGMSCLDYPROWNMYANTJUSEVATINTHENSEOMESWYSEEALZHICKDOCTLYBUTCOUPSTONEGAMETHMILTKINJOEMELWORLIEFFAOF",
+      "witness_ok": true,
+      "own_score": -487.1272,
+      "d4": -514.7064
+     },
+     "srchB": {
+      "plaintext": "RYBRNTHOWJIMSBOLSAVDREPLAUSAKESREIBERMOREELTZKUNCHINATOFDANIDWRAISEYLBEAKBUTACUSVIEBETMIJTUEGGLIG",
+      "witness_ok": true,
+      "own_score": -505.0685,
+      "d4": -508.3841
+     },
+     "pick": "B",
+     "score": -508.3841
+    },
+    {
+     "B": "KRY",
+     "L": 2,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "PEGEANSHESSOFLUMBCRANOFHYPJSCOESEDWHEHURHOOLMADVINASADBOYOFBEIFSISTORWINGCMGKMEITYBYMEAUGREARTZWY",
+      "witness_ok": true,
+      "own_score": -499.8196,
+      "d4": -514.3411
+     },
+     "srchB": {
+      "plaintext": "QOVFRINBUTNOKEINGBMAWASBOUKENAHEUSYBURIJCALITVEMEIDERSTOOASSUNSEETCOLDUKHBBRICHQZLTHTODWHYHALFPLO",
+      "witness_ok": true,
+      "own_score": -511.6798,
+      "d4": -508.2413
+     },
+     "pick": "B",
+     "score": -508.2413
+    },
+    {
+     "B": "KRY",
+     "L": 3,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "TANELSTERINACOOWNKSANDRAMEETIMAPLIEUYBUTHEVEORGHTONSTDWHOTALREABLEINCHLEPLYLEPUPYOFXCEUCKMMAVEVIU",
+      "witness_ok": true,
+      "own_score": -483.283,
+      "d4": -512.0067
+     },
+     "srchB": {
+      "plaintext": "ULINTQUEBRILORRYIMELIPBLSEEUPOFATRESQFSUKETERIJKURIEZWYKRULTIELDTERINGTEMTHBEAVAHADGOESOMOSLUNUPV",
+      "witness_ok": true,
+      "own_score": -496.2857,
+      "d4": -502.0596
+     },
+     "pick": "B",
+     "score": -502.0596
+    },
+    {
+     "B": "KRY",
+     "L": 3,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "NSOSUMNINGIDAILVEPHJMOHURRAKSOFTYPOVIOULLSSHETHECUSOUSIFTEURCAYEDWENDBACKSITYCLARMARTELNONIMFCHZE",
+      "witness_ok": true,
+      "own_score": -495.7699,
+      "d4": -507.7474
+     },
+     "srchB": {
+      "plaintext": "SDROLDSHOPBIJHEMNCHTADELFGINSOCUSVOVERYBYSOFKIENTYDDLSEVULLHTISLITLONGWANDHIPABIGRWHIKESOZEAVTEML",
+      "witness_ok": true,
+      "own_score": -497.3392,
+      "d4": -504.1022
+     },
+     "pick": "B",
+     "score": -504.1022
+    },
+    {
+     "B": "KRY",
+     "L": 4,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "AYKEDSHSUEOIOIDSTRALMARAMEEXPOCKTAMARCUBINEDLYABILHIMELINDLOMGREWHOOSMUCOUNTINSTROMCHFREATTAPITCC",
+      "witness_ok": true,
+      "own_score": -473.9932,
+      "d4": -507.9914
+     },
+     "srchB": {
+      "plaintext": "SSUKATRIKALFVKVAIERUPTHITLATMAANSHOWDYDVILLASAZEANELMIEDHEMENOTPICDRBOATEDJOFACLOASHAVEGINGSKVEEH",
+      "witness_ok": true,
+      "own_score": -485.9051,
+      "d4": -492.1645
+     },
+     "pick": "B",
+     "score": -492.1645
+    },
+    {
+     "B": "KRY",
+     "L": 4,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "VDWIGATESULDNORCUSSTANDCEDAYLESBAZBAIMGABOANESDOXCHANKREMIFMRFOROINJIMEAPANTHPOSAWBEFOUTTHENDVANC",
+      "witness_ok": true,
+      "own_score": -473.9562,
+      "d4": -500.8012
+     },
+     "srchB": {
+      "plaintext": "PSVAZELITUKSDORMUTTLEDSMISEXKITHEWHEANZEHOEDITSOFMYEDBRINACNRCOROADJANIEGEDLYGOTEVHICOULLYIDSPEDM",
+      "witness_ok": true,
+      "own_score": -470.1792,
+      "d4": -473.2623
+     },
+     "pick": "B",
+     "score": -473.2623
+    },
+    {
+     "B": "KRY",
+     "L": 5,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "XLFERYLCHENENDWOODATWANHEELTLYMETURNTBEDOFGHALOCIARDHADYBECKSMAYHENSWRLSSATTWATERVIANCIFESUPELINC",
+      "witness_ok": true,
+      "own_score": -471.1969,
+      "d4": -487.5302
+     },
+     "srchB": {
+      "plaintext": "GSTSIESEKSMERVORNNATOURKSSSPNEWEPLIMISSVRADKANNEDAIJGAVEBABYUPIEKSVHOINGHATTWITSICKAMBOTSULFANDMD",
+      "witness_ok": true,
+      "own_score": -483.3841,
+      "d4": -485.4631
+     },
+     "pick": "B",
+     "score": -485.4631
+    },
+    {
+     "B": "KRY",
+     "L": 5,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "ANJOSENPUTYMEOWNAGROUNDITIZEWIMATRETOABECLUBURSUSPOWHATTHHBSCOVEACCONSASILITYSEXIBYRNICOFTRCBTOST",
+      "witness_ok": true,
+      "own_score": -472.3599,
+      "d4": -506.8996
+     },
+     "srchB": {
+      "plaintext": "UNGETONHALYFOEDNUPMEANZILIJODIFULMOLEUSORVASAMTATHEDBULLBBSTRECOURRENTUTIVILYTOWISYMNIREKLMRSLETL",
+      "witness_ok": true,
+      "own_score": -485.271,
+      "d4": -488.8801
+     },
+     "pick": "B",
+     "score": -488.8801
+    }
+   ],
+   "witness_failures": 0
+  },
+  {
+   "item": 3,
+   "kind": "shuffle",
+   "of": 0,
+   "ct": "VNFMDICKVSGNGLDTGZCYIUVCYOGAASHCQCLOTKPIXTLDASLRDWPCLNUTINNUOYPIROFYUSPOBTUEQCMPEQZUKEQNYVGAOJSAW",
+   "T": -464.1985,
+   "top_cell": [
+    "KRY",
+    5,
+    -1
+   ],
+   "cells": [
+    {
+     "B": "AZ",
+     "L": 1,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "NDHISJUNKANDWISRMPENVDPENSLTYWOMBCPROFFBROREFUTREDDIOUGHOURCOLLAIGNAHEELFKINTHIINTILINTSCHULWAYZP",
+      "witness_ok": true,
+      "own_score": -492.2977,
+      "d4": -526.2834
+     },
+     "srchB": {
+      "plaintext": "EFANDWHEKREFUNDIMPLEXFPLEDOVBUTMYSPITCCYITILCHVILFFNTHGATHISTOORNGERALLOCKNEVANNEVNONEVDSAHOURBJP",
+      "witness_ok": true,
+      "own_score": -503.278,
+      "d4": -504.691
+     },
+     "pick": "B",
+     "score": -504.691
+    },
+    {
+     "B": "AZ",
+     "L": 1,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "TFUNDPLUMROCKWHATPLZHUMYPRODOWACNBMXEOFKHANDOWKSSTTHDRIMNENTYPILYTIEVADICBJUDGESBEAMSBENGORCLAVYB",
+      "witness_ok": true,
+      "own_score": -528.523,
+      "d4": -554.375
+     },
+     "srchB": {
+      "plaintext": "SDVKOLYCKWETGRUSSLYBUCKFRWEVERATTAKQLXWJUSTVERGIDOSHOWINTETOPLIMPOIEMSOPHANCOULIFEANDALKJXBTYSMFF",
+      "witness_ok": true,
+      "own_score": -534.0875,
+      "d4": -533.4758
+     },
+     "pick": "B",
+     "score": -533.4758
+    },
+    {
+     "B": "AZ",
+     "L": 2,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "WHANDVIKOFFTHERLDVINTHSSOFFOONCKCOMPUSKBITFOONIZEDWINSHIPSIARYSARVENMYLNAJOROJAYBYRETATRIPLEDGLLC",
+      "witness_ok": true,
+      "own_score": -485.6833,
+      "d4": -512.8981
+     },
+     "srchB": {
+      "plaintext": "BRKTOBEGANDAVERYOBETMRSHANDMATIGIMPLTHFWEADMATEDUKBUCHVUYHEORISORBUTPILTKSAVASKIJIREMOMVELLEOFLYI",
+      "witness_ok": true,
+      "own_score": -491.9075,
+      "d4": -492.7953
+     },
+     "pick": "B",
+     "score": -492.7953
+    },
+    {
+     "B": "AZ",
+     "L": 2,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "DUCEPERCASAWAKINJANUDSOATHETOAGSRACHISTOMPACKSWRTFIGHTOFSOWHILTUBCAVELGYAREDSQLSEEMABYWDPONERRIMN",
+      "witness_ok": true,
+      "own_score": -485.874,
+      "d4": -516.135
+     },
+     "srchB": {
+      "plaintext": "UPROWOFRETEYESIMGEMPUTLEAVOALENTFERVITALKWERSTYFAZINVALZTLYVIHAPDREJOHNBEFOUTCHTOOKEDBYUWLMOFFIKM",
+      "witness_ok": true,
+      "own_score": -497.5958,
+      "d4": -499.2448
+     },
+     "pick": "B",
+     "score": -499.2448
+    },
+    {
+     "B": "AZ",
+     "L": 3,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "FPEOTRESTBOBEROWSOONIAURGESAPREVELSNOPTIMMALEUNANKYACHDATPIESTSMOTTHECKNEIFTODADARDDWAVYGENANMUSH",
+      "witness_ok": true,
+      "own_score": -473.4207,
+      "d4": -504.4748
+     },
+     "srchB": {
+      "plaintext": "JKOESTOUSBEBOTEFUEENIARTYOUAKTOCOMUNEKSIGGAMORNANDHAVPLASKIOUSUGESSPOVDNOIJSELALATLLFACHYONANGRUP",
+      "witness_ok": true,
+      "own_score": -480.9078,
+      "d4": -485.502
+     },
+     "pick": "B",
+     "score": -485.502
+    },
+    {
+     "B": "AZ",
+     "L": 3,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "OCTOFPLYELARMDOWSSSPUCEDRASTFIGHJAZRBINDACAPIVONWERSBECANKUFFWDOYCIESSIBYVILLTESCHOSMARTHATHEONME",
+      "witness_ok": true,
+      "own_score": -487.2947,
+      "d4": -517.7644
+     },
+     "srchB": {
+      "plaintext": "ITVILCKJAKEDBRIGSSSCUTARDESVLOWHYEZDMONRETECOPINGADSMATENFULLGRIJTOASSOMJPOKKVASTHISBEDVHEVHAINBA",
+      "witness_ok": true,
+      "own_score": -493.8786,
+      "d4": -499.7208
+     },
+     "pick": "B",
+     "score": -499.7208
+    },
+    {
+     "B": "AZ",
+     "L": 4,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "MANHISARIRIEOANALFAMPMARTOICENTOTASCHCLETSTRERSBRILSAMBISHURBUGTEVEAKDONLYHEENYOIDWHATISMTOGOINTT",
+      "witness_ok": true,
+      "own_score": -466.6977,
+      "d4": -473.3237
+     },
+     "srchB": {
+      "plaintext": "IFIRMMADSVULTVROMOFINELASVIPAPETETEIREITGRINLYIFTERUTHOKKINDTOWIDGOOUTAGSLIJBECOICNEVKKHURNONSESI",
+      "witness_ok": true,
+      "own_score": -476.2068,
+      "d4": -483.1221
+     },
+     "pick": "A",
+     "score": -473.3237
+    },
+    {
+     "B": "AZ",
+     "L": 4,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "FGISCIOYAFFEARCAANDOKOFILLOLINTHHANKDIEASTORSJEWEENFOYOUSECTGUYVEJUMPTITYISCLONYFORYNHEENTEDBYMEI",
+      "witness_ok": true,
+      "own_score": -474.704,
+      "d4": -501.0058
+     },
+     "srchB": {
+      "plaintext": "UVHICHNGERSURITOEDMYPERYSHETURIMPLRFTHOOKIEDNTOFYORGLANNKOFRAYSAYBYVIZEDVEDKVEDGUNIMENOLLIWASAWLR",
+      "witness_ok": true,
+      "own_score": -480.9004,
+      "d4": -483.1412
+     },
+     "pick": "B",
+     "score": -483.1412
+    },
+    {
+     "B": "AZ",
+     "L": 5,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "ECEOFOOFOBPSEMYGITDRAFTWELEAGRUNTMONSHREAMASSCHSOCEEKSSPOORTWINDEDEDARTHINGOURPIGAVRSSTHESIABULKD",
+      "witness_ok": true,
+      "own_score": -472.2505,
+      "d4": -485.0799
+     },
+     "srchB": {
+      "plaintext": "VKRANIAMAYNORDJALEGTENEVEHEORTOFEDAPONTEEDOOOTHBAKVEVOONASTIULDGEBEKSTWHYFRICHPLASTTORINEOFSUCZYG",
+      "witness_ok": true,
+      "own_score": -482.1028,
+      "d4": -482.5902
+     },
+     "pick": "B",
+     "score": -482.5902
+    },
+    {
+     "B": "AZ",
+     "L": 5,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "AMBBWAPRTYSSUELMANGIMGRELDGERTYEAREANCOBLEISATTEOUGHTESHIROUPLONTHEDFLESACOURKCRESORBUREYTRESTLEY",
+      "witness_ok": true,
+      "own_score": -461.2797,
+      "d4": -475.304
+     },
+     "srchB": {
+      "plaintext": "FULDVEPROVEESTIZEMRHUSTTIJRTTONTERTEYCALITHEFOOTASSHOTEKHRASBIAMAKNOBUTEECKSTQFTTEARDSTTVORTWAINV",
+      "witness_ok": true,
+      "own_score": -464.8539,
+      "d4": -471.3138
+     },
+     "pick": "B",
+     "score": -471.3138
+    },
+    {
+     "B": "KRY",
+     "L": 1,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "SAHACBRALDSAFACHBUEEXPETTSLEYCLONAMULUNTRYNOTHEDTORSDMCHVIPDOORMIKOOLDERCHWXYFORFWANKAUSSWINGHINI",
+      "witness_ok": true,
+      "own_score": -502.7666,
+      "d4": -537.1627
+     },
+     "srchB": {
+      "plaintext": "RBECATEEVASPROVEKORYOFNOBJDKLEBYTETVEENCHLGRAPMEIFIJINUATINUNZPYUNSTOCREPOFCORKHWRLSSELKSGUZIEDKI",
+      "witness_ok": true,
+      "own_score": -519.2814,
+      "d4": -523.4572
+     },
+     "pick": "B",
+     "score": -523.4572
+    },
+    {
+     "B": "KRY",
+     "L": 1,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "HWDPARTANGSNOTGULAYLNCOXGHEREDAYBELIEFJUPTOKUXCMDRUHMOWARPRILYTHILKRITYMIESDISHDSOFKVWNSCONBUMPST",
+      "witness_ok": true,
+      "own_score": -530.7895,
+      "d4": -558.8268
+     },
+     "srchB": {
+      "plaintext": "JVMBRELLOWSGIHGMPLEDOPINGAVEVURSTYPRVZXMWHIKHNCOMEHAZTBLABARPSLANDDENHEONYSUNIJUSTUKKVOICTOFHOWIL",
+      "witness_ok": true,
+      "own_score": -533.172,
+      "d4": -534.6541
+     },
+     "pick": "B",
+     "score": -534.6541
+    },
+    {
+     "B": "KRY",
+     "L": 2,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "WJORHENUMBPLEEVERASIOKWRANDICAPECOSVSFILLLEIGANQUHANMOTOKSTHEXTSUADIAASUBURGOMICEWAYPACKOFYORPPSK",
+      "witness_ok": true,
+      "own_score": -495.6262,
+      "d4": -532.0898
+     },
+     "srchB": {
+      "plaintext": "OEIRMANUNKVEACKKMINSETEVINZYLBEAVBUTGALLJOWHOFTUDMINGHESUPOLDFINTOGREINAUZYSODSIGHHKLYIASAKESMRWZ",
+      "witness_ok": true,
+      "own_score": -503.4489,
+      "d4": -507.1713
+     },
+     "pick": "B",
+     "score": -507.1713
+    },
+    {
+     "B": "KRY",
+     "L": 2,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "HDSNDFIUMKHOMWTUREXCEPHEHIMGEANWHALFPURSANBODRYMYSSTVERAWINSMOOTICKENSIXTIGHGBEELDAFORJUDYPROHRVB",
+      "witness_ok": true,
+      "own_score": -514.0778,
+      "d4": -540.8182
+     },
+     "srchB": {
+      "plaintext": "DFTRWQYDUCHTUNDDIDSHEVHADRIVEIJSDILLTBACKWXTWEEKAMTENDANGRJCUSVEBYFALMYMORGOSTOARFULMENDWOMUMPAZC",
+      "witness_ok": true,
+      "own_score": -524.8377,
+      "d4": -523.4126
+     },
+     "pick": "B",
+     "score": -523.4126
+    },
+    {
+     "B": "KRY",
+     "L": 3,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "XDGSCOWTHMALITIEATYAREEDEVEORNZDFINHESEMISSAYATABLYTOIBYJOINRIOTCROCKWINDECIGNBUMALANHITHGANTPRED",
+      "witness_ok": true,
+      "own_score": -478.6979,
+      "d4": -507.1354
+     },
+     "srchB": {
+      "plaintext": "XMCKVOUSHLADISIEASGAREEMEBEORTYMWITHEKELIKKAGASANDGSOINGJOITRIOSVROVQUITMEVICTNFLADATHISHCATSPREM",
+      "witness_ok": true,
+      "own_score": -487.2838,
+      "d4": -491.4956
+     },
+     "pick": "B",
+     "score": -491.4956
+    },
+    {
+     "B": "KRY",
+     "L": 3,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "JNFSTOITSECYDSHOWSLUGSAPPRYWILISASCRTCEYGARKSSOFVIVADCOOREEUSENGTHERTIEIAAMBLUNDONCAMPLASINATVAZL",
+      "witness_ok": true,
+      "own_score": -493.9058,
+      "d4": -512.4263
+     },
+     "srchB": {
+      "plaintext": "PAGEKKEIVIAMADHXZNGBEEIEVORTOVEDWEARSHBUTTIJVEGODYSONLCLMISSOFOAKIJOLDSAFETRUSTPANATUSNOFATELYIPG",
+      "witness_ok": true,
+      "own_score": -492.3177,
+      "d4": -496.3675
+     },
+     "pick": "B",
+     "score": -496.3675
+    },
+    {
+     "B": "KRY",
+     "L": 4,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "HRMOREALWHYLUPERVICHILLJEKHINGSWASBLEACAKENBLHONDITRSIFARIFICESHFOUTEMPSADHECEODSUGOALLOFTHEDLENN",
+      "witness_ok": true,
+      "own_score": -472.0925,
+      "d4": -488.6164
+     },
+     "srchB": {
+      "plaintext": "ARFWALKNEDBYTEBRINTSPENGTVRIECOUSHTEBIOURETUNOSONGTVORANKKLEODHUMARLYSPROBODITBJQMDLLATINEITSIFEL",
+      "witness_ok": true,
+      "own_score": -483.8554,
+      "d4": -486.1035
+     },
+     "pick": "B",
+     "score": -486.1035
+    },
+    {
+     "B": "KRY",
+     "L": 4,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "JGHTOFYKINGULBECIOOFINIVERLYSITHIUTPAREJULAOLMESWATASASICANDCLAURFGMANDWHYINTHBACTORYCLEWPISMAREA",
+      "witness_ok": true,
+      "own_score": -474.0697,
+      "d4": -507.3535
+     },
+     "srchB": {
+      "plaintext": "HCKIJVIPINAMABOXIJOTINGBUTHERIPRIKTPETOEKARFAMOFOETHREEDSEERSANSTVAVENLAYLLADYULSDOLLSCHOWLYMEDHE",
+      "witness_ok": true,
+      "own_score": -483.4081,
+      "d4": -485.53
+     },
+     "pick": "B",
+     "score": -485.53
+    },
+    {
+     "B": "KRY",
+     "L": 5,
+     "sigma": 1,
+     "srchA": {
+      "plaintext": "YSAGUNSWISGOFEREDMETOSSEMBECAOVEGAPHYSICITLFIWASCOMALLILLPPLERKCSSENOFTSENGIVEDUCITSTSHEWHENSSEAW",
+      "witness_ok": true,
+      "own_score": -464.0147,
+      "d4": -488.6728
+     },
+     "srchB": {
+      "plaintext": "WERVUNECTEDOPINEMVISYETIJHISHOLIDHAUGTTRASIFTCHTROVHIKTIKMAKENKRETINOFBEEDVAZEMUSTBESTLEPLEDTEIRP",
+      "witness_ok": true,
+      "own_score": -457.678,
+      "d4": -466.5018
+     },
+     "pick": "B",
+     "score": -466.5018
+    },
+    {
+     "B": "KRY",
+     "L": 5,
+     "sigma": -1,
+     "srchA": {
+      "plaintext": "VONDIVOINGUTHEABBPSBELREATELEWISKSTUPWRNSSTIGHBYREFROMOTOTREEKTORTTHEDTECHILATOATERELLAMPIEALOGEX",
+      "witness_ok": true,
+      "own_score": -459.6735,
+      "d4": -472.4391
+     },
+     "srchB": {
+      "plaintext": "UTMYUSTSNORDRABOWBEKOMPABIANAASEVENCUPIDMEIJERWAITVINGAITEITOFITMIDHAREAALUESETHEAPAGESKULOSETEKV",
+      "witness_ok": true,
+      "own_score": -461.4765,
+      "d4": -464.1985
+     },
+     "pick": "B",
+     "score": -464.1985
+    }
+   ],
+   "witness_failures": 0
+  }
+ ],
+ "wall_s": 548.27
+}
