@@ -1,0 +1,293 @@
+{
+ "round": "R124",
+ "calibration": {
+  "verdict": "CALIBRATED",
+  "theta": -434.9493,
+  "R_min": -411.5571,
+  "N_max": -458.3414,
+  "plants_recovered": 10,
+  "right_cell": 12
+ },
+ "arm_C": {
+  "U": {
+   "S105": {
+    "plants": 60,
+    "exact": 27,
+    "exact_ci95": [
+     0.3212,
+     0.5839
+    ],
+    "ge95": 43,
+    "ge95_ci95": [
+     0.5856,
+     0.8255
+    ],
+    "ge90": 56,
+    "ge90_ci95": [
+     0.838,
+     0.9815
+    ]
+   },
+   "S123": {
+    "plants": 60,
+    "exact": 26,
+    "exact_ci95": [
+     0.3059,
+     0.5676
+    ],
+    "ge95": 38,
+    "ge95_ci95": [
+     0.499,
+     0.7541
+    ],
+    "ge90": 57,
+    "ge90_ci95": [
+     0.8608,
+     0.9896
+    ]
+   },
+   "paired_ge90": {
+    "S123_only": 2,
+    "S105_only": 1,
+    "sign_p": 1.0
+   },
+   "picked_B": 14,
+   "no_witness": 0,
+   "lost_S105": {
+    "stage1": 1,
+    "stage3": 2,
+    "scorer": 1
+   },
+   "lost_B": {
+    "scorer": 9,
+    "annealer": 2,
+    "stage3": 6,
+    "stage1": 1
+   },
+   "per_book_S123_ge90": {
+    "The-Red-Badge-of-Courage_73": 19,
+    "The-Scarlet-Letter_33": 18,
+    "The-Wonderful-Wizard-of-Oz_55": 20
+   }
+  },
+  "G": {
+   "S105": {
+    "plants": 60,
+    "exact": 0,
+    "exact_ci95": [
+     0.0,
+     0.0596
+    ],
+    "ge95": 0,
+    "ge95_ci95": [
+     0.0,
+     0.0596
+    ],
+    "ge90": 9,
+    "ge90_ci95": [
+     0.071,
+     0.2657
+    ]
+   },
+   "S123": {
+    "plants": 60,
+    "exact": 10,
+    "exact_ci95": [
+     0.0829,
+     0.2852
+    ],
+    "ge95": 19,
+    "ge95_ci95": [
+     0.2026,
+     0.4496
+    ],
+    "ge90": 36,
+    "ge90_ci95": [
+     0.4654,
+     0.7244
+    ]
+   },
+   "paired_ge90": {
+    "S123_only": 28,
+    "S105_only": 1,
+    "sign_p": 1.1175870895385742e-07
+   },
+   "picked_B": 38,
+   "no_witness": 0,
+   "lost_S105": {
+    "scorer": 43,
+    "stage3": 3,
+    "stage1": 2,
+    "stage2": 2,
+    "annealer": 1
+   },
+   "lost_B": {
+    "stage1": 2,
+    "scorer": 6,
+    "annealer": 3,
+    "stage3": 5,
+    "stage2": 2
+   },
+   "per_book_S123_ge90": {
+    "The-Red-Badge-of-Courage_73": 9,
+    "The-Scarlet-Letter_33": 14,
+    "The-Wonderful-Wizard-of-Oz_55": 13
+   }
+  },
+  "H": {
+   "S105": {
+    "plants": 60,
+    "exact": 0,
+    "exact_ci95": [
+     0.0,
+     0.0596
+    ],
+    "ge95": 0,
+    "ge95_ci95": [
+     0.0,
+     0.0596
+    ],
+    "ge90": 12,
+    "ge90_ci95": [
+     0.1078,
+     0.3233
+    ]
+   },
+   "S123": {
+    "plants": 60,
+    "exact": 10,
+    "exact_ci95": [
+     0.0829,
+     0.2852
+    ],
+    "ge95": 15,
+    "ge95_ci95": [
+     0.1472,
+     0.3786
+    ],
+    "ge90": 32,
+    "ge90_ci95": [
+     0.4,
+     0.6633
+    ]
+   },
+   "paired_ge90": {
+    "S123_only": 20,
+    "S105_only": 0,
+    "sign_p": 1.9073486328125e-06
+   },
+   "picked_B": 43,
+   "no_witness": 0,
+   "lost_S105": {
+    "scorer": 39,
+    "stage3": 8,
+    "stage1": 1
+   },
+   "lost_B": {
+    "scorer": 13,
+    "annealer": 3,
+    "stage3": 11,
+    "stage1": 1
+   },
+   "per_book_S123_ge90": {
+    "The-Red-Badge-of-Courage_73": 12,
+    "The-Scarlet-Letter_33": 12,
+    "The-Wonderful-Wizard-of-Oz_55": 8
+   }
+  },
+  "J": {
+   "S105": {
+    "plants": 60,
+    "exact": 0,
+    "exact_ci95": [
+     0.0,
+     0.0596
+    ],
+    "ge95": 1,
+    "ge95_ci95": [
+     0.0004,
+     0.0894
+    ],
+    "ge90": 9,
+    "ge90_ci95": [
+     0.071,
+     0.2657
+    ]
+   },
+   "S123": {
+    "plants": 60,
+    "exact": 9,
+    "exact_ci95": [
+     0.071,
+     0.2657
+    ],
+    "ge95": 17,
+    "ge95_ci95": [
+     0.1745,
+     0.4144
+    ],
+    "ge90": 29,
+    "ge90_ci95": [
+     0.3523,
+     0.6161
+    ]
+   },
+   "paired_ge90": {
+    "S123_only": 21,
+    "S105_only": 1,
+    "sign_p": 1.0967254638671875e-05
+   },
+   "picked_B": 37,
+   "no_witness": 0,
+   "lost_S105": {
+    "scorer": 48,
+    "stage3": 2,
+    "stage1": 1
+   },
+   "lost_B": {
+    "scorer": 14,
+    "stage3": 9,
+    "stage1": 1,
+    "annealer": 2
+   },
+   "per_book_S123_ge90": {
+    "The-Red-Badge-of-Courage_73": 11,
+    "The-Scarlet-Letter_33": 9,
+    "The-Wonderful-Wizard-of-Oz_55": 9
+   }
+  }
+ },
+ "arm_F": {
+  "theta": -434.9493,
+  "right_cell": 12,
+  "recovered_top_ge90": 9,
+  "recovered_accepted": 9,
+  "plants_accepted": 11,
+  "nulls_accepted": 0,
+  "plant_T": [
+   -447.7252,
+   -413.5862,
+   -411.717,
+   -410.2386,
+   -407.0035,
+   -401.3119,
+   -396.3561,
+   -392.4664,
+   -388.6247,
+   -388.427,
+   -384.078,
+   -361.7292
+  ],
+  "null_T_max": -465.3819,
+  "witness_failures": 0
+ },
+ "bars": {
+  "1_U": true,
+  "2_G": true,
+  "3_H": true,
+  "4_per_book": true,
+  "5_F": true
+ },
+ "failed_bars": [],
+ "verdict": "VALIDATED"
+}

@@ -17,7 +17,7 @@ or use its counts, candidate comparisons or exclusions to tune a future search. 
 | Was the primary candidate's language score unusual against the identical search on shuffles? | **No: 9/15 shuffles scored at least as highly** | `r111/k4/EVALUATION.json` |
 | Registered outcome | **NO_SIGNAL**, provisional on the R105 audit | `r111/RESULT.md` |
 | Does the five-letter maximum have a matched empirical letter-agreement baseline? | **Not in the frozen evidence.** Null texts were not saved | `r111/PREREGISTRATION.md`, target output contract |
-| Did R112–R119 recover new K4 plaintext? | **No.** They are synthetic studies or exact exclusions | Their registrations and results |
+| Did R112–R124 recover new K4 plaintext? | **No.** They are synthetic studies or exact exclusions | Their registrations and results |
 | Independently verified K4 solution | **None** | Research charter answer criteria; current audit status |
 
 This is the latest-attempt scorecard, not a claim about the largest historical match from every past search.
@@ -42,6 +42,8 @@ R118 found that one strong respelling substantially hurts both tested solvers. F
 from 33/40 to 4/40 and exact recovery from 16/40 to 0/40. One registered telegram-style transformation showed
 little observed loss. Both arms supplied the true setting/convention; this is conditional robustness evidence,
 not proof that K4 is masked or a full blind masked-search qualification.
+
+**R120–R124 (29 Nov 2026), solver work on respelled text, synthetic.** The portfolio S123 (S105 plus a search under a spelling-aware table, picked by a fixed judge) was developed on development text (R122, R123) and VALIDATED on three books never used in the project (R124, L212). With the true setting supplied, it recovers >= 90/97 for 57/60 unmasked plants (S105: 56), 36/60 under R118's respelling (S105: 9), 32/60 under a new combination of the training operations (S105: 12) and 29/60 under an out-of-library respelling (S105: 9). In a blind 20-cell search it put the true setting on top for 12/12 plants and accepted no null at a threshold fixed beforehand on development data. These are practice-message capabilities, not K4 letter counts; a blind K4 run of S123 (R125) is the next test.
 
 ## Reporting convention for future work
 

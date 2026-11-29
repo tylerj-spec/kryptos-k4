@@ -1,0 +1,61 @@
+name: R124 S123 validation (hash checks, item rebuild, threshold and evaluation recompute, paired re-solve)
+on:
+  pull_request:
+    paths:
+      - "r124/**"
+      - ".github/workflows/r124-validation.yml"
+permissions:
+  contents: read
+jobs:
+  r124-recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python3 -m pip install "numpy>=1.26,<3"
+      - name: "Registration, source, books and frozen outputs"
+        run: |
+          sha256sum -c r124/PROTOCOL.sha256
+          sha256sum -c r124/SOURCE.sha256
+          sha256sum -c r124/calib/OUTPUTS.sha256
+          sha256sum -c r124/OUTPUTS.sha256
+          python3 -I - <<'PY'
+          import hashlib, json, sys
+          sys.path[:0] = ["r124"]
+          import s123 as X
+          for repo, f, h in X.BOOKS:
+              assert hashlib.sha256(open(f"r124/data/{repo}.{f}", "rb").read()).hexdigest() == h, repo
+          print("acceptance books match their pinned sha256")
+          PY
+      - name: "Rebuild items; recompute threshold and evaluation; re-solve 4 arm-C plants"
+        run: |
+          python3 -I - <<'PY'
+          import json, sys
+          sys.path[:0] = ["r124"]
+          import s123 as X, calib124 as CB, arm_c124 as AC, arm_f124 as AF
+          cal = json.load(open("r124/calib/CALIBRATION.json"))
+          its = CB.items()
+          assert [i["ct"] for i in its] == [r["ct"] for r in cal["rows"]]
+          grams = X.used_grams()
+          assert not any(X.shares({"x": i["pt"]}, grams) for i in its if i["kind"] == "plant")
+          th = CB.threshold(cal["rows"])
+          assert all(th[k] == cal[k] for k in th), "threshold recompute"
+          rc = json.load(open("r124/armc/RESULTS.json"))["rows"]
+          ps = AC.plants()
+          assert [p["ct"] for p in ps] == [r["ct"] for r in rc] and len(ps) == 240
+          rf = json.load(open("r124/armf/RESULTS.json"))["rows"] if cal["verdict"] == "CALIBRATED" else []
+          if rf:
+              assert [i["ct"] for i in AF.items()] == [r["ct"] for r in rf]
+          X.load()
+          for i in (0, 1, 2, 3):
+              assert AC.run((i, ps[i])) == rc[i], i
+          print("R124: items rebuilt; threshold recomputed; 4 arm-C plants re-solved identically")
+          PY
+          python3 -I r124/evaluate124.py /tmp/EVAL.json
+          cmp /tmp/EVAL.json r124/eval/EVALUATION.json

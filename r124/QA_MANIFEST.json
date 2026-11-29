@@ -1,0 +1,31 @@
+{
+  "schema": "k4-qa-v2",
+  "mode": "crib_assisted",
+  "stage": "gate",
+  "hypothesis": "Synthetic validation (no K4 input): on three books never used in the project (The Scarlet Letter, The Red Badge of Courage, The Wonderful Wizard of Oz), R123's frozen portfolio S123 (S105 + S120 under QV, picked by R122's D4 table) recovers unmasked text as well as S105 (>= 70%, within 3), respelled text under R118's G and a new in-library combination H far more often than S105 (>= max(24/60, S105 + 15) and >= max(18/60, S105 + 10)), in every book, and in a blind 20-cell search accepts recovered plants and no nulls at a threshold calibrated beforehand on development data only.",
+  "not_excluded": "Nothing is excluded and no K4 claim is made. Scope: B in {AZ, KRY}, L 1-5, F = A, English or library-type respellings; mask J (out of library) is reported, not barred.",
+  "preregistration_path": "r124/PREREGISTRATION.md",
+  "preregistration_commit": "586fa8a0d5a564798568e6df0b43f217297ba07a",
+  "preregistration_sha256": "333e50953c3b722fbb1c7363ba6b052023937713787312e987be693f0f3a70ff",
+  "synthetic_gate_path": "r124/eval/EVALUATION.json",
+  "gate_verdict": "GO",
+  "gate_type": "SOLVER_VALIDATION",
+  "blind_recovery_certified": false,
+  "resource_budget": {
+    "max_wall_seconds": 13200,
+    "max_cpu_seconds": 38400,
+    "max_ram_mb": 3072,
+    "max_candidates": 1,
+    "max_retries": 0
+  },
+  "resource_semantics": "audit/run_bounded_agg.py; four jobs (r124/budgets/: Phase 0, Phase 1 calibration, arm C, arm F) whose budgets sum to this manifest's; aggregate over 3 worker processes; zero retries.",
+  "notes": "P16, registered by R123 (L211) as its validation step, under Tyler's standing instruction ('Please always go with recommended'). Books per R122 Erratum 1. Mode field per the R96/R97 convention for synthetic rounds.",
+  "independent_execution_review": "NONE",
+  "protocol_manifest_path": "r124/PROTOCOL.sha256",
+  "source_manifest_path": "r124/SOURCE.sha256",
+  "outputs_manifest_path": "r124/OUTPUTS.sha256",
+  "amendments": [
+    "r124/AMENDMENT_1.md"
+  ],
+  "verdict": "VALIDATED: all 5 bars. Arm C >= 90/97 of 60 per mask (S105 vs S123): U 56 vs 57, G 9 vs 36, H 12 vs 32, J 9 vs 29 (reported); per book U 18/19/20, G 14/9/13; arm F true cell top 12/12, recovered accepted 9/9, nulls accepted 0/12 at theta -434.95; synthetic, no K4 claim"
+}
