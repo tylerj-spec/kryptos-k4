@@ -1,0 +1,2 @@
+{"config": {"config": "C6", "w": 0.5, "k3": 15, "r4": 4, "polish": false}, "summary": {"U": {"plants": 40, "ge90": 29, "exact": 16, "witness_failures": 0, "lost_at": {"scorer": 4, "stage3": 4, "annealer": 2, "stage2": 1}, "median_letters": [96, 96]}, "G": {"plants": 40, "ge90": 4, "exact": 0, "witness_failures": 0, "lost_at": {"scorer": 31, "stage3": 3, "annealer": 1, "stage2": 1}, "median_letters": [82, 82]}}, "dev_score": 20}
+COMPLETE: 225.677 s wall, 661.412 s CPU, aggregate peak 1042.3 MB

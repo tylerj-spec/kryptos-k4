@@ -1,0 +1,107 @@
+{
+ "train_books": [
+  {
+   "repo": "Moby-Dick--Or-The-Whale_2701",
+   "file": "2701-0.txt",
+   "sha256": "baf9b04fcf6e0008f30eaaa6697277751448c1070b20175e0082f28cbb161fd3",
+   "body_letters": 955252
+  },
+  {
+   "repo": "A-Tale-of-Two-Cities_98",
+   "file": "98-0.txt",
+   "sha256": "2fcfa071498b30724bd1bd714ba89e38477d632b86d74e87559f6259d3917e36",
+   "body_letters": 584678
+  },
+  {
+   "repo": "The-Adventures-of-Sherlock-Holmes_1661",
+   "file": "1661.txt",
+   "sha256": "2a0ce5568625a304f54fbb6bfdeeadf527a1437254b5f0e06b5a9e233d4784a2",
+   "body_letters": 431888
+  },
+  {
+   "repo": "Great-Expectations_1400",
+   "file": "1400-0.txt",
+   "sha256": "b58ce42c630e06314f2442d5937fa8a8556b6e3c5c16f4713c7332a4bb50b420",
+   "body_letters": 761869
+  },
+  {
+   "repo": "Dracula_345",
+   "file": "345.txt",
+   "sha256": "c802711470ddb2aaca81432fc101ed29c154e7c3d32df4172478695c33f68eae",
+   "body_letters": 643544
+  },
+  {
+   "repo": "Adventures-of-Huckleberry-Finn_76",
+   "file": "76-0.txt",
+   "sha256": "cd9931183257a850178225bd5e25e4f2df0cbac544dfe9a49cd0ea5a210c24d9",
+   "body_letters": 427417
+  },
+  {
+   "repo": "Jane-Eyre_1260",
+   "file": "1260.txt",
+   "sha256": "bc74b04ec70c9283323f5043f3305c4b08e70650a96ca5a9e1c5e5c5b4c0aa9a",
+   "body_letters": 788449
+  },
+  {
+   "repo": "Emma_158",
+   "file": "158-0.txt",
+   "sha256": "89b601ce13c21eca31766bdd1a554842fc9ecb7d3638cc769f41712a523e24cf",
+   "body_letters": 684398
+  },
+  {
+   "repo": "Little-Women_514",
+   "file": "514.txt",
+   "sha256": "b20d98130841548c2137476e18fb1fe3bc7d666202985cafa09b5e02e54f7d7f",
+   "body_letters": 774035
+  },
+  {
+   "repo": "Wuthering-Heights_768",
+   "file": "768.txt",
+   "sha256": "2ff1cd2fa12ecff82da679e889ca7645e132e7bcfd55768ea42a955abe12c1e1",
+   "body_letters": 497997
+  },
+  {
+   "repo": "Sense-and-Sensibility_161",
+   "file": "161.txt",
+   "sha256": "9109bd8aabe8f36d0814bd6f5afad1e278b1369d66c0d3846667f0659e119d27",
+   "body_letters": 525256
+  },
+  {
+   "repo": "Alice-s-Adventures-in-Wonderland_11",
+   "file": "11-0.txt",
+   "sha256": "49a0b2726606e1290ac03a63978fa1dd1bd38a8d805704d98265f393533ea094",
+   "body_letters": 107785
+  },
+  {
+   "repo": "Pride-and-Prejudice_1342",
+   "file": "1342-0.txt",
+   "sha256": "48e0522844402a86a3ea98f0947ba85ea54838db3c59022299298ed968a5a163",
+   "body_letters": 536497
+  },
+  {
+   "repo": "Frankenstein_84",
+   "file": "84-0.txt",
+   "sha256": "c29a4f56dd91aa894a3f17d5f96b356ccb499e3e2c5a27964de911845e39efab",
+   "body_letters": 332582
+  }
+ ],
+ "train_letters": 8051647,
+ "fold": {
+  "C": "K",
+  "Q": "K",
+  "W": "V",
+  "Y": "I",
+  "J": "I",
+  "Z": "S"
+ },
+ "dev_book": {
+  "repo": "The-Adventures-of-Tom-Sawyer_74",
+  "file": "74-0.txt",
+  "sha256": "b1cd5782db259c00bc1a8fbb58238f285e40828cc858c1343f74a0a75157cc91"
+ },
+ "sha256": {
+  "QP.npy": "94c174264f567b6a0ffc36f1811978ac6fc60a1bdff318dbe153512ed625e0f6",
+  "QF.npy": "a865d22268286e139fca741f0a74015e8c536f8d28e42564d8462d42afbbbeef",
+  "dev_tom_sawyer_body.txt": "d8da14ddf660d736d182baa42985bf647ae33c749f1dd5a66ff6de5337ee23f8"
+ }
+}
