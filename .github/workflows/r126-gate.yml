@@ -1,0 +1,42 @@
+name: R126 blind K4 run gate (hash checks, gate item rebuild, NO-GO recompute, no K4 output)
+on:
+  pull_request:
+    paths:
+      - "r126/**"
+      - ".github/workflows/r126-gate.yml"
+permissions:
+  contents: read
+jobs:
+  r126-recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python3 -m pip install "numpy>=1.26,<3"
+      - name: "Registration, source and gate freeze"
+        run: |
+          sha256sum -c r126/PROTOCOL.sha256
+          sha256sum -c r126/SOURCE.sha256
+          sha256sum -c r126/holdout/GATE_FROZEN.sha256
+      - name: "Rebuild the gate items; recompute the gate checks; confirm no K4 output"
+        run: |
+          test ! -e r126/k4
+          python3 -I - <<'PY'
+          import json, sys
+          sys.path[:0] = ["r126", "r124"]
+          import gate126 as G, common126 as K
+          g = json.load(open("r126/holdout/GATE.json"))
+          its = G.items()
+          assert [i["ct"] for i in its] == [r["ct"] for r in g["rows"]] and len(its) == 12
+          rec, checks, gv = G.verdict(g["rows"], K.theta())
+          assert rec == g["plants_recovered"] and checks == g["checks"] and gv == g["gate_verdict"] == "NO-GO"
+          qa = json.load(open("r126/QA_MANIFEST.json"))
+          assert qa["gate_verdict"] == "NO-GO"
+          print("R126: 12 gate items rebuilt; recovered set, checks and NO-GO recomputed; no K4 output exists")
+          PY

@@ -1,0 +1,33 @@
+{
+  "schema": "k4-qa-v2",
+  "mode": "blind",
+  "stage": "gate",
+  "hypothesis": "K4 is in R111's family (two-free-alphabet plaintext autokey with F = A; A free, B in {AZ, KRY}, L 1-5) with English or library-type respelled English plaintext; R124's validated S123, run blind on all 20 cells, finds a plaintext whose D4 score reaches R124's theta (-434.9493) and out-scores the identical search on 30 letter-shuffles of K4. Re-registration of R125 with an 8-plant gate (>= 6/8).",
+  "not_excluded": "Nothing is excluded: NO_SIGNAL is not an exclusion. Not covered: B outside the list, lags above 5, F other than A, transposition or other layers, non-English plaintext, respellings outside R124's scope; genuine text scoring below theta (e.g. dialect) is reported via the null-only flag.",
+  "preregistration_path": "r126/PREREGISTRATION.md",
+  "preregistration_commit": "52a5f30982b037bd72ea2bfb2f218e78a8f3d095",
+  "preregistration_sha256": "287af164b39618841b71c33d0ad1564bf32537d8a957d53e719fff61f5d817ae",
+  "synthetic_gate_path": "r126/holdout/GATE.json",
+  "gate_verdict": "NO-GO",
+  "gate_type": "BLIND_SOLVER_RECOVERY",
+  "blind_recovery_certified": false,
+  "solver_inputs": [
+    "r39/ic_gate/k4_ciphertext.txt"
+  ],
+  "resource_budget": {
+    "max_wall_seconds": 7800,
+    "max_cpu_seconds": 22200,
+    "max_ram_mb": 3072,
+    "max_candidates": 20,
+    "max_retries": 0
+  },
+  "resource_semantics": "audit/run_bounded_agg.py; three jobs (r126/budgets/: gate, target, evaluation and clue check) whose budgets sum to this manifest's; aggregate over 3 worker processes; zero retries.",
+  "notes": "P18, approved by Tyler 29 Nov 2026 ('Yes start it') after R125's gate NO-GO (stop condition 1). Only the gate changes from R125; a NO-GO here ends the S123 K4 line pending review. Provisional on the batch-B audit of R105. Clue check only after the K4 freeze and evaluation are pushed. No external submission.",
+  "independent_execution_review": "NONE",
+  "protocol_manifest_path": "r126/PROTOCOL.sha256",
+  "source_manifest_path": "r126/SOURCE.sha256",
+  "gate_freeze_path": "r126/holdout/GATE_FROZEN.sha256",
+  "gate_resource_log": "r126/holdout/GATE_RESOURCE_LOG.json",
+  "gate_budget_path": "r126/budgets/GATE_BUDGET.json",
+  "verdict": "GATE NO-GO: 5/8 plants recovered (need >= 6): 94, 90, 97, 96, 90 letters; misses 80 (U, Carter), 3 (U, Tom Sawyer; T -452.78 below theta) and 84 (G, Carter); true cell on top for 8/8; 4/4 nulls below theta (max -466.68); 0 witness failures. K4 NOT run. As pre-committed, the S123 line on K4 ends pending review"
+}
