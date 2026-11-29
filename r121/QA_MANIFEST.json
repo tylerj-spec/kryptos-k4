@@ -1,7 +1,7 @@
 {
   "schema": "k4-qa-v2",
   "mode": "crib_assisted",
-  "stage": "gate",
+  "stage": "frozen",
   "hypothesis": "K4 is enciphered as y(c_n) = x(p_n) + k_n (mod 26) with FREE plaintext and cipher alphabets and a key from an affine linear recurrence of order <= 2 (k_n = a1 k_{n-1} + a2 k_{n-2} + d from the first crib position on); exact compatibility of the 24 published letters decided COMPLETELY per coefficient vector by enumerating every key state with an injectivity search (C121), all equations kept or one set aside; primary: R116's 8 OPEN order-2 vectors; secondary: all 702 order <= 2 vectors.",
   "not_excluded": "FEASIBLE vectors; orders 3 and above; recurrences mod 10; nonlinear, restarted or interrupted keys; errors at two or more crib letters; transposition layers; masks that merge two crib letters. Aggregate verdicts and feasible-state counts only; no state, alphabet or plaintext is written.",
   "preregistration_path": "r121/PREREGISTRATION.md",
@@ -33,5 +33,9 @@
   "source_manifest_path": "r121/SOURCE.sha256",
   "gate_freeze_path": "r121/holdout/GATE_FROZEN.sha256",
   "gate_resource_log": "r121/holdout/GATE_RESOURCE_LOG.json",
-  "gate_budget_path": "r121/budgets/GATE_BUDGET.json"
+  "gate_budget_path": "r121/budgets/GATE_BUDGET.json",
+  "freeze_manifest_path": "r121/k4/FROZEN.sha256",
+  "resource_logs": [
+    "r121/k4/TARGET_RESOURCE_LOG.json"
+  ]
 }
