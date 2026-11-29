@@ -1,8 +1,10 @@
-"""R121 complete check C121 (PREREGISTRATION section 2): for a coefficient vector a (order 1 or 2) and every key state
+"""R121 complete check C121 (PREREGISTRATION section 2; Amendment 1 adds a per-state search cap): for a coefficient vector a (order 1 or 2) and every key state
 (k_t0, ..., k_t0+L-1, d), the crib equations y(c_n) - x(p_n) = k_n are joined in a union-find with offsets; a state is
 feasible if the equations are consistent and some choice of component shifts makes x injective on the crib plaintext
 letters and y injective on the crib ciphertext letters (one component's shift fixed by the global shift symmetry)."""
 import itertools
+
+NODE_CAP = 100000      # Amendment 1: backtracking nodes per state; a capped state is UNDECIDED, never infeasible
 
 
 def keys_at(a, t0, last, state):
@@ -14,7 +16,9 @@ def keys_at(a, t0, last, state):
     return {t0 + i: v for i, v in enumerate(ks)}
 
 
-def feasible_state(ct, hyp, Q, kv):
+def feasible_state(ct, hyp, Q, kv, cap=None):
+    """True, False, or None when the component-shift search exceeds the node cap (UNDECIDED)."""
+    cap = NODE_CAP if cap is None else cap
     parent, pot = {}, {}
 
     def find(u):
@@ -51,11 +55,18 @@ def feasible_state(ct, hyp, Q, kv):
     if any(len(set(v)) < len(v) for v in cx + cy):
         return False
     usedx, usedy = set(cx[0]), set(cy[0])
+    nodes = [0]
+
+    class Capped(Exception):
+        pass
 
     def bt(j):
         if j == len(cl):
             return True
         for r in range(26):
+            nodes[0] += 1
+            if nodes[0] > cap:
+                raise Capped()
             vx = [(r + p) % 26 for p in cx[j]]
             vy = [(r + p) % 26 for p in cy[j]]
             if usedx.isdisjoint(vx) and usedy.isdisjoint(vy):
@@ -67,29 +78,54 @@ def feasible_state(ct, hyp, Q, kv):
                 usedy.difference_update(vy)
         return False
 
-    return bt(1)
+    try:
+        return bt(1)
+    except Capped:
+        return None
 
 
 def decide(ct, hyp, a, drop=None, count=False):
-    """(feasible, number of feasible states counted; with count=False the search stops at the first)."""
+    """(feasible, feasible states counted, undecided states); with count=False the search stops at the first feasible
+    state. A vector is infeasible only if every state is decided infeasible."""
     Qall = sorted(hyp)
     t0, last = Qall[0], Qall[-1]
     Q = [n for n in Qall if n != drop]
-    nf = 0
+    nf = nu = 0
     for state in itertools.product(range(26), repeat=len(a) + 1):
-        if feasible_state(ct, hyp, Q, keys_at(a, t0, last, state)):
+        r = feasible_state(ct, hyp, Q, keys_at(a, t0, last, state))
+        if r is None:
+            nu += 1
+        elif r:
             nf += 1
             if not count:
-                return True, nf
-    return nf > 0, nf
+                return True, nf, nu
+    return nf > 0, nf, nu
 
 
 def verdict(ct, hyp, a, with_drop=True):
-    if decide(ct, hyp, a)[0]:
+    """FEASIBLE, EXCL, EXCL_DROP or UNDECIDED (no feasible state found but some state capped)."""
+    f, _, nu = decide(ct, hyp, a)
+    if f:
         return "FEASIBLE"
+    if nu:
+        return "UNDECIDED"
     if not with_drop:
         return "EXCL"
     for q in sorted(hyp):
-        if decide(ct, hyp, a, drop=q)[0]:
+        fq, _, nuq = decide(ct, hyp, a, drop=q)
+        if fq or nuq:
             return "EXCL"
     return "EXCL_DROP"
+
+
+def feasible_states(ct, hyp, a, limit=None):
+    """The feasible key states of vector a (all equations kept), in enumeration order, up to limit."""
+    Qall = sorted(hyp)
+    t0, last = Qall[0], Qall[-1]
+    out = []
+    for state in itertools.product(range(26), repeat=len(a) + 1):
+        if feasible_state(ct, hyp, Qall, keys_at(a, t0, last, state)):
+            out.append(state)
+            if limit and len(out) >= limit:
+                break
+    return out

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""R121 sealed synthetic gate (PREREGISTRATION section 3). Synthetic only: reads no K4 file and no published letter or
+"""R121 sealed synthetic gate (PREREGISTRATION section 3, with Amendment 1's per-state G3). Synthetic only: reads no K4 file and no published letter or
 position. Usage: python3 -I r121/gate121.py OUT.json"""
 import hashlib
+import itertools
 import json
 import random
 import sys
@@ -23,7 +24,7 @@ SOURCES = ("complete121.py", "ref121.py", "gate121.py", "run_target121.py", "eva
 
 def g1_job(job):
     ct, hyp, h2, a = job
-    return C.verdict(ct, hyp, a, with_drop=False) != "FEASIBLE", C.verdict(ct, h2, a) == "EXCL_DROP"
+    return C.verdict(ct, hyp, a, with_drop=False) == "EXCL", C.verdict(ct, h2, a) == "EXCL_DROP"
 
 
 def g2_job(job):
@@ -31,10 +32,33 @@ def g2_job(job):
     return vx, C.verdict(ct, hyp, a, with_drop=False)
 
 
+def compare_states(ct, hyp, a, states, drop=None):
+    """(states both implementations decided, disagreements among them, states the reference left undecided)."""
+    Qall = sorted(hyp)
+    t0, last = Qall[0], Qall[-1]
+    Q = [n for n in Qall if n != drop]
+    both = dis = undec = 0
+    for st in states:
+        c = C.feasible_state(ct, hyp, Q, C.keys_at(a, t0, last, st))
+        r = RF.state_feasible(ct, hyp, a, st, drop)
+        if c is None or r is None:
+            undec += r is None
+            continue
+        both += 1
+        dis += c != r
+    return both, dis, undec
+
+
 def g3_job(job):
-    ct, hyp, a, q = job
-    return int(C.decide(ct, hyp, a, count=True) != RF.decide(ct, hyp, a, count=True)) + \
-        int(C.decide(ct, hyp, a, drop=q)[0] != RF.decide(ct, hyp, a, drop=q)[0])
+    """Amendment 1: per-state comparison on every C121-feasible state (up to 200), 200 random states, and 100 random
+    states with one equation dropped."""
+    k, ct, hyp, a, q = job
+    rng = random.Random(SEED * 1000 + k)
+    sp = list(itertools.product(range(26), repeat=len(a) + 1))
+    states = C.feasible_states(ct, hyp, a, limit=200) + rng.sample(sp, 200)
+    b1, d1, u1 = compare_states(ct, hyp, a, states)
+    b2, d2, u2 = compare_states(ct, hyp, a, rng.sample(sp, 100), drop=q)
+    return b1 + b2, d1 + d2, u1 + u2, len(states) + 100
 
 
 def main():
@@ -73,7 +97,7 @@ def main():
         K = X.Checker(ct, hyp)
         cand = [(rng.randrange(26), rng.randrange(26)) for _ in range(40)]
         opens = [a for a in cand if K.verdict(a) == "OPEN"]
-        j3.append((ct, hyp, opens[0] if opens else cand[0], rng.choice(sorted(hyp))))
+        j3.append((len(j3), ct, hyp, opens[0] if opens else cand[0], rng.choice(sorted(hyp))))
     with mp.get_context("fork").Pool(3) as pool:
         r1 = list(pool.imap(g1_job, j1))
         r2 = list(pool.imap(g2_job, j2))
@@ -83,10 +107,14 @@ def main():
                            "pass": unsound == 0 and drop_unsound == 0}
     viol = sum(vx != "OPEN" and vc == "FEASIBLE" for vx, vc in r2)
     rep["G2_implication"] = {"cells": len(r2), "x115_excl_but_c121_feasible": viol,
+                             "c121_undecided": sum(vc == "UNDECIDED" for _, vc in r2),
                              "x115_open": sum(vx == "OPEN" for vx, _ in r2),
                              "x115_open_c121_excl": sum(vx == "OPEN" and vc == "EXCL" for vx, vc in r2),
                              "pass": viol == 0}
-    rep["G3_two_implementations"] = {"cells": len(r3), "disagreements": sum(r3), "pass": sum(r3) == 0}
+    both, dis, undec, tot = (sum(x[i] for x in r3) for i in range(4))
+    rep["G3_two_implementations"] = {"cells": len(r3), "states_compared": tot, "states_both_decided": both,
+                                     "reference_undecided": undec, "disagreements": dis,
+                                     "pass": dis == 0 and both >= 0.9 * tot}
 
     rep["status"] = "COMPLETE"
     rep["gate_verdict"] = "GO" if all(rep[g]["pass"] for g in ("G1_soundness", "G2_implication",

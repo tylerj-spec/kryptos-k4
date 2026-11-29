@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """R121 target (PREREGISTRATION section 4). Runs once, only after the gate's GO and its freeze are committed and pushed.
-K4 only: the complete check C121 on all 702 order <= 2 vectors (exact), with DROP for the vectors X115 had not excluded
+K4 only: the complete check C121 (with Amendment 1's per-state cap) on all 702 order <= 2 vectors (exact), with DROP for the vectors X115 had not excluded
 at DROP, and feasible-state counts for R116's 8 OPEN vectors. Writes verdicts and counts only.
 Usage: python3 -I r121/run_target121.py --out-dir r121/k4"""
 import argparse
@@ -96,16 +96,23 @@ CT, OBS = None, None
 def run_vector(job):
     key, x115_verdict, primary = job
     a = tuple(int(t) for t in key.split(","))
-    feasible, nf = C.decide(CT, OBS, a, count=primary)
-    out = {"vector": key, "x115": x115_verdict, "c121": "FEASIBLE" if feasible else "EXCL"}
+    feasible, nf, nu = C.decide(CT, OBS, a, count=primary)
+    out = {"vector": key, "x115": x115_verdict,
+           "c121": "FEASIBLE" if feasible else "UNDECIDED" if nu else "EXCL", "undecided_states": nu}
     if primary:
         out["feasible_states"] = nf
-    if feasible:
+    if out["c121"] != "EXCL":
         out["c121_drop"] = "NOT_EXCLUDED"
     elif x115_verdict == "EXCL_DROP":
         out["c121_drop"] = "IMPLIED_BY_X115"
     else:
-        out["c121_drop"] = "EXCL" if any(C.decide(CT, OBS, a, drop=q)[0] for q in sorted(OBS)) else "EXCL_DROP"
+        excl_all = True
+        for q in sorted(OBS):
+            fq, _, nuq = C.decide(CT, OBS, a, drop=q)
+            if fq or nuq:
+                excl_all = False
+                break
+        out["c121_drop"] = "EXCL_DROP" if excl_all else "EXCL"
     return out
 
 
