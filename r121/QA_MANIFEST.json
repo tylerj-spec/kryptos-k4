@@ -1,0 +1,43 @@
+{
+  "schema": "k4-qa-v2",
+  "mode": "crib_assisted",
+  "stage": "frozen",
+  "hypothesis": "K4 is enciphered as y(c_n) = x(p_n) + k_n (mod 26) with FREE plaintext and cipher alphabets and a key from an affine linear recurrence of order <= 2 (k_n = a1 k_{n-1} + a2 k_{n-2} + d from the first crib position on); exact compatibility of the 24 published letters decided COMPLETELY per coefficient vector by enumerating every key state with an injectivity search (C121), all equations kept or one set aside; primary: R116's 8 OPEN order-2 vectors; secondary: all 702 order <= 2 vectors.",
+  "not_excluded": "FEASIBLE vectors; orders 3 and above; recurrences mod 10; nonlinear, restarted or interrupted keys; errors at two or more crib letters; transposition layers; masks that merge two crib letters. Aggregate verdicts and feasible-state counts only; no state, alphabet or plaintext is written.",
+  "preregistration_path": "r121/PREREGISTRATION.md",
+  "preregistration_commit": "6f72770c7049b0289631c87b94f86621a94b6312",
+  "preregistration_sha256": "a3ea6e4584c05d0db242a80ed3a8750810e4cce83e9fd90835578e4df3a2e65f",
+  "synthetic_gate_path": "r121/holdout/GATE.json",
+  "gate_verdict": "GO",
+  "gate_type": "EXACT_CHECKER_CORRECTNESS",
+  "blind_recovery_certified": false,
+  "solver_inputs": [],
+  "resource_budget": {
+    "max_wall_seconds": 3600,
+    "max_cpu_seconds": 10800,
+    "max_ram_mb": 2048,
+    "max_candidates": 1,
+    "max_retries": 0,
+    "max_decoded_candidates": 0,
+    "max_surviving_setting_outputs": 0,
+    "max_aggregate_records": 1
+  },
+  "schema_compatibility": "As R108/R116: the legacy schema requires a positive max_candidates; the binding limits are max_decoded_candidates=0 and max_surviving_setting_outputs=0. Feasible-state counts are aggregates; no state is written.",
+  "resource_semantics": "audit/run_bounded_agg.py; aggregate wall, CPU and sampled RSS over the job's process group (3 workers); zero retries. Gate budget in r121/budgets/GATE_BUDGET.json.",
+  "notes": "Proposal P10 (audit/ROLLING_QUEUE.md), started on Tyler's 29 Nov 2026 'Yes, start'. Type B exact scope. No K4 input until the gate is GO and pushed. Gate run 1 INCOMPLETE (wall budget; reference count exponential on some states; e42daad). Amendment 1 (under Tyler's standing instruction 'Please always go with recommended'): per-state cap with UNDECIDED, per-state G3 and cross-check comparisons; gate run 2 with the same seed and budget.",
+  "independent_execution_review": "NONE",
+  "protocol_manifest_path": "r121/PROTOCOL.sha256",
+  "amendments": [
+    "r121/AMENDMENT_1.md"
+  ],
+  "source_manifest_path": "r121/SOURCE.sha256",
+  "gate_freeze_path": "r121/holdout/GATE_FROZEN.sha256",
+  "gate_resource_log": "r121/holdout/GATE_RESOURCE_LOG.json",
+  "gate_budget_path": "r121/budgets/GATE_BUDGET.json",
+  "freeze_manifest_path": "r121/k4/FROZEN.sha256",
+  "resource_logs": [
+    "r121/k4/TARGET_RESOURCE_LOG.json",
+    "r121/k4/CROSSCHECK_RESOURCE_LOG.json"
+  ],
+  "verdict": "Order 1 EXCLUDED_DROP (26/26); order 2 PARTIAL: 668/676 excluded (470 at DROP), R116's 8 OPEN vectors decided FEASIBLE (312-1,248 consistent key states = 1-4 classes up to the 312-fold symmetry); 0 undecided; reference cross-check 0/26,248 disagreements"
+}

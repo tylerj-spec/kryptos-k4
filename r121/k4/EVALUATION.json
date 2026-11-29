@@ -1,0 +1,89 @@
+{
+ "stop_condition_x115_excluded_but_feasible": [],
+ "per_order": {
+  "1": {
+   "vectors": 26,
+   "c121_feasible": 0,
+   "c121_undecided": 0,
+   "undecided_vectors": [],
+   "c121_excl_exact": 26,
+   "excl_drop_level": 26,
+   "family_verdict": "EXCLUDED_DROP",
+   "feasible_vectors": [],
+   "x115_open_now_excl": 0,
+   "x115_exact_only_now_drop": 0
+  },
+  "2": {
+   "vectors": 676,
+   "c121_feasible": 8,
+   "c121_undecided": 0,
+   "undecided_vectors": [],
+   "c121_excl_exact": 668,
+   "excl_drop_level": 470,
+   "family_verdict": "PARTIAL",
+   "feasible_vectors": [
+    "11,20",
+    "21,19",
+    "21,6",
+    "22,7",
+    "24,7",
+    "8,19",
+    "8,6",
+    "9,20"
+   ],
+   "x115_open_now_excl": 0,
+   "x115_exact_only_now_drop": 0
+  }
+ },
+ "primary_8": {
+  "11,20": {
+   "c121": "FEASIBLE",
+   "feasible_states": 624,
+   "undecided_states": 0,
+   "c121_drop": "NOT_EXCLUDED"
+  },
+  "21,19": {
+   "c121": "FEASIBLE",
+   "feasible_states": 312,
+   "undecided_states": 0,
+   "c121_drop": "NOT_EXCLUDED"
+  },
+  "21,6": {
+   "c121": "FEASIBLE",
+   "feasible_states": 1248,
+   "undecided_states": 0,
+   "c121_drop": "NOT_EXCLUDED"
+  },
+  "22,7": {
+   "c121": "FEASIBLE",
+   "feasible_states": 312,
+   "undecided_states": 0,
+   "c121_drop": "NOT_EXCLUDED"
+  },
+  "24,7": {
+   "c121": "FEASIBLE",
+   "feasible_states": 312,
+   "undecided_states": 0,
+   "c121_drop": "NOT_EXCLUDED"
+  },
+  "8,19": {
+   "c121": "FEASIBLE",
+   "feasible_states": 624,
+   "undecided_states": 0,
+   "c121_drop": "NOT_EXCLUDED"
+  },
+  "8,6": {
+   "c121": "FEASIBLE",
+   "feasible_states": 1248,
+   "undecided_states": 0,
+   "c121_drop": "NOT_EXCLUDED"
+  },
+  "9,20": {
+   "c121": "FEASIBLE",
+   "feasible_states": 312,
+   "undecided_states": 0,
+   "c121_drop": "NOT_EXCLUDED"
+  }
+ },
+ "aggregates_sha256": "89122b1ad51ac86cdaf75550fc8e83abffe021617780fc4ddf5017a5de068d38"
+}
