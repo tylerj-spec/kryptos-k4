@@ -5,7 +5,7 @@
   "hypothesis": "K4 is enciphered as y(c_n) = x(p_n) + k_n (mod 26) with FREE plaintext and cipher alphabets and a key from an affine linear recurrence of order <= 2 (k_n = a1 k_{n-1} + a2 k_{n-2} + d from the first crib position on); exact compatibility of the 24 published letters decided COMPLETELY per coefficient vector by enumerating every key state with an injectivity search (C121), all equations kept or one set aside; primary: R116's 8 OPEN order-2 vectors; secondary: all 702 order <= 2 vectors.",
   "not_excluded": "FEASIBLE vectors; orders 3 and above; recurrences mod 10; nonlinear, restarted or interrupted keys; errors at two or more crib letters; transposition layers; masks that merge two crib letters. Aggregate verdicts and feasible-state counts only; no state, alphabet or plaintext is written.",
   "preregistration_path": "r121/PREREGISTRATION.md",
-  "preregistration_commit": "PENDING",
+  "preregistration_commit": "6f72770c7049b0289631c87b94f86621a94b6312",
   "preregistration_sha256": "a3ea6e4584c05d0db242a80ed3a8750810e4cce83e9fd90835578e4df3a2e65f",
   "synthetic_gate_path": "r121/holdout/GATE.json",
   "gate_verdict": "GO",
@@ -36,6 +36,8 @@
   "gate_budget_path": "r121/budgets/GATE_BUDGET.json",
   "freeze_manifest_path": "r121/k4/FROZEN.sha256",
   "resource_logs": [
-    "r121/k4/TARGET_RESOURCE_LOG.json"
-  ]
+    "r121/k4/TARGET_RESOURCE_LOG.json",
+    "r121/k4/CROSSCHECK_RESOURCE_LOG.json"
+  ],
+  "verdict": "Order 1 EXCLUDED_DROP (26/26); order 2 PARTIAL: 668/676 excluded (470 at DROP), R116's 8 OPEN vectors decided FEASIBLE (312-1,248 consistent key states = 1-4 classes up to the 312-fold symmetry); 0 undecided; reference cross-check 0/26,248 disagreements"
 }

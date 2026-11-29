@@ -1,0 +1,41 @@
+name: R121 complete order <= 2 linear-recurrence decision on K4 (freeze check, full recount, cross-check)
+on:
+  pull_request:
+    paths:
+      - "r121/**"
+      - ".github/workflows/r121-linrec-complete.yml"
+permissions:
+  contents: read
+jobs:
+  r121-recount:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: "Registration, source, gate and target freeze manifests"
+        run: |
+          sha256sum -c r121/PROTOCOL.sha256
+          sha256sum -c r121/SOURCE.sha256
+          sha256sum -c r121/holdout/GATE_FROZEN.sha256
+          sha256sum -c r121/k4/FROZEN.sha256
+      - name: "Recount all 702 vectors from the frozen inputs, then re-derive the decision and the cross-check"
+        run: |
+          python3 -I - <<'PY'
+          import json, sys, multiprocessing as mp
+          sys.path[:0] = ["r121"]
+          import run_target121 as T
+          T.CT, T.OBS = T.k4_ciphertext(), T.observations()
+          agg = json.load(open("r121/k4/AGGREGATES.json"))["vectors"]
+          jobs = [(r["vector"], r["x115"], "feasible_states" in r) for r in agg]
+          with mp.get_context("fork").Pool(2) as pool:
+              got = list(pool.imap(T.run_vector, jobs))
+          assert got == agg, [g["vector"] for g, w in zip(got, agg) if g != w][:5]
+          print("R121 recount identical: 702 vectors")
+          PY
+          python3 -I r121/evaluate121.py /tmp/E121.json
+          cmp /tmp/E121.json r121/k4/EVALUATION.json
+          python3 -I r121/crosscheck121.py /tmp/X121.json
+          cmp /tmp/X121.json r121/k4/CROSSCHECK.json
