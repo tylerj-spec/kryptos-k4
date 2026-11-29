@@ -1,0 +1,2 @@
+{"config": {"config": "D2", "w_QV": 0.5, "k3": 10, "r4": 6, "polish": false}, "summary": {"U": {"plants": 40, "ge90": 31, "exact": 18, "witness_failures": 0, "lost_at": {"annealer": 3, "stage3": 3, "scorer": 2, "stage2": 1}}, "G": {"plants": 40, "ge90": 5, "exact": 0, "witness_failures": 0, "lost_at": {"scorer": 28, "annealer": 1, "stage3": 5, "stage2": 1}}}, "dev_score": 23}
+COMPLETE: 221.215 s wall, 644.811 s CPU, aggregate peak 1017.6 MB
