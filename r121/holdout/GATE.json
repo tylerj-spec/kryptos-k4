@@ -1,0 +1,40 @@
+{
+ "round": "R121",
+ "gate_type": "EXACT_CHECKER_CORRECTNESS",
+ "seed": 1210901,
+ "workers": 3,
+ "G1_soundness": {
+  "plants": 200,
+  "true_vector_excluded": 0,
+  "wrong_letter_excl_drop": 0,
+  "pass": true
+ },
+ "G2_implication": {
+  "cells": 600,
+  "x115_excl_but_c121_feasible": 0,
+  "c121_undecided": 0,
+  "x115_open": 138,
+  "x115_open_c121_excl": 31,
+  "pass": true
+ },
+ "G3_two_implementations": {
+  "cells": 30,
+  "states_compared": 12800,
+  "states_both_decided": 12602,
+  "reference_undecided": 198,
+  "disagreements": 0,
+  "pass": true
+ },
+ "status": "COMPLETE",
+ "gate_verdict": "GO",
+ "wall_s": 196.61,
+ "cpu_s_parent": 0.83,
+ "source_sha256": {
+  "complete121.py": "9c30ce8b49e0fc0c042a17b256924ab93e82b73afff86a7ccd135f4ba2f01b23",
+  "ref121.py": "473e985e5fde71c6130308870a3a8b2a495df06e6ec0656dabfdb712e134b34a",
+  "gate121.py": "f0c92e4c33805f52a674983699821f7a3bc438756bdd36536cfff7421926340d",
+  "run_target121.py": "4eaf0ad9dbd4f296ace4fcaf44e7f9f6fce347b98e9ecf09247f857fd94f83bd",
+  "evaluate121.py": "bd1849163f86af2892bed9fbc1d9a55f70e29bb2acef285fd8c92df0922fae35",
+  "crosscheck121.py": "a4c7c6c95e969cf6ad793a6453088d468773187acc99773af6d2ea215a573c62"
+ }
+}

@@ -1,0 +1,2 @@
+GO {"G1_soundness": {"plants": 200, "true_vector_excluded": 0, "wrong_letter_excl_drop": 0, "pass": true}, "G2_implication": {"cells": 600, "x115_excl_but_c121_feasible": 0, "c121_undecided": 0, "x115_open": 138, "x115_open_c121_excl": 31, "pass": true}, "G3_two_implementations": {"cells": 30, "states_compared": 12800, "states_both_decided": 12602, "reference_undecided": 198, "disagreements": 0, "pass": true}}
+COMPLETE: 196.83 s wall, 573.392 s CPU, aggregate peak 120.5 MB
