@@ -1,0 +1,45 @@
+name: R123 portfolio development (hash checks, selection recompute, paired re-solve)
+on:
+  pull_request:
+    paths:
+      - "r123/**"
+      - ".github/workflows/r123-dev.yml"
+permissions:
+  contents: read
+jobs:
+  r123-recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python3 -m pip install "numpy>=1.26,<3"
+      - name: "Registration, source and output manifests"
+        run: |
+          sha256sum -c r123/PROTOCOL.sha256
+          sha256sum -c r123/SOURCE.sha256
+          sha256sum -c r123/dev/OUTPUTS.sha256
+      - name: "Recompute the selection; rebuild the plants; re-solve the first 4 plants with both searches"
+        run: |
+          python3 -I r123/select123.py r123/dev/RESULTS.json /tmp/SEL.json
+          cmp /tmp/SEL.json r123/dev/SELECTION.json
+          python3 -I - <<'PY'
+          import json, sys
+          sys.path[:0] = ["r123"]
+          import dev123 as M
+          rep = json.load(open("r123/dev/RESULTS.json"))
+          M.load()
+          ps, rejected = M.plants()
+          assert rejected == rep["windows_rejected"] and len(ps) == len(rep["rows"]) == 80
+          assert all(p["pt"] == r["pt"] for p, r in zip(ps, rep["rows"]))
+          grams = M.r120_grams()
+          assert all(M.fresh({"x": p["pt"]}, grams) for p in ps)
+          for i in range(4):
+              assert M.solve_one((i, ps[i])) == rep["rows"][i], i
+          print("R123: selection recomputed; 80 plants rebuilt and fresh; 4 plants re-solved identically (A and B)")
+          PY
