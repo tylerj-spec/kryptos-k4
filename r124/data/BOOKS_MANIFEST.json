@@ -1,0 +1,25 @@
+{
+ "books": [
+  {
+   "repo": "The-Scarlet-Letter_33",
+   "file": "33.txt",
+   "sha256": "2341afcae7b06db1c80549fd700ddf10e8af12ca8e774c4747840a9ab8e81a14",
+   "tokens": 88316,
+   "letters": 383659
+  },
+  {
+   "repo": "The-Red-Badge-of-Courage_73",
+   "file": "73.txt",
+   "sha256": "aadac535f76335db71afb196055b6f5ffedbd5257a8d2b9a49cbd7b3bf226ed0",
+   "tokens": 50323,
+   "letters": 201874
+  },
+  {
+   "repo": "The-Wonderful-Wizard-of-Oz_55",
+   "file": "55.txt",
+   "sha256": "18274f31ae11aea07ea9b4f707998636c6f75d784c60d7e8fea0b4d5c2d77af6",
+   "tokens": 41885,
+   "letters": 158634
+  }
+ ]
+}
