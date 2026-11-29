@@ -1,0 +1,87 @@
+{
+ "configs": {
+  "V1": {
+   "config": {
+    "config": "V1",
+    "w": null,
+    "k3": 10,
+    "r4": 6,
+    "polish": false
+   },
+   "U_exact": 15,
+   "U_ge90": 33,
+   "G_ge90": 6,
+   "dev_score": 21,
+   "witness_failures": 0,
+   "eligible": false
+  },
+  "D1": {
+   "config": {
+    "config": "D1",
+    "w_QV": 1.0,
+    "k3": 10,
+    "r4": 6,
+    "polish": false
+   },
+   "U_exact": 7,
+   "U_ge90": 24,
+   "G_ge90": 20,
+   "dev_score": 27,
+   "witness_failures": 0,
+   "eligible": false
+  },
+  "D2": {
+   "config": {
+    "config": "D2",
+    "w_QV": 0.5,
+    "k3": 10,
+    "r4": 6,
+    "polish": false
+   },
+   "U_exact": 18,
+   "U_ge90": 31,
+   "G_ge90": 5,
+   "dev_score": 23,
+   "witness_failures": 0,
+   "eligible": true
+  },
+  "D3": {
+   "config": {
+    "config": "D3",
+    "w_QV": 0.75,
+    "k3": 10,
+    "r4": 6,
+    "polish": false
+   },
+   "U_exact": 12,
+   "U_ge90": 30,
+   "G_ge90": 17,
+   "dev_score": 29,
+   "witness_failures": 0,
+   "eligible": false
+  },
+  "D4": {
+   "config": {
+    "config": "D4",
+    "mixture": "probability",
+    "a_QP": 0.5,
+    "k3": 10,
+    "r4": 6,
+    "polish": false
+   },
+   "U_exact": 11,
+   "U_ge90": 28,
+   "G_ge90": 18,
+   "dev_score": 29,
+   "witness_failures": 0,
+   "eligible": false
+  }
+ },
+ "selected": "D2",
+ "targets": {
+  "G_ge90_at_least_20": false,
+  "U_ge90_at_least_31": true,
+  "U_exact_at_least_13": true
+ },
+ "verdict": "NO_DEV_PASS"
+}
