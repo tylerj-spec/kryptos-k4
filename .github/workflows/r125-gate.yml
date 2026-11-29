@@ -1,0 +1,49 @@
+name: R125 blind K4 run gate (hash checks, gate item rebuild, NO-GO recompute, no K4 output)
+on:
+  pull_request:
+    paths:
+      - "r125/**"
+      - ".github/workflows/r125-gate.yml"
+permissions:
+  contents: read
+jobs:
+  r125-recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python3 -m pip install "numpy>=1.26,<3"
+      - name: "Registration, source and gate freeze"
+        run: |
+          sha256sum -c r125/PROTOCOL.sha256
+          sha256sum -c r125/SOURCE.sha256
+          sha256sum -c r125/holdout/GATE_FROZEN.sha256
+      - name: "Rebuild the gate items; recompute the gate checks; confirm no K4 output"
+        run: |
+          test ! -e r125/k4
+          python3 -I - <<'PY'
+          import json, sys
+          sys.path[:0] = ["r125", "r124"]
+          import gate125 as G, common125 as K
+          g = json.load(open("r125/holdout/GATE.json"))
+          its = G.items()
+          assert [i["ct"] for i in its] == [r["ct"] for r in g["rows"]]
+          th = K.theta()
+          plants = [r for r in g["rows"] if r["kind"] == "plant"]
+          nulls = [r for r in g["rows"] if r["kind"] != "plant"]
+          checks = {"plants_top_true_cell_ge90_above_theta": all(r["right_cell"] and r.get("top_letters", 0) >= 90
+                                                                   and r["T"] >= th for r in plants),
+                    "nulls_below_theta": all(r["T"] < th for r in nulls),
+                    "picked_outputs_witnessed": all(c["pick"] is None or c["srch" + c["pick"]]["witness_ok"]
+                                                    for r in g["rows"] for c in r["cells"])}
+          assert checks == g["checks"] and g["gate_verdict"] == ("GO" if all(checks.values()) else "NO-GO")
+          qa = json.load(open("r125/QA_MANIFEST.json"))
+          assert qa["gate_verdict"] == g["gate_verdict"] == "NO-GO"
+          print("R125: gate items rebuilt; checks and NO-GO recomputed; no K4 output exists")
+          PY
