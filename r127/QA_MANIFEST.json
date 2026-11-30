@@ -1,7 +1,7 @@
 {
   "schema": "k4-qa-v2",
   "mode": "blind",
-  "stage": "gate",
+  "stage": "frozen",
   "hypothesis": "K4 is in R111's family (two-free-alphabet plaintext autokey with F = A; A free, B in {AZ, KRY}, L 1-5) with English or library-type respelled English plaintext; R124's validated S123, run blind on all 20 cells, finds a plaintext whose D4 score reaches R124's theta (-434.9493) and out-scores the identical search on 30 letter-shuffles of K4. Gate bars set from S123's pooled blind record: detection >= 6/8 (P = 0.97) and full recovery >= 4/8 (P = 0.95).",
   "not_excluded": "Nothing is excluded: NO_SIGNAL is not an exclusion. Not covered: B outside the list, lags above 5, F other than A, transposition or other layers, non-English plaintext, respellings outside R124's scope; genuine text scoring below theta (e.g. dialect) is reported via the null-only flag.",
   "preregistration_path": "r127/PREREGISTRATION.md",
@@ -28,5 +28,9 @@
   "source_manifest_path": "r127/SOURCE.sha256",
   "gate_freeze_path": "r127/holdout/GATE_FROZEN.sha256",
   "gate_resource_log": "r127/holdout/GATE_RESOURCE_LOG.json",
-  "gate_budget_path": "r127/budgets/GATE_BUDGET.json"
+  "gate_budget_path": "r127/budgets/GATE_BUDGET.json",
+  "freeze_manifest_path": "r127/k4/FROZEN.sha256",
+  "resource_logs": [
+    "r127/TARGET_RESOURCE_LOG.json"
+  ]
 }
