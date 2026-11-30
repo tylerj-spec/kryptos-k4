@@ -29,3 +29,12 @@ Independent review: NONE. One model (Claude Code) built and ran it. Audit group 
    post-freeze cross-check re-decided all 1,572 K4 exclusions with the DFS.
 4. **No-power routes.** For 11 of 26 routes, route-then-Slidefair leaves fewer than 2 known pairs. Those routes are
    untested, not cleared.
+5. **Manifest correction.** The QA manifest's `max_candidates` was registered as 0, which the guardrail checker
+   rejects. It is corrected to the exclusion-only convention of R117, R119 and R121:
+   - `max_candidates` 1;
+   - `max_decoded_candidates` 0;
+   - `max_surviving_setting_outputs` 0;
+   - `max_aggregate_records` 26.
+
+   The round decoded nothing and wrote 26 per-route aggregate records. The frozen budget files under `r128/budgets/`
+   still say 0. The bounded runner does not enforce that field.
