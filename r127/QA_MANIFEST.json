@@ -1,0 +1,28 @@
+{
+  "schema": "k4-qa-v2",
+  "mode": "blind",
+  "stage": "preregistered",
+  "hypothesis": "K4 is in R111's family (two-free-alphabet plaintext autokey with F = A; A free, B in {AZ, KRY}, L 1-5) with English or library-type respelled English plaintext; R124's validated S123, run blind on all 20 cells, finds a plaintext whose D4 score reaches R124's theta (-434.9493) and out-scores the identical search on 30 letter-shuffles of K4. Gate bars set from S123's pooled blind record: detection >= 6/8 (P = 0.97) and full recovery >= 4/8 (P = 0.95).",
+  "not_excluded": "Nothing is excluded: NO_SIGNAL is not an exclusion. Not covered: B outside the list, lags above 5, F other than A, transposition or other layers, non-English plaintext, respellings outside R124's scope; genuine text scoring below theta (e.g. dialect) is reported via the null-only flag.",
+  "preregistration_path": "r127/PREREGISTRATION.md",
+  "preregistration_commit": "PENDING",
+  "preregistration_sha256": "1eb2f713405e02acc6a2fb7cb4e67c063b933abc12af6020ec55bb0b99337d80",
+  "synthetic_gate_path": "r127/holdout/GATE.json",
+  "gate_verdict": "PENDING",
+  "gate_type": "BLIND_SOLVER_RECOVERY",
+  "blind_recovery_certified": false,
+  "solver_inputs": [
+    "r39/ic_gate/k4_ciphertext.txt"
+  ],
+  "resource_budget": {
+    "max_wall_seconds": 7800,
+    "max_cpu_seconds": 22200,
+    "max_ram_mb": 3072,
+    "max_candidates": 20,
+    "max_retries": 0
+  },
+  "resource_semantics": "audit/run_bounded_agg.py; three jobs (r127/budgets/: gate, target, evaluation and clue check) whose budgets sum to this manifest's; aggregate over 3 worker processes; zero retries.",
+  "notes": "P19, approved by Tyler 30 Nov 2026 ('Do all of them', answering R126's three options): the gate requires both the detection bar and the recovery bar; option 3's 'spend the effort elsewhere' is P12, registered separately. A NO-GO here ends the S123 K4 line for this phase. Provisional on the batch-B audit of R105. Clue check only after the K4 freeze and evaluation are pushed. No external submission.",
+  "independent_execution_review": "NONE",
+  "protocol_manifest_path": "r127/PROTOCOL.sha256"
+}
