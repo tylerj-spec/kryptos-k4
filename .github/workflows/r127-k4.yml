@@ -1,0 +1,45 @@
+name: R127 blind K4 run of S123 (hash checks, gate recompute, evaluation and clue-check recompute)
+on:
+  pull_request:
+    paths:
+      - "r127/**"
+      - ".github/workflows/r127-k4.yml"
+permissions:
+  contents: read
+jobs:
+  r127-recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python3 -m pip install "numpy>=1.26,<3"
+      - name: "Registration, source, gate and K4 freezes"
+        run: |
+          sha256sum -c r127/PROTOCOL.sha256
+          sha256sum -c r127/SOURCE.sha256
+          sha256sum -c r127/holdout/GATE_FROZEN.sha256
+          sha256sum -c r127/k4/FROZEN.sha256
+      - name: "Rebuild the gate items and recompute the GO; recompute the evaluation and the clue check"
+        run: |
+          python3 -I - <<'PY'
+          import json, sys
+          sys.path[:0] = ["r127", "r124"]
+          import gate127 as G, common127 as K
+          g = json.load(open("r127/holdout/GATE.json"))
+          its = G.items()
+          assert [i["ct"] for i in its] == [r["ct"] for r in g["rows"]] and len(its) == 12
+          det, rec, checks, gv = G.verdict(g["rows"], K.theta())
+          assert (det, rec, checks, gv) == (g["plants_detected"], g["plants_recovered"], g["checks"], g["gate_verdict"])
+          assert gv == "GO"
+          print("R127 gate: 12 items rebuilt; detected/recovered sets, checks and GO recomputed")
+          PY
+          python3 -I r127/evaluate127.py /tmp/EV.json
+          cmp /tmp/EV.json r127/k4/EVALUATION.json
+          python3 -I r127/cluecheck127.py /tmp/CC.json
+          cmp /tmp/CC.json r127/k4/CLUE_CHECK.json

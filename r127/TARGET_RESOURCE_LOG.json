@@ -1,0 +1,26 @@
+{
+  "status": "COMPLETE",
+  "reason": null,
+  "exit_code": 0,
+  "wall_seconds": 2961.827,
+  "max_rss_mb": 1172.7,
+  "aggregate_peak_rss_mb": 1172.7,
+  "per_process_peak_rss_mb": 383.3,
+  "cpu_seconds": 8296.091,
+  "samples": 11776,
+  "sample_interval_s": 0.25,
+  "budget": {
+    "max_wall_seconds": 4500,
+    "max_ram_mb": 3072,
+    "max_cpu_seconds": 13500
+  },
+  "semantics": "aggregate over the job's process group: sampled resident memory and CPU time; per-process RLIMIT_AS = max_ram_mb; wall clock of the whole job",
+  "wrapper": "audit/run_bounded_agg.py",
+  "command": [
+    "python3",
+    "-I",
+    "r127/run_target127.py",
+    "--out-dir",
+    "r127/k4"
+  ]
+}

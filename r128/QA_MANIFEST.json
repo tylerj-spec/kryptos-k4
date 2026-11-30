@@ -1,0 +1,40 @@
+{
+  "schema": "k4-qa-v2",
+  "mode": "crib_assisted",
+  "stage": "frozen",
+  "hypothesis": "K4 = route(S3b(P)) (two-free-alphabet plaintext autokey, then one of L161's 26 K3-style routes) or K4 = SF(route(P)) (a route, then free-alphabet Slidefair); exact crib checks (R109's per-cell check on the un-routed ciphertext; R117's X112 scan with the routed hypothesis) decide which (route, cell) combinations are inconsistent with the 24 published letters.",
+  "not_excluded": "Routes outside L161's 26; other autokey forms; structured Slidefair keys beyond X112; two or more wrong letters; masks merging crib letters; further layers. PARTIAL/OPEN cells are consistent, not evidence.",
+  "preregistration_path": "r128/PREREGISTRATION.md",
+  "preregistration_commit": "2be1c540572d2298add8e0e87c24bc57e7c7020c",
+  "preregistration_sha256": "05bb51d437fb13c388c2c4a9aa7cbb43b6cb77d435f61a5f9dadfccf31cd028b",
+  "synthetic_gate_path": "r128/holdout/GATE.json",
+  "gate_verdict": "GO",
+  "gate_type": "EXACT_CHECKER_CORRECTNESS",
+  "blind_recovery_certified": false,
+  "solver_inputs": [
+    "r39/ic_gate/k4_ciphertext.txt"
+  ],
+  "resource_budget": {
+    "max_wall_seconds": 7200,
+    "max_cpu_seconds": 21600,
+    "max_ram_mb": 2048,
+    "max_candidates": 1,
+    "max_retries": 0,
+    "max_decoded_candidates": 0,
+    "max_surviving_setting_outputs": 0,
+    "max_aggregate_records": 26
+  },
+  "resource_semantics": "audit/run_bounded_agg.py; three jobs (r128/budgets/: gate, target, cross-check) whose budgets sum to this manifest's; aggregate over 3 worker processes; zero retries.",
+  "notes": "P12 (F2 ranks 2-3, corrected encryption order), approved by Tyler 30 Nov 2026 ('Do all of them', R126 option 3: another family). EXPLORATORY per L161 (R73-class); the gate is the pilot. Aggregate-only and exclusion-only; isolated from blind recovery.",
+  "independent_execution_review": "NONE",
+  "protocol_manifest_path": "r128/PROTOCOL.sha256",
+  "source_manifest_path": "r128/SOURCE.sha256",
+  "gate_freeze_path": "r128/holdout/GATE_FROZEN.sha256",
+  "gate_resource_log": "r128/holdout/GATE_RESOURCE_LOG.json",
+  "gate_budget_path": "r128/budgets/GATE_BUDGET.json",
+  "freeze_manifest_path": "r128/k4/FROZEN.sha256",
+  "resource_logs": [
+    "r128/TARGET_RESOURCE_LOG.json"
+  ],
+  "verdict": "Part B (route then Slidefair): EXCLUDED_EXACT for 2 routes (k25 first inverse, k49 first inverse), NO_POWER for 11, PARTIAL for 13; Part A (autokey then route): PARTIAL for all 26 (38-104 of 420 checkable cells INCONSISTENT per route; 1,572 pooled, 64 at DROP); no LEAD flag (LEAD_B vacuous as registered); cross-check 0 disagreements"
+}
