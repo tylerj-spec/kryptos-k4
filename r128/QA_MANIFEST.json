@@ -1,0 +1,28 @@
+{
+  "schema": "k4-qa-v2",
+  "mode": "crib_assisted",
+  "stage": "preregistered",
+  "hypothesis": "K4 = route(S3b(P)) (two-free-alphabet plaintext autokey, then one of L161's 26 K3-style routes) or K4 = SF(route(P)) (a route, then free-alphabet Slidefair); exact crib checks (R109's per-cell check on the un-routed ciphertext; R117's X112 scan with the routed hypothesis) decide which (route, cell) combinations are inconsistent with the 24 published letters.",
+  "not_excluded": "Routes outside L161's 26; other autokey forms; structured Slidefair keys beyond X112; two or more wrong letters; masks merging crib letters; further layers. PARTIAL/OPEN cells are consistent, not evidence.",
+  "preregistration_path": "r128/PREREGISTRATION.md",
+  "preregistration_commit": "PENDING",
+  "preregistration_sha256": "05bb51d437fb13c388c2c4a9aa7cbb43b6cb77d435f61a5f9dadfccf31cd028b",
+  "synthetic_gate_path": "r128/holdout/GATE.json",
+  "gate_verdict": "PENDING",
+  "gate_type": "EXACT_CHECKER_CORRECTNESS",
+  "blind_recovery_certified": false,
+  "solver_inputs": [
+    "r39/ic_gate/k4_ciphertext.txt"
+  ],
+  "resource_budget": {
+    "max_wall_seconds": 7200,
+    "max_cpu_seconds": 21600,
+    "max_ram_mb": 2048,
+    "max_candidates": 0,
+    "max_retries": 0
+  },
+  "resource_semantics": "audit/run_bounded_agg.py; three jobs (r128/budgets/: gate, target, cross-check) whose budgets sum to this manifest's; aggregate over 3 worker processes; zero retries.",
+  "notes": "P12 (F2 ranks 2-3, corrected encryption order), approved by Tyler 30 Nov 2026 ('Do all of them', R126 option 3: another family). EXPLORATORY per L161 (R73-class); the gate is the pilot. Aggregate-only and exclusion-only; isolated from blind recovery.",
+  "independent_execution_review": "NONE",
+  "protocol_manifest_path": "r128/PROTOCOL.sha256"
+}
