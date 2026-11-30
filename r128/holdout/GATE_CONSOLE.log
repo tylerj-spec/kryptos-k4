@@ -1,0 +1,2 @@
+GO {"G1_routes": {"routes": 26, "roundtrip_failures": 0, "pass": true}, "G2a_autokey_soundness": {"plants": 104, "no_equations": 43, "inconsistent_true": 0, "excluded_drop_with_one_error": 0, "pass": true}, "G2b_slidefair_soundness": {"plants": 104, "excluded_true": 0, "excluded_drop_with_one_error": 0, "crib_pairs_median": 2, "crib_pairs_max": 11, "pass": true}, "G3_two_implementations": {"cells_per_part": 52, "autokey_both_decided": 9, "autokey_disagreements": 0, "slidefair_disagreements": 0, "pass": true}}
+COMPLETE: 17.632 s wall, 17.139 s CPU, aggregate peak 148.6 MB

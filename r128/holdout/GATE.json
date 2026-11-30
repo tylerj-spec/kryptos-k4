@@ -1,0 +1,42 @@
+{
+ "round": "R128",
+ "gate_type": "EXACT_CHECKER_CORRECTNESS",
+ "seed": 1280901,
+ "G1_routes": {
+  "routes": 26,
+  "roundtrip_failures": 0,
+  "pass": true
+ },
+ "G2a_autokey_soundness": {
+  "plants": 104,
+  "no_equations": 43,
+  "inconsistent_true": 0,
+  "excluded_drop_with_one_error": 0,
+  "pass": true
+ },
+ "G2b_slidefair_soundness": {
+  "plants": 104,
+  "excluded_true": 0,
+  "excluded_drop_with_one_error": 0,
+  "crib_pairs_median": 2,
+  "crib_pairs_max": 11,
+  "pass": true
+ },
+ "G3_two_implementations": {
+  "cells_per_part": 52,
+  "autokey_both_decided": 9,
+  "autokey_disagreements": 0,
+  "slidefair_disagreements": 0,
+  "pass": true
+ },
+ "status": "COMPLETE",
+ "gate_verdict": "GO",
+ "wall_s": 17.27,
+ "cpu_s": 17.0,
+ "source_sha256": {
+  "gate128.py": "afad969e1dd5f9ad80d8bfc9e7cedb0b5cde9f0a513d72ff40e611218faa73b4",
+  "run_target128.py": "1f0f3a242936bb7ae58adae190750d8be3bfd308081ce1a5dec4d287abcb7c38",
+  "evaluate128.py": "fdb27a35dabef4a89be43ca2ee43e1211be9cce1277a8183f246cd1f50a06215",
+  "crosscheck128.py": "5f981b39dca0875e4777db7765320656cd1e56e5172394c0922b0b96ea6f4492"
+ }
+}
