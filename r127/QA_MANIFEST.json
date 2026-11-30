@@ -32,5 +32,6 @@
   "freeze_manifest_path": "r127/k4/FROZEN.sha256",
   "resource_logs": [
     "r127/TARGET_RESOURCE_LOG.json"
-  ]
+  ],
+  "verdict": "NO_SIGNAL: gate GO (7/8 detected, 6/8 recovered); T(K4) -472.25 below theta, rank 20/31 among 30 K4-shuffle nulls; post-freeze clue check: pre-selected candidate 5/24 vs nulls 0-4 (p0 = 1/31, the floor; milestone bar met formally), secondary p 0.26; provisional on the batch-B audit of R105"
 }

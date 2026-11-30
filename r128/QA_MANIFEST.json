@@ -32,5 +32,6 @@
   "freeze_manifest_path": "r128/k4/FROZEN.sha256",
   "resource_logs": [
     "r128/TARGET_RESOURCE_LOG.json"
-  ]
+  ],
+  "verdict": "Part B (route then Slidefair): EXCLUDED_EXACT for 2 routes (k25 first inverse, k49 first inverse), NO_POWER for 11, PARTIAL for 13; Part A (autokey then route): PARTIAL for all 26 (38-104 of 420 checkable cells INCONSISTENT per route; 1,572 pooled, 64 at DROP); no LEAD flag (LEAD_B vacuous as registered); cross-check 0 disagreements"
 }

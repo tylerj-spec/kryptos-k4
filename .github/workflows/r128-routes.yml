@@ -1,0 +1,44 @@
+name: R128 route constructions (hash checks, route round-trip, evaluation recompute)
+on:
+  pull_request:
+    paths:
+      - "r128/**"
+      - ".github/workflows/r128-routes.yml"
+permissions:
+  contents: read
+jobs:
+  r128-recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python3 -m pip install "numpy>=1.26,<3"
+      - name: "Registration, source, gate and K4 freezes"
+        run: |
+          sha256sum -c r128/PROTOCOL.sha256
+          sha256sum -c r128/SOURCE.sha256
+          sha256sum -c r128/holdout/GATE_FROZEN.sha256
+          sha256sum -c r128/k4/FROZEN.sha256
+      - name: "Route round-trips; recompute the evaluation"
+        run: |
+          python3 -I - <<'PY'
+          import json, random, sys
+          sys.path[:0] = ["r119"]
+          import routes119 as RT
+          rs = RT.routes()
+          rng = random.Random(1)
+          for _ in range(20):
+              s = "".join(rng.choice("ABCDEFGHIJKLMNOPQRSTUVWXYZ") for _ in range(97))
+              assert all(RT.unroute(RT.route(s, r["perm"]), r["perm"]) == s for r in rs)
+          g = json.load(open("r128/holdout/GATE.json"))
+          assert g["gate_verdict"] == "GO" and g["G1_routes"]["routes"] == len(rs) == 26
+          print("R128: 26 routes rebuilt; round-trips hold; gate GO recorded")
+          PY
+          python3 -I r128/evaluate128.py /tmp/EV128.json
+          cmp /tmp/EV128.json r128/eval/EVALUATION.json
