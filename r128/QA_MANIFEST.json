@@ -1,7 +1,7 @@
 {
   "schema": "k4-qa-v2",
   "mode": "crib_assisted",
-  "stage": "gate",
+  "stage": "frozen",
   "hypothesis": "K4 = route(S3b(P)) (two-free-alphabet plaintext autokey, then one of L161's 26 K3-style routes) or K4 = SF(route(P)) (a route, then free-alphabet Slidefair); exact crib checks (R109's per-cell check on the un-routed ciphertext; R117's X112 scan with the routed hypothesis) decide which (route, cell) combinations are inconsistent with the 24 published letters.",
   "not_excluded": "Routes outside L161's 26; other autokey forms; structured Slidefair keys beyond X112; two or more wrong letters; masks merging crib letters; further layers. PARTIAL/OPEN cells are consistent, not evidence.",
   "preregistration_path": "r128/PREREGISTRATION.md",
@@ -28,5 +28,9 @@
   "source_manifest_path": "r128/SOURCE.sha256",
   "gate_freeze_path": "r128/holdout/GATE_FROZEN.sha256",
   "gate_resource_log": "r128/holdout/GATE_RESOURCE_LOG.json",
-  "gate_budget_path": "r128/budgets/GATE_BUDGET.json"
+  "gate_budget_path": "r128/budgets/GATE_BUDGET.json",
+  "freeze_manifest_path": "r128/k4/FROZEN.sha256",
+  "resource_logs": [
+    "r128/TARGET_RESOURCE_LOG.json"
+  ]
 }
