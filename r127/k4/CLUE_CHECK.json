@@ -1,0 +1,289 @@
+{
+ "round": "R127",
+ "decision": "NO_SIGNAL",
+ "label": null,
+ "primary": {
+  "K4_top_cell": [
+   "AZ",
+   5,
+   1
+  ],
+  "a0": 5,
+  "null_top_cell_agreements": [
+   2,
+   1,
+   3,
+   1,
+   2,
+   0,
+   3,
+   0,
+   2,
+   1,
+   1,
+   1,
+   1,
+   0,
+   2,
+   2,
+   1,
+   2,
+   1,
+   1,
+   2,
+   2,
+   2,
+   3,
+   1,
+   4,
+   1,
+   2,
+   0,
+   0
+  ],
+  "nulls_at_or_above": 0,
+  "rank": 1,
+  "empirical_p0": 0.0323,
+  "exceeds_every_null": true
+ },
+ "secondary": {
+  "K4_max_any_cell": 5,
+  "null_max_any_cell": [
+   3,
+   6,
+   3,
+   5,
+   5,
+   3,
+   5,
+   4,
+   4,
+   4,
+   5,
+   4,
+   3,
+   3,
+   3,
+   3,
+   3,
+   5,
+   4,
+   4,
+   3,
+   4,
+   4,
+   3,
+   4,
+   4,
+   4,
+   4,
+   5,
+   3
+  ],
+  "nulls_at_or_above": 7,
+  "empirical_p": 0.2581
+ },
+ "expected_by_chance_per_cell": 0.923,
+ "K4_cells": [
+  {
+   "cell": [
+    "AZ",
+    1,
+    1
+   ],
+   "score": -506.3384,
+   "pick": "B",
+   "agreement": 1
+  },
+  {
+   "cell": [
+    "AZ",
+    1,
+    -1
+   ],
+   "score": -525.3867,
+   "pick": "B",
+   "agreement": 3
+  },
+  {
+   "cell": [
+    "AZ",
+    2,
+    1
+   ],
+   "score": -500.7664,
+   "pick": "B",
+   "agreement": 0
+  },
+  {
+   "cell": [
+    "AZ",
+    2,
+    -1
+   ],
+   "score": -496.4642,
+   "pick": "B",
+   "agreement": 3
+  },
+  {
+   "cell": [
+    "AZ",
+    3,
+    1
+   ],
+   "score": -480.0362,
+   "pick": "B",
+   "agreement": 5
+  },
+  {
+   "cell": [
+    "AZ",
+    3,
+    -1
+   ],
+   "score": -504.8354,
+   "pick": "B",
+   "agreement": 2
+  },
+  {
+   "cell": [
+    "AZ",
+    4,
+    1
+   ],
+   "score": -492.5315,
+   "pick": "B",
+   "agreement": 0
+  },
+  {
+   "cell": [
+    "AZ",
+    4,
+    -1
+   ],
+   "score": -481.2612,
+   "pick": "B",
+   "agreement": 3
+  },
+  {
+   "cell": [
+    "AZ",
+    5,
+    1
+   ],
+   "score": -472.2454,
+   "pick": "B",
+   "agreement": 5
+  },
+  {
+   "cell": [
+    "AZ",
+    5,
+    -1
+   ],
+   "score": -494.9283,
+   "pick": "B",
+   "agreement": 1
+  },
+  {
+   "cell": [
+    "KRY",
+    1,
+    1
+   ],
+   "score": -509.881,
+   "pick": "B",
+   "agreement": 3
+  },
+  {
+   "cell": [
+    "KRY",
+    1,
+    -1
+   ],
+   "score": -561.6694,
+   "pick": "B",
+   "agreement": 3
+  },
+  {
+   "cell": [
+    "KRY",
+    2,
+    1
+   ],
+   "score": -506.6497,
+   "pick": "B",
+   "agreement": 2
+  },
+  {
+   "cell": [
+    "KRY",
+    2,
+    -1
+   ],
+   "score": -525.3895,
+   "pick": "B",
+   "agreement": 3
+  },
+  {
+   "cell": [
+    "KRY",
+    3,
+    1
+   ],
+   "score": -497.5114,
+   "pick": "B",
+   "agreement": 2
+  },
+  {
+   "cell": [
+    "KRY",
+    3,
+    -1
+   ],
+   "score": -508.453,
+   "pick": "A",
+   "agreement": 1
+  },
+  {
+   "cell": [
+    "KRY",
+    4,
+    1
+   ],
+   "score": -477.1136,
+   "pick": "B",
+   "agreement": 2
+  },
+  {
+   "cell": [
+    "KRY",
+    4,
+    -1
+   ],
+   "score": -488.5552,
+   "pick": "B",
+   "agreement": 0
+  },
+  {
+   "cell": [
+    "KRY",
+    5,
+    1
+   ],
+   "score": -473.2201,
+   "pick": "B",
+   "agreement": 2
+  },
+  {
+   "cell": [
+    "KRY",
+    5,
+    -1
+   ],
+   "score": -477.6489,
+   "pick": "B",
+   "agreement": 0
+  }
+ ]
+}
