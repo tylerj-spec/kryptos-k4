@@ -1,7 +1,7 @@
 {
   "schema": "k4-qa-v2",
   "mode": "blind",
-  "stage": "gate",
+  "stage": "frozen",
   "hypothesis": "R127's frozen K4 candidate (S123 top cell AZ, L5, sigma +1) agrees with a0 = 5 of the 24 published letters more often than chance: among 300 new letter-shuffles of K4 searched identically by the frozen S123, at most 2 reach a top-cell agreement of 5 or more (p0 <= 0.01, ABOVE_CHANCE); 15 or more (p0 >= 0.05) reads as CHANCE.",
   "not_excluded": "Nothing is excluded. ABOVE_CHANCE would not show that K4 is in R111's family; CHANCE closes this interpretation of R127's agreement.",
   "preregistration_path": "r129/PREREGISTRATION.md",
@@ -28,5 +28,14 @@
   "source_manifest_path": "r129/SOURCE.sha256",
   "gate_freeze_path": "r129/holdout/GATE_FROZEN.sha256",
   "gate_resource_log": "r129/holdout/GATE_RESOURCE_LOG.json",
-  "gate_budget_path": "r129/budgets/GATE_BUDGET.json"
+  "gate_budget_path": "r129/budgets/GATE_BUDGET.json",
+  "freeze_manifest_path": "r129/nulls/FROZEN.sha256",
+  "resource_logs": [
+    "r129/nulls/RESOURCE_LOG_0.json",
+    "r129/nulls/RESOURCE_LOG_1.json",
+    "r129/nulls/RESOURCE_LOG_2.json",
+    "r129/nulls/RESOURCE_LOG_3.json",
+    "r129/nulls/RESOURCE_LOG_4.json",
+    "r129/nulls/RESOURCE_LOG_5.json"
+  ]
 }
