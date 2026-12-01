@@ -1,0 +1,19 @@
+{
+ "round": "R129",
+ "status": "COMPLETE",
+ "checks": {
+  "T_equal": true,
+  "top_cell_equal": true,
+  "all_cells_equal": true
+ },
+ "T": -468.0307,
+ "T_frozen": -468.0307,
+ "gate_verdict": "GO",
+ "wall_s": 395.81,
+ "source_sha256": {
+  "common129.py": "ed875f8d24f4639a1ed451fe89ea3027fd38e7e9b35431b67ffae4d1a9872685",
+  "gate129.py": "e70182979b37582721a64e2f96b95b9e6dbf763c03a3500410837f5cc3f66f54",
+  "run_nulls129.py": "ea5d45425b9f5afa153b4af87cc5074251a20804c61636bcea4ef99e39b2fd2f",
+  "evaluate129.py": "f18035ac03ff79d4cebdecc9307ae7c0189821754c71472645e74b9eb641f6d6"
+ }
+}

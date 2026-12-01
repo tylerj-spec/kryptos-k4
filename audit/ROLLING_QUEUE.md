@@ -64,11 +64,11 @@ validation and complete witnesses, and reconciliation of lag 21 with R71.
 | **P17. stopped at the gate (R125, L213): NO-GO; K4 not run.** Both positive controls put the true cell on top but recovered 86 and 84/97 letters (need >= 90; the dialect plant's true text scores below theta). **Stop condition 1 (missed positive control): reviewed by Tyler, who approved P18 (R126)** (`audit/reviews/R125_RESULT.md`) | R124; 29 Nov review milestone | — |
 | **P18. stopped at the gate (R126, L214): NO-GO; K4 not run; the S123 K4 line ends pending review (pre-committed).** 5/8 controls fully recovered (6 needed); true cell on top 8/8, T >= theta 7/8. Pooled blind record of S123: true cell on top 34/34, detection 31/34, full recovery 24/34; both K4 gates tested full recovery at pass probabilities of about 0.5 (design error, disclosed). Options for the reviewer in `r126/RESULT.md`: a detection gate, a recovery bar at a stated pass probability, or keep the line closed | R125; Tyler 29 Nov | reviewed: Tyler 30 Nov 'Do all of them' (P19, P12) |
 | **P19. done (R127, L215): NO_SIGNAL.** Gate GO (7/8 detected, 6/8 recovered). T(K4) below theta, rank 20/31. Clue check: pre-selected candidate 5/24, above all 30 matched nulls (p0 = 1/31, the floor); secondary p 0.26 | R126; Tyler 30 Nov | — |
-| **P20. Confirmatory null extension for R127's clue agreement (proposed):** run the identical frozen S123 search on 300 new K4 shuffles (new registered seeds) and re-estimate p0 for K4's frozen a0 = 5 against a pre-stated bar (p0 <= 0.01 would merit an independent look; about 0.05 or more reads as chance); about 8 hours of compute | R127 | **review** |
+| **P20. done (R129, L217): INCONCLUSIVE.** 300 new K4 shuffles through the identical frozen S123 search: 5 reach R127's a0 = 5/24 (one reaches 6), so p0 = 6/301 = 0.020, between the registered bars (<= 0.01 above chance; >= 0.05 chance); best over 20 cells p 0.27; T(K4) rank 242/331. Recommended: close this line, with no further null extension | R127; Tyler 1 Dec 'Do 1' | — |
 
 **Standing instruction (Tyler, 28 Nov 2026):** "Please always go with recommended so you are not waiting on me." Claude Code proceeds with its recommended option instead of waiting for approval. The binding constraints still hold (no external submission; registration, gate and freeze discipline; blind rules).
 
-**Audit groups:** C4 = R120–R124 (five rounds; ready for audit). C5 = R125–R128 (four rounds; ready for audit).
+**Audit groups:** C4 = R120–R124 (five rounds; ready for audit). C5 = R125–R128 (four rounds; ready for audit). C6 = R129 (open; one round so far).
 
 ## Fallback tasks (independent of everything above)
 | Item | Status |

@@ -1,4 +1,4 @@
-# Plaintext progress — 30 November 2026
+# Plaintext progress — 1 December 2026
 
 This is the live, plain-language scorecard requested by Tyler: how much actual K4 plaintext recovery has been
 demonstrated, alongside the tests that make a recovery claim credible.
@@ -13,10 +13,10 @@ or use its counts, candidate comparisons or exclusions to tune a future search. 
 |---|---|---|
 | Latest blind attempt on K4 | **R127** (30 Nov 2026): R111's 20 settings, with the validated solver S123, which covers respelled English too | `r127/PREREGISTRATION.md` |
 | Known letters in the correct positions for the candidate chosen before checking them | **5/24** | `r127/k4/CLUE_CHECK.json`, `primary.a0` |
-| Is that above a matched chance baseline? | **Formally yes, at the weakest possible level.** The top candidates of 30 K4 shuffles agree with 0–4 letters (mean about 1.5), giving p₀ = 1/31 ≈ 0.03, the floor of a 30-null test | Same file, `primary` |
-| Highest agreement over all 20 frozen K4 outputs, against the same for each null | **5/24; 7 of 30 nulls reach at least 5** (p = 0.26). Not unusual | Same file, `secondary` |
-| Was the candidate's language score unusual against the identical search on shuffles? | **No.** 19/30 shuffles scored at least as highly (rank 20/31), and K4 is below the acceptance threshold | `r127/k4/EVALUATION.json` |
-| Registered outcome | **NO_SIGNAL**, provisional on the R105 audit | `r127/RESULT.md` |
+| Is that above a matched chance baseline? | **Inconclusive (R129).** The identical search on 300 new K4 shuffles: 5 of their top candidates agree with at least 5 letters, and one with 6 (mean 1.63). So p₀ = 6/301 ≈ 0.020, between the registered bars (≤ 0.01 above chance; ≥ 0.05 chance). This supersedes R127's p₀ = 1/31 from 30 shuffles, which was that test's floor | `r129/eval/EVALUATION.json`, `primary` |
+| Highest agreement over all 20 frozen K4 outputs, against the same for each null | **5/24; 79 of 300 new nulls reach at least 5** (p = 0.27; R127: 7 of 30). Not unusual | `r129/eval/EVALUATION.json`, `secondary` |
+| Was the candidate's language score unusual against the identical search on shuffles? | **No.** 241 of 330 shuffles (R127 and R129) scored at least as highly (rank 242/331), and K4 is below the acceptance threshold | `r127/k4/EVALUATION.json`, `r129/eval/EVALUATION.json` |
+| Registered outcome | **NO_SIGNAL** (R127), provisional on the R105 audit; the clue agreement's confirmatory test is **INCONCLUSIVE** (R129) | `r127/RESULT.md`, `r129/RESULT.md` |
 | Earlier blind attempt | R111 (S105): candidate chosen before checking 1/24; best of its 20 outputs 5/24; no matched baseline | `r111/k4/CLUE_CHECK.json` |
 | Did R112–R126 recover new K4 plaintext? | **No.** They are synthetic studies, exact exclusions, or K4 runs stopped at their gates (R125, R126) | Their registrations and results |
 | Independently verified K4 solution | **None** | Research charter answer criteria; current audit status |
@@ -24,10 +24,9 @@ or use its counts, candidate comparisons or exclusions to tune a future search. 
 This is the latest-attempt scorecard, not a claim about the largest historical match from every past search. It
 does not establish a rising trend.
 - R111's 1/24 and R127's 5/24 come from different solvers and the same family.
-- R127's 5/24 clears its registered chance bar only at the bar's floor, while its language score and secondary measure
-  say chance.
-- A confirmatory extension, 300 more shuffles through the identical frozen search, is proposed for review in
-  `r127/RESULT.md`.
+- R127's 5/24 cleared its registered chance bar only at the bar's floor. R129's confirmatory extension, 300 more
+  shuffles through the identical frozen search, puts its chance rate at about 1 in 60 (p₀ ≈ 0.020): INCONCLUSIVE as
+  registered, while the language score and the secondary measure say chance. R129 recommends closing this line.
 
 ## Capability on practice messages
 

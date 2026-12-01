@@ -1,0 +1,63 @@
+name: R129 confirmatory null extension (hash checks, shuffle rebuild, one null re-solved, evaluation recompute)
+on:
+  pull_request:
+    paths:
+      - "r129/**"
+      - ".github/workflows/r129-nulls.yml"
+permissions:
+  contents: read
+jobs:
+  r129-recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python3 -m pip install "numpy>=1.26,<3"
+      - name: "Registration, source, gate and null freezes"
+        run: |
+          sha256sum -c r129/PROTOCOL.sha256
+          sha256sum -c r129/SOURCE.sha256
+          sha256sum -c r129/holdout/GATE_FROZEN.sha256
+          sha256sum -c r129/nulls/FROZEN.sha256
+      - name: "Rebuild the 300 shuffles; check every chunk's inputs, seeds, status and budget log"
+        run: |
+          python3 -I - <<'PY'
+          import json, sys
+          sys.path[:0] = ["r129", "r124"]
+          import run_nulls129 as R, common129 as K
+          ct = open("r39/ic_gate/k4_ciphertext.txt").read().strip()
+          assert K.sha_file("r39/ic_gate/k4_ciphertext.txt") == K.CT_SHA
+          nulls = R.shuffles(ct)
+          assert len(set(nulls)) == 300 and ct not in nulls and not set(nulls) & set(K.r127_shuffles().values())
+          for c in range(K.N_CHUNKS):
+              d = json.load(open(f"r129/nulls/CHUNK_{c}.json"))
+              assert d["chunk"] == c and d["seeds"] == {"shuffle": 1290400, "A": 1290402, "B": 1290403}
+              assert [r["k"] for r in d["items"]] == list(range(50 * c + 1, 50 * c + 51))
+              assert all(r["ct"] == nulls[r["k"] - 1] and len(r["cells"]) == 20 for r in d["items"])
+              log = json.load(open(f"r129/nulls/RESOURCE_LOG_{c}.json"))
+              assert log["status"] == "COMPLETE" and log["exit_code"] == 0, (c, log["status"])
+          print("R129: 300 shuffles rebuilt; 6 chunks match their inputs and seeds; all COMPLETE")
+          PY
+      - name: "Re-solve null k = 1 and compare with its frozen record"
+        run: |
+          python3 -I - <<'PY'
+          import json, sys
+          sys.path[:0] = ["r129", "r124"]
+          import run_nulls129 as R, s123 as X
+          ct = open("r39/ic_gate/k4_ciphertext.txt").read().strip()
+          X.load()
+          new = R.run((1, R.shuffles(ct)[0]))
+          old = json.load(open("r129/nulls/CHUNK_0.json"))["items"][0]
+          assert json.loads(json.dumps(new)) == old, "null k = 1 does not reproduce"
+          print("R129: null k = 1 re-solved; T, top cell and all 20 cells identical")
+          PY
+      - name: "Recompute the evaluation"
+        run: |
+          python3 -I r129/evaluate129.py /tmp/EV.json
+          cmp /tmp/EV.json r129/eval/EVALUATION.json
