@@ -1,0 +1,30 @@
+{
+ "round": "R129",
+ "a0": 5,
+ "primary": {
+  "new_null_top_cell_agreements_distribution": {
+   "0": 59,
+   "1": 98,
+   "2": 71,
+   "3": 46,
+   "4": 21,
+   "5": 4,
+   "6": 1
+  },
+  "new_nulls_at_or_above_a0": 5,
+  "p0": 0.0199,
+  "reading": "INCONCLUSIVE"
+ },
+ "secondary": {
+  "pooled_331_p0": 0.0181,
+  "pooled_at_or_above_a0": 5,
+  "K4_max_any_cell": 5,
+  "new_nulls_max_any_cell_at_or_above": 79,
+  "max_any_cell_p": 0.2658,
+  "T_K4": -472.2454,
+  "nulls_T_at_or_above_K4_of_330": 241,
+  "T_rank_of_331": 242
+ },
+ "new_null_mean_top_cell_agreement": 1.627,
+ "witness_failures": 0
+}
