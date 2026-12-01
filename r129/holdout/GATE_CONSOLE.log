@@ -1,0 +1,2 @@
+{"round": "R129", "status": "COMPLETE", "checks": {"T_equal": true, "top_cell_equal": true, "all_cells_equal": true}, "T": -468.0307, "T_frozen": -468.0307, "gate_verdict": "GO", "wall_s": 395.81}
+COMPLETE: 396.935 s wall, 392.638 s CPU, aggregate peak 385.1 MB
