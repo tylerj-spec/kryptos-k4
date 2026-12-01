@@ -1,0 +1,28 @@
+{
+  "schema": "k4-qa-v2",
+  "mode": "blind",
+  "stage": "preregistered",
+  "hypothesis": "R127's frozen K4 candidate (S123 top cell AZ, L5, sigma +1) agrees with a0 = 5 of the 24 published letters more often than chance: among 300 new letter-shuffles of K4 searched identically by the frozen S123, at most 2 reach a top-cell agreement of 5 or more (p0 <= 0.01, ABOVE_CHANCE); 15 or more (p0 >= 0.05) reads as CHANCE.",
+  "not_excluded": "Nothing is excluded. ABOVE_CHANCE would not show that K4 is in R111's family; CHANCE closes this interpretation of R127's agreement.",
+  "preregistration_path": "r129/PREREGISTRATION.md",
+  "preregistration_commit": "PENDING",
+  "preregistration_sha256": "fe9626a4a7a9c76340250907caf0eb0680bc4e2323bb035f2dd0865908e1f05e",
+  "synthetic_gate_path": "r129/holdout/GATE.json",
+  "gate_verdict": "PENDING",
+  "gate_type": "PIPELINE_REPRODUCTION",
+  "blind_recovery_certified": false,
+  "solver_inputs": [
+    "r39/ic_gate/k4_ciphertext.txt"
+  ],
+  "resource_budget": {
+    "max_wall_seconds": 41400,
+    "max_cpu_seconds": 157800,
+    "max_ram_mb": 3072,
+    "max_candidates": 1,
+    "max_retries": 0
+  },
+  "resource_semantics": "audit/run_bounded_agg.py; a gate job, six null chunks (50 shuffles each, 4 workers) and an evaluation job (r129/budgets/), whose budgets sum to this manifest's; zero retries.",
+  "notes": "P20, approved by Tyler 1 Dec 2026 ('Do 1'). Confirmatory null extension for R127's frozen clue agreement; the published letters are read only in the evaluation, after every null chunk is frozen and pushed. Provisional on the batch-B audit of R105. No external submission.",
+  "independent_execution_review": "NONE",
+  "protocol_manifest_path": "r129/PROTOCOL.sha256"
+}
