@@ -37,5 +37,6 @@
     "r129/nulls/RESOURCE_LOG_3.json",
     "r129/nulls/RESOURCE_LOG_4.json",
     "r129/nulls/RESOURCE_LOG_5.json"
-  ]
+  ],
+  "verdict": "INCONCLUSIVE: gate GO (R127 null item 1 reproduced exactly); 300 new K4-shuffle nulls through the frozen S123 search, all chunks COMPLETE, 0 witness failures; post-freeze: 5 of 300 nulls' top-cell candidates agree with >= 5/24 (one with 6), p0 = 6/301 = 0.020, between the registered bars 0.01 and 0.05; secondary best-over-cells p 0.27; T(K4) rank 242/331; provisional on the batch-B audit of R105"
 }
