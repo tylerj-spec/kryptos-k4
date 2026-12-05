@@ -13,6 +13,11 @@ replace the charter, `r53/BLIND_RULES.md` or `audit/FUTURE_TEST_GUARDRAILS.md`.
 - **An independent checker or reference implementation**, run in the gate and, for K4, after the freeze.
 - **Artifact freezes.** Gate and target freezes are pushed before evaluation, all jobs run through
   `audit/run_bounded_agg.py`, and a CI workflow recounts.
+- **Complete witnesses are retained** (added 5 Dec 2026, after the R120–R129 scoped audit).
+  - Every solver output that is saved, ranked or compared keeps its full key material: alphabets, primer, key or lag,
+    and signs or convention.
+  - An auditor can then re-encrypt it to all 97 ciphertext letters from the artifacts alone.
+  - A run-time "witness OK" flag is not enough.
 
 ## 2. What runs on a cadence
 | Activity | When |
