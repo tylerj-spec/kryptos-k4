@@ -1,0 +1,13 @@
+K4 [(0, 0, 0, True), (1, 0, 0, True), (2, 0, 0, True), (3, 0, 0, True), (4, 0, 0, True), (5, 0, 0, True), (6, 0, 0, True), (7, 0, 0, True), (8, 0, 0, True), (9, 0, 0, True), (10, 0, 0, True), (11, 0, 0, True), (12, 0, 0, True), (13, 0, 0, True), (14, 0, 0, True), (15, 0, 0, True), (16, 0, 0, True), (17, 0, 0, True), (18, 0, 0, True), (19, 0, 0, True), (20, 0, 0, True), (21, 0, 0, True), (22, 0, 0, True), (23, 0, 0, True), (24, 0, 0, True)]
+null 1000 {'A': {'with_exact': 0, 'with_drop': 0}, 'B': {'with_exact_any_shift': 0, 'with_drop_any_shift': 2}}
+null 2000 {'A': {'with_exact': 0, 'with_drop': 0}, 'B': {'with_exact_any_shift': 0, 'with_drop_any_shift': 3}}
+null 3000 {'A': {'with_exact': 0, 'with_drop': 0}, 'B': {'with_exact_any_shift': 0, 'with_drop_any_shift': 3}}
+null 4000 {'A': {'with_exact': 0, 'with_drop': 0}, 'B': {'with_exact_any_shift': 0, 'with_drop_any_shift': 3}}
+null 5000 {'A': {'with_exact': 0, 'with_drop': 0}, 'B': {'with_exact_any_shift': 0, 'with_drop_any_shift': 3}}
+null 6000 {'A': {'with_exact': 0, 'with_drop': 0}, 'B': {'with_exact_any_shift': 0, 'with_drop_any_shift': 3}}
+null 7000 {'A': {'with_exact': 0, 'with_drop': 0}, 'B': {'with_exact_any_shift': 0, 'with_drop_any_shift': 4}}
+null 8000 {'A': {'with_exact': 0, 'with_drop': 0}, 'B': {'with_exact_any_shift': 0, 'with_drop_any_shift': 5}}
+null 9000 {'A': {'with_exact': 0, 'with_drop': 0}, 'B': {'with_exact_any_shift': 0, 'with_drop_any_shift': 5}}
+null 10000 {'A': {'with_exact': 0, 'with_drop': 0}, 'B': {'with_exact_any_shift': 0, 'with_drop_any_shift': 6}}
+DONE {"A": {"with_exact": 0, "with_drop": 0}, "B": {"with_exact_any_shift": 0, "with_drop_any_shift": 6}} ref 100 / 100
+COMPLETE: 311.282 s wall, 309.89 s CPU, aggregate peak 20.3 MB

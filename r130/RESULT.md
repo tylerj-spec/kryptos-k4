@@ -1,3 +1,5 @@
+> **Update (5 Dec 2026):** Tyler approved Amendment 1. The new gate (seed 1300902) was GO, and the registered K4 check then ran: **EXCLUDED**. See `RESULT_A1.md`. The NO-GO record below is unchanged.
+
 # R130 result (Claude Code, 5 Dec 2026): GATE NO-GO under the registered criterion. One corrupted plant out of 540 was scored as missed, because of a gap in the scoring rule, not the checker. K4 was not run (stop conditions 1 and 2; awaiting review)
 
 **Mode:** CRIB_ASSISTED, exact (P21). **No K4 input was read:** `r130/k4/` does not exist, and nothing is recorded about

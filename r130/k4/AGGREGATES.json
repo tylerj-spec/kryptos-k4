@@ -1,0 +1,433 @@
+{
+ "round": "R130",
+ "head_commit_at_start": "746a73a6fb38f4210c3c6d7fd0e0235da2b6a30b",
+ "ciphertext_sha256": "2797de1451ab97118211735dcef370fc5acd70829f164aa043c47cbf40f0a5a3",
+ "clue_source_sha256": "63121ceaddaa577427dec10d169975a96b6c21c9e4f344ccc7d4c4064650425b",
+ "disk_sha256": "97270a0c022dbbb34ef282e846f0a9dc4a264a2cc2f76f563d3287b53d7541f5",
+ "k4_cells": [
+  {
+   "arm": "A",
+   "s": 0,
+   "lines": [
+    0,
+    1,
+    2
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 1,
+   "lines": [
+    0,
+    1,
+    2
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 2,
+   "lines": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 3,
+   "lines": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 4,
+   "lines": [
+    1,
+    2,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 5,
+   "lines": [
+    1,
+    2,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 6,
+   "lines": [
+    1,
+    2,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 7,
+   "lines": [
+    1,
+    2,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 8,
+   "lines": [
+    1,
+    2,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 9,
+   "lines": [
+    1,
+    2,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 10,
+   "lines": [
+    1,
+    2,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 11,
+   "lines": [
+    1,
+    2,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 12,
+   "lines": [
+    1,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 13,
+   "lines": [
+    1,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 14,
+   "lines": [
+    1,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 15,
+   "lines": [
+    1,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 16,
+   "lines": [
+    1,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 17,
+   "lines": [
+    1,
+    2,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 18,
+   "lines": [
+    1,
+    2,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 19,
+   "lines": [
+    1,
+    2,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 20,
+   "lines": [
+    1,
+    2,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 21,
+   "lines": [
+    1,
+    2,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 22,
+   "lines": [
+    1,
+    2,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 23,
+   "lines": [
+    1,
+    2,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  },
+  {
+   "arm": "B",
+   "s": 24,
+   "lines": [
+    1,
+    2,
+    3
+   ],
+   "constrained_slots": 21,
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true,
+   "survivors": []
+  }
+ ],
+ "null": {
+  "seed": 1300400,
+  "n": 10000,
+  "shuffles_sha256": "d1583e9a70471714c878fd06a4a0cfa006e5f0c214b96bc7530dac872128f4ac",
+  "tally": {
+   "A": {
+    "with_exact": 0,
+    "with_drop": 0
+   },
+   "B": {
+    "with_exact_any_shift": 0,
+    "with_drop_any_shift": 6
+   }
+  },
+  "inputs_with_any_survivor": [
+   {
+    "index": 310,
+    "cells": {
+     "2": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "index": 890,
+    "cells": {
+     "18": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "index": 1872,
+    "cells": {
+     "3": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "index": 6466,
+    "cells": {
+     "20": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "index": 7018,
+    "cells": {
+     "3": [
+      0,
+      2
+     ]
+    }
+   },
+   {
+    "index": 9710,
+    "cells": {
+     "2": [
+      0,
+      1
+     ]
+    }
+   }
+  ],
+  "reference_crosscheck": {
+   "shuffles": 100,
+   "all_cells_agree": 100
+  }
+ },
+ "wall_s": 311.16,
+ "cpu_s": 309.83
+}
