@@ -31,8 +31,9 @@ Independent review: this note records the decisions. The audit it implements is 
 - **`r129/audit/ERRATUM_1.md`** (additive) corrects two things:
   - p₀ is a conservative Monte Carlo p-value, not "the unbiased" estimate;
   - the outputs' witnesses were not retained.
-- **`audit/OPERATING_PROCEDURE_ROLLING.md` §1:** every retained solver output now keeps its complete key material, so
-  that an auditor can re-encrypt it.
+- **Procedure Amendment 1** (`audit/reviews/PROCEDURE_AMENDMENT_1_WITNESSES_20261205.md`, additive, because the
+  procedure file is pinned by `r102/PROTOCOL.sha256`): every retained solver output now keeps its complete key
+  material, so that an auditor can re-encrypt it.
 - **`audit/ROLLING_QUEUE.md`:**
   - the 5 Dec decisions;
   - the P20 line closed;

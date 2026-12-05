@@ -19,7 +19,7 @@ kept in git history.
 1. **The R127–R129 plaintext lead is closed.** No further shuffles or re-analysis of R127's 5/24.
 2. **Next priority: the foundational R102–R105 audit (batch B) and a full review of the S123 recovery pipeline (C4–C6).** These are for an independent auditor. R106 stays blocked.
 3. **No dependent K4 searches.** No K4 search may depend on S105, S123 or any other unverified solver claim until that review is done (stop condition 5). Independent, newly justified construction research may continue.
-4. **Complete witnesses.** Every retained solver output keeps its full key material (`audit/OPERATING_PROCEDURE_ROLLING.md` §1). R124, R127 and R129 kept plaintexts and scores but not keys (R129 Erratum 1).
+4. **Complete witnesses.** Every retained solver output keeps its full key material (Procedure Amendment 1, `audit/reviews/PROCEDURE_AMENDMENT_1_WITNESSES_20261205.md`). R124, R127 and R129 kept plaintexts and scores but not keys (R129 Erratum 1).
 
 **28 Nov review and reporting:** `audit/reviews/R115_R119_CHATGPT_REVIEW_20261128.md` records a PARTIAL review with
 independent synthetic equations, reconstructed R118 controls and full witnesses, artifact arithmetic and scope

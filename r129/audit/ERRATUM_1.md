@@ -39,7 +39,7 @@ result does not say that the key material behind each output was **not saved**.
   witnesses.
 - The same applies to R127's 620 outputs, including K4's candidate.
 
-**Going forward.** `audit/OPERATING_PROCEDURE_ROLLING.md` §1 now requires every retained solver output to keep its
+**Going forward.** Procedure Amendment 1 (`audit/reviews/PROCEDURE_AMENDMENT_1_WITNESSES_20261205.md`) now requires every retained solver output to keep its
 complete key material.
 
 The frozen R129 files, the evaluation and the INCONCLUSIVE reading are unchanged. As decided on 5 Dec 2026, the R127–R129
