@@ -1,0 +1,11 @@
+G0 {'disk_sha256': '97270a0c022dbbb34ef282e846f0a9dc4a264a2cc2f76f563d3287b53d7541f5', 'n': 25, 'pass': True}
+G1 True [[12], [19], [24], [7], [16], [20], [10], [9], [4]]
+G1b True 3
+G2 {'found': 300, 'total': 300, 'found_by_case': {'a': 300, 'b': 0, 'c': 0}, 'exact_survivors_per_plant_max': 2, 'pass': True}
+G3 {'found': 240, 'total': 240, 'found_by_case': {'a': 240, 'b': 0, 'c': 0}, 'exact_survivors_per_plant_max': 15, 'pass': True}
+G4 {'arm_A': {'found': 300, 'total': 300, 'found_by_case': {'a': 66, 'b': 234, 'c': 0}, 'exact_survivors_per_plant_max': 1, 'pass': True}, 'arm_B': {'found': 240, 'total': 240, 'found_by_case': {'a': 60, 'b': 180, 'c': 0}, 'exact_survivors_per_plant_max': 10, 'pass': True}, 'pass': True}
+G5 162 0
+G6 40 31 0
+G7 {'arm_A': {'inputs': 10000, 'with_exact': 0, 'with_drop': 2, 'power': 'OK'}, 'arm_B': {'inputs': 2000, 'with_exact_any_shift': 0, 'with_drop_any_shift': 1, 'power': 'OK'}}
+VERDICT GO
+COMPLETE: 126.411 s wall, 126.028 s CPU, aggregate peak 17.8 MB

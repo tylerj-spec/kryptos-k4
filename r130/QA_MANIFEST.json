@@ -7,8 +7,8 @@
   "preregistration_path": "r130/PREREGISTRATION.md",
   "preregistration_commit": "3a7f80e14f2a03410e5574faa8f29baa82c3884d",
   "preregistration_sha256": "45c48234cddc378aca07d114edb7f7c203272b3cacead0191ef02387bbbe8d05",
-  "synthetic_gate_path": "r130/holdout/GATE.json",
-  "gate_verdict": "NO-GO",
+  "synthetic_gate_path": "r130/holdout/A1/GATE.json",
+  "gate_verdict": "GO",
   "gate_type": "EXACT_CHECKER_CORRECTNESS",
   "blind_recovery_certified": false,
   "solver_inputs": [
@@ -26,10 +26,17 @@
   "independent_execution_review": "NONE",
   "protocol_manifest_path": "r130/PROTOCOL.sha256",
   "source_manifest_path": "r130/SOURCE.sha256",
-  "gate_freeze_path": "r130/holdout/GATE_FROZEN.sha256",
-  "gate_resource_log": "r130/holdout/GATE_RESOURCE_LOG.json",
-  "gate_budget_path": "r130/budgets/GATE_BUDGET.json",
-  "verdict": "GATE NO-GO under the registered criterion: G4 arm B found 239 of 240 corrupted plants (the miss: shift 2, the corrupted letter alone on its line; the checker reported an exact survivor equal to the truth on every other line, and the DROP rule withheld the registered pair). G0-G3, G4 arm A (300/300), G5 (162 cases) and G6 (40 brute-force cases) passed with 0 disagreements. K4 NOT run; nothing is recorded about K4. Stop conditions 1 and 2 resolved by Tyler (5 Dec 2026): Amendment 1 IN FORCE (r130/audit/AMENDMENT_1.md): found case (c) and a gate rerun with seed 1300902; the rerun is pending",
+  "gate_freeze_path": "r130/holdout/A1/GATE_FROZEN.sha256",
+  "gate_resource_log": "r130/holdout/A1/GATE_RESOURCE_LOG.json",
+  "gate_budget_path": "r130/budgets/GATE_A1_BUDGET.json",
+  "verdict": "Original gate NO-GO (G4 arm B 239/240 under the registered rule; kept on record). Amendment 1 (Tyler, 5 Dec 2026: found case (c), new seed 1300902) gate rerun GO: G0-G6 pass; G4 300/300 and 240/240 (case (c) used 0 times); G5 162 and G6 40 cases with 0 disagreements; G7 arm A 0 exact / 2 DROP in 10,000, arm B 0 / 1 in 2,000, power OK. K4 target pending",
   "amendment_manifest_path": "r130/AMENDMENT_1.sha256",
-  "source_a1_manifest_path": "r130/SOURCE_A1.sha256"
+  "source_a1_manifest_path": "r130/SOURCE_A1.sha256",
+  "original_gate": {
+    "path": "r130/holdout/GATE.json",
+    "verdict": "NO-GO",
+    "freeze": "r130/holdout/GATE_FROZEN.sha256",
+    "budget": "r130/budgets/GATE_BUDGET.json",
+    "note": "kept unchanged; superseded by Amendment 1"
+  }
 }
