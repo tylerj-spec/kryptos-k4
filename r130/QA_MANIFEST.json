@@ -1,7 +1,7 @@
 {
   "schema": "k4-qa-v2",
   "mode": "crib_assisted",
-  "stage": "gate",
+  "stage": "frozen",
   "hypothesis": "K4 was enciphered on the US Army M-94 cylinder with its 25 documented disks (pinned in r130/data/M94_DISKS.txt) in some order, in lines of 25 with one row offset per line (0..25), starting at the first slot (arm A) or s = 1..24 letters into a longer message (arm B). An exact check over every offset vector with bipartite matching of disks to the crib-constrained slots decides whether any setting is consistent with the 24 published letters (exactly, or with one letter dropped).",
   "not_excluded": "Other disk sets (Bazeries 1891, Jefferson, private sets, CSP-488 if different); subsets of disks or lines shorter than 25; reversed disks; non-constant rows within a line; several disk orders in one message; any further layer (transposition, mask, nulls, moved letters); two or more wrong published letters. Exclusions hold only for the published letters and the disks as pinned.",
   "preregistration_path": "r130/PREREGISTRATION.md",
@@ -29,7 +29,7 @@
   "gate_freeze_path": "r130/holdout/A1/GATE_FROZEN.sha256",
   "gate_resource_log": "r130/holdout/A1/GATE_RESOURCE_LOG.json",
   "gate_budget_path": "r130/budgets/GATE_A1_BUDGET.json",
-  "verdict": "Original gate NO-GO (G4 arm B 239/240 under the registered rule; kept on record). Amendment 1 (Tyler, 5 Dec 2026: found case (c), new seed 1300902) gate rerun GO: G0-G6 pass; G4 300/300 and 240/240 (case (c) used 0 times); G5 162 and G6 40 cases with 0 disagreements; G7 arm A 0 exact / 2 DROP in 10,000, arm B 0 / 1 in 2,000, power OK. K4 target pending",
+  "verdict": "Original gate NO-GO (G4 arm B 239/240 under the registered rule; kept on record). Amendment 1 (Tyler, 5 Dec 2026: found case (c), new seed 1300902) gate rerun GO: G0-G6 pass; G4 300/300 and 240/240 (case (c) used 0 times); G5 162 and G6 40 cases with 0 disagreements; G7 arm A 0 exact / 2 DROP in 10,000, arm B 0 / 1 in 2,000, power OK. K4 target COMPLETE (311 s wall) and frozen; evaluation pending",
   "amendment_manifest_path": "r130/AMENDMENT_1.sha256",
   "source_a1_manifest_path": "r130/SOURCE_A1.sha256",
   "original_gate": {
@@ -38,5 +38,9 @@
     "freeze": "r130/holdout/GATE_FROZEN.sha256",
     "budget": "r130/budgets/GATE_BUDGET.json",
     "note": "kept unchanged; superseded by Amendment 1"
-  }
+  },
+  "freeze_manifest_path": "r130/k4/FROZEN.sha256",
+  "resource_logs": [
+    "r130/TARGET_RESOURCE_LOG.json"
+  ]
 }
