@@ -1,0 +1,86 @@
+--- r130/gate130.py
++++ r130/gate130_a1.py
+@@ -1,7 +1,9 @@
+ #!/usr/bin/env python3
+-"""R130 sealed gate (PREREGISTRATION section 3). Synthetic only: reads no K4 file and no published letter; the 24
+-published positions (21-33, 63-73) are protocol constants. Checks G0-G6 decide GO; G7 is descriptive.
+-Usage: python3 -I r130/gate130.py --out r130/holdout/GATE.json"""
++"""R130 sealed gate, Amendment 1 rerun (PREREGISTRATION section 3; r130/audit/AMENDMENT_1.md). Identical to gate130.py
++except: seed 1300902; the recorded source files; G4 also counts found case (c), and every plant block reports its finds
++per case. Synthetic only: reads no K4 file and no published letter; the 24 published positions (21-33, 63-73) are
++protocol constants. Checks G0-G6 decide GO; G7 is descriptive.
++Usage: python3 -I r130/gate130_a1.py --out r130/holdout/A1/GATE.json"""
+ import os
+ 
+ for _v in ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS"):
+@@ -20,10 +22,11 @@
+ import m94_130 as M  # noqa: E402
+ import ref130 as R  # noqa: E402
+ 
+-SEED = 1300901
++SEED = 1300902
+ POS = list(range(21, 34)) + list(range(63, 74))
+ DISK_SHA = "97270a0c022dbbb34ef282e846f0a9dc4a264a2cc2f76f563d3287b53d7541f5"
+-SOURCE_FILES = ["m94_130.py", "ref130.py", "gate130.py", "run_target130.py", "evaluate130.py"]
++SOURCE_FILES = ["m94_130.py", "ref130.py", "gate130_a1.py", "run_target130.py", "evaluate130.py",
++                "run_target130_a1.py", "evaluate130_a1.py"]
+ AZ = M.AZ
+ 
+ 
+@@ -68,6 +71,16 @@
+     return tru, (j, tuple((l, -1 if (freed and l == lj) else gs[l]) for l in P.lines))
+ 
+ 
++def found_c(P, tru, j, exact):
++    """Amendment 1, case (c): letter j is the only published letter on its line, and some exact survivor equals the
++    true vector on every other line."""
++    lj = P.cons[j][3]
++    if sum(1 for c in P.cons if c[3] == lj) != 1:
++        return False
++    want = tuple((l, g) for l, g in tru if l != lj)
++    return any(tuple((l, g) for l, g in e if l != lj) == want for e in exact)
++
++
+ # ---- G6 brute force (tiny devices) ----
+ def brute(ct, cribs, disks, L, s):
+     items = [(j, (i + s) % L, (i + s) // L, cribs[i], ct[i]) for j, i in enumerate(sorted(cribs))]
+@@ -133,7 +146,7 @@
+         raise SystemExit("REFUSED: gate output exists; no overwrite or retry")
+     t0w, t0c = time.time(), time.process_time()
+     rng = random.Random(SEED)
+-    res = {"round": "R130", "seed": SEED, "published_positions": POS,
++    res = {"round": "R130", "amendment": "r130/audit/AMENDMENT_1.md", "seed": SEED, "published_positions": POS,
+            "source_sha256": {f: sha_file(HERE / f) for f in SOURCE_FILES}}
+ 
+     # G0 disks
+@@ -184,6 +197,7 @@
+     # G2, G3 plants; G4 corrupted plants
+     def plant_block(n_by_shift, corrupted):
+         found, total, n_exact = 0, 0, []
++        by_case = {"a": 0, "b": 0, "c": 0}
+         for s, n in n_by_shift:
+             for _ in range(n):
+                 pt, ct, gs, cribs = plant(rng, disks, s)
+@@ -193,11 +207,20 @@
+                 P = M.Problem(ct, cribs, disks, 25, s)
+                 a = canon_primary(*P.survivors(want_drop=corrupted))
+                 tru, trd = true_vectors(P, gs, j)
+-                hit = tru in a[0] or (corrupted and trd in a[1])
++                case = None
++                if tru in a[0]:
++                    case = "a"
++                elif corrupted and trd in a[1]:
++                    case = "b"
++                elif corrupted and found_c(P, tru, j, a[0]):
++                    case = "c"
++                hit = case is not None
++                if hit:
++                    by_case[case] += 1
+                 found += hit
+                 total += 1
+                 n_exact.append(len(a[0]))
+-        return {"found": found, "total": total, "exact_survivors_per_plant_max": max(n_exact),
++        return {"found": found, "total": total, "found_by_case": by_case, "exact_survivors_per_plant_max": max(n_exact),
+                 "pass": found == total}
+ 
+     res["G2_plants_A"] = plant_block([(0, 300)], False)

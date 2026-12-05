@@ -30,5 +30,6 @@
   "gate_resource_log": "r130/holdout/GATE_RESOURCE_LOG.json",
   "gate_budget_path": "r130/budgets/GATE_BUDGET.json",
   "verdict": "GATE NO-GO under the registered criterion: G4 arm B found 239 of 240 corrupted plants (the miss: shift 2, the corrupted letter alone on its line; the checker reported an exact survivor equal to the truth on every other line, and the DROP rule withheld the registered pair). G0-G3, G4 arm A (300/300), G5 (162 cases) and G6 (40 brute-force cases) passed with 0 disagreements. K4 NOT run; nothing is recorded about K4. Stop conditions 1 and 2 resolved by Tyler (5 Dec 2026): Amendment 1 IN FORCE (r130/audit/AMENDMENT_1.md): found case (c) and a gate rerun with seed 1300902; the rerun is pending",
-  "amendment_manifest_path": "r130/AMENDMENT_1.sha256"
+  "amendment_manifest_path": "r130/AMENDMENT_1.sha256",
+  "source_a1_manifest_path": "r130/SOURCE_A1.sha256"
 }
