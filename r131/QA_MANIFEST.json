@@ -5,7 +5,7 @@
   "hypothesis": "K4 = Sub(AMSCO(P)) or AMSCO(Sub(P)): an AMSCO transposition (widths 2-9, every column order, first cell 1 or 2 letters, rows starting alternately or the same, forward or inverse) and a periodic substitution (period 1-26; Vigenere or Beaufort; plain and cipher alphabets each AZ or KRYPTOS-keyed). An exact pairwise crib-consistency check decides, for each order and period with registered power (expected chance passes <= 0.01), whether any combination is consistent with the 24 published letters.",
   "not_excluded": "Other transpositions; AMSCO widths >= 10; non-periodic or progressive keys; other alphabets; nulls or further layers; masks that move or merge clue letters; one or more wrong published letters; undecided cells (TS periods 19-26, ST periods 24-26), which get counts only.",
   "preregistration_path": "r131/PREREGISTRATION.md",
-  "preregistration_commit": "PENDING",
+  "preregistration_commit": "c4c74ac65f75e48fe958f4ac39ce488ff43bb41f",
   "preregistration_sha256": "88ddee2b403355eab4b7bbc6fdb9264849c0fd58b6e1603ebd3fa1ce7635073a",
   "gate_type": "EXACT_CHECKER_CORRECTNESS",
   "blind_recovery_certified": false,
@@ -22,5 +22,6 @@
   "resource_semantics": "audit/run_bounded_agg.py; three jobs (r131/budgets/: gate, target, evaluation) whose budgets sum to this manifest's; one process each; zero retries.",
   "notes": "P22 (F4 rank 2), approved by Tyler 5 Dec 2026 ('Move forward all next experiments & do all recommended options'). Independent construction research; depends on no solver result and on nothing from R102-R105, S105 or S123. Exact and crib-assisted; isolated from blind recovery. Any pass in a decided cell is stop condition 3.",
   "independent_execution_review": "NONE",
-  "protocol_manifest_path": "r131/PROTOCOL.sha256"
+  "protocol_manifest_path": "r131/PROTOCOL.sha256",
+  "source_manifest_path": "r131/SOURCE.sha256"
 }
