@@ -1,4 +1,4 @@
-# Plaintext progress — 1 December 2026
+# Plaintext progress — 5 December 2026
 
 This is the live, plain-language scorecard requested by Tyler: how much actual K4 plaintext recovery has been
 demonstrated, alongside the tests that make a recovery claim credible.
@@ -9,11 +9,15 @@ or use its counts, candidate comparisons or exclusions to tune a future search. 
 
 ## Current result
 
+**Current confirmed position (5 Dec 2026):** 5/24 known-letter agreement, of inconclusive significance, and no verified K4
+plaintext. The R127–R129 plaintext lead is closed (Tyler, after the ChatGPT scoped audit of R120–R129, which reproduced
+the saved counts; `audit/reviews/R120_R129_CHATGPT_SCOPED_AUDIT_20261202.md`).
+
 | Question | Current answer | Evidence |
 |---|---|---|
 | Latest blind attempt on K4 | **R127** (30 Nov 2026): R111's 20 settings, with the validated solver S123, which covers respelled English too | `r127/PREREGISTRATION.md` |
 | Known letters in the correct positions for the candidate chosen before checking them | **5/24** | `r127/k4/CLUE_CHECK.json`, `primary.a0` |
-| Is that above a matched chance baseline? | **Inconclusive (R129).** The identical search on 300 new K4 shuffles: 5 of their top candidates agree with at least 5 letters, and one with 6 (mean 1.63). So p₀ = 6/301 ≈ 0.020, between the registered bars (≤ 0.01 above chance; ≥ 0.05 chance). This supersedes R127's p₀ = 1/31 from 30 shuffles, which was that test's floor | `r129/eval/EVALUATION.json`, `primary` |
+| Is that above a matched chance baseline? | **Inconclusive (R129).** The identical search ran on 300 new K4 shuffles. 5 of their top candidates agree with at least 5 letters, and one with 6 (mean 1.63). The chance rate is estimated at 5/300 ≈ 1.7% (95% interval 0.5–3.8%). The registered add-one p₀ = 6/301 ≈ 0.020 lies between the bars (≤ 0.01 above chance; ≥ 0.05 chance). It is not corrected for the project's many K4 tests, so it is not strong evidence. It supersedes R127's p₀ = 1/31, the floor of a 30-shuffle test | `r129/eval/EVALUATION.json`, `primary`; `r129/audit/ERRATUM_1.md` |
 | Highest agreement over all 20 frozen K4 outputs, against the same for each null | **5/24; 79 of 300 new nulls reach at least 5** (p = 0.27; R127: 7 of 30). Not unusual | `r129/eval/EVALUATION.json`, `secondary` |
 | Was the candidate's language score unusual against the identical search on shuffles? | **No.** 241 of 330 shuffles (R127 and R129) scored at least as highly (rank 242/331), and K4 is below the acceptance threshold | `r127/k4/EVALUATION.json`, `r129/eval/EVALUATION.json` |
 | Registered outcome | **NO_SIGNAL** (R127), provisional on the R105 audit; the clue agreement's confirmatory test is **INCONCLUSIVE** (R129) | `r127/RESULT.md`, `r129/RESULT.md` |
@@ -26,7 +30,8 @@ does not establish a rising trend.
 - R111's 1/24 and R127's 5/24 come from different solvers and the same family.
 - R127's 5/24 cleared its registered chance bar only at the bar's floor. R129's confirmatory extension, 300 more
   shuffles through the identical frozen search, puts its chance rate at about 1 in 60 (p₀ ≈ 0.020): INCONCLUSIVE as
-  registered, while the language score and the secondary measure say chance. R129 recommends closing this line.
+  registered, while the language score and the secondary measure say chance. The line is closed (5 Dec 2026). It is a
+  statistically interesting coincidence, not plaintext recovery.
 
 ## Capability on practice messages
 
@@ -47,7 +52,7 @@ from 33/40 to 4/40 and exact recovery from 16/40 to 0/40. One registered telegra
 little observed loss. Both arms supplied the true setting/convention; this is conditional robustness evidence,
 not proof that K4 is masked or a full blind masked-search qualification.
 
-**R120–R124 (29 Nov 2026), solver work on respelled text, synthetic.** The portfolio S123 (S105 plus a search under a spelling-aware table, picked by a fixed judge) was developed on development text (R122, R123) and VALIDATED on three books never used in the project (R124, L212). With the true setting supplied, it recovers >= 90/97 for 57/60 unmasked plants (S105: 56), 36/60 under R118's respelling (S105: 9), 32/60 under a new combination of the training operations (S105: 12) and 29/60 under an out-of-library respelling (S105: 9). In a blind 20-cell search it put the true setting on top for 12/12 plants and accepted no null at a threshold fixed beforehand on development data. These are practice-message capabilities, not K4 letter counts. The blind K4 run of S123 (R125) stopped at its gate: both positive controls missed the 90-letter bar (86 and 84/97, true settings found), so K4 was not run. Its re-registration (R126, 8-plant gate) also stopped at the gate (5/8 fully recovered, 6 needed; true setting on top 8/8), so K4 was again not run and the S123 line on K4 is closed pending review. Across all its blind test sets, S123 put the true setting on top 34/34 times and fully recovered (>= 90/97) 24/34.
+**R120–R124 (29 Nov 2026), solver work on respelled text, synthetic.** The portfolio S123 (S105 plus a search under a spelling-aware table, picked by a fixed judge) was developed on development text (R122, R123) and VALIDATED on three books never used in the project (R124, L212). With the true setting supplied, it recovers >= 90/97 for 57/60 unmasked plants (S105: 56), 36/60 under R118's respelling (S105: 9), 32/60 under a new combination of the training operations (S105: 12) and 29/60 under an out-of-library respelling (S105: 9). In a blind 20-cell search it put the true setting on top for 12/12 plants and accepted no null at a threshold fixed beforehand on development data. These are practice-message capabilities, not K4 letter counts. The blind K4 run of S123 (R125) stopped at its gate: both positive controls missed the 90-letter bar (86 and 84/97, true settings found), so K4 was not run. Its re-registration (R126, 8-plant gate) also stopped at the gate (5/8 fully recovered, 6 needed; true setting on top 8/8), so K4 was again not run and the S123 line on K4 is closed pending review. Across all its blind test sets, S123 put the true setting on top 34/34 times and fully recovered (>= 90/97) 24/34. **R127 then passed a gate redesigned after those two failures** (7/8 detected, 6/8 fully recovered; the change was disclosed and approved). So S123's record is not one uninterrupted validation: it includes two failed K4 gates. Its saved outputs keep plaintexts and scores but not keys (`r129/audit/ERRATUM_1.md`). Its full recovery pipeline, and R105 beneath it, await independent review. Until then, no K4 search may depend on it.
 
 ## Reporting convention for future work
 

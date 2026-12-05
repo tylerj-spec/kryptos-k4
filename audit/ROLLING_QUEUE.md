@@ -11,6 +11,15 @@ kept in git history.
 | C1 | R107–R111 (L195–L199) | ChatGPT | **ready for substantive audit**, after batch B; partial reviews do not close the group |
 | C2 | R112–R115 (L200–L203) | ChatGPT | **ready for substantive audit**; checker equations, validation and scorer scope |
 | C3 | R116–R119 (L204–L207) | ChatGPT | **ready for substantive audit**; retain B/C2 code and result dependencies |
+| C4 | R120–R124 (L208–L212) | ChatGPT | **scoped recount PARTIAL (2 Dec)**: counts reproduced; substantive review open (algorithms and scoring, corpus provenance, witness retention, adaptive history, gate calibrator) |
+| C5 | R125–R128 (L213–L216) | ChatGPT | **scoped recount PARTIAL (2 Dec)**: gate outcomes and R127/R128 counts reproduced; substantive review open (R127 pipeline and chronology, the R125–R127 gate changes, R128 equations) |
+| C6 | R129 (L217) | ChatGPT | **scoped recount PARTIAL (2 Dec)**: all 300 nulls recounted; substantive review open (shuffle and seed reproduction, solver witness, hashes and chronology) |
+
+**5 Dec decisions (Tyler, after the ChatGPT scoped audit of R120–R129, `audit/reviews/R120_R129_CHATGPT_SCOPED_AUDIT_20261202.md`; recorded in `audit/reviews/R120_R129_AUDIT_CLOSEOUT_20261205.md`):**
+1. **The R127–R129 plaintext lead is closed.** No further shuffles or re-analysis of R127's 5/24.
+2. **Next priority: the foundational R102–R105 audit (batch B) and a full review of the S123 recovery pipeline (C4–C6).** These are for an independent auditor. R106 stays blocked.
+3. **No dependent K4 searches.** No K4 search may depend on S105, S123 or any other unverified solver claim until that review is done (stop condition 5). Independent, newly justified construction research may continue.
+4. **Complete witnesses.** Every retained solver output keeps its full key material (Procedure Amendment 1, `audit/reviews/PROCEDURE_AMENDMENT_1_WITNESSES_20261205.md`). R124, R127 and R129 kept plaintexts and scores but not keys (R129 Erratum 1).
 
 **28 Nov review and reporting:** `audit/reviews/R115_R119_CHATGPT_REVIEW_20261128.md` records a PARTIAL review with
 independent synthetic equations, reconstructed R118 controls and full witnesses, artifact arithmetic and scope
@@ -64,11 +73,11 @@ validation and complete witnesses, and reconciliation of lag 21 with R71.
 | **P17. stopped at the gate (R125, L213): NO-GO; K4 not run.** Both positive controls put the true cell on top but recovered 86 and 84/97 letters (need >= 90; the dialect plant's true text scores below theta). **Stop condition 1 (missed positive control): reviewed by Tyler, who approved P18 (R126)** (`audit/reviews/R125_RESULT.md`) | R124; 29 Nov review milestone | — |
 | **P18. stopped at the gate (R126, L214): NO-GO; K4 not run; the S123 K4 line ends pending review (pre-committed).** 5/8 controls fully recovered (6 needed); true cell on top 8/8, T >= theta 7/8. Pooled blind record of S123: true cell on top 34/34, detection 31/34, full recovery 24/34; both K4 gates tested full recovery at pass probabilities of about 0.5 (design error, disclosed). Options for the reviewer in `r126/RESULT.md`: a detection gate, a recovery bar at a stated pass probability, or keep the line closed | R125; Tyler 29 Nov | reviewed: Tyler 30 Nov 'Do all of them' (P19, P12) |
 | **P19. done (R127, L215): NO_SIGNAL.** Gate GO (7/8 detected, 6/8 recovered). T(K4) below theta, rank 20/31. Clue check: pre-selected candidate 5/24, above all 30 matched nulls (p0 = 1/31, the floor); secondary p 0.26 | R126; Tyler 30 Nov | — |
-| **P20. done (R129, L217): INCONCLUSIVE.** 300 new K4 shuffles through the identical frozen S123 search: 5 reach R127's a0 = 5/24 (one reaches 6), so p0 = 6/301 = 0.020, between the registered bars (<= 0.01 above chance; >= 0.05 chance); best over 20 cells p 0.27; T(K4) rank 242/331. Recommended: close this line, with no further null extension | R127; Tyler 1 Dec 'Do 1' | — |
+| **P20. done (R129, L217): INCONCLUSIVE.** 300 new K4 shuffles through the identical frozen S123 search: 5 reach R127's a0 = 5/24 (one reaches 6), so p0 = 6/301 = 0.020, between the registered bars (<= 0.01 above chance; >= 0.05 chance); best over 20 cells p 0.27; T(K4) rank 242/331. **Line CLOSED (Tyler, 5 Dec; ChatGPT scoped audit, 2 Dec)** | R127; Tyler 1 Dec 'Do 1' | — |
 
 **Standing instruction (Tyler, 28 Nov 2026):** "Please always go with recommended so you are not waiting on me." Claude Code proceeds with its recommended option instead of waiting for approval. The binding constraints still hold (no external submission; registration, gate and freeze discipline; blind rules).
 
-**Audit groups:** C4 = R120–R124 (five rounds; ready for audit). C5 = R125–R128 (four rounds; ready for audit). C6 = R129 (open; one round so far).
+**Audit groups:** C4 = R120–R124, C5 = R125–R128 and C6 = R129. The scoped recount was PARTIAL (2 Dec); the substantive review is open (see the batch table).
 
 ## Fallback tasks (independent of everything above)
 | Item | Status |
