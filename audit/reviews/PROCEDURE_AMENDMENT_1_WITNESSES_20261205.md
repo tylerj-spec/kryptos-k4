@@ -1,5 +1,12 @@
 # Amendment 1 to `audit/OPERATING_PROCEDURE_ROLLING.md` (Claude Code, 5 Dec 2026): complete witnesses are retained
 
+Affected ledger IDs: none. It is a procedure rule; L217 cites the gap that prompted it.
+
+Validation: the gap was checked by Claude Code against the stored fields of `r129/run_nulls129.py`,
+`r127/k4/CANDIDATES.json` and `r124/arm{c,f}/RESULTS.json`. No experiment was run.
+
+Independent review: the rule implements a recommendation of the ChatGPT scoped audit (PARTIAL), adopted by Tyler.
+
 **Why this is a separate file.** The procedure file is pinned by `r102/PROTOCOL.sha256`, so it is not edited.
 This amendment is additive. It adds one item to the procedure's §1, "What every experiment still does (never
 deferred)".
