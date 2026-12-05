@@ -15,13 +15,13 @@
     "r39/ic_gate/k4_ciphertext.txt"
   ],
   "resource_budget": {
-    "max_wall_seconds": 4200,
-    "max_cpu_seconds": 7800,
+    "max_wall_seconds": 6000,
+    "max_cpu_seconds": 11400,
     "max_ram_mb": 2048,
     "max_candidates": 1,
     "max_retries": 0
   },
-  "resource_semantics": "audit/run_bounded_agg.py; three jobs (r130/budgets/: gate, target, evaluation) whose budgets sum to this manifest's; one process each; zero retries.",
+  "resource_semantics": "audit/run_bounded_agg.py; four jobs (r130/budgets/: gate, Amendment 1 gate (GATE_A1), target, evaluation) whose budgets sum to this manifest's; one process each; zero retries. The fourth job was added by Amendment 1 before it ran.",
   "notes": "P21 (F4 rank 1), under the 5 Dec 2026 workflow: independent construction research that depends on no solver result and on nothing from R102-R105, S105 or S123. Exact and crib-assisted; isolated from blind recovery. Any survivor is stop condition 3.",
   "independent_execution_review": "NONE",
   "protocol_manifest_path": "r130/PROTOCOL.sha256",
@@ -29,5 +29,6 @@
   "gate_freeze_path": "r130/holdout/GATE_FROZEN.sha256",
   "gate_resource_log": "r130/holdout/GATE_RESOURCE_LOG.json",
   "gate_budget_path": "r130/budgets/GATE_BUDGET.json",
-  "verdict": "GATE NO-GO under the registered criterion: G4 arm B found 239 of 240 corrupted plants (the miss: shift 2, the corrupted letter alone on its line; the checker reported an exact survivor equal to the truth on every other line, and the DROP rule withheld the registered pair). G0-G3, G4 arm A (300/300), G5 (162 cases) and G6 (40 brute-force cases) passed with 0 disagreements. K4 NOT run; nothing is recorded about K4. Stop conditions 1 and 2: awaiting review"
+  "verdict": "GATE NO-GO under the registered criterion: G4 arm B found 239 of 240 corrupted plants (the miss: shift 2, the corrupted letter alone on its line; the checker reported an exact survivor equal to the truth on every other line, and the DROP rule withheld the registered pair). G0-G3, G4 arm A (300/300), G5 (162 cases) and G6 (40 brute-force cases) passed with 0 disagreements. K4 NOT run; nothing is recorded about K4. Stop conditions 1 and 2 resolved by Tyler (5 Dec 2026): Amendment 1 IN FORCE (r130/audit/AMENDMENT_1.md): found case (c) and a gate rerun with seed 1300902; the rerun is pending",
+  "amendment_manifest_path": "r130/AMENDMENT_1.sha256"
 }
