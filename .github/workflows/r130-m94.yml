@@ -1,0 +1,66 @@
+name: R130 M-94 exact check (hashes, manual examples, gate NO-GO replay)
+on:
+  pull_request:
+    paths:
+      - "r130/**"
+      - ".github/workflows/r130-m94.yml"
+permissions:
+  contents: read
+jobs:
+  r130-recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: "Registration, source and gate freezes; no K4 output"
+        run: |
+          sha256sum -c r130/PROTOCOL.sha256
+          sha256sum -c r130/SOURCE.sha256
+          sha256sum -c r130/holdout/GATE_FROZEN.sha256
+          test ! -e r130/k4
+      - name: "Disks, manual examples, provenance; gate record"
+        run: |
+          python3 -I - <<'PY'
+          import json, sys
+          sys.path[:0] = ["r130"]
+          import m94_130 as M
+          disks = M.load_disks()
+          assert M.disk_sha() == "97270a0c022dbbb34ef282e846f0a9dc4a264a2cc2f76f563d3287b53d7541f5"
+          st = json.load(open("r130/data/SOURCE_TABLES.json"))
+          jp = [st["jproc"]["disks"][str(i)] for i in range(1, 26)]
+          cm = [st["crypto_museum"]["disks"][str(i)] for i in range(1, 26)]
+          assert jp == disks
+          assert sum(a != b for x, y in zip(cm, disks) for a, b in zip(x, y)) == 2
+          fm = json.load(open("r130/data/FM_EXAMPLES.json"))
+          key = M.numerical_key(fm["key_phrase"]); assert key == fm["printed_key"]
+          sig = [k - 1 for k in key]; offs = []
+          for ex in fm["examples"].values():
+              for n, cl in enumerate(ex["cipher_lines"]):
+                  seg = ex["plaintext"][25 * n:25 * n + len(cl)]
+                  o = [g for g in range(26) if M.encipher(seg, sig, [g], disks) == cl]
+                  assert len(o) == 1
+                  offs += o
+          assert offs == [12, 19, 24, 7, 16, 20, 10, 9, 4], offs
+          g = json.load(open("r130/holdout/GATE.json"))
+          assert g["gate_verdict"] == "NO-GO" and g["G4_one_wrong_letter"]["arm_B"]["found"] == 239
+          qa = json.load(open("r130/QA_MANIFEST.json"))
+          assert qa["gate_verdict"] == "NO-GO" and qa["stage"] == "gate"
+          print("R130: disks pinned and sourced; 9 manual lines at offsets", offs, "; gate NO-GO recorded")
+          PY
+      - name: "Replay the gate stream: exactly one miss, explained, implementations agree"
+        run: |
+          python3 -I r130/audit/replay_miss130.py > /tmp/miss.json
+          python3 -I - <<'PY'
+          import json
+          m = json.load(open("/tmp/miss.json"))
+          assert len(m) == 1, m
+          x = m[0]
+          assert x["block"] == "G4_B" and x["s"] == 2 and x["corrupted_position"] == 73
+          assert x["published_letters_per_line"][str(x["its_line"])] == 1
+          assert x["reference_agrees"] and x["true_vector_perfect_with_letter_dropped"]
+          assert x["exact_survivor_matches_truth_off_its_line"]
+          print("R130 replay: one miss at s = 2, position 73 alone on its line; checker correct")
+          PY

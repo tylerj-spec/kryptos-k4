@@ -1,0 +1,56 @@
+{
+ "note": "Worked M-94 examples in two US Army manuals (US Government works). Plaintext as spelled out by the manuals' own rules (numbers digit by digit, no punctuation); ciphertext as printed, in lines of 25. Transcribed from archive.org OCR; see SOURCES.md for the one OCR correction.",
+ "key_phrase": "CHINESELAUNDRY",
+ "printed_key": [
+  3,
+  10,
+  12,
+  16,
+  6,
+  21,
+  7,
+  14,
+  1,
+  23,
+  17,
+  5,
+  20,
+  25,
+  4,
+  11,
+  13,
+  18,
+  8,
+  22,
+  9,
+  15,
+  2,
+  24,
+  19
+ ],
+ "examples": {
+  "BFM_IV_1931": {
+   "source": "Basic Field Manual, Volume IV, Signal Communication (War Department, 1931), Chapter 6 (Message center), Section III, paras 210-211; archive.org item basicfieldmanual00unse",
+   "ocr_text_sha256": "8cbebd36575e55bf7486b586ac2f66f98c8ffbb1b911c7fcdd7be829ac0cd3b4",
+   "plaintext": "COTHIRDINFHAVEJUSTREACHEDEASTERNEDGEOFWOODSALONGFIVEFIVETWODASHFIVENINETWOROADWILLREMAININOBSERVATIONCOSECONDBN",
+   "cipher_lines": [
+    "LYEUJDJNYPQBFYNECNHPFAGPG",
+    "KZBYJIAHNSRANDJMEFSYRITSN",
+    "RAMTFOMOKENCSHCSPMXHTEXGM",
+    "PJNSYVAWUCHYFHEYTBGPYKGMG",
+    "URZGHEJQSMD"
+   ]
+  },
+  "FM_24_5_1939": {
+   "source": "FM 24-5, Basic Field Manual, Signal Communication (War Department, 1 Nov 1939), Chapter 2 Section VI, paras 53-54; archive.org item Fm24-5. The 1942 edition (archive.org Fm24-51942-nsia, paras 58-59) prints the same example and ciphertext",
+   "ocr_text_sha256": "ef6c62f10c4bedd742841f5a777aba7cffe89703f2845581d9adcdfb8084381a",
+   "plaintext": "HAVEJUSTREACHEDEASTERNEDGEOFWOODSALONGFIVEFIVETWODASHFIVENINETWOROADWILLREMAININOBSERVATION",
+   "cipher_lines": [
+    "JUKLDYKITZIIVCYCVUYVPYWHJ",
+    "YUYEZDHVUZDBQPOZMCFNBJJIX",
+    "EAPTHYOWHKWWTNYGMPRZJIFAD",
+    "MEQRHBPOJTYUQNTW"
+   ]
+  }
+ }
+}
