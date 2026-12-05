@@ -29,7 +29,7 @@
   "gate_freeze_path": "r130/holdout/A1/GATE_FROZEN.sha256",
   "gate_resource_log": "r130/holdout/A1/GATE_RESOURCE_LOG.json",
   "gate_budget_path": "r130/budgets/GATE_A1_BUDGET.json",
-  "verdict": "Original gate NO-GO (G4 arm B 239/240 under the registered rule; kept on record). Amendment 1 (Tyler, 5 Dec 2026: found case (c), new seed 1300902) gate rerun GO: G0-G6 pass; G4 300/300 and 240/240 (case (c) used 0 times); G5 162 and G6 40 cases with 0 disagreements; G7 arm A 0 exact / 2 DROP in 10,000, arm B 0 / 1 in 2,000, power OK. K4 target COMPLETE (311 s wall) and frozen; evaluation pending",
+  "verdict": "EXCLUDED (after Amendment 1). Original gate NO-GO (G4 arm B 239/240 under the registered rule; kept on record). Amendment 1 (Tyler, 5 Dec 2026: found case (c), seed 1300902) gate GO: G4 300/300 and 240/240 (case (c) used 0 times), 0 disagreements in G5 (162) and G6 (40). K4: arm A and all 24 arm-B shifts have 0 exact and 0 DROP survivors; the implementations agree in all 25 cells. Matched null (10,000 shuffles): 0 exact in either arm, A 0 DROP, B 6 DROP (0.06%); reference agrees on 100/100. No stop condition. Scope: documented M-94 disks as pinned, published letters as given, at most one wrong letter (see not_excluded)",
   "amendment_manifest_path": "r130/AMENDMENT_1.sha256",
   "source_a1_manifest_path": "r130/SOURCE_A1.sha256",
   "original_gate": {
@@ -42,5 +42,7 @@
   "freeze_manifest_path": "r130/k4/FROZEN.sha256",
   "resource_logs": [
     "r130/TARGET_RESOURCE_LOG.json"
-  ]
+  ],
+  "evaluation_path": "r130/eval/EVALUATION.json",
+  "evaluation_resource_log": "r130/eval/EVAL_RESOURCE_LOG.json"
 }

@@ -1,0 +1,253 @@
+{
+ "round": "R130",
+ "arm_A": {
+  "verdict": "EXCLUDED",
+  "exact_survivors": 0,
+  "drop_survivors": 0,
+  "gate_power": "OK"
+ },
+ "arm_B": {
+  "cells_by_verdict": {
+   "EXCLUDED": 24,
+   "EXCLUDED_EXACT": 0,
+   "SURVIVORS": 0
+  },
+  "gate_power": "OK"
+ },
+ "cells": [
+  {
+   "arm": "A",
+   "s": 0,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 1,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 2,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 3,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 4,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 5,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 6,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 7,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 8,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 9,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 10,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 11,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 12,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 13,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 14,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 15,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 16,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 17,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 18,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 19,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 20,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 21,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 22,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 23,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  },
+  {
+   "arm": "B",
+   "s": 24,
+   "verdict": "EXCLUDED",
+   "exact_survivors": 0,
+   "drop_survivors": 0,
+   "implementations_agree": true
+  }
+ ],
+ "matched_null": {
+  "A_with_exact": {
+   "count": 0,
+   "n": 10000,
+   "rate": 0.0,
+   "upper95": 0.000369
+  },
+  "A_with_drop": {
+   "count": 0,
+   "n": 10000,
+   "rate": 0.0,
+   "upper95": 0.000369
+  },
+  "B_with_exact_any_shift": {
+   "count": 0,
+   "n": 10000,
+   "rate": 0.0,
+   "upper95": 0.000369
+  },
+  "B_with_drop_any_shift": {
+   "count": 6,
+   "n": 10000,
+   "rate": 0.0006
+  },
+  "reference_crosscheck": {
+   "shuffles": 100,
+   "all_cells_agree": 100
+  }
+ },
+ "stop_condition_1_disagreement": false,
+ "disagreeing_cells": [],
+ "stop_condition_3_possible_plaintext": false,
+ "survivor_cells": [],
+ "verdict": "EXCLUDED: no M-94 setting (documented disks, any order, any row per line, start shift 0-24) fits the 24 published letters, exactly or with one letter dropped"
+}
