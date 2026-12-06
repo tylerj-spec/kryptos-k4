@@ -1,0 +1,38 @@
+# K5 intake procedure and exposure log (P27; fixed before any page is opened)
+
+**Approval.** Tyler, 6 Dec 2026, on the three open decisions (K5 intake, method-verification protocol, named-text
+list): "Do all 3".
+
+**Purpose.** To learn whether K5's 97-letter ciphertext has been released, and to obtain it with its provenance for
+R133's registered joint test (`r133/PREREGISTRATION.md` §6). Nobody on the project should be exposed to a claimed
+K4 plaintext along the way (research charter §12).
+
+## Procedure (each check)
+1. **Sources: official ones only.**
+   - Paradigm's Kryptos pages: `https://www.paradigm.xyz/kryptos`, `https://www.paradigm.xyz/kryptos/about` and
+     `https://www.paradigm.xyz/writing/kryptos`. Paradigm holds the K5 ciphertext (charter §1.4).
+   - Links on those pages that are explicitly the K5 release.
+   - No general web search, no news sites, no forums, no Smithsonian material.
+2. **Isolation.** Pages are read by a separate fetch agent, never in the main context. It is told to return only:
+   - whether K5's ciphertext is officially released, by whom and when;
+   - the URL;
+   - the ciphertext exactly as published, if released;
+   - any relationship to K4 stated by the releaser.
+
+   It must not quote, paraphrase or describe any text presented as a plaintext or solution of K4 or K5. It reports
+   only that such text was present, and where.
+3. **Exposure log.** Every check is logged below, with the date, the pages read and whether any claimed plaintext was
+   present. If one was present, later work is labelled plaintext-informed (charter §12), and Tyler is told.
+4. **If K5 is released:**
+   - Write the additive addendum `r133/k5/K5_PROVENANCE.md` with: source, release record, who released it and when,
+     the sha256 of the release as obtained (line `K5 sha256: <hex>` of the 97-letter file), any stated relationship
+     to K4, and the normalisation used.
+   - Commit `r133/k5/k5_ciphertext.txt`.
+   - Record the statement in `docs/KRYPTOS_FACTS.md`.
+   - Tell Tyler.
+   - Run R133's target unchanged. A K5 that is not 97 letters A–Z is not run; it needs a new registration.
+5. **If K5 is not released:** log the status and date. Further checks follow this same procedure.
+
+## Exposure log
+| Date (UTC) | Pages read (by the fetch agent) | K5 status found | Claimed plaintext present? | Notes |
+|---|---|---|---|---|
