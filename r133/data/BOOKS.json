@@ -1,0 +1,59 @@
+{
+ "source": "https://raw.githubusercontent.com/GITenberg/{repo}/master/{file}",
+ "body_rule": "r59/corpus/build_corpus.py body_letters (Gutenberg START/END markers; letters A-Z of the upper-cased body)",
+ "roles": {
+  "A": "plaintext of the first text (the K4 role)",
+  "B": "plaintext of the second text (the K5 role)",
+  "KEY": "English running keys for key generation only"
+ },
+ "books": [
+  {
+   "repo": "The-Prisoner-of-Zenda_95",
+   "file": "95.txt",
+   "role": "A",
+   "raw_sha256": "262d60db1fe905a8678ff65a71c4af77995455af963d9f30b44493dd4f93ccd4",
+   "letters": 218391,
+   "letters_sha256": "b940b32edd7f863713a0af08bb1b28c28485c7018cb893426b6473e8f65e20b5"
+  },
+  {
+   "repo": "King-Solomon-s-Mines_2166",
+   "file": "2166.txt",
+   "role": "A",
+   "raw_sha256": "dfdb09f42cc108aafa9546b051961a0f2b25cecc0cedf3ba29bffb712e9e5e1a",
+   "letters": 343460,
+   "letters_sha256": "a45f2528644c2710779447c79a36e2612b2c22305cfb75cb761baebcefc4c910"
+  },
+  {
+   "repo": "Ethan-Frome_4517",
+   "file": "4517.txt",
+   "role": "B",
+   "raw_sha256": "d992ab24f47207498659f6cfc80a086ef307ce912c70b73b75e2b6de70ca7ca7",
+   "letters": 146161,
+   "letters_sha256": "ef91df1aa7884a592d35d06ac7cc02122fcdc8bd742122a8af44ac2a4b862248"
+  },
+  {
+   "repo": "Kidnapped_421",
+   "file": "421.txt",
+   "role": "B",
+   "raw_sha256": "94aa2a92a06287230c50e1ae9848fe920bf4f0f4a33467424a1890d985933795",
+   "letters": 320273,
+   "letters_sha256": "733ec09c44029d89241b3d1ac252ecf7b32b98835cd467726d064cc3fc309a0f"
+  },
+  {
+   "repo": "Around-the-World-in-80-Days_103",
+   "file": "103.txt",
+   "role": "KEY",
+   "raw_sha256": "b5bd33ca78ea5edb314d0f543180229819e4617851c00246adf7ef27b4c6ec4d",
+   "letters": 288603,
+   "letters_sha256": "73edaec6e297d24d6a61ecb505d2dbef93579499e8d372a929b1ec744a99dfe3"
+  },
+  {
+   "repo": "Up-From-Slavery--An-Autobiography_2376",
+   "file": "2376.txt",
+   "role": "KEY",
+   "raw_sha256": "a5769b384951cf65f41950d4c181471c01474318eaffbe64aaceb91cb01fd776",
+   "letters": 332824,
+   "letters_sha256": "51a78939477658255c72b60e2442cce059810503350548cb25f420783ea06d43"
+  }
+ ]
+}
