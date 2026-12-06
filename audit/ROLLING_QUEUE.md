@@ -1,5 +1,22 @@
 # Rolling work queue
 
+## 6 December construction-first priority (strategy review, not completed experiments)
+
+**25-meter target:** A historically justified, reversible *construction candidate* with a discriminating ciphertext-only prediction and a blind synthetic method-identification test. See `audit/reviews/CONSTRUCTION_FIRST_STRATEGY_REVIEW_20261206.md`. This addresses the documented absence of positive K4 construction evidence despite R130–R135 exact exclusions.
+
+| Work package | Type | Next deliverable | Dependency |
+|---|---|---|---|
+| **P31:** Evidence atlas, Sanborn/Scheidt hand process | Source research, no K4 | Direct/inferred/speculative operations and falsification record | Independent of solver audits |
+| **P32:** Reversible hand-workflow grammar | Synthetic only | At most three novel, source-grounded, non-equivalent mechanisms | P31 provenance and ledger dedup |
+| **P33:** Unknown-family method recognition | Synthetic only | Fresh blind challenge with exact method/whole-text measures and abstentions | P32 registered grammar |
+| **P34:** Discriminating statistical predictions | Ciphertext-only design; no K4 until frozen | Controlled family comparison, multiplicity adjustment, independent review | P31–P33 |
+| **P35:** One blind K4 test | CONDITIONAL only | Frozen preselected candidate + complete 97-position method/key witness; separate 24-letter check | Passed P33/P34 and substantive audit |
+| **P36:** Independent fallback | Maintain, low active spend | K5 release provenance and registered shared-key test; sealed method verifier | Official data availability |
+| **Audit B/C4–C7** | Independent critical path | Re-derive R102–R105; audit S123 and one exact exclusion kernel | R106 and dependent K4 searches remain blocked |
+
+**Interpretation:** R133's synthetic shared-key test is **conditional**, not evidence K5 shares K4's keystream. P27 reports K5 unreleased on official pages as of 6 Dec 2026. R135 (L223) is merged and is another exact *scoped* running-key exclusion, not a plaintext recovery. Existing ledger entries and study results are unchanged by this strategy note.
+
+
 Procedure: `audit/OPERATING_PROCEDURE_ROLLING.md`. This file is edited in place as items move, and older states are
 kept in git history.
 
