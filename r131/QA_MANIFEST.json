@@ -29,10 +29,12 @@
   "gate_freeze_path": "r131/holdout/GATE_FROZEN.sha256",
   "gate_resource_log": "r131/holdout/GATE_RESOURCE_LOG.json",
   "gate_budget_path": "r131/budgets/GATE_BUDGET.json",
-  "verdict": "Gate GO: G0 placements hash and reference agree (3,272,896 settings; 26,976 re-placed by the reference), G1 400/400 plants, G2 0 disagreements in 249,290 setting-inputs, G3 power table reproduced. K4 target COMPLETE and frozen (987 s); evaluation pending",
+  "verdict": "Gate GO: G0 placements hash and reference agree (3,272,896 settings; 26,976 re-placed by the reference), G1 400/400 plants, G2 0 disagreements in 249,290 setting-inputs, G3 power table reproduced. K4 target COMPLETE and frozen (987 s); evaluation: EXCLUDED in all 41 decided cells (TS 1-18, ST 1-23); 0 reference disagreements",
   "freeze_manifest_path": "r131/k4/FROZEN.sha256",
   "resource_logs": [
     "r131/holdout/GATE_RESOURCE_LOG.json",
-    "r131/TARGET_RESOURCE_LOG.json"
-  ]
+    "r131/TARGET_RESOURCE_LOG.json",
+    "r131/eval/EVAL_RESOURCE_LOG.json"
+  ],
+  "evaluation_path": "r131/eval/EVALUATION.json"
 }
