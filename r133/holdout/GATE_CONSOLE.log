@@ -1,0 +1,12 @@
+G0 True
+G1 True 0 0 26.5 s
+solver rows 320
+solver 3456.9 s
+G2_detection {'null_max': -313.1795, 'detected': 38, 'pass': True}
+G3_convention {'identified': 40, 'pass': True}
+G4_recovery {'plants_ge_60': 22, 'median_pair_correct': 62, 'pass': True}
+G5_agreement {'plants_ge_10': 34, 'nulls_ge_10': 0, 'null_max': 4, 'pass': True}
+G6_witnesses {'runs': 320, 'items_with_invalid': 0, 'pass': True}
+G7_calibration {'perm_null_max': -315.0391, 'indep_above_perm_max': 1, 'pass': True}
+GATE GO 3484.5 s
+COMPLETE: 3484.682 s wall, 13242.752 s CPU, aggregate peak 5523.4 MB

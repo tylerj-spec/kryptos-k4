@@ -1,0 +1,53 @@
+name: R133 K5 depth attack (hashes, book reproduction, algebra, gate recompute)
+on:
+  pull_request:
+    paths:
+      - "r133/**"
+      - ".github/workflows/r133-depth.yml"
+permissions:
+  contents: read
+jobs:
+  r133-recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: "Registration, source and any freezes"
+        run: |
+          sha256sum -c r133/PROTOCOL.sha256
+          sha256sum -c r133/SOURCE.sha256
+          if [ -f r133/holdout/GATE_FROZEN.sha256 ]; then sha256sum -c r133/holdout/GATE_FROZEN.sha256; fi
+          if [ -f r133/k4/FROZEN.sha256 ]; then sha256sum -c r133/k4/FROZEN.sha256; fi
+      - name: "Books re-downloaded from their pinned sources match BOOKS.json"
+        run: python3 -I r133/books133.py fetch "$RUNNER_TEMP/r133raw"
+      - name: "G1: the depth reduction equals the brute-force reference in all 24 conventions"
+        run: |
+          python3 -I - <<'PY'
+          import sys
+          sys.path.insert(0, "r133")
+          import gate133
+          g = gate133.g1_algebra()
+          print(g)
+          assert g["pass"] and g["disagreements"] == 0 and g["cells"] == 24 * 676
+          PY
+      - name: "Gate evaluation recomputed from the frozen items and solver results"
+        run: |
+          if [ -f r133/holdout/GATE.json ]; then
+            python3 -I r133/gate133.py recheck --raw "$RUNNER_TEMP/r133raw" --out "$RUNNER_TEMP/GATE.json"
+            cmp "$RUNNER_TEMP/GATE.json" r133/holdout/GATE.json
+            python3 -I - <<'PY'
+          import json
+          g = json.load(open("r133/holdout/GATE.json"))
+          qa = json.load(open("r133/QA_MANIFEST.json"))
+          assert g["status"] == "COMPLETE" and g["seed"] == 1330901
+          assert g["counts"] == {"plants": 40, "perm_nulls": 20, "indep_nulls": 20}
+          assert qa["gate_verdict"] == g["gate_verdict"]
+          assert not qa.get("k4_run_authorized") or g["gate_verdict"] == "GO"
+          print("R133 gate record consistent:", g["gate_verdict"])
+          PY
+          else
+            echo "no gate record yet"
+          fi

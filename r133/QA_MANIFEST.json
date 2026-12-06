@@ -1,0 +1,37 @@
+{
+  "schema": "k4-qa-v2",
+  "mode": "blind",
+  "stage": "gate",
+  "hypothesis": "H-DEPTH: K5 (97 letters) was enciphered with the same key letter as K4 at every position, in place, under the same one of 24 tableau conventions (VIG, VARB or BEAU; plain, cipher and key alphabets each AZ or KRY); both plaintexts are English; the key itself is arbitrary (hand-made chart, one-time, running or periodic). The difference stream d = C^-1(c4) - C^-1(c5) is then a running-key problem solved blind by R59's frozen solver on four inputs (C x X). Gate: 40 plants and 40 nulls from six never-used books. Target (only once K5 is released and authenticated): K4 + K5 against 100 K5-permutation nulls; DEPTH SIGNAL = r = 0 and >= 10/24 published-letter agreement after the freeze.",
+  "not_excluded": "A key shared with an offset or a different start; any transposition of either text not undone first; different conventions for K4 and K5 or other alphabets; non-English or masked plaintext (Germanic respelling defeats this solver, R118); nulls or a length other than 97; a partly shared key. Nothing about K4 is tested until K5 exists.",
+  "preregistration_path": "r133/PREREGISTRATION.md",
+  "preregistration_commit": "d8c3274e03c781d09318c5c5e31880c3ac3059be",
+  "preregistration_sha256": "985163aad2c6cadf915846ea7624579e3942ca898c02636b0123d56e5feacffb",
+  "gate_type": "SEALED_SYNTHETIC_FRESH_BOOKS",
+  "blind_recovery_certified": false,
+  "solver_inputs": [
+    "r39/ic_gate/k4_ciphertext.txt"
+  ],
+  "k4_run_authorized": false,
+  "resource_budget": {
+    "max_wall_seconds": 12900,
+    "max_cpu_seconds": 51000,
+    "max_ram_mb": 8192,
+    "max_candidates": 1,
+    "max_retries": 0
+  },
+  "resource_semantics": "audit/run_bounded_agg.py; three jobs (r133/budgets/: gate, target, evaluation) whose wall and CPU budgets sum to this manifest's; aggregate RSS of four solver processes sharing the memory-mapped language model; zero retries.",
+  "notes": "P26 (F5 rank 1), under Tyler's standing authorization of 6 Dec 2026. Solver, model and parameters are R59's, unchanged. The target needs the K5 provenance addendum r133/k5/K5_PROVENANCE.md and runs only after K5 is released and authenticated under the charter's K5 rule; K4 is not read before then (k4_run_authorized false until that addendum). Published letters are read only by the post-freeze evaluation. Depends on nothing from R102-R105, S105 or S123.",
+  "independent_execution_review": "NONE",
+  "protocol_manifest_path": "r133/PROTOCOL.sha256",
+  "gate_budget_path": "r133/budgets/GATE_BUDGET.json",
+  "source_manifest_path": "r133/SOURCE.sha256",
+  "synthetic_gate_path": "r133/holdout/GATE.json",
+  "gate_verdict": "GO",
+  "gate_freeze_path": "r133/holdout/GATE_FROZEN.sha256",
+  "gate_resource_log": "r133/holdout/GATE_RESOURCE_LOG.json",
+  "resource_logs": [
+    "r133/holdout/GATE_RESOURCE_LOG.json"
+  ],
+  "verdict": "Gate GO on six never-used books: G0 books reproduced; G1 0 disagreements in 24 x 676 cells and 240 end-to-end encipherments; G2 detection 38/40 plants above all 40 nulls; G3 convention 40/40; G4 pair-correct >= 60/97 in 22/40 (median 62); G5 protocol-position agreement >= 10/24 in 34/40 plants and 0/40 nulls (null max 4); G6 0 invalid witnesses in 320 runs; G7 1 of 20 independent-key nulls above the permutation-null maximum. Target not run: it waits for K5's release and authentication (k4_run_authorized false)."
+}
