@@ -1,7 +1,7 @@
 {
   "schema": "k4-qa-v2",
   "mode": "crib_assisted",
-  "stage": "gate",
+  "stage": "frozen",
   "hypothesis": "K4 = Sub(AMSCO(P)) or AMSCO(Sub(P)): an AMSCO transposition (widths 2-9, every column order, first cell 1 or 2 letters, rows starting alternately or the same, forward or inverse) and a periodic substitution (period 1-26; Vigenere or Beaufort; plain and cipher alphabets each AZ or KRYPTOS-keyed). An exact pairwise crib-consistency check decides, for each order and period with registered power (expected chance passes <= 0.01), whether any combination is consistent with the 24 published letters.",
   "not_excluded": "Other transpositions; AMSCO widths >= 10; non-periodic or progressive keys; other alphabets; nulls or further layers; masks that move or merge clue letters; one or more wrong published letters; undecided cells (TS periods 19-26, ST periods 24-26), which get counts only.",
   "preregistration_path": "r131/PREREGISTRATION.md",
@@ -29,5 +29,10 @@
   "gate_freeze_path": "r131/holdout/GATE_FROZEN.sha256",
   "gate_resource_log": "r131/holdout/GATE_RESOURCE_LOG.json",
   "gate_budget_path": "r131/budgets/GATE_BUDGET.json",
-  "verdict": "Gate GO: G0 placements hash and reference agree (3,272,896 settings; 26,976 re-placed by the reference), G1 400/400 plants, G2 0 disagreements in 249,290 setting-inputs, G3 power table reproduced. K4 target pending"
+  "verdict": "Gate GO: G0 placements hash and reference agree (3,272,896 settings; 26,976 re-placed by the reference), G1 400/400 plants, G2 0 disagreements in 249,290 setting-inputs, G3 power table reproduced. K4 target COMPLETE and frozen (987 s); evaluation pending",
+  "freeze_manifest_path": "r131/k4/FROZEN.sha256",
+  "resource_logs": [
+    "r131/holdout/GATE_RESOURCE_LOG.json",
+    "r131/TARGET_RESOURCE_LOG.json"
+  ]
 }
