@@ -47,3 +47,4 @@ proxy reaches it (HTTP 307, 200, 200; status codes only were read).
 ## Exposure log
 | Date (UTC) | Pages read (by the fetch agent) | K5 status found | Claimed plaintext present? | Notes |
 |---|---|---|---|---|
+| 2026-12-06 | Downloaded via the session proxy (Amendment 1; the fetch agent could not resolve the host): `www.paradigm.xyz/kryptos` (sha256 `4fb3f8dd…ff264`, 51,371 bytes), `/kryptos/about` (`53fe8de8…97448`, 27,191 bytes), `/writing/kryptos` (`29db6c06…0a573`, 165,689 bytes); only the filter output was read | **Not released.** `/writing/kryptos` (12 June 2026): "Sanborn also provided the ciphertext for another 97-character puzzle, known as K5, that he created at the same time." "We plan to release K5 in the future." No K5 mention or link on the other two pages (raw source included); no run of 90+ cipher characters on any page | No (filter output contained only the two sentences above) | R133's target stays unrun |
