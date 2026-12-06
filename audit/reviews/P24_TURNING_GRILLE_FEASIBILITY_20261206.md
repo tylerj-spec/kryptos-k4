@@ -99,11 +99,10 @@ was refused by the permission classifier, so it was not tried. Tyler can allow i
 Prior: low. The turning grille is F4 rank 3, and nothing ties it to K4 beyond the period-era plausibility argument in
 F4.
 
-## Validation
+Validation:
 - No K4 file, ciphertext letter or published plaintext letter was read. The scripts use only N = 97, the 24 positions
   and random synthetic letters.
 - All 400,000 sampled grilles give 24 distinct in-range positions (asserted).
 
-## Independent review
-Not yet reviewed. This is a desk study with no K4 claim. The power figures can be re-run with the two commands in the
+Independent review: NONE. This is a desk study with no K4 claim. The power figures can be re-run with the two commands in the
 script docstrings.
