@@ -1,7 +1,7 @@
 {
   "schema": "k4-qa-v2",
   "mode": "crib_assisted",
-  "stage": "gate",
+  "stage": "frozen",
   "hypothesis": "K4 is enciphered with an in-place running key: the key letter at K4 position i is T[o+i], T one of 24 named, pinned documents (8,963,580 letters) chosen for three priors and the sculpture: Berlin (Kennedy 1963, Reagan 1987, Bush Proclamation 6346, Baedeker's Berlin 1912), Egypt (Smith 1923 on Tutankhamun, Carter and Mace vols. II and III in two scans each, Carter excerpts, Edwards, Herodotus, Duff Gordon, Weigall, Baedeker 1908, Murray 1907, Cook 1876, Budge 1898), the CIA (Executive Order 12333), and the K1-K3 plaintext and ciphertext; read forward or backward, under one of 24 tableau conventions (Vigenere, variant Beaufort or Beaufort; plain alphabet, cipher alphabet and key numbering each AZ or KRYPTOS-keyed). R132's unchanged exact scanner counts, at every start, how many of the 24 implied key letters the text supplies: EXACT 24/24, DROP 23/24, RUN1 >= 12/13 and RUN2 >= 10/11 anywhere. Expected chance hits of any kind under uniform ciphertext: about 3.2e-5.",
   "not_excluded": "Other texts or editions with more than one difference inside a run (or OCR with two or more errors inside a run); text the normalisation changes; keys that skip letters, take every n-th letter or start by another rule; other alphabets; autokey or derived keys; transpositions or further layers; masks that move or merge clue letters; two or more wrong published letters inside one run.",
   "preregistration_path": "r134/PREREGISTRATION.md",
@@ -28,5 +28,10 @@
   "gate_verdict": "GO",
   "gate_freeze_path": "r134/holdout/GATE_FROZEN.sha256",
   "gate_resource_log": "r134/holdout/GATE_RESOURCE_LOG.json",
-  "gate_budget_path": "r134/budgets/GATE_BUDGET.json"
+  "gate_budget_path": "r134/budgets/GATE_BUDGET.json",
+  "freeze_manifest_path": "r134/k4/FROZEN.sha256",
+  "resource_logs": [
+    "r134/holdout/GATE_RESOURCE_LOG.json",
+    "r134/TARGET_RESOURCE_LOG.json"
+  ]
 }
