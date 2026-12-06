@@ -5,7 +5,7 @@
   "hypothesis": "K4 is enciphered with an in-place running key: the key letter at K4 position i is T[o+i], T one of 666 pinned corpus documents (24,853,117 letters: 20 Gutenberg novels, Carter & Mace 1923 vol. I, NLTK Brown, webtext, inaugural, State of the Union and Gutenberg selections incl. the KJV Bible, Shakespeare and Milton) read forward or backward, under one of 24 tableau conventions (Vigenere, variant Beaufort or Beaufort; plain alphabet, cipher alphabet and key numbering each AZ or KRYPTOS-keyed). An exact check counts, at every start, how many of the 24 implied key letters the text supplies: EXACT 24/24, DROP 23/24, RUN1 >= 12/13 and RUN2 >= 10/11 anywhere. Expected chance hits of any kind under uniform ciphertext: about 9e-5.",
   "not_excluded": "Other texts or editions with more than one difference inside a run; text normalised differently; keys that skip letters, take every n-th letter or start by another rule; other alphabets; autokey or derived keys; transpositions or further layers; masks that move or merge clue letters; two or more wrong published letters inside one run.",
   "preregistration_path": "r132/PREREGISTRATION.md",
-  "preregistration_commit": "PENDING",
+  "preregistration_commit": "71fe85d186dffa17910d8b7a41a3ce0d67fcf64d",
   "preregistration_sha256": "b9378f828ce3f477ac8da01c201768ff5827a1d9f3e5852de3b70c441154d0d0",
   "gate_type": "EXACT_CHECKER_CORRECTNESS",
   "blind_recovery_certified": false,
@@ -22,5 +22,6 @@
   "resource_semantics": "audit/run_bounded_agg.py; three jobs (r132/budgets/: gate, target, evaluation) whose budgets sum to this manifest's; one process each; zero retries.",
   "notes": "P25, under Tyler's standing authorization of 6 Dec 2026 ('The priority remains finding a reproducible K4 plaintext'). Independent construction research; depends on no solver result and on nothing from R102-R105, S105 or S123. Exact and crib-assisted; isolated from blind recovery. Any K4 hit (EXACT, DROP, RUN1, RUN2) is stop condition 3; no decryption is produced.",
   "independent_execution_review": "NONE",
-  "protocol_manifest_path": "r132/PROTOCOL.sha256"
+  "protocol_manifest_path": "r132/PROTOCOL.sha256",
+  "source_manifest_path": "r132/SOURCE.sha256"
 }
