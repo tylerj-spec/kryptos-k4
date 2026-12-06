@@ -1,0 +1,305 @@
+{
+ "round": "R134",
+ "seed": 1340901,
+ "source_sha256": {
+  "r132/rk132.py": "ce58caaed6d0dd552423147c773af69d3a6974f47a1cb48d81fce4440951a678",
+  "r132/ref132.py": "a2de1a953eb1fdf620e6c58ce843061f6b869f3c4e75026d727f7edc53c41f46",
+  "r134/corpus134.py": "191d81b6a436231428ab2ee7f1fe019d178a9b9ac7a0fb208d87ba3fa2cb3834",
+  "r134/gate134.py": "ce2d287b2b66c60c7c301de7084dd963f337666ce7b89474f6efbf28bf3634b9",
+  "r134/run_target134.py": "a277584b08e9883602ee21e653e006c101d594a622080b24e645dec6a4c03505",
+  "r134/evaluate134.py": "cc34ce2ade9c8df32b76ea3c8f7b8c5e7c2f63b78ba5ccbb52add09ee03542e3"
+ },
+ "G0_corpus": {
+  "pass": true,
+  "documents": 24,
+  "letters": 8963580,
+  "corpus_sha256": "05c216380145561753ebfcd4d0ac82facf8f6efa3e4fc000d3aba4ca1c4233d7"
+ },
+ "load_s": 1.01,
+ "G1_conventions": {
+  "pass": true,
+  "conventions": 24,
+  "pairs_per_convention": 676,
+  "failures": [],
+  "k1_reproduced_by_primary": [
+   "VIG_KRY_KRY_KRY"
+  ],
+  "k1_reproduced_by_reference": [
+   "VIG_KRY_KRY_KRY"
+  ]
+ },
+ "G2_plants": {
+  "pass": true,
+  "found": {
+   "EXACT": 100,
+   "DROP": 100,
+   "SHIFT": 100
+  },
+  "total": {
+   "EXACT": 100,
+   "DROP": 100,
+   "SHIFT": 100
+  },
+  "misses": [],
+  "seconds": 36.1
+ },
+ "G3_end_to_end": {
+  "pass": true,
+  "plants": [
+   {
+    "kind": "EXACT",
+    "doc": "berlin:baedeker_1912_berlin_and_its_environs",
+    "dir": "rev",
+    "conv": "VIG_KRY_AZ_KRY",
+    "found": true,
+    "other_windows": 0,
+    "other_run_hits": 1,
+    "max_window": 24
+   },
+   {
+    "kind": "EXACT",
+    "doc": "egypt:baedeker_1908_egypt_and_the_sudan",
+    "dir": "rev",
+    "conv": "BEAU_KRY_KRY_AZ",
+    "found": true,
+    "other_windows": 0,
+    "other_run_hits": 209,
+    "max_window": 24
+   },
+   {
+    "kind": "DROP",
+    "doc": "egypt:carter_vol3_1933_scan_dli_b",
+    "dir": "fwd",
+    "conv": "BEAU_AZ_KRY_AZ",
+    "found": true,
+    "other_windows": 1,
+    "other_run_hits": 2,
+    "max_window": 23
+   },
+   {
+    "kind": "DROP",
+    "doc": "egypt:budge_1898_book_of_the_dead",
+    "dir": "rev",
+    "conv": "BEAU_AZ_KRY_AZ",
+    "found": true,
+    "other_windows": 0,
+    "other_run_hits": 0,
+    "max_window": 23
+   },
+   {
+    "kind": "SHIFT",
+    "doc": "berlin:reagan_1987_brandenburg_gate",
+    "dir": "rev",
+    "conv": "VIG_AZ_AZ_KRY",
+    "found": true,
+    "other_windows": 0,
+    "other_run_hits": 1,
+    "max_window": 15
+   },
+   {
+    "kind": "SHIFT",
+    "doc": "egypt:carter_vol3_1933_scan_dli_a",
+    "dir": "fwd",
+    "conv": "VIG_AZ_KRY_KRY",
+    "found": true,
+    "other_windows": 0,
+    "other_run_hits": 56,
+    "max_window": 14
+   }
+  ],
+  "seconds": 32.6
+ },
+ "G4_implementations": {
+  "pass": true,
+  "inputs": [
+   {
+    "input": "random",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 0,
+    "run_hits": 0
+   },
+   {
+    "input": "random",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 0,
+    "run_hits": 0
+   },
+   {
+    "input": "random",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 0,
+    "run_hits": 0
+   },
+   {
+    "input": "random",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 0,
+    "run_hits": 0
+   },
+   {
+    "input": "EXACT",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 1,
+    "run_hits": 2,
+    "plant_found": true
+   },
+   {
+    "input": "EXACT",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 1,
+    "run_hits": 2,
+    "plant_found": true
+   },
+   {
+    "input": "DROP",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 2,
+    "run_hits": 4,
+    "plant_found": true
+   },
+   {
+    "input": "DROP",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 1,
+    "run_hits": 18,
+    "plant_found": true
+   },
+   {
+    "input": "SHIFT",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 0,
+    "run_hits": 6,
+    "plant_found": true
+   },
+   {
+    "input": "SHIFT",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 0,
+    "run_hits": 5,
+    "plant_found": true
+   },
+   {
+    "input": "EDGE_START_FWD",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 1,
+    "run_hits": 5,
+    "plant_found": true
+   },
+   {
+    "input": "EDGE_END_REV",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 1,
+    "run_hits": 8,
+    "plant_found": true
+   },
+   {
+    "input": "STRADDLE",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 0,
+    "run_hits": 8,
+    "straddle": {
+     "doc": "egypt:herodotus_macaulay_vol2",
+     "next_doc": "egypt:duff_gordon_letters_from_egypt",
+     "offset": 643113,
+     "conv": "BEAU_KRY_AZ_KRY"
+    },
+    "straddle_window_absent": true
+   }
+  ],
+  "disagreements": 0,
+  "sampled_window_counts": 26000,
+  "seconds": 99.1
+ },
+ "G5_random_descriptive": [
+  {
+   "patterns": 24,
+   "hist": {
+    "0": 164463542,
+    "1": 161002944,
+    "2": 75834945,
+    "3": 22906842,
+    "4": 4977507,
+    "5": 831148,
+    "6": 110841,
+    "7": 12212,
+    "8": 1172,
+    "9": 87,
+    "10": 8
+   },
+   "max_window": 10,
+   "windows": 0,
+   "run_hits": 0,
+   "seconds": 5.0
+  },
+  {
+   "patterns": 24,
+   "hist": {
+    "0": 173577080,
+    "1": 160619862,
+    "2": 71189537,
+    "3": 20036276,
+    "4": 4024745,
+    "5": 612699,
+    "6": 73371,
+    "7": 7061,
+    "8": 579,
+    "9": 37,
+    "10": 1
+   },
+   "max_window": 10,
+   "windows": 0,
+   "run_hits": 0,
+   "seconds": 5.4
+  },
+  {
+   "patterns": 24,
+   "hist": {
+    "0": 173614925,
+    "1": 160120523,
+    "2": 71085708,
+    "3": 20317857,
+    "4": 4223593,
+    "5": 680024,
+    "6": 88188,
+    "7": 9483,
+    "8": 881,
+    "9": 57,
+    "10": 9
+   },
+   "max_window": 10,
+   "windows": 0,
+   "run_hits": 0,
+   "seconds": 5.6
+  }
+ ],
+ "gate_verdict": "GO",
+ "status": "COMPLETE",
+ "wall_s": 185.03,
+ "cpu_s": 183.95
+}
