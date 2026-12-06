@@ -1,0 +1,40 @@
+{
+  "schema": "k4-qa-v2",
+  "mode": "crib_assisted",
+  "stage": "frozen",
+  "hypothesis": "K4 = Sub(AMSCO(P)) or AMSCO(Sub(P)): an AMSCO transposition (widths 2-9, every column order, first cell 1 or 2 letters, rows starting alternately or the same, forward or inverse) and a periodic substitution (period 1-26; Vigenere or Beaufort; plain and cipher alphabets each AZ or KRYPTOS-keyed). An exact pairwise crib-consistency check decides, for each order and period with registered power (expected chance passes <= 0.01), whether any combination is consistent with the 24 published letters.",
+  "not_excluded": "Other transpositions; AMSCO widths >= 10; non-periodic or progressive keys; other alphabets; nulls or further layers; masks that move or merge clue letters; one or more wrong published letters; undecided cells (TS periods 19-26, ST periods 24-26), which get counts only.",
+  "preregistration_path": "r131/PREREGISTRATION.md",
+  "preregistration_commit": "c4c74ac65f75e48fe958f4ac39ce488ff43bb41f",
+  "preregistration_sha256": "88ddee2b403355eab4b7bbc6fdb9264849c0fd58b6e1603ebd3fa1ce7635073a",
+  "gate_type": "EXACT_CHECKER_CORRECTNESS",
+  "blind_recovery_certified": false,
+  "solver_inputs": [
+    "r39/ic_gate/k4_ciphertext.txt"
+  ],
+  "resource_budget": {
+    "max_wall_seconds": 6000,
+    "max_cpu_seconds": 7800,
+    "max_ram_mb": 2048,
+    "max_candidates": 1,
+    "max_retries": 0
+  },
+  "resource_semantics": "audit/run_bounded_agg.py; three jobs (r131/budgets/: gate, target, evaluation) whose budgets sum to this manifest's; one process each; zero retries.",
+  "notes": "P22 (F4 rank 2), approved by Tyler 5 Dec 2026 ('Move forward all next experiments & do all recommended options'). Independent construction research; depends on no solver result and on nothing from R102-R105, S105 or S123. Exact and crib-assisted; isolated from blind recovery. Any pass in a decided cell is stop condition 3.",
+  "independent_execution_review": "NONE",
+  "protocol_manifest_path": "r131/PROTOCOL.sha256",
+  "source_manifest_path": "r131/SOURCE.sha256",
+  "synthetic_gate_path": "r131/holdout/GATE.json",
+  "gate_verdict": "GO",
+  "gate_freeze_path": "r131/holdout/GATE_FROZEN.sha256",
+  "gate_resource_log": "r131/holdout/GATE_RESOURCE_LOG.json",
+  "gate_budget_path": "r131/budgets/GATE_BUDGET.json",
+  "verdict": "Gate GO: G0 placements hash and reference agree (3,272,896 settings; 26,976 re-placed by the reference), G1 400/400 plants, G2 0 disagreements in 249,290 setting-inputs, G3 power table reproduced. K4 target COMPLETE and frozen (987 s); evaluation: EXCLUDED in all 41 decided cells (TS 1-18, ST 1-23); 0 reference disagreements",
+  "freeze_manifest_path": "r131/k4/FROZEN.sha256",
+  "resource_logs": [
+    "r131/holdout/GATE_RESOURCE_LOG.json",
+    "r131/TARGET_RESOURCE_LOG.json",
+    "r131/eval/EVAL_RESOURCE_LOG.json"
+  ],
+  "evaluation_path": "r131/eval/EVALUATION.json"
+}

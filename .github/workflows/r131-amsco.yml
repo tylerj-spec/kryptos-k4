@@ -1,0 +1,53 @@
+name: R131 AMSCO exact check (hashes, power table, gate record, evaluation recompute)
+on:
+  pull_request:
+    paths:
+      - "r131/**"
+      - ".github/workflows/r131-amsco.yml"
+permissions:
+  contents: read
+jobs:
+  r131-recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install numpy
+        run: python3 -m pip install --quiet numpy
+      - name: "Registration, source, gate freeze, K4 freeze"
+        run: |
+          sha256sum -c r131/PROTOCOL.sha256
+          sha256sum -c r131/SOURCE.sha256
+          sha256sum -c r131/holdout/GATE_FROZEN.sha256
+          sha256sum -c r131/k4/FROZEN.sha256
+      - name: "Power table recomputed from protocol constants (no K4) is byte-identical"
+        run: |
+          python3 -I r131/power131.py --out /tmp/POWER_TABLE.json > /dev/null
+          cmp /tmp/POWER_TABLE.json r131/data/POWER_TABLE.json
+      - name: "Gate record and K4 output consistency"
+        run: |
+          python3 -I - <<'PY'
+          import json
+          g = json.load(open("r131/holdout/GATE.json"))
+          assert g["gate_verdict"] == "GO" and g["status"] == "COMPLETE" and g["seed"] == 1310901
+          assert g["G1_plants"]["found"] == 400 and g["G2_implementations"]["n_disagreements"] == 0
+          assert g["G2_implementations"]["setting_inputs_compared"] == 249290
+          assert g["G0_amsco"]["placements_sha256"] == "8a785302fe0edfe81d340921492c1069849af3c09b8ecc8c35ce8bd8b88e7238"
+          a = json.load(open("r131/k4/AGGREGATES.json"))
+          assert a["placements_sha256"] == g["G0_amsco"]["placements_sha256"] and a["settings"] == 3272896
+          assert a["reference_recheck"]["n_disagreements"] == 0
+          assert a["reference_recheck"]["settings"] == 6976 + 2000 + a["decided_cell_pass_settings"]
+          assert a["null"]["n"] == 20 and len(a["null"]["totals"]) == 20
+          qa = json.load(open("r131/QA_MANIFEST.json"))
+          assert qa["gate_verdict"] == "GO" and qa["stage"] == "frozen"
+          assert qa["synthetic_gate_path"] == "r131/holdout/GATE.json"
+          print("R131: gate GO record consistent; reference re-check", a["reference_recheck"]["settings"],
+                "settings, 0 disagreements")
+          PY
+      - name: "Recompute the evaluation from the frozen K4 output"
+        run: |
+          python3 -I r131/evaluate131.py /tmp/EVALUATION.json
+          cmp /tmp/EVALUATION.json r131/eval/EVALUATION.json
