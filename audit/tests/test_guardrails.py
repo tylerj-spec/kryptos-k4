@@ -161,6 +161,41 @@ class GuardrailTests(unittest.TestCase):
         commit(self.root, "round that avoids the k4/ folder")
         self.assertViolation("lacks r902/QA_MANIFEST.json")
 
+    def test_new_review_note_alone_requires_fields(self):
+        # Reproduces the P24 failure mode: a desk note was added in a
+        # commit that did not also change LEDGER.md or any policy file.
+        write(self.root, "audit/reviews/desk.md",
+              "# Synthetic desk study\\n## Validation\\nnot yet audited\\n"
+              "## Independent review\\nNONE\\n")
+        commit(self.root, "add malformed review note without ledger")
+        self.assertViolation("audit/reviews/desk.md")
+        self.assertViolation("Affected ledger IDs:")
+        self.assertViolation("Validation:")
+        self.assertViolation("Independent review:")
+
+    def test_review_note_heading_is_not_labeled_field(self):
+        write(self.root, "audit/reviews/desk.md",
+              "# Synthetic review\\nAffected ledger IDs: none\\n"
+              "## Validation: pending\\n## Independent review: NONE\\n")
+        commit(self.root, "mistakenly format fields as markdown headings")
+        self.assertViolation("Validation:")
+        self.assertViolation("Independent review:")
+
+    def test_review_note_without_ledger_with_complete_fields_passes(self):
+        write(self.root, "audit/reviews/desk.md",
+              "# Synthetic desk study\\nAffected ledger IDs: none\\n"
+              "Validation: fixture only\\nIndependent review: NONE (single model)\\n")
+        commit(self.root, "valid desk note only")
+        self.assertEqual(self.violations(), [])
+
+    def test_promoting_review_note_without_ledger_requires_independence(self):
+        write(self.root, "audit/reviews/desk.md",
+              "# Synthetic desk review\\nAffected ledger IDs: L999\\n"
+              "Validation: incomplete\\nPromotes: L999\\n"
+              "Independent review: NONE\\n")
+        commit(self.root, "promote without independent review and no ledger edit")
+        self.assertViolation("not 'YES <reviewer>'")
+
     def test_ledger_requires_new_review(self):
         write(self.root, "LEDGER.md", "# Synthetic questionable exclusion\n")
         commit(self.root, "edit ledger without note")
