@@ -349,7 +349,8 @@ def check_ledger(repo, changes, violations):
     cited, promoted_ok = set(), set()
     for p in notes:
         text = repo.read(repo.head, p).decode("utf-8", "replace")
-        missing = [f for f in REVIEW_FIELDS if f not in text]
+        fields = {line.split(":", 1)[0] + ":" for line in text.splitlines() if ":" in line}
+        missing = [f for f in REVIEW_FIELDS if f not in fields]
         if missing:
             violations.append(f"{p}: must contain {' and '.join(missing)}")
         promotes, independent = set(), ""
