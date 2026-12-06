@@ -1,0 +1,127 @@
+{
+ "documents": 24,
+ "letters": 8963580,
+ "corpus_sha256": "05c216380145561753ebfcd4d0ac82facf8f6efa3e4fc000d3aba4ca1c4233d7",
+ "rows": [
+  {
+   "id": "berlin:kennedy_1963_ich_bin_ein_berliner",
+   "letters": 2825,
+   "sha256": "14c3336b237422cd852b92b2c30dab23814509ed98491bf74b1359754110c622"
+  },
+  {
+   "id": "berlin:reagan_1987_brandenburg_gate",
+   "letters": 12898,
+   "sha256": "ab81c35605c29d79259c18d68d41bd4a2ea845362e120fa91ebff9edd5f61603"
+  },
+  {
+   "id": "berlin:bush_1991_proclamation_6346",
+   "letters": 3126,
+   "sha256": "8809f677d7e78d184e25a08f107029890aab2154281a77603f084ecc7a6803ac"
+  },
+  {
+   "id": "berlin:baedeker_1912_berlin_and_its_environs",
+   "letters": 517144,
+   "sha256": "544fafeed69f0eb38eed605d5991f23c7ed0bb93029081c7ccad96d03273ea9f"
+  },
+  {
+   "id": "egypt:smith_1923_tutankhamen_and_the_discovery_of_his_tomb",
+   "letters": 102028,
+   "sha256": "28907dae2bafd5e2f25bf108f08a1d068ca9adf7f1fc9874da2a952d595908d9"
+  },
+  {
+   "id": "egypt:carter_mace_vol2_1927_scan_us",
+   "letters": 351185,
+   "sha256": "4bbcb5dacadb6e6575409e15bb26188f5307ed3d2676fb83b20fc26abb731a75"
+  },
+  {
+   "id": "egypt:carter_mace_vol2_1927_scan_dli",
+   "letters": 335647,
+   "sha256": "66dabdd03bb28170fd14259937083fa1125bfe81e7f9a347e485aa95877ec52c"
+  },
+  {
+   "id": "egypt:carter_vol3_1933_scan_dli_a",
+   "letters": 260900,
+   "sha256": "a4fc820af4472c35c1a32e40d6b67b70fe719a9bec13fd1fe5c8b14b828e3ebb"
+  },
+  {
+   "id": "egypt:carter_vol3_1933_scan_dli_b",
+   "letters": 261099,
+   "sha256": "a9e8884d8a328c617277e336ebe9416de832d4ced337a4e4b8bcfb5759140ca6"
+  },
+  {
+   "id": "egypt:carter_diary_1922_excerpt",
+   "letters": 753,
+   "sha256": "6b7604fb75d0c39a07b4355e9576a4253c3d7be68211d027a2c897f54c3f965d"
+  },
+  {
+   "id": "egypt:carter_1923_excerpt",
+   "letters": 937,
+   "sha256": "ccf7234b38fb5966f7f0f1ab69f569c3a340dd56b6a7fa6d48ad307a11533d23"
+  },
+  {
+   "id": "egypt:carter_1924_lecture_excerpt",
+   "letters": 830,
+   "sha256": "cf626fceaf8c41dbe6807f74d09b0e7242695557bfee91df445869757ca30b9c"
+  },
+  {
+   "id": "egypt:edwards_1877_a_thousand_miles_up_the_nile",
+   "letters": 849507,
+   "sha256": "e21b44a22531fc5cd4e89661f34ec176f1d873a9ef05497b8ca0bc434992b792"
+  },
+  {
+   "id": "egypt:herodotus_macaulay_vol1",
+   "letters": 685852,
+   "sha256": "f741b3c56f90d09fe0ca45dc4cbe3c651f53c853c6beea8dfd0ec62da3ac55f7"
+  },
+  {
+   "id": "egypt:herodotus_macaulay_vol2",
+   "letters": 643163,
+   "sha256": "90f6021da8779b1e2a6c3bf7c687a211b807db6dca2feb0a05e7190187e7b4e7"
+  },
+  {
+   "id": "egypt:duff_gordon_letters_from_egypt",
+   "letters": 551987,
+   "sha256": "e99f1666599886e03b4df1c39fe66d0e96c281fa741a8e5ae50550cc4661a1e4"
+  },
+  {
+   "id": "egypt:weigall_1911_treasury_of_ancient_egypt",
+   "letters": 347670,
+   "sha256": "b6603c90567f88180d3359e848bbb43a0b70813b4c4a1d759e224086b2694a8b"
+  },
+  {
+   "id": "egypt:baedeker_1908_egypt_and_the_sudan",
+   "letters": 1386690,
+   "sha256": "51e5205d53c42184069e1d5f0ac681288f311a731842f7544519798f565b8bea"
+  },
+  {
+   "id": "egypt:murray_1907_handbook_for_egypt",
+   "letters": 1977829,
+   "sha256": "e5f1877666975d3022eeba3cae741bff91472e10cccd002d06fdcf93549bb749"
+  },
+  {
+   "id": "egypt:cook_1876_tourists_handbook_for_egypt",
+   "letters": 511251,
+   "sha256": "f03fe03a0c1e791682e99362c81e8d46ff6bdd7413a3496754edfd82a47041cf"
+  },
+  {
+   "id": "egypt:budge_1898_book_of_the_dead",
+   "letters": 120736,
+   "sha256": "6ca334e8e69da5d27e7bebe8333432e04c911e4143285b6a7b736c8cc4985e6d"
+  },
+  {
+   "id": "cia:executive_order_12333_1981",
+   "letters": 37986,
+   "sha256": "daab007c4f34e6254a9f4b4ef22000e7c442a9add54ae49ca461c44e567ef3f0"
+  },
+  {
+   "id": "kryptos:k1k3_plaintext",
+   "letters": 769,
+   "sha256": "d6867c975d1150ebe529abf3027da24353fda20bff4a310e51f3e51f2044008c"
+  },
+  {
+   "id": "kryptos:k1k3_ciphertext",
+   "letters": 768,
+   "sha256": "23e71c225898eb2776995eebd5a190221cd4c38b7f8a5c5db743845ada9bcf85"
+  }
+ ]
+}
