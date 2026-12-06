@@ -1,0 +1,40 @@
+{
+  "schema": "k4-qa-v2",
+  "mode": "crib_assisted",
+  "stage": "frozen",
+  "hypothesis": "K4 is enciphered with an in-place running key with ONE FREE ALPHABET (a monoalphabetic masking of the plaintext or of the ciphertext): the key letter at K4 position i is T[o+i], T one of 690 pinned documents (R132's 666 and R134's 24; 33,816,697 letters) read forward or backward and numbered AZ or KRYPTOS; mode PA: plaintext alphabet free (any of 26!), cipher alphabet one of R40's 7; mode CA: cipher alphabet free, plaintext alphabet one of the 7; operations VIG, VARB, BEAU (two classes per mode). The T6-replayed one-free-alphabet check (r40/audit/onefree.c) counts V, the position pairs violating the bijection, and V1, the violations left after removing the best single position: EXACT V = 0, DROP V1 = 0. 3,780,051,184 settings. Expected chance hits: PA EXACT 1.3e-8, PA DROP <= 7.1e-6, CA EXACT 2.5e-3 (decided); CA DROP <= 0.67 (undecided, descriptive).",
+  "not_excluded": "Other texts or editions; a key text with an insertion or deletion between positions 21 and 73; two free alphabets; a masked key text; letter-skipping or derived keys; transpositions or further layers; masks that move or merge published letters; two or more wrong published letters (one in mode CA).",
+  "preregistration_path": "r135/PREREGISTRATION.md",
+  "preregistration_commit": "f0f81fa1aeec63d57da759890a0b41657587098d",
+  "preregistration_sha256": "9f11dce7950a910479e37249c6dcf6ad9a9b9b88338aec240806b5b6cea0f3cb",
+  "gate_type": "EXACT_CHECKER_CORRECTNESS",
+  "blind_recovery_certified": false,
+  "solver_inputs": [
+    "r39/ic_gate/k4_ciphertext.txt"
+  ],
+  "resource_budget": {
+    "max_wall_seconds": 7500,
+    "max_cpu_seconds": 24600,
+    "max_ram_mb": 4096,
+    "max_candidates": 1,
+    "max_retries": 0
+  },
+  "resource_semantics": "audit/run_bounded_agg.py; three jobs (r135/budgets/: gate, target, evaluation) whose budgets sum to this manifest's; up to 4 worker processes per job; zero retries.",
+  "notes": "P30, Tyler 6 Dec 2026: 'I need you to solve it & get a good legit guess with audible process that can withstand scrutiny. Do this & make no mistakes.' Under the standing authorization. Depends on no solver result and on nothing from R102-R105, S105 or S123. Exact and crib-assisted; isolated from blind recovery. Extends R40/R42's replayed exact check from the Carter and K1-K3 keys to 690 documents. Any hit in a decided arm is stop condition 3; no decryption is produced.",
+  "independent_execution_review": "NONE",
+  "protocol_manifest_path": "r135/PROTOCOL.sha256",
+  "source_manifest_path": "r135/SOURCE.sha256",
+  "synthetic_gate_path": "r135/holdout/GATE.json",
+  "gate_verdict": "GO",
+  "gate_freeze_path": "r135/holdout/GATE_FROZEN.sha256",
+  "gate_resource_log": "r135/holdout/GATE_RESOURCE_LOG.json",
+  "gate_budget_path": "r135/budgets/GATE_BUDGET.json",
+  "freeze_manifest_path": "r135/k4/FROZEN.sha256",
+  "verdict": "Gate GO: G0 both corpus manifests reproduced (690 documents, 33,816,697 letters), G1 168 algebra plants and the K1 example in both modes and implementations, G2 300/300 plants with the brute-force verdict, G3 4/4 end-to-end, G4 0 disagreements on 8 runs; K4 target COMPLETE and frozen (2,093 s); evaluation: EXCLUDED (0 PA EXACT, 0 PA DROP, 0 CA EXACT, 0 CA DROP over 1,890,025,592 settings per mode; conditional CA EXACT expectation 1.7e-7); full reference re-check identical in both modes",
+  "evaluation_path": "r135/eval/EVALUATION.json",
+  "resource_logs": [
+    "r135/holdout/GATE_RESOURCE_LOG.json",
+    "r135/TARGET_RESOURCE_LOG.json",
+    "r135/eval/EVAL_RESOURCE_LOG.json"
+  ]
+}

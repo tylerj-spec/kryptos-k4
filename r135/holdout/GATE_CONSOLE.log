@@ -1,0 +1,23 @@
+G0 True 690 33816697 809f5c8f9c76d3d21ac0fed78c119b4a5e5cfa7fc9d43a41b6f57cc1ad9d2f64
+G1 True 14.2 s
+G2 True {'PA_EXACT': 100, 'CA_EXACT': 100, 'PA_DROP': 50, 'CA_DROP': 50} 140.7 s
+G3 PA EXACT True other hits 1
+G3 PA DROP True other hits 0
+G3 CA EXACT True other hits 0
+G3 CA DROP True other hits 0
+G4 random PA disagreements []
+G4 random CA disagreements []
+G4 random PA disagreements []
+G4 random CA disagreements []
+G4 PA_EXACT_plant PA disagreements []
+G4 PA_EXACT_plant CA disagreements []
+G4 CA_DROP_plant PA disagreements []
+G4 CA_DROP_plant CA disagreements []
+G5 PA 0 0 4 2 39.5 s
+G5 CA 0 0 4 2 40.4 s
+G5 PA 0 0 4 2 40.1 s
+G5 CA 0 0 4 1 41.9 s
+G5 PA 0 0 4 2 39.1 s
+G5 CA 0 0 5 3 41.5 s
+GATE GO 879.84 s
+COMPLETE: 880.173 s wall, 2933.773 s CPU, aggregate peak 1209.6 MB

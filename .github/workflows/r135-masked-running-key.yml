@@ -1,0 +1,77 @@
+name: R135 masked running-key exact check (hashes, corpora, kernel vs reference, gate record, evaluation recompute)
+on:
+  pull_request:
+    paths:
+      - "r135/**"
+      - "audit/tests/test_r135.py"
+      - ".github/workflows/r135-masked-running-key.yml"
+permissions:
+  contents: read
+jobs:
+  r135-recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install numpy
+        run: python3 -m pip install --quiet numpy
+      - name: "Registration, source, gate freeze, K4 freeze"
+        run: |
+          sha256sum -c r135/PROTOCOL.sha256
+          sha256sum -c r135/SOURCE.sha256
+          sha256sum -c r135/holdout/GATE_FROZEN.sha256
+          sha256sum -c r135/k4/FROZEN.sha256
+      - name: "Both corpora re-downloaded from their pinned sources reproduce their manifests; the combined corpus matches the gate's"
+        run: |
+          mkdir -p "$RUNNER_TEMP/r132raw" "$RUNNER_TEMP/r134raw"
+          python3 -I r132/corpus132.py fetch "$RUNNER_TEMP/r132raw"
+          python3 -I r132/corpus132.py manifest "$RUNNER_TEMP/r132raw" "$RUNNER_TEMP/M132.json"
+          cmp "$RUNNER_TEMP/M132.json" r132/data/CORPUS_MANIFEST.json
+          python3 -I r134/corpus134.py fetch "$RUNNER_TEMP/r134raw"
+          python3 -I r134/corpus134.py manifest "$RUNNER_TEMP/r134raw" "$RUNNER_TEMP/M134.json"
+          cmp "$RUNNER_TEMP/M134.json" r134/data/CORPUS_MANIFEST.json
+          python3 -I r135/corpus135.py "$RUNNER_TEMP/r132raw" "$RUNNER_TEMP/r134raw" "$RUNNER_TEMP/corpus135.bin" > "$RUNNER_TEMP/C135.json"
+          python3 -I - "$RUNNER_TEMP/C135.json" <<'PY'
+          import json, sys
+          c = json.load(open(sys.argv[1]))
+          g = json.load(open("r135/holdout/GATE.json"))["G0_corpus"]
+          assert c["documents"] == 690 and c["letters"] == 33816697 and c["window_starts_per_direction"] == 33750457
+          assert c["corpus_sha256"] == g["corpus_sha256"] and c["bin_sha256"] == g["bin_sha256"]
+          print("R135 corpus reproduced:", c["corpus_sha256"])
+          PY
+      - name: "Kernel (gcc -Werror) and reference agree on synthetic plants, the part selector and K1"
+        run: python3 -I -m unittest discover -s audit/tests -p "test_r135.py" -v
+      - name: "Gate record and K4 output consistency"
+        run: |
+          python3 -I - <<'PY'
+          import json
+          g = json.load(open("r135/holdout/GATE.json"))
+          assert g["gate_verdict"] == "GO" and g["status"] == "COMPLETE" and g["seed"] == 1350901
+          assert g["G0_corpus"]["pass"] and g["G0_corpus"]["documents"] == 690
+          g1 = g["G1_algebra"]
+          assert g1["pass"] and g1["plants"] == 168 and g1["failures"] == []
+          assert all(v["kernel"] and v["reference"] for v in g1["k1_example"].values())
+          assert g["G2_plants"]["pass"]
+          assert g["G2_plants"]["found"] == {"PA_EXACT": 100, "CA_EXACT": 100, "PA_DROP": 50, "CA_DROP": 50}
+          assert len(g["G3_end_to_end"]["plants"]) == 4 and all(p["found"] for p in g["G3_end_to_end"]["plants"])
+          g4 = g["G4_implementations"]
+          assert g4["pass"] and g4["disagreements"] == 0 and len(g4["runs"]) == 8
+          a = json.load(open("r135/k4/AGGREGATES.json"))
+          assert a["corpus"]["corpus_sha256"] == g["G0_corpus"]["corpus_sha256"]
+          assert a["kernel_build"]["source_sha256"] == g["source_sha256"]["r135/onefree135.c"]
+          for m in ("PA", "CA"):
+              assert a["reference_recheck"][m]["disagreements"] == []
+              assert a["k4"][m]["settings"] == 1890025592 == a["reference_recheck"][m]["reference_settings"]
+          assert a["null"]["n"] == 20 and len(a["null"]["scans"]) == 20
+          qa = json.load(open("r135/QA_MANIFEST.json"))
+          assert qa["gate_verdict"] == "GO" and qa["stage"] == "frozen"
+          assert qa["synthetic_gate_path"] == "r135/holdout/GATE.json"
+          print("R135: gate GO record consistent; reference re-check 0 disagreements in both modes")
+          PY
+      - name: "Recompute the evaluation from the frozen K4 output"
+        run: |
+          python3 -I r135/evaluate135.py "$RUNNER_TEMP/EVALUATION.json"
+          cmp "$RUNNER_TEMP/EVALUATION.json" r135/eval/EVALUATION.json

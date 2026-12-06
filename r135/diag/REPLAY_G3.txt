@@ -1,0 +1,7 @@
+replayed plant matches the frozen G3 record: True {'mode': 'PA', 'kind': 'EXACT', 'doc_id': 'nltk_brown:ck14', 'dir': 'fwd', 'offset': 4583, 'num': 'AZ', 'alphabet': 'ABSP', 'op': 'BEAU'}
+planted setting: ('EXACT', '408', 'fwd', 'AZ', 'ABSP', 'VIG|BEAU', '4583', '0', '0', '')
+letter groups among the plant's 24 checked plaintext letters: 17 (K4's published letters form 13)
+other hits: 1
+  hit: ('DROP', '680', 'fwd', 'AZ', 'KRY', 'VARB', '507247', '3', '0', '14')
+    document: egypt:herodotus_macaulay_vol2 | same document as the plant: False | offset difference: None
+    differs from the plant in: ['alphabet', 'operation class']

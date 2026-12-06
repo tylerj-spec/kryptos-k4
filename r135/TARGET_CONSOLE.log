@@ -1,0 +1,27 @@
+corpus 690 documents 33816697 letters
+K4 PA settings 1890025592 exact 0 drop 0 min_V 6 min_V1 4 44.7 s
+reference PA disagreements [] 195.2 s
+K4 CA settings 1890025592 exact 0 drop 0 min_V 5 min_V1 3 42.3 s
+reference CA disagreements [] 184.7 s
+null 1 {'PA': (0, 0, 6, 4), 'CA': (0, 7, 2, 0)}
+null 2 {'PA': (0, 0, 6, 4), 'CA': (0, 0, 5, 2)}
+null 3 {'PA': (0, 0, 7, 4), 'CA': (0, 0, 6, 3)}
+null 4 {'PA': (0, 0, 7, 4), 'CA': (0, 4, 2, 0)}
+null 5 {'PA': (0, 0, 7, 4), 'CA': (0, 24, 1, 0)}
+null 6 {'PA': (0, 0, 6, 4), 'CA': (0, 0, 5, 3)}
+null 7 {'PA': (0, 0, 6, 4), 'CA': (0, 0, 4, 2)}
+null 8 {'PA': (0, 0, 5, 3), 'CA': (0, 0, 4, 1)}
+null 9 {'PA': (0, 0, 5, 3), 'CA': (0, 0, 2, 1)}
+null 10 {'PA': (0, 0, 6, 3), 'CA': (0, 0, 4, 2)}
+null 11 {'PA': (0, 0, 6, 4), 'CA': (0, 0, 3, 1)}
+null 12 {'PA': (0, 0, 6, 3), 'CA': (0, 0, 5, 3)}
+null 13 {'PA': (0, 0, 6, 4), 'CA': (0, 0, 3, 1)}
+null 14 {'PA': (0, 0, 6, 4), 'CA': (0, 0, 5, 3)}
+null 15 {'PA': (0, 0, 5, 3), 'CA': (0, 0, 2, 1)}
+null 16 {'PA': (0, 0, 6, 3), 'CA': (0, 0, 3, 1)}
+null 17 {'PA': (0, 0, 5, 3), 'CA': (0, 1, 2, 0)}
+null 18 {'PA': (0, 0, 6, 4), 'CA': (0, 0, 3, 1)}
+null 19 {'PA': (0, 0, 7, 4), 'CA': (0, 0, 4, 2)}
+null 20 {'PA': (0, 0, 7, 4), 'CA': (0, 0, 7, 4)}
+DONE K4 hits {'PA': (0, 0), 'CA': (0, 0)} reference disagreements 0
+COMPLETE: 2092.758 s wall, 8183.01 s CPU, aggregate peak 1271.3 MB
