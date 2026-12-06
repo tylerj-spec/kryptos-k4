@@ -1,0 +1,289 @@
+{
+ "round": "R135",
+ "corpus_sha256": "809f5c8f9c76d3d21ac0fed78c119b4a5e5cfa7fc9d43a41b6f57cc1ad9d2f64",
+ "documents": 690,
+ "letters": 33816697,
+ "settings_per_mode": 1890025592,
+ "ct_group_sizes": [
+  3,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  2,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "expected_chance_hits": {
+  "registered": {
+   "PA_EXACT": 1.3441447618122275e-08,
+   "PA_DROP": 7.089403515158205e-06,
+   "CA_EXACT": 0.0025445334842805955,
+   "CA_DROP": 0.665116300862822
+  },
+  "conditional_CA": {
+   "CA_EXACT": 1.7473881903558956e-07,
+   "CA_DROP": 8.806836479393715e-05
+  }
+ },
+ "decided": {
+  "PA_EXACT": true,
+  "PA_DROP": true,
+  "CA_EXACT": true,
+  "CA_DROP": false
+ },
+ "k4_hit_counts": {
+  "PA_EXACT": 0,
+  "PA_DROP": 0,
+  "CA_EXACT": 0,
+  "CA_DROP": 0
+ },
+ "k4_hits_by_setting": {
+  "PA_EXACT": [],
+  "PA_DROP": [],
+  "CA_EXACT": [],
+  "CA_DROP": []
+ },
+ "k4_min": {
+  "PA": {
+   "min_V": 6,
+   "n_min_V": 1,
+   "min_V1": 4,
+   "n_min_V1": 4
+  },
+  "CA": {
+   "min_V": 5,
+   "n_min_V": 2,
+   "min_V1": 3,
+   "n_min_V1": 6
+  }
+ },
+ "earlier_min_V": {
+  "R40_L134": 6,
+  "R42_L136": 5
+ },
+ "null": {
+  "PA_EXACT": {
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "mean": 0,
+   "shuffles_at_or_above_k4": 20
+  },
+  "PA_DROP": {
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "mean": 0,
+   "shuffles_at_or_above_k4": 20
+  },
+  "CA_EXACT": {
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "mean": 0,
+   "shuffles_at_or_above_k4": 20
+  },
+  "CA_DROP": {
+   "values": [
+    7,
+    0,
+    0,
+    4,
+    24,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "mean": 1.8,
+   "shuffles_at_or_above_k4": 20
+  },
+  "PA_min_V": {
+   "k4": 6,
+   "values": [
+    6,
+    6,
+    7,
+    7,
+    7,
+    6,
+    6,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    6,
+    5,
+    6,
+    5,
+    6,
+    7,
+    7
+   ],
+   "median": 6.0,
+   "shuffles_at_or_below_k4": 15
+  },
+  "PA_min_V1": {
+   "k4": 4,
+   "values": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4
+   ],
+   "median": 4.0,
+   "shuffles_at_or_below_k4": 20
+  },
+  "CA_min_V": {
+   "k4": 5,
+   "values": [
+    2,
+    5,
+    6,
+    2,
+    1,
+    5,
+    4,
+    4,
+    2,
+    4,
+    3,
+    5,
+    3,
+    5,
+    2,
+    3,
+    2,
+    3,
+    4,
+    7
+   ],
+   "median": 3.5,
+   "shuffles_at_or_below_k4": 18
+  },
+  "CA_min_V1": {
+   "k4": 3,
+   "values": [
+    0,
+    2,
+    3,
+    0,
+    0,
+    3,
+    2,
+    1,
+    1,
+    2,
+    1,
+    3,
+    1,
+    3,
+    1,
+    1,
+    0,
+    1,
+    2,
+    4
+   ],
+   "median": 1.0,
+   "shuffles_at_or_below_k4": 19
+  }
+ },
+ "problems": [],
+ "stop_condition_1_disagreement": false,
+ "stop_condition_3_possible_plaintext": false,
+ "verdict": "EXCLUDED: no window of the 690 pinned documents, forward or backward, numbered AZ or KRY, fits K4's 24 published letters with a free plaintext alphabet and any of the 7 cipher alphabets (even with one position dropped), or with a free cipher alphabet and any of the 7 plaintext alphabets"
+}

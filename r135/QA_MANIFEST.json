@@ -29,5 +29,12 @@
   "gate_freeze_path": "r135/holdout/GATE_FROZEN.sha256",
   "gate_resource_log": "r135/holdout/GATE_RESOURCE_LOG.json",
   "gate_budget_path": "r135/budgets/GATE_BUDGET.json",
-  "freeze_manifest_path": "r135/k4/FROZEN.sha256"
+  "freeze_manifest_path": "r135/k4/FROZEN.sha256",
+  "verdict": "Gate GO: G0 both corpus manifests reproduced (690 documents, 33,816,697 letters), G1 168 algebra plants and the K1 example in both modes and implementations, G2 300/300 plants with the brute-force verdict, G3 4/4 end-to-end, G4 0 disagreements on 8 runs; K4 target COMPLETE and frozen (2,093 s); evaluation: EXCLUDED (0 PA EXACT, 0 PA DROP, 0 CA EXACT, 0 CA DROP over 1,890,025,592 settings per mode; conditional CA EXACT expectation 1.7e-7); full reference re-check identical in both modes",
+  "evaluation_path": "r135/eval/EVALUATION.json",
+  "resource_logs": [
+    "r135/holdout/GATE_RESOURCE_LOG.json",
+    "r135/TARGET_RESOURCE_LOG.json",
+    "r135/eval/EVAL_RESOURCE_LOG.json"
+  ]
 }
