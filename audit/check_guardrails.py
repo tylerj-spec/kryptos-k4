@@ -336,16 +336,21 @@ def check_manifest(repo, name, added):
 def check_ledger(repo, changes, violations):
     notes = [p for st, p in changes if st == "A" and REVIEW_NOTE.fullmatch(p)]
     touched = sorted({p for _, p in changes if p == "LEDGER.md" or p in POLICY_FILES})
-    if not touched:
+    # Validate every newly added review note, even when this commit only
+    # introduces a desk study or planning note without modifying LEDGER.md.
+    # Previously the early return silently accepted malformed notes until a
+    # later ledger or policy edit incidentally triggered their validation.
+    if not touched and not notes:
         return
-    if not notes:
+    if touched and not notes:
         violations.append(
             f"{', '.join(touched)} changed without a NEW audit/reviews/*.md evidence note")
         return
     cited, promoted_ok = set(), set()
     for p in notes:
         text = repo.read(repo.head, p).decode("utf-8", "replace")
-        missing = [f for f in REVIEW_FIELDS if f not in text]
+        fields = {line.split(":", 1)[0] + ":" for line in text.splitlines() if ":" in line}
+        missing = [f for f in REVIEW_FIELDS if f not in fields]
         if missing:
             violations.append(f"{p}: must contain {' and '.join(missing)}")
         promotes, independent = set(), ""
