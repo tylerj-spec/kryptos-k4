@@ -1,7 +1,7 @@
 {
   "schema": "k4-qa-v2",
   "mode": "crib_assisted",
-  "stage": "preregistered",
+  "stage": "gate",
   "hypothesis": "K4 = Sub(AMSCO(P)) or AMSCO(Sub(P)): an AMSCO transposition (widths 2-9, every column order, first cell 1 or 2 letters, rows starting alternately or the same, forward or inverse) and a periodic substitution (period 1-26; Vigenere or Beaufort; plain and cipher alphabets each AZ or KRYPTOS-keyed). An exact pairwise crib-consistency check decides, for each order and period with registered power (expected chance passes <= 0.01), whether any combination is consistent with the 24 published letters.",
   "not_excluded": "Other transpositions; AMSCO widths >= 10; non-periodic or progressive keys; other alphabets; nulls or further layers; masks that move or merge clue letters; one or more wrong published letters; undecided cells (TS periods 19-26, ST periods 24-26), which get counts only.",
   "preregistration_path": "r131/PREREGISTRATION.md",
@@ -23,5 +23,11 @@
   "notes": "P22 (F4 rank 2), approved by Tyler 5 Dec 2026 ('Move forward all next experiments & do all recommended options'). Independent construction research; depends on no solver result and on nothing from R102-R105, S105 or S123. Exact and crib-assisted; isolated from blind recovery. Any pass in a decided cell is stop condition 3.",
   "independent_execution_review": "NONE",
   "protocol_manifest_path": "r131/PROTOCOL.sha256",
-  "source_manifest_path": "r131/SOURCE.sha256"
+  "source_manifest_path": "r131/SOURCE.sha256",
+  "synthetic_gate_path": "r131/holdout/GATE.json",
+  "gate_verdict": "GO",
+  "gate_freeze_path": "r131/holdout/GATE_FROZEN.sha256",
+  "gate_resource_log": "r131/holdout/GATE_RESOURCE_LOG.json",
+  "gate_budget_path": "r131/budgets/GATE_BUDGET.json",
+  "verdict": "Gate GO: G0 placements hash and reference agree (3,272,896 settings; 26,976 re-placed by the reference), G1 400/400 plants, G2 0 disagreements in 249,290 setting-inputs, G3 power table reproduced. K4 target pending"
 }

@@ -1,0 +1,9 @@
+G0 {'settings': 3272896, 'placements_sha256': '8a785302fe0edfe81d340921492c1069849af3c09b8ecc8c35ce8bd8b88e7238', 'registered': '8a785302fe0edfe81d340921492c1069849af3c09b8ecc8c35ce8bd8b88e7238', 'permutation_ok': 2000, 'roundtrip_ok': 2000, 'small_mismatches': 0, 'wide_checked': 20000, 'wide_mismatches': 0, 'pass': True}
+G1 400 / 400
+G2 249290 0
+G3 0
+G4 scan 46.0
+G4 scan 48.1
+G4 scan 47.2
+VERDICT GO
+COMPLETE: 345.172 s wall, 344.441 s CPU, aggregate peak 1568.7 MB
