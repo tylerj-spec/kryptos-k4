@@ -1,0 +1,28 @@
+name: Method verifier P28 (source hashes, unit tests, K1-K3 controls recomputed)
+on:
+  pull_request:
+    paths:
+      - "audit/method_verify/**"
+      - "audit/tests/test_method_verify.py"
+      - ".github/workflows/method-verify.yml"
+permissions:
+  contents: read
+jobs:
+  method-verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: "Protocol and verifier source match SOURCE.sha256"
+        run: sha256sum -c audit/method_verify/SOURCE.sha256
+      - name: "Unit tests (synthetic K4 stand-in, seal, static checks, refusals before any K4 read)"
+        run: python3 -I -m unittest discover -s audit/tests -p "test_method_verify.py" -v
+      - name: "Controls P1-P3, P2b, N1-N8 under the bounded runner, recomputed byte for byte"
+        run: |
+          python3 -I audit/run_bounded_agg.py --manifest audit/method_verify/BUDGET.json \
+            --log "$RUNNER_TEMP/LOG.json" -- \
+            python3 -I audit/method_verify/run_controls.py --out "$RUNNER_TEMP/CONTROLS.json"
+          cmp "$RUNNER_TEMP/CONTROLS.json" audit/method_verify/evidence/CONTROLS.json

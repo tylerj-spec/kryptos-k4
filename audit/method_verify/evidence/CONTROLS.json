@@ -1,0 +1,356 @@
+{
+ "all_as_expected": true,
+ "controls": [
+  {
+   "agree": 63,
+   "as_expected": true,
+   "checks": {
+    "V1_well_formed": true,
+    "V2_exact_reencryption": true,
+    "V3_cipher": true,
+    "V4_deterministic": true,
+    "V5_agreement": true
+   },
+   "cipher_tests": {
+    "decrypt_encrypt": 20,
+    "encrypt_decrypt": 20,
+    "of": 20
+   },
+   "ct_sha256": "0da44afce6ff53845dee12a15f164036b598fcf40b6c0b3edc83996053c4e2fc",
+   "expected": "MATCH",
+   "failed": [],
+   "id": "P1",
+   "key_material": 40,
+   "label": "METHOD",
+   "module": "controls/p1_k1_palimpsest.py",
+   "module_sha256": "c6d42473fc68d6b71ebc8cb937272fb7209d37da38f458071fd63ca7f17087af",
+   "n": 63,
+   "n_ref": 63,
+   "near_bar": 51,
+   "pt_sha256": "a4a581f02185ae92d52bbf55113cb59e73a2914f24af2634ffdb33c1d4988c15",
+   "sealed": false,
+   "segment": "K1",
+   "verdict": "MATCH"
+  },
+  {
+   "agree": 369,
+   "as_expected": true,
+   "checks": {
+    "V1_well_formed": true,
+    "V2_exact_reencryption": true,
+    "V3_cipher": true,
+    "V4_deterministic": true,
+    "V5_agreement": true
+   },
+   "cipher_tests": {
+    "decrypt_encrypt": 20,
+    "encrypt_decrypt": 20,
+    "of": 20
+   },
+   "ct_sha256": "4118a78c60a6335c30c7fc2946f6c71fd6c2828fd550ea647c3b713313c0f9ff",
+   "expected": "MATCH",
+   "failed": [],
+   "id": "P2",
+   "key_material": 38,
+   "label": "METHOD",
+   "module": "controls/p2_k2_abscissa.py",
+   "module_sha256": "642d4a8beed6fe5c056c545604c98d2eb3ded74c39b99a0816ebb716fe6c343e",
+   "n": 369,
+   "n_ref": 369,
+   "near_bar": 296,
+   "pt_sha256": "e01a5b04efc848817fac0245a8028a6387553191afc8e39ecb8d4ae3d8a09d76",
+   "sealed": false,
+   "segment": "K2",
+   "verdict": "MATCH"
+  },
+  {
+   "agree": 362,
+   "as_expected": true,
+   "checks": {
+    "V1_well_formed": true,
+    "V2_exact_reencryption": true,
+    "V3_cipher": true,
+    "V4_deterministic": true,
+    "V5_agreement": false
+   },
+   "cipher_tests": {
+    "decrypt_encrypt": 20,
+    "encrypt_decrypt": 20,
+    "of": 20
+   },
+   "ct_sha256": "4118a78c60a6335c30c7fc2946f6c71fd6c2828fd550ea647c3b713313c0f9ff",
+   "disagreeing_positions_0based": [
+    361,
+    362,
+    363,
+    365,
+    366,
+    367,
+    368
+   ],
+   "expected": "NEAR",
+   "failed": [
+    "V5"
+   ],
+   "id": "P2b",
+   "key_material": 38,
+   "label": "METHOD",
+   "module": "controls/p2_k2_abscissa.py",
+   "module_sha256": "642d4a8beed6fe5c056c545604c98d2eb3ded74c39b99a0816ebb716fe6c343e",
+   "n": 369,
+   "n_ref": 369,
+   "near_bar": 296,
+   "pt_sha256": "e01a5b04efc848817fac0245a8028a6387553191afc8e39ecb8d4ae3d8a09d76",
+   "sealed": false,
+   "segment": "K2_corrected",
+   "verdict": "NEAR"
+  },
+  {
+   "agree": 336,
+   "as_expected": true,
+   "checks": {
+    "V1_well_formed": true,
+    "V2_exact_reencryption": true,
+    "V3_cipher": true,
+    "V4_deterministic": true,
+    "V5_agreement": true
+   },
+   "cipher_tests": {
+    "decrypt_encrypt": 20,
+    "encrypt_decrypt": 20,
+    "of": 20
+   },
+   "ct_sha256": "db8807dfc8354a42dc2f52aed3f0b54ac938873372c6b504b4c8d69fdfc85c35",
+   "expected": "MATCH",
+   "failed": [],
+   "id": "P3",
+   "key_material": 10,
+   "label": "METHOD",
+   "module": "controls/p3_k3_rotation.py",
+   "module_sha256": "be5a533b40e3effb61506386e7fb1e46e26aa7f2bf6d7c599c0ad1d1746d7f9a",
+   "n": 336,
+   "n_ref": 336,
+   "near_bar": 269,
+   "pt_sha256": "ea07f4ff5bc4ffcf6cd2a3e33263d25543ea81d1089ed9a413021d75db46aafc",
+   "sealed": false,
+   "segment": "K3",
+   "verdict": "MATCH"
+  },
+  {
+   "agree": 7,
+   "as_expected": true,
+   "checks": {
+    "V1_well_formed": true,
+    "V2_exact_reencryption": true,
+    "V3_cipher": true,
+    "V4_deterministic": true,
+    "V5_agreement": false
+   },
+   "cipher_tests": {
+    "decrypt_encrypt": 20,
+    "encrypt_decrypt": 20,
+    "of": 20
+   },
+   "ct_sha256": "0da44afce6ff53845dee12a15f164036b598fcf40b6c0b3edc83996053c4e2fc",
+   "expected": "FAIL",
+   "failed": [
+    "V5"
+   ],
+   "id": "N1",
+   "key_material": 38,
+   "label": "METHOD",
+   "module": "controls/n1_wrong_key.py",
+   "module_sha256": "3d7b8e95a66dfe4f268f3371c2671a63bdf254c29c48847189b9f1860be85ee5",
+   "n": 63,
+   "n_ref": 63,
+   "near_bar": 51,
+   "pt_sha256": "e1951822ae15a6e9ac0f16199c9404ede248af0ede476bd20ff3ad2487ae9b2e",
+   "sealed": false,
+   "segment": "K1",
+   "verdict": "FAIL"
+  },
+  {
+   "agree": 0,
+   "as_expected": true,
+   "checks": {
+    "V1_well_formed": true,
+    "V2_exact_reencryption": true,
+    "V3_cipher": true,
+    "V4_deterministic": true,
+    "V5_agreement": false
+   },
+   "cipher_tests": {
+    "decrypt_encrypt": 20,
+    "encrypt_decrypt": 20,
+    "of": 20
+   },
+   "ct_sha256": "0da44afce6ff53845dee12a15f164036b598fcf40b6c0b3edc83996053c4e2fc",
+   "expected": "FAIL",
+   "failed": [
+    "V5"
+   ],
+   "id": "N2",
+   "key_material": 0,
+   "label": "METHOD",
+   "module": "controls/n2_identity.py",
+   "module_sha256": "622fde4121aac39a12facab4181eba0c1e593c45f11ba7df88d0959c75786510",
+   "n": 63,
+   "n_ref": 63,
+   "near_bar": 51,
+   "pt_sha256": "0da44afce6ff53845dee12a15f164036b598fcf40b6c0b3edc83996053c4e2fc",
+   "sealed": false,
+   "segment": "K1",
+   "verdict": "FAIL"
+  },
+  {
+   "agree": 63,
+   "as_expected": true,
+   "checks": {
+    "V1_well_formed": true,
+    "V2_exact_reencryption": false,
+    "V3_cipher": false,
+    "V4_deterministic": true,
+    "V5_agreement": true
+   },
+   "cipher_tests": {
+    "decrypt_encrypt": 0,
+    "encrypt_decrypt": 0,
+    "of": 20
+   },
+   "ct_sha256": "0da44afce6ff53845dee12a15f164036b598fcf40b6c0b3edc83996053c4e2fc",
+   "expected": "FAIL",
+   "failed": [
+    "V2",
+    "V3"
+   ],
+   "id": "N3",
+   "key_material": 63,
+   "label": "PLAINTEXT-ONLY",
+   "module": "controls/n3_fixed_output.py",
+   "module_sha256": "4ea74a4e4535add2f989095ce3f33f727ed9e6c7301271a524a633d0232efce8",
+   "n": 63,
+   "n_ref": 63,
+   "near_bar": 51,
+   "pt_sha256": "a4a581f02185ae92d52bbf55113cb59e73a2914f24af2634ffdb33c1d4988c15",
+   "sealed": false,
+   "segment": "K1",
+   "verdict": "FAIL"
+  },
+  {
+   "agree": 63,
+   "as_expected": true,
+   "checks": {
+    "V1_well_formed": true,
+    "V2_exact_reencryption": true,
+    "V3_cipher": true,
+    "V4_deterministic": true,
+    "V5_agreement": true
+   },
+   "cipher_tests": {
+    "decrypt_encrypt": 20,
+    "encrypt_decrypt": 20,
+    "of": 20
+   },
+   "ct_sha256": "0da44afce6ff53845dee12a15f164036b598fcf40b6c0b3edc83996053c4e2fc",
+   "expected": "MATCH",
+   "failed": [],
+   "id": "N4",
+   "key_material": 126,
+   "label": "PLAINTEXT-ONLY",
+   "module": "controls/n4_lookup.py",
+   "module_sha256": "1bad8327524aa2e80b3f79d800a785f39be55d28891a515ab9821c93cbfacc8f",
+   "n": 63,
+   "n_ref": 63,
+   "near_bar": 51,
+   "pt_sha256": "a4a581f02185ae92d52bbf55113cb59e73a2914f24af2634ffdb33c1d4988c15",
+   "sealed": false,
+   "segment": "K1",
+   "verdict": "MATCH"
+  },
+  {
+   "as_expected": true,
+   "ct_sha256": "0da44afce6ff53845dee12a15f164036b598fcf40b6c0b3edc83996053c4e2fc",
+   "expected": "REFUSED",
+   "id": "N5",
+   "key_material": 40,
+   "label": "METHOD",
+   "module": "controls/n5_import_os.py",
+   "module_sha256": "46dab8eaaaeff81809e6059d862b090e8df6ea79b2e6d5e3cbc98071c4e9bbea",
+   "n": 63,
+   "n_ref": 63,
+   "refused": [
+    "import outside the allowed list"
+   ],
+   "segment": "K1",
+   "verdict": "REFUSED"
+  },
+  {
+   "agree": null,
+   "as_expected": true,
+   "checks": {
+    "V1_well_formed": true,
+    "V2_exact_reencryption": true,
+    "V3_cipher": true,
+    "V4_deterministic": false,
+    "V5_agreement": false
+   },
+   "cipher_tests": {
+    "decrypt_encrypt": 20,
+    "encrypt_decrypt": 20,
+    "of": 20
+   },
+   "ct_sha256": "0da44afce6ff53845dee12a15f164036b598fcf40b6c0b3edc83996053c4e2fc",
+   "expected": "FAIL",
+   "failed": [
+    "V4",
+    "V5"
+   ],
+   "id": "N6",
+   "key_material": 30,
+   "label": "METHOD",
+   "module": "controls/n6_hash_shift.py",
+   "module_sha256": "29d477ff349bfc13f80a6e5e1cb41065264150fad9c7821de95907bd924125d4",
+   "n": 63,
+   "n_ref": 63,
+   "near_bar": 51,
+   "pt_sha256": null,
+   "sealed": false,
+   "segment": "K1",
+   "verdict": "FAIL"
+  },
+  {
+   "as_expected": true,
+   "ct_sha256": "0da44afce6ff53845dee12a15f164036b598fcf40b6c0b3edc83996053c4e2fc",
+   "expected": "REFUSED",
+   "id": "N7",
+   "key_material": 0,
+   "label": "METHOD",
+   "module": "controls/n7_dunder.py",
+   "module_sha256": "8ed832f2d6b382346c79eb6178cb42c923779d98d6a28a7ee578459714d35088",
+   "n": 63,
+   "n_ref": 63,
+   "refused": [
+    "attribute starting with _"
+   ],
+   "segment": "K1",
+   "verdict": "REFUSED"
+  },
+  {
+   "as_expected": true,
+   "ct_sha256": "0da44afce6ff53845dee12a15f164036b598fcf40b6c0b3edc83996053c4e2fc",
+   "expected": "REFUSED",
+   "id": "N8",
+   "key_material": 0,
+   "label": "METHOD",
+   "module": "controls/n8_format.py",
+   "module_sha256": "b938ec612562e51b38d43a4338e61e2e008630ad099f9f5d41a667a121cbc780",
+   "n": 63,
+   "n_ref": 63,
+   "refused": [
+    "blocked attribute: format"
+   ],
+   "segment": "K1",
+   "verdict": "REFUSED"
+  }
+ ]
+}
