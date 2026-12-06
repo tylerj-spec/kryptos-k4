@@ -1,0 +1,347 @@
+{
+ "round": "R135",
+ "seed": 1350901,
+ "source_sha256": {
+  "r135/onefree135.c": "44ecfa33c24af45c03c8bb24557a9ed768522015e54569af06fac22c7f863ff5",
+  "r135/ref135.py": "03f362872cfa7fa60db29df19965a1501b116afcd38c6f3366fe79d130383a3e",
+  "r135/scan135.py": "fea2dd79b0365f88d9f63988188b17f42394db5c54536fbb491c2593a4e05e82",
+  "r135/corpus135.py": "2b1431ab43bc6e5cef641e2b0d15230c9ad0d45a9a43c41452bb8ccb2bdd95e6",
+  "r135/gate135.py": "71f185e70591261ac15b30e2cfa3d80ab45a64d52b1d3a2152254777582a1e71",
+  "r135/run_target135.py": "3110d05c819278c691f4fee7e7d8dcf7042f504d7c35a7c4d690e1afbf12acf5",
+  "r135/evaluate135.py": "26a0415721cb5cccbebe51377e78ae9717fc80445aea96692e60260d2c419f38",
+  "audit/tests/test_r135.py": "b9920eca16da93da189c60f6afabcd8c517dde63dfd882fe23e7708750ee9b2b"
+ },
+ "kernel_build": {
+  "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "cflags": "-O3 -march=native -Wall -Wextra -Werror",
+  "source_sha256": "44ecfa33c24af45c03c8bb24557a9ed768522015e54569af06fac22c7f863ff5",
+  "binary_sha256": "51d8b272c943aa3846be8138d423df99585cc1235681da732242e00d900142d5"
+ },
+ "G0_corpus": {
+  "pass": true,
+  "documents": 690,
+  "letters": 33816697,
+  "corpus_sha256": "809f5c8f9c76d3d21ac0fed78c119b4a5e5cfa7fc9d43a41b6f57cc1ad9d2f64",
+  "window_starts_per_direction": 33750457,
+  "bin_sha256": "e810fe4a0b955b95a2fe475153b510ed16b1fefd63da9cb7350919ce16dca7c1"
+ },
+ "load_s": 3.81,
+ "G1_algebra": {
+  "pass": true,
+  "plants": 168,
+  "failures": [],
+  "k1_example": {
+   "PA": {
+    "kernel": true,
+    "reference": true,
+    "checked_positions": 63
+   },
+   "CA": {
+    "kernel": true,
+    "reference": true,
+    "checked_positions": 63
+   }
+  },
+  "k1_literals_match_files": true,
+  "alphabet_tables_match": true,
+  "seconds": 14.2
+ },
+ "G2_plants": {
+  "pass": true,
+  "found": {
+   "PA_EXACT": 100,
+   "CA_EXACT": 100,
+   "PA_DROP": 50,
+   "CA_DROP": 50
+  },
+  "total": {
+   "PA_EXACT": 100,
+   "CA_EXACT": 100,
+   "PA_DROP": 50,
+   "CA_DROP": 50
+  },
+  "brute_verdicts": {
+   "PA_EXACT": {
+    "EXACT": 100
+   },
+   "CA_EXACT": {
+    "EXACT": 100
+   },
+   "PA_DROP": {
+    "EXACT": 9,
+    "DROP": 41
+   },
+   "CA_DROP": {
+    "DROP": 39,
+    "EXACT": 11
+   }
+  },
+  "misses": [],
+  "seconds": 140.7
+ },
+ "G3_end_to_end": {
+  "pass": true,
+  "plants": [
+   {
+    "mode": "PA",
+    "kind": "EXACT",
+    "doc_id": "nltk_brown:ck14",
+    "dir": "fwd",
+    "offset": 4583,
+    "num": "AZ",
+    "alphabet": "ABSP",
+    "op": "BEAU",
+    "drop_index": null,
+    "brute_V": 0,
+    "expected_verdict": "EXACT",
+    "found": true,
+    "settings": 1890025592,
+    "selfchecks": 1895731,
+    "other_exact": 0,
+    "other_drop": 1,
+    "min_V": 0,
+    "min_V1": 0
+   },
+   {
+    "mode": "PA",
+    "kind": "DROP",
+    "doc_id": "egypt:murray_1907_handbook_for_egypt",
+    "dir": "rev",
+    "offset": 1633151,
+    "num": "KRY",
+    "alphabet": "ABSP",
+    "op": "VIG",
+    "drop_index": 8,
+    "brute_V": 3,
+    "expected_verdict": "DROP",
+    "found": true,
+    "settings": 1890025592,
+    "selfchecks": 1895731,
+    "other_exact": 0,
+    "other_drop": 0,
+    "min_V": 2,
+    "min_V1": 0
+   },
+   {
+    "mode": "CA",
+    "kind": "EXACT",
+    "doc_id": "nltk_brown:cd15",
+    "dir": "fwd",
+    "offset": 3666,
+    "num": "AZ",
+    "alphabet": "PALP",
+    "op": "VARB",
+    "drop_index": null,
+    "brute_V": 0,
+    "expected_verdict": "EXACT",
+    "found": true,
+    "settings": 1890025592,
+    "selfchecks": 1895731,
+    "other_exact": 0,
+    "other_drop": 0,
+    "min_V": 0,
+    "min_V1": 0
+   },
+   {
+    "mode": "CA",
+    "kind": "DROP",
+    "doc_id": "nltk_gutenberg:austen-persuasion.txt",
+    "dir": "fwd",
+    "offset": 130700,
+    "num": "AZ",
+    "alphabet": "AZ",
+    "op": "VARB",
+    "drop_index": 17,
+    "brute_V": 2,
+    "expected_verdict": "DROP",
+    "found": true,
+    "settings": 1890025592,
+    "selfchecks": 1895731,
+    "other_exact": 0,
+    "other_drop": 0,
+    "min_V": 2,
+    "min_V1": 0
+   }
+  ],
+  "seconds": 157.2
+ },
+ "G4_implementations": {
+  "pass": true,
+  "documents": 69,
+  "settings_per_mode": 220847480,
+  "runs": [
+   {
+    "input": "random",
+    "mode": "PA",
+    "disagreements": [],
+    "settings": 220847480,
+    "kernel_hits": 0,
+    "reference_hits": 0,
+    "selfchecks": 221513,
+    "min_V": 4,
+    "min_V1": 3
+   },
+   {
+    "input": "random",
+    "mode": "CA",
+    "disagreements": [],
+    "settings": 220847480,
+    "kernel_hits": 0,
+    "reference_hits": 0,
+    "selfchecks": 221513,
+    "min_V": 7,
+    "min_V1": 4
+   },
+   {
+    "input": "random",
+    "mode": "PA",
+    "disagreements": [],
+    "settings": 220847480,
+    "kernel_hits": 0,
+    "reference_hits": 0,
+    "selfchecks": 221513,
+    "min_V": 9,
+    "min_V1": 6
+   },
+   {
+    "input": "random",
+    "mode": "CA",
+    "disagreements": [],
+    "settings": 220847480,
+    "kernel_hits": 0,
+    "reference_hits": 0,
+    "selfchecks": 221513,
+    "min_V": 4,
+    "min_V1": 2
+   },
+   {
+    "input": "PA_EXACT_plant",
+    "mode": "PA",
+    "disagreements": [],
+    "settings": 220847480,
+    "kernel_hits": 1,
+    "reference_hits": 1,
+    "selfchecks": 221513,
+    "min_V": 0,
+    "min_V1": 0,
+    "plant_found_kernel": true,
+    "plant_found_reference": true
+   },
+   {
+    "input": "PA_EXACT_plant",
+    "mode": "CA",
+    "disagreements": [],
+    "settings": 220847480,
+    "kernel_hits": 0,
+    "reference_hits": 0,
+    "selfchecks": 221513,
+    "min_V": 6,
+    "min_V1": 3
+   },
+   {
+    "input": "CA_DROP_plant",
+    "mode": "PA",
+    "disagreements": [],
+    "settings": 220847480,
+    "kernel_hits": 0,
+    "reference_hits": 0,
+    "selfchecks": 221513,
+    "min_V": 4,
+    "min_V1": 2
+   },
+   {
+    "input": "CA_DROP_plant",
+    "mode": "CA",
+    "disagreements": [],
+    "settings": 220847480,
+    "kernel_hits": 1,
+    "reference_hits": 1,
+    "selfchecks": 221513,
+    "min_V": 2,
+    "min_V1": 0,
+    "plant_found_kernel": true,
+    "plant_found_reference": true
+   }
+  ],
+  "disagreements": 0,
+  "seconds": 321.4
+ },
+ "G5_random_descriptive": [
+  {
+   "mode": "PA",
+   "settings": 1890025592,
+   "exact": 0,
+   "drop": 0,
+   "min_V": 4,
+   "n_min_V": 38,
+   "min_V1": 2,
+   "n_min_V1": 48,
+   "selfchecks": 1895731,
+   "seconds": 39.5
+  },
+  {
+   "mode": "CA",
+   "settings": 1890025592,
+   "exact": 0,
+   "drop": 0,
+   "min_V": 4,
+   "n_min_V": 4,
+   "min_V1": 2,
+   "n_min_V1": 20,
+   "selfchecks": 1895731,
+   "seconds": 40.4
+  },
+  {
+   "mode": "PA",
+   "settings": 1890025592,
+   "exact": 0,
+   "drop": 0,
+   "min_V": 4,
+   "n_min_V": 10,
+   "min_V1": 2,
+   "n_min_V1": 6,
+   "selfchecks": 1895731,
+   "seconds": 40.1
+  },
+  {
+   "mode": "CA",
+   "settings": 1890025592,
+   "exact": 0,
+   "drop": 0,
+   "min_V": 4,
+   "n_min_V": 1,
+   "min_V1": 1,
+   "n_min_V1": 1,
+   "selfchecks": 1895731,
+   "seconds": 41.9
+  },
+  {
+   "mode": "PA",
+   "settings": 1890025592,
+   "exact": 0,
+   "drop": 0,
+   "min_V": 4,
+   "n_min_V": 1,
+   "min_V1": 2,
+   "n_min_V1": 1,
+   "selfchecks": 1895731,
+   "seconds": 39.1
+  },
+  {
+   "mode": "CA",
+   "settings": 1890025592,
+   "exact": 0,
+   "drop": 0,
+   "min_V": 5,
+   "n_min_V": 13,
+   "min_V1": 3,
+   "n_min_V1": 22,
+   "selfchecks": 1895731,
+   "seconds": 41.5
+  }
+ ],
+ "gate_verdict": "GO",
+ "status": "COMPLETE",
+ "wall_s": 879.84,
+ "cpu_s_main_process": 18.45
+}
