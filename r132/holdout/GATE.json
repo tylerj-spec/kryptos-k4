@@ -1,0 +1,306 @@
+{
+ "round": "R132",
+ "seed": 1320901,
+ "source_sha256": {
+  "rk132.py": "ce58caaed6d0dd552423147c773af69d3a6974f47a1cb48d81fce4440951a678",
+  "ref132.py": "a2de1a953eb1fdf620e6c58ce843061f6b869f3c4e75026d727f7edc53c41f46",
+  "gate132.py": "db7f4c33b10d6456340a4072cf173c369cd9648abdca382f1ee149f2c6df7906",
+  "run_target132.py": "764a96306205e582407a0bcab5b64fdb4c146fee4a00bfdc88197d9232d10389",
+  "evaluate132.py": "c56f1272b844ea326eb67f8711f095e284e302289603a4d423f8b9db7e46ef50"
+ },
+ "G0_corpus": {
+  "pass": true,
+  "documents": 666,
+  "letters": 24853117,
+  "corpus_sha256": "6d6873224f32dbdfa2017fe0a266696129d4e0497f16265ab3a9ad9644ec35c2"
+ },
+ "load_s": 2.63,
+ "G1_conventions": {
+  "pass": true,
+  "conventions": 24,
+  "pairs_per_convention": 676,
+  "failures": [],
+  "k1_reproduced_by_primary": [
+   "VIG_KRY_KRY_KRY"
+  ],
+  "k1_reproduced_by_reference": [
+   "VIG_KRY_KRY_KRY"
+  ]
+ },
+ "G2_plants": {
+  "pass": true,
+  "found": {
+   "EXACT": 100,
+   "DROP": 100,
+   "SHIFT": 100
+  },
+  "total": {
+   "EXACT": 100,
+   "DROP": 100,
+   "SHIFT": 100
+  },
+  "misses": [],
+  "seconds": 140.3
+ },
+ "G3_end_to_end": {
+  "pass": true,
+  "plants": [
+   {
+    "kind": "EXACT",
+    "doc": "nltk_brown:ch28",
+    "dir": "fwd",
+    "conv": "BEAU_AZ_AZ_KRY",
+    "found": true,
+    "other_windows": 0,
+    "other_run_hits": 0,
+    "max_window": 24
+   },
+   {
+    "kind": "EXACT",
+    "doc": "nltk_brown:cj10",
+    "dir": "fwd",
+    "conv": "BEAU_KRY_AZ_KRY",
+    "found": true,
+    "other_windows": 0,
+    "other_run_hits": 0,
+    "max_window": 24
+   },
+   {
+    "kind": "DROP",
+    "doc": "nltk_brown:ce01",
+    "dir": "fwd",
+    "conv": "BEAU_KRY_AZ_KRY",
+    "found": true,
+    "other_windows": 0,
+    "other_run_hits": 17,
+    "max_window": 23
+   },
+   {
+    "kind": "DROP",
+    "doc": "nltk_brown:ca40",
+    "dir": "fwd",
+    "conv": "VARB_KRY_AZ_KRY",
+    "found": true,
+    "other_windows": 0,
+    "other_run_hits": 5,
+    "max_window": 23
+   },
+   {
+    "kind": "SHIFT",
+    "doc": "nltk_webtext:firefox.txt",
+    "dir": "rev",
+    "conv": "BEAU_KRY_KRY_KRY",
+    "found": true,
+    "other_windows": 0,
+    "other_run_hits": 0,
+    "max_window": 14
+   },
+   {
+    "kind": "SHIFT",
+    "doc": "carter_mace_1923_vol1",
+    "dir": "rev",
+    "conv": "BEAU_KRY_AZ_AZ",
+    "found": true,
+    "other_windows": 0,
+    "other_run_hits": 25,
+    "max_window": 13
+   }
+  ],
+  "seconds": 126.4
+ },
+ "G4_implementations": {
+  "pass": true,
+  "inputs": [
+   {
+    "input": "random",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 0,
+    "run_hits": 0
+   },
+   {
+    "input": "random",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 0,
+    "run_hits": 0
+   },
+   {
+    "input": "random",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 0,
+    "run_hits": 0
+   },
+   {
+    "input": "random",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 0,
+    "run_hits": 0
+   },
+   {
+    "input": "EXACT",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 1,
+    "run_hits": 2,
+    "plant_found": true
+   },
+   {
+    "input": "EXACT",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 1,
+    "run_hits": 12,
+    "plant_found": true
+   },
+   {
+    "input": "DROP",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 1,
+    "run_hits": 2,
+    "plant_found": true
+   },
+   {
+    "input": "DROP",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 1,
+    "run_hits": 2,
+    "plant_found": true
+   },
+   {
+    "input": "SHIFT",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 0,
+    "run_hits": 2,
+    "plant_found": true
+   },
+   {
+    "input": "SHIFT",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 0,
+    "run_hits": 9,
+    "plant_found": true
+   },
+   {
+    "input": "EDGE_START_FWD",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 1,
+    "run_hits": 17,
+    "plant_found": true
+   },
+   {
+    "input": "EDGE_END_REV",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 3,
+    "run_hits": 16,
+    "plant_found": true
+   },
+   {
+    "input": "STRADDLE",
+    "list_disagreements": [],
+    "sampled_window_counts": 2000,
+    "count_disagreements": [],
+    "windows": 0,
+    "run_hits": 2,
+    "straddle": {
+     "doc": "nltk_brown:cc07",
+     "next_doc": "nltk_brown:cc08",
+     "offset": 10279,
+     "conv": "VARB_AZ_AZ_KRY"
+    },
+    "straddle_window_absent": true
+   }
+  ],
+  "disagreements": 0,
+  "sampled_window_counts": 26000,
+  "seconds": 323.2
+ },
+ "G5_random_descriptive": [
+  {
+   "patterns": 24,
+   "hist": {
+    "0": 422019054,
+    "1": 452308981,
+    "2": 226770375,
+    "3": 70683173,
+    "4": 15317751,
+    "5": 2450563,
+    "6": 299930,
+    "7": 28573,
+    "8": 2169,
+    "9": 106,
+    "10": 12,
+    "12": 1
+   },
+   "max_window": 12,
+   "windows": 0,
+   "run_hits": 0,
+   "seconds": 23.4
+  },
+  {
+   "patterns": 24,
+   "hist": {
+    "0": 456441141,
+    "1": 445072332,
+    "2": 208869201,
+    "3": 62913894,
+    "4": 13797713,
+    "5": 2386304,
+    "6": 349727,
+    "7": 44830,
+    "8": 5055,
+    "9": 448,
+    "10": 39,
+    "11": 4
+   },
+   "max_window": 11,
+   "windows": 0,
+   "run_hits": 0,
+   "seconds": 26.9
+  },
+  {
+   "patterns": 24,
+   "hist": {
+    "0": 443056260,
+    "1": 447301583,
+    "2": 215745931,
+    "3": 66325707,
+    "4": 14618390,
+    "5": 2464018,
+    "6": 329859,
+    "7": 35617,
+    "8": 3079,
+    "9": 232,
+    "10": 12
+   },
+   "max_window": 10,
+   "windows": 0,
+   "run_hits": 0,
+   "seconds": 23.1
+  }
+ ],
+ "gate_verdict": "GO",
+ "status": "COMPLETE",
+ "wall_s": 665.92,
+ "cpu_s": 662.34
+}
