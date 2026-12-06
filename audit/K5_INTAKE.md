@@ -33,6 +33,17 @@ K4 plaintext along the way (research charter §12).
    - Run R133's target unchanged. A K5 that is not 97 letters A–Z is not run; it needs a new registration.
 5. **If K5 is not released:** log the status and date. Further checks follow this same procedure.
 
+## Amendment 1 (6 Dec 2026, before any page content was read)
+The fetch agent could not resolve `www.paradigm.xyz`, both before and after the host was allowed. The session's own
+proxy reaches it (HTTP 307, 200, 200; status codes only were read).
+- **Download.** The three pages are downloaded with `curl -L` into a new, empty directory.
+- **Filter.** Only the output of a filter script, written separately, is read. It reports:
+  - the number of occurrences of "K5";
+  - the sentences that contain "K5" or "fifth", each truncated to 300 characters;
+  - any run of 90 or more characters drawn from A–Z and '?' (a candidate ciphertext), with its length.
+- **No other page text is read.** The no-plaintext rule of step 2 applies to the filter output. If a filtered sentence
+  presents a K4 or K5 plaintext or solution, it is not copied anywhere, and the exposure is logged.
+
 ## Exposure log
 | Date (UTC) | Pages read (by the fetch agent) | K5 status found | Claimed plaintext present? | Notes |
 |---|---|---|---|---|
