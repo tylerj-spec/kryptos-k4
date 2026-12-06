@@ -29,10 +29,12 @@
   "gate_freeze_path": "r132/holdout/GATE_FROZEN.sha256",
   "gate_resource_log": "r132/holdout/GATE_RESOURCE_LOG.json",
   "gate_budget_path": "r132/budgets/GATE_BUDGET.json",
-  "verdict": "Gate GO: G0 corpus manifest reproduced (666 documents, 24,853,117 letters), G1 24 conventions x 676 pairs and the K1 example (VIG_KRY_KRY_KRY only), G2 300/300 plants (100 EXACT, 100 DROP, 100 SHIFT), G3 6/6 end-to-end, G4 0 disagreements on 13 inputs (26,000 sampled window counts); K4 target COMPLETE and frozen (440 s); evaluation pending",
+  "verdict": "Gate GO: G0 corpus manifest reproduced (666 documents, 24,853,117 letters), G1 24 conventions x 676 pairs and the K1 example (VIG_KRY_KRY_KRY only), G2 300/300 plants (100 EXACT, 100 DROP, 100 SHIFT), G3 6/6 end-to-end, G4 0 disagreements on 13 inputs (26,000 sampled window counts); K4 target COMPLETE and frozen (440 s); evaluation: EXCLUDED (0 EXACT, 0 DROP, 0 RUN1, 0 RUN2 hits; best window 10/24, shuffles 10-11); 0 reference disagreements",
   "freeze_manifest_path": "r132/k4/FROZEN.sha256",
   "resource_logs": [
     "r132/holdout/GATE_RESOURCE_LOG.json",
-    "r132/TARGET_RESOURCE_LOG.json"
-  ]
+    "r132/TARGET_RESOURCE_LOG.json",
+    "r132/eval/EVAL_RESOURCE_LOG.json"
+  ],
+  "evaluation_path": "r132/eval/EVALUATION.json"
 }

@@ -1,0 +1,71 @@
+{
+ "round": "R132",
+ "corpus_sha256": "6d6873224f32dbdfa2017fe0a266696129d4e0497f16265ab3a9ad9644ec35c2",
+ "documents": 666,
+ "letters": 24853117,
+ "k4_patterns": 24,
+ "k4_hit_counts": {
+  "EXACT": 0,
+  "DROP": 0,
+  "RUN1": 0,
+  "RUN2": 0
+ },
+ "k4_hits": {
+  "EXACT": [],
+  "DROP": [],
+  "RUN1": [],
+  "RUN2": []
+ },
+ "k4_max_window": 10,
+ "k4_window_histogram": {
+  "0": 500847148,
+  "1": 433084545,
+  "2": 188357861,
+  "3": 54073856,
+  "4": 11387853,
+  "5": 1859219,
+  "6": 242278,
+  "7": 25612,
+  "8": 2156,
+  "9": 154,
+  "10": 6
+ },
+ "null": {
+  "n": 20,
+  "max_window_median": 10.0,
+  "max_window_max": 11,
+  "max_window_values": [
+   11,
+   11,
+   11,
+   10,
+   11,
+   10,
+   11,
+   11,
+   11,
+   11,
+   10,
+   10,
+   10,
+   10,
+   10,
+   11,
+   10,
+   10,
+   10,
+   10
+  ],
+  "shuffles_with_window_hits": 0,
+  "shuffles_with_run_hits": 0,
+  "total_run_hits": 0
+ },
+ "reference_recheck": {
+  "list_disagreements": [],
+  "sampled_window_counts": 2000,
+  "count_disagreements": 0
+ },
+ "stop_condition_1_disagreement": false,
+ "stop_condition_3_possible_plaintext": false,
+ "verdict": "EXCLUDED: no 97-letter window of the 666 pinned documents, forward or backward, under any of the 24 conventions, supplies 23 or more of the 24 implied key letters; no 13-letter span supplies 12 or more of run 1's and no 11-letter span supplies 10 or more of run 2's"
+}
