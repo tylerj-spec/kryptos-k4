@@ -1,7 +1,7 @@
 {
   "schema": "k4-qa-v2",
   "mode": "crib_assisted",
-  "stage": "gate",
+  "stage": "frozen",
   "hypothesis": "K4 is enciphered with an in-place running key: the key letter at K4 position i is T[o+i], T one of 666 pinned corpus documents (24,853,117 letters: 20 Gutenberg novels, Carter & Mace 1923 vol. I, NLTK Brown, webtext, inaugural, State of the Union and Gutenberg selections incl. the KJV Bible, Shakespeare and Milton) read forward or backward, under one of 24 tableau conventions (Vigenere, variant Beaufort or Beaufort; plain alphabet, cipher alphabet and key numbering each AZ or KRYPTOS-keyed). An exact check counts, at every start, how many of the 24 implied key letters the text supplies: EXACT 24/24, DROP 23/24, RUN1 >= 12/13 and RUN2 >= 10/11 anywhere. Expected chance hits of any kind under uniform ciphertext: about 9e-5.",
   "not_excluded": "Other texts or editions with more than one difference inside a run; text normalised differently; keys that skip letters, take every n-th letter or start by another rule; other alphabets; autokey or derived keys; transpositions or further layers; masks that move or merge clue letters; two or more wrong published letters inside one run.",
   "preregistration_path": "r132/PREREGISTRATION.md",
@@ -29,5 +29,10 @@
   "gate_freeze_path": "r132/holdout/GATE_FROZEN.sha256",
   "gate_resource_log": "r132/holdout/GATE_RESOURCE_LOG.json",
   "gate_budget_path": "r132/budgets/GATE_BUDGET.json",
-  "verdict": "Gate GO: G0 corpus manifest reproduced (666 documents, 24,853,117 letters), G1 24 conventions x 676 pairs and the K1 example (VIG_KRY_KRY_KRY only), G2 300/300 plants (100 EXACT, 100 DROP, 100 SHIFT), G3 6/6 end-to-end, G4 0 disagreements on 13 inputs (26,000 sampled window counts); K4 target pending"
+  "verdict": "Gate GO: G0 corpus manifest reproduced (666 documents, 24,853,117 letters), G1 24 conventions x 676 pairs and the K1 example (VIG_KRY_KRY_KRY only), G2 300/300 plants (100 EXACT, 100 DROP, 100 SHIFT), G3 6/6 end-to-end, G4 0 disagreements on 13 inputs (26,000 sampled window counts); K4 target COMPLETE and frozen (440 s); evaluation pending",
+  "freeze_manifest_path": "r132/k4/FROZEN.sha256",
+  "resource_logs": [
+    "r132/holdout/GATE_RESOURCE_LOG.json",
+    "r132/TARGET_RESOURCE_LOG.json"
+  ]
 }

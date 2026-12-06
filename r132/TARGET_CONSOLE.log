@@ -1,0 +1,25 @@
+corpus 666 documents 24853117 letters
+K4 primary scan 24.4 s; patterns 24 ; windows 0 ; run hits 0
+reference re-check: list disagreements [] ; sampled 2000 ; count disagreements 0
+null 1 max_window 11 run hits 0
+null 2 max_window 11 run hits 0
+null 3 max_window 11 run hits 0
+null 4 max_window 10 run hits 0
+null 5 max_window 11 run hits 0
+null 6 max_window 10 run hits 0
+null 7 max_window 11 run hits 0
+null 8 max_window 11 run hits 0
+null 9 max_window 11 run hits 0
+null 10 max_window 11 run hits 0
+null 11 max_window 10 run hits 0
+null 12 max_window 10 run hits 0
+null 13 max_window 10 run hits 0
+null 14 max_window 10 run hits 0
+null 15 max_window 10 run hits 0
+null 16 max_window 11 run hits 0
+null 17 max_window 10 run hits 0
+null 18 max_window 10 run hits 0
+null 19 max_window 10 run hits 0
+null 20 max_window 10 run hits 0
+DONE K4 windows 0 run hits 0 reference disagreements 0
+COMPLETE: 440.031 s wall, 437.167 s CPU, aggregate peak 652.8 MB
