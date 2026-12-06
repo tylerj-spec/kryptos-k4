@@ -1,7 +1,7 @@
 {
   "schema": "k4-qa-v2",
   "mode": "crib_assisted",
-  "stage": "gate",
+  "stage": "frozen",
   "hypothesis": "K4 is enciphered with an in-place running key with ONE FREE ALPHABET (a monoalphabetic masking of the plaintext or of the ciphertext): the key letter at K4 position i is T[o+i], T one of 690 pinned documents (R132's 666 and R134's 24; 33,816,697 letters) read forward or backward and numbered AZ or KRYPTOS; mode PA: plaintext alphabet free (any of 26!), cipher alphabet one of R40's 7; mode CA: cipher alphabet free, plaintext alphabet one of the 7; operations VIG, VARB, BEAU (two classes per mode). The T6-replayed one-free-alphabet check (r40/audit/onefree.c) counts V, the position pairs violating the bijection, and V1, the violations left after removing the best single position: EXACT V = 0, DROP V1 = 0. 3,780,051,184 settings. Expected chance hits: PA EXACT 1.3e-8, PA DROP <= 7.1e-6, CA EXACT 2.5e-3 (decided); CA DROP <= 0.67 (undecided, descriptive).",
   "not_excluded": "Other texts or editions; a key text with an insertion or deletion between positions 21 and 73; two free alphabets; a masked key text; letter-skipping or derived keys; transpositions or further layers; masks that move or merge published letters; two or more wrong published letters (one in mode CA).",
   "preregistration_path": "r135/PREREGISTRATION.md",
@@ -28,5 +28,6 @@
   "gate_verdict": "GO",
   "gate_freeze_path": "r135/holdout/GATE_FROZEN.sha256",
   "gate_resource_log": "r135/holdout/GATE_RESOURCE_LOG.json",
-  "gate_budget_path": "r135/budgets/GATE_BUDGET.json"
+  "gate_budget_path": "r135/budgets/GATE_BUDGET.json",
+  "freeze_manifest_path": "r135/k4/FROZEN.sha256"
 }

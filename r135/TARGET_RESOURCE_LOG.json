@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETE",
+  "reason": null,
+  "exit_code": 0,
+  "wall_seconds": 2092.758,
+  "max_rss_mb": 1271.3,
+  "aggregate_peak_rss_mb": 1271.3,
+  "per_process_peak_rss_mb": 346.5,
+  "cpu_seconds": 8183.01,
+  "samples": 8309,
+  "sample_interval_s": 0.25,
+  "budget": {
+    "max_wall_seconds": 3600,
+    "max_ram_mb": 4096,
+    "max_cpu_seconds": 12000
+  },
+  "semantics": "aggregate over the job's process group: sampled resident memory and CPU time; per-process RLIMIT_AS = max_ram_mb; wall clock of the whole job",
+  "wrapper": "audit/run_bounded_agg.py",
+  "command": [
+    "python3",
+    "-I",
+    "r135/run_target135.py",
+    "--raw132",
+    "/tmp/claude-0/-workspace-kryptos-k4/ff13e42d-2b2b-53ec-b0cc-127bf64bf02b/scratchpad/r132raw",
+    "--raw134",
+    "/tmp/claude-0/-workspace-kryptos-k4/ff13e42d-2b2b-53ec-b0cc-127bf64bf02b/scratchpad/r134fetch.oHo9",
+    "--work",
+    "/tmp/claude-0/-workspace-kryptos-k4/ff13e42d-2b2b-53ec-b0cc-127bf64bf02b/scratchpad/work135t",
+    "--out-dir",
+    "r135/k4"
+  ]
+}
