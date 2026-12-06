@@ -1,0 +1,22 @@
+G0 True 666 24853117
+G1 True
+G2 True {'EXACT': 100, 'DROP': 100, 'SHIFT': 100} 140.3 s
+G3 True 126.4 s
+G4 random lists [] sampled 2000 bad 0
+G4 random lists [] sampled 2000 bad 0
+G4 random lists [] sampled 2000 bad 0
+G4 random lists [] sampled 2000 bad 0
+G4 EXACT lists [] sampled 2000 bad 0
+G4 EXACT lists [] sampled 2000 bad 0
+G4 DROP lists [] sampled 2000 bad 0
+G4 DROP lists [] sampled 2000 bad 0
+G4 SHIFT lists [] sampled 2000 bad 0
+G4 SHIFT lists [] sampled 2000 bad 0
+G4 EDGE_START_FWD lists [] sampled 2000 bad 0
+G4 EDGE_END_REV lists [] sampled 2000 bad 0
+G4 STRADDLE lists [] sampled 2000 bad 0
+G5 12 0 23.4 s
+G5 11 0 26.9 s
+G5 10 0 23.1 s
+GATE GO 665.92 s
+COMPLETE: 666.199 s wall, 662.513 s CPU, aggregate peak 606.2 MB

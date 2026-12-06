@@ -1,0 +1,60 @@
+name: R132 running-key exact check (hashes, corpus reproduction, gate record, evaluation recompute)
+on:
+  pull_request:
+    paths:
+      - "r132/**"
+      - ".github/workflows/r132-running-key.yml"
+permissions:
+  contents: read
+jobs:
+  r132-recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install numpy
+        run: python3 -m pip install --quiet numpy
+      - name: "Registration, source, gate freeze, K4 freeze"
+        run: |
+          sha256sum -c r132/PROTOCOL.sha256
+          sha256sum -c r132/SOURCE.sha256
+          sha256sum -c r132/holdout/GATE_FROZEN.sha256
+          sha256sum -c r132/k4/FROZEN.sha256
+      - name: "Corpus re-downloaded from its pinned sources reproduces the registered manifest byte for byte"
+        run: |
+          mkdir -p "$RUNNER_TEMP/r132raw"
+          python3 -I r132/corpus132.py fetch "$RUNNER_TEMP/r132raw"
+          python3 -I r132/corpus132.py manifest "$RUNNER_TEMP/r132raw" "$RUNNER_TEMP/CORPUS_MANIFEST.json"
+          cmp "$RUNNER_TEMP/CORPUS_MANIFEST.json" r132/data/CORPUS_MANIFEST.json
+      - name: "Gate record and K4 output consistency"
+        run: |
+          python3 -I - <<'PY'
+          import json
+          g = json.load(open("r132/holdout/GATE.json"))
+          assert g["gate_verdict"] == "GO" and g["status"] == "COMPLETE" and g["seed"] == 1320901
+          assert g["G0_corpus"]["pass"] and g["G1_conventions"]["pass"]
+          assert g["G1_conventions"]["k1_reproduced_by_primary"] == ["VIG_KRY_KRY_KRY"]
+          assert g["G1_conventions"]["k1_reproduced_by_reference"] == ["VIG_KRY_KRY_KRY"]
+          assert g["G2_plants"]["found"] == {"EXACT": 100, "DROP": 100, "SHIFT": 100}
+          assert all(p["found"] for p in g["G3_end_to_end"]["plants"]) and len(g["G3_end_to_end"]["plants"]) == 6
+          assert g["G4_implementations"]["disagreements"] == 0 and len(g["G4_implementations"]["inputs"]) == 13
+          assert g["G4_implementations"]["sampled_window_counts"] == 13 * 2000
+          a = json.load(open("r132/k4/AGGREGATES.json"))
+          assert a["corpus_sha256"] == g["G0_corpus"]["corpus_sha256"]
+          assert a["corpus_sha256"] == json.load(open("r132/data/CORPUS_MANIFEST.json"))["corpus_sha256"]
+          rc = a["reference_recheck"]
+          assert rc["list_disagreements"] == [] and rc["n_count_disagreements"] == 0
+          assert rc["sampled_window_counts"] == 2000
+          assert a["null"]["n"] == 20 and len(a["null"]["scans"]) == 20
+          qa = json.load(open("r132/QA_MANIFEST.json"))
+          assert qa["gate_verdict"] == "GO" and qa["stage"] == "frozen"
+          assert qa["synthetic_gate_path"] == "r132/holdout/GATE.json"
+          print("R132: gate GO record consistent; reference re-check 0 disagreements")
+          PY
+      - name: "Recompute the evaluation from the frozen K4 output"
+        run: |
+          python3 -I r132/evaluate132.py "$RUNNER_TEMP/EVALUATION.json"
+          cmp "$RUNNER_TEMP/EVALUATION.json" r132/eval/EVALUATION.json

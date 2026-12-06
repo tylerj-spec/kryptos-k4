@@ -1,0 +1,3337 @@
+{
+ "documents": 666,
+ "letters": 24853117,
+ "corpus_sha256": "6d6873224f32dbdfa2017fe0a266696129d4e0497f16265ab3a9ad9644ec35c2",
+ "rows": [
+  {
+   "id": "book:Moby-Dick--Or-The-Whale_2701",
+   "letters": 955252,
+   "sha256": "a7d285339ec0644704ebaa747ec171ddc0a32f722b34be19d04e9e23b611ea25"
+  },
+  {
+   "id": "book:A-Tale-of-Two-Cities_98",
+   "letters": 584678,
+   "sha256": "04d3dc6885b85a07f93ac4ab0561acb8041db6810525845bdd1ca34af418cf99"
+  },
+  {
+   "id": "book:The-Adventures-of-Sherlock-Holmes_1661",
+   "letters": 431888,
+   "sha256": "3030abe4bba9070cd163fb066149fcce34d5f82e51e5b81208234a68507c4c4d"
+  },
+  {
+   "id": "book:Great-Expectations_1400",
+   "letters": 761869,
+   "sha256": "3668ebcd4c558ab74188cb76147e2977a5f0f8eb08ca6a3a4023575fd1063574"
+  },
+  {
+   "id": "book:Dracula_345",
+   "letters": 643544,
+   "sha256": "fc113b4f68f9e63bdfe069ed808fe60867937d463048f65e126afff9f10bc205"
+  },
+  {
+   "id": "book:Adventures-of-Huckleberry-Finn_76",
+   "letters": 427417,
+   "sha256": "52a7ba1a19a0ca27c329e4ef449def4f244d0c6614b452318efd48cc1ab67293"
+  },
+  {
+   "id": "book:Jane-Eyre_1260",
+   "letters": 788449,
+   "sha256": "68362622eaf287db7cd73194c4dddef3769441478ed611f724b62afc87e7211f"
+  },
+  {
+   "id": "book:Emma_158",
+   "letters": 684398,
+   "sha256": "7cb5fd596e16a6f622aabe1606c7b3a60209d85c450fbb1923b5fa1a5ee6f914"
+  },
+  {
+   "id": "book:Little-Women_514",
+   "letters": 774035,
+   "sha256": "fe43b0e5c4ef42a00afd9a248fb8decfb7c814fab26621f5c28e879466e54a9b"
+  },
+  {
+   "id": "book:Wuthering-Heights_768",
+   "letters": 497997,
+   "sha256": "ed23fbebb177c8fe2cd37900c9250a87b55b39f8e84c33e6607fca798bde9231"
+  },
+  {
+   "id": "book:Sense-and-Sensibility_161",
+   "letters": 525256,
+   "sha256": "abfa7bc06ed322b7c400288a17a34b9f699bd7e9630ecdf00646908bfbeb73b2"
+  },
+  {
+   "id": "book:Alice-s-Adventures-in-Wonderland_11",
+   "letters": 107785,
+   "sha256": "7d128d99240486528fedd5ac4ff8a2625ce6faa603e1cfbf68c58d549ae63148"
+  },
+  {
+   "id": "book:Pride-and-Prejudice_1342",
+   "letters": 536497,
+   "sha256": "cfd87b81317549abfee6d3f008111cfb16a8263efb65c53b5059e9a84622838a"
+  },
+  {
+   "id": "book:Frankenstein_84",
+   "letters": 332582,
+   "sha256": "11f8f095da37111908b26b6ead6148ae73de788b2a64d5a9390154041e91c140"
+  },
+  {
+   "id": "book:The-Adventures-of-Tom-Sawyer_74",
+   "letters": 301215,
+   "sha256": "0b0473a61f6dd039e4f497b554d527a5d1a50a5604fdbcf8917d1f3ed5e105be"
+  },
+  {
+   "id": "book:The-Picture-of-Dorian-Gray_174",
+   "letters": 331352,
+   "sha256": "06528bc4c469ba8413a1801b50a2feadf761a0d12fdede7b119c5beda5c1e394"
+  },
+  {
+   "id": "book:The-War-of-the-Worlds_36",
+   "letters": 266393,
+   "sha256": "082808e33521bdac8e6f4df5f26f7dd3d8787dd0e3d507ae55cd9d21a66e398a"
+  },
+  {
+   "id": "book:Treasure-Island_120",
+   "letters": 275795,
+   "sha256": "64d6ac9089f8e6724b464dcecea752b9e6729f38b511001c33405fd6f737905a"
+  },
+  {
+   "id": "book:Heart-of-Darkness_219",
+   "letters": 163619,
+   "sha256": "beb42642367b617b44ead4c6373d1d1d51e735a6bc3f554b9cd094badcb4d143"
+  },
+  {
+   "id": "book:The-Time-Machine_35",
+   "letters": 141375,
+   "sha256": "c829ceb38f9b0113b0d90e22f93e52d8e379e7d384427f5bbf7c69551f7528aa"
+  },
+  {
+   "id": "carter_mace_1923_vol1",
+   "letters": 282924,
+   "sha256": "6761a5075869325f708e1d81f8bd0efeeab5aaaad43206e1551ed53243f13ee0"
+  },
+  {
+   "id": "nltk_brown:ca01",
+   "letters": 9793,
+   "sha256": "64b92cb9096afc5fb8cc3918d42896a05503c16de0f12898854a32b097cc6cbf"
+  },
+  {
+   "id": "nltk_brown:ca02",
+   "letters": 9736,
+   "sha256": "83844af67222a0fd8a36223bd26ecfbd8968c15f8410e34c5fa04ca9990e9237"
+  },
+  {
+   "id": "nltk_brown:ca03",
+   "letters": 9622,
+   "sha256": "6b87aae888f1936eb211def76ff8015458991cb56de0eef1925f97891e415a0b"
+  },
+  {
+   "id": "nltk_brown:ca04",
+   "letters": 10446,
+   "sha256": "bddf9d8e73a2e05b48ebf3186071e733950bef12ee33ae12b99d462407d757fb"
+  },
+  {
+   "id": "nltk_brown:ca05",
+   "letters": 9597,
+   "sha256": "1e2ed8db0d5234a343063c4ad251f7fb47eab12fa3df38ac98e258824db8fe3f"
+  },
+  {
+   "id": "nltk_brown:ca06",
+   "letters": 9660,
+   "sha256": "759d142bd8f94613ba37b99b4df8749df1fa9ba034bc499cd6f5db0144a1ef6b"
+  },
+  {
+   "id": "nltk_brown:ca07",
+   "letters": 10195,
+   "sha256": "95cc75b0a2aa18834d14e57b727b0532ad8b6d4644fd8983dace93696d4a94de"
+  },
+  {
+   "id": "nltk_brown:ca08",
+   "letters": 9687,
+   "sha256": "e7776a3811d83a1f640420c7b661b97ed6cef1f1da72fbd0d235ecc3519b1efa"
+  },
+  {
+   "id": "nltk_brown:ca09",
+   "letters": 9635,
+   "sha256": "66a69201c9a30147f9b82eeaee71e2fe0bd668ab3a14fbe1c055910f7d2996be"
+  },
+  {
+   "id": "nltk_brown:ca10",
+   "letters": 9466,
+   "sha256": "adfe22a06f980abe963a8313ebe7383a0972920deb65ade233f0609a8b42f049"
+  },
+  {
+   "id": "nltk_brown:ca11",
+   "letters": 9054,
+   "sha256": "1f375d601125b5fd83c10aedabda55424a433d3d6ba4768bd6445a21c8c4a6fb"
+  },
+  {
+   "id": "nltk_brown:ca12",
+   "letters": 8795,
+   "sha256": "25f606d2ee5fa74d83dd2d0779f1a33740c5afd77e613a67b5d43f84e89fdfb8"
+  },
+  {
+   "id": "nltk_brown:ca13",
+   "letters": 8757,
+   "sha256": "b8437a8a2d718df23739c9abc3bdf963f08d03de23239477f8e169b97bd483f6"
+  },
+  {
+   "id": "nltk_brown:ca14",
+   "letters": 9445,
+   "sha256": "acbfd9ac3ec39470b62cf2559d813062b729d52b840e27a871f0037237a70282"
+  },
+  {
+   "id": "nltk_brown:ca15",
+   "letters": 8860,
+   "sha256": "eeb8c539316be50878bd7cc3fa26fdf43ebf443225dfd32d4b9e27d928e2cb55"
+  },
+  {
+   "id": "nltk_brown:ca16",
+   "letters": 9277,
+   "sha256": "4d7e2289a16b2038820a03cbb9870b04b2c75cd62f81b14743be8f4c040b5af3"
+  },
+  {
+   "id": "nltk_brown:ca17",
+   "letters": 8913,
+   "sha256": "9e2c367a0d672950e887dec2e73585314b18d2e10099460d2430bc208a120e57"
+  },
+  {
+   "id": "nltk_brown:ca18",
+   "letters": 9122,
+   "sha256": "1cec1d3bac8954b5008afe746f870cd4c15ea0d4baa83999fa835756614e02e9"
+  },
+  {
+   "id": "nltk_brown:ca19",
+   "letters": 9534,
+   "sha256": "9b3acf3b45e112fd7607bf225bfdb269b95239d2881d5e66749b9242b8e73645"
+  },
+  {
+   "id": "nltk_brown:ca20",
+   "letters": 9567,
+   "sha256": "eca3ede5b1284f0babb630706b1ba0c15aed65d9eb5b6ad4ac93bb28ab1fb7c8"
+  },
+  {
+   "id": "nltk_brown:ca21",
+   "letters": 9709,
+   "sha256": "bb58a85a35a12b20b8811423bfc2bc26e61f2d60dfd5f2c12bb1b2eb9762cfa7"
+  },
+  {
+   "id": "nltk_brown:ca22",
+   "letters": 9852,
+   "sha256": "0cf1c174a2af8a92a7aea43726a244816c3ca2e5732ac0f42fbca5191de68fa1"
+  },
+  {
+   "id": "nltk_brown:ca23",
+   "letters": 9655,
+   "sha256": "1649fff228f7859c5a832dbb68cfd236458669a51e68513febd4b169111c9182"
+  },
+  {
+   "id": "nltk_brown:ca24",
+   "letters": 9469,
+   "sha256": "1b8660499b0a5a6b2bc0ea1936ccbdb1d2d809c93e707491914132968020c7e4"
+  },
+  {
+   "id": "nltk_brown:ca25",
+   "letters": 9637,
+   "sha256": "4b2328a4176c3e86a41c27f4399992138a95d4d59f1f942b567fe5047d2c8f95"
+  },
+  {
+   "id": "nltk_brown:ca26",
+   "letters": 9376,
+   "sha256": "3e563806e5f0742dcdc5ef71d862f3130b5dae7bcf534e405011b1e9aa9f5054"
+  },
+  {
+   "id": "nltk_brown:ca27",
+   "letters": 9557,
+   "sha256": "4dd7a4e18a0bf2469844c23696908d2d2dec53f49e24000daa1350018081d70b"
+  },
+  {
+   "id": "nltk_brown:ca28",
+   "letters": 9509,
+   "sha256": "b129f5fbeb2bf772f465515dc6a0c56aafff91d18d080cb2633358de34246415"
+  },
+  {
+   "id": "nltk_brown:ca29",
+   "letters": 9841,
+   "sha256": "25d8d8f3fe0ae477378f1dc60ad87ccbc228351d95d6c4f2f4321cd4f2c950bb"
+  },
+  {
+   "id": "nltk_brown:ca30",
+   "letters": 8943,
+   "sha256": "ff54c0af86b96800b089516bd50103d49db075b9fcf594f6ad12e478d55e7471"
+  },
+  {
+   "id": "nltk_brown:ca31",
+   "letters": 9450,
+   "sha256": "6615183109853c13aea503f6c4d59a894627ebac776777807c95da8654d6f9f5"
+  },
+  {
+   "id": "nltk_brown:ca32",
+   "letters": 9285,
+   "sha256": "1344d54e7fd01258e7bc79f1e5207ad3675e2e1389a10c57a87f1c6854567424"
+  },
+  {
+   "id": "nltk_brown:ca33",
+   "letters": 9679,
+   "sha256": "f4f02e32d03375e7b223dafbbda2384b76801659dd0af219c742035f663e32c5"
+  },
+  {
+   "id": "nltk_brown:ca34",
+   "letters": 9951,
+   "sha256": "515b77369ae02ce2b3b9208dac936f2da21b1406a5e979f21ce4e374af11b935"
+  },
+  {
+   "id": "nltk_brown:ca35",
+   "letters": 10310,
+   "sha256": "804b643855728f199c17510712545f934ff818aeea3695da2db44bd3d38a1e62"
+  },
+  {
+   "id": "nltk_brown:ca36",
+   "letters": 10149,
+   "sha256": "3361661d642c8ad8158b7528664f2adab157f15c8c9e6ec2a3f819808e014fe6"
+  },
+  {
+   "id": "nltk_brown:ca37",
+   "letters": 10140,
+   "sha256": "38eb36e79a3dbb59fda1b3853d48eeec49e39d90492be73d9919d61ef3f57a6b"
+  },
+  {
+   "id": "nltk_brown:ca38",
+   "letters": 8736,
+   "sha256": "2ae8c573f29155f560c647773bc3c98b67c6b2895d086848ddb811b6fa7239fc"
+  },
+  {
+   "id": "nltk_brown:ca39",
+   "letters": 8857,
+   "sha256": "36830ddccb7eea22b9491f4111b9959cd5211ef05de2722089b323d190eb758a"
+  },
+  {
+   "id": "nltk_brown:ca40",
+   "letters": 9527,
+   "sha256": "6f335d5181835ca0043fc14a22114f5fbc4c735c7e13322e475388519f04bea4"
+  },
+  {
+   "id": "nltk_brown:ca41",
+   "letters": 9928,
+   "sha256": "23915f96a2756605edf11af16c71fd873ba400976412dfc626505c91cced2286"
+  },
+  {
+   "id": "nltk_brown:ca42",
+   "letters": 9354,
+   "sha256": "33166db51730b3470a71f81d07aa86ad64518f175fa7f17fd7aa46b40155075b"
+  },
+  {
+   "id": "nltk_brown:ca43",
+   "letters": 9677,
+   "sha256": "03d1bcdb6af69d8bbb3fdafe2df235acdb82188432edfc4f15b0d9cc66d6c287"
+  },
+  {
+   "id": "nltk_brown:ca44",
+   "letters": 9945,
+   "sha256": "94ae76cb601615e1d80925030352e88c31951dbe58323c90c9b8d379e3c72fef"
+  },
+  {
+   "id": "nltk_brown:cb01",
+   "letters": 10167,
+   "sha256": "74e161873a329d8c1efb7282e76f1b5f2fbd6920cac77076e3d5ea3b7abf46e5"
+  },
+  {
+   "id": "nltk_brown:cb02",
+   "letters": 9979,
+   "sha256": "96f6ae66f595addb6116896834c357968660733c7c9b0c65390b735f2cfa3a00"
+  },
+  {
+   "id": "nltk_brown:cb03",
+   "letters": 9305,
+   "sha256": "15c3256a8725efa736c4ce38a4c197840e5567219b2fd9f0baf3cf0553156c3e"
+  },
+  {
+   "id": "nltk_brown:cb04",
+   "letters": 9706,
+   "sha256": "b5505315c39ce5331466f083fa5e85dd343d2e12e46bc3aa7d6eeae833138e1d"
+  },
+  {
+   "id": "nltk_brown:cb05",
+   "letters": 9869,
+   "sha256": "82c7dd276c05c8777145cbfaf6e9f42edbdf7b94615f23006e6b8a75422958c9"
+  },
+  {
+   "id": "nltk_brown:cb06",
+   "letters": 10162,
+   "sha256": "6b8767fd1c7b75491d025dfaad02798a78607fdf8415fe1cbe335d8d91762981"
+  },
+  {
+   "id": "nltk_brown:cb07",
+   "letters": 10020,
+   "sha256": "c0baac16e7f322efb839166a6aa978765028d0af1d50b5c608c53d4a04b0baa5"
+  },
+  {
+   "id": "nltk_brown:cb08",
+   "letters": 8421,
+   "sha256": "e644f6cead36e003cc6f45ad9c1524db63d384923e487a2374cdf87da3c1f2c6"
+  },
+  {
+   "id": "nltk_brown:cb09",
+   "letters": 9254,
+   "sha256": "e7d4823dcbcae9a2ff3eabb032cf809cd0e4e7c042184a2de56b28b7d0fc3ce8"
+  },
+  {
+   "id": "nltk_brown:cb10",
+   "letters": 8873,
+   "sha256": "05480e9cb33272f69fb9c742684406023ccb89588761eaf57cf77c56aaf7f7ac"
+  },
+  {
+   "id": "nltk_brown:cb11",
+   "letters": 10223,
+   "sha256": "52c57ce6d55a7310d54c0080a8024848b1b36c8cb2166c0b3fa417b62b3c5697"
+  },
+  {
+   "id": "nltk_brown:cb12",
+   "letters": 9321,
+   "sha256": "e10132d8fbc60019d09f45b724246f05374e29bcb22f9bc3d616eb0a702cba22"
+  },
+  {
+   "id": "nltk_brown:cb13",
+   "letters": 9497,
+   "sha256": "96719cc33165646b77bc906367e67d6dbaceb71d0d0746d69a56732b9ea3d196"
+  },
+  {
+   "id": "nltk_brown:cb14",
+   "letters": 9218,
+   "sha256": "f9b39bcc68be34e7785c3e9a1fc71b291d25fb41cfb21184590ceb580d0be4bf"
+  },
+  {
+   "id": "nltk_brown:cb15",
+   "letters": 10007,
+   "sha256": "bb37476f91d9a961b6cb22ba355e6a03a85c3c97d33b683d4b6d2834b82a52c0"
+  },
+  {
+   "id": "nltk_brown:cb16",
+   "letters": 9618,
+   "sha256": "2c9fe0d72b0de46c2fc0266d665462cc79f8375672db39208a1d9f7917320dde"
+  },
+  {
+   "id": "nltk_brown:cb17",
+   "letters": 9234,
+   "sha256": "eb4e011895d7d86f77713de775faeb22b48bc91ed5c057a836a24c821b22ef34"
+  },
+  {
+   "id": "nltk_brown:cb18",
+   "letters": 9534,
+   "sha256": "2f83a5edda225a4fec1e12bca87f99ff175a6e464155b495bd3a06b0b20aac61"
+  },
+  {
+   "id": "nltk_brown:cb19",
+   "letters": 9326,
+   "sha256": "0a50b805eb9ec6f0c39574e9015837130c4f1f438bffe0d96f8f68375fb43255"
+  },
+  {
+   "id": "nltk_brown:cb20",
+   "letters": 9490,
+   "sha256": "c629cde24ebb128ecacbd52606bfd27722a94fc8ec0739a7d9cb3847020cae89"
+  },
+  {
+   "id": "nltk_brown:cb21",
+   "letters": 9638,
+   "sha256": "24a0917a92c3c479bbb0b10e0b8bcacd4b61ba7d29b0fd46e858d6405302bbdb"
+  },
+  {
+   "id": "nltk_brown:cb22",
+   "letters": 10357,
+   "sha256": "29b08a89783be7b8cae1fa1060ec2169634c9da824a1517c79c4a84288ea4de1"
+  },
+  {
+   "id": "nltk_brown:cb23",
+   "letters": 9515,
+   "sha256": "3b6feb4aa6db723c5f0a8cefca69912c48e889894bb9da2678a447aae5555b71"
+  },
+  {
+   "id": "nltk_brown:cb24",
+   "letters": 9554,
+   "sha256": "721ebd81adfd74e4a42044d7114372352902372c2a481d9c95d38500fa80dbb6"
+  },
+  {
+   "id": "nltk_brown:cb25",
+   "letters": 9785,
+   "sha256": "0b23cd23972d22796332caca337b81564f24fce261c387b4b2d43874235b4131"
+  },
+  {
+   "id": "nltk_brown:cb26",
+   "letters": 9401,
+   "sha256": "1f2d2f9dc788d6fd69df622f5296ff429f5b6a1ce13eb409337ad15b09617ca0"
+  },
+  {
+   "id": "nltk_brown:cb27",
+   "letters": 9468,
+   "sha256": "497086da5c7e1a99bd4a1cad6daa869204a83c2925bf04e3f320ddc81d785aa5"
+  },
+  {
+   "id": "nltk_brown:cc01",
+   "letters": 9915,
+   "sha256": "1fbd4942057685415b9d9f80b25cde4255981ac2908e4a3e905c709e4e4c9bb1"
+  },
+  {
+   "id": "nltk_brown:cc02",
+   "letters": 10024,
+   "sha256": "bd5614f91976c83aa5a2540bf9f1dc89b559db10d7dd6ea04428e4bd2f07c233"
+  },
+  {
+   "id": "nltk_brown:cc03",
+   "letters": 9998,
+   "sha256": "4b0e5a327e7b26695ce094c55b97eb1c29625ec4f74a696c2b6ecfbf166437df"
+  },
+  {
+   "id": "nltk_brown:cc04",
+   "letters": 9445,
+   "sha256": "8c196e83502120280272e6cebce4fc858f4871caa4e1b32de5448e911e969059"
+  },
+  {
+   "id": "nltk_brown:cc05",
+   "letters": 9809,
+   "sha256": "4fd921498b6fcad29366e7f68caf6779816b8b255292da38927f6a2ace4d8913"
+  },
+  {
+   "id": "nltk_brown:cc06",
+   "letters": 10229,
+   "sha256": "1db6bb9443f8ac2ec683b530fb7ad2352422eb4868ad5a1d81aeb2fb50a70562"
+  },
+  {
+   "id": "nltk_brown:cc07",
+   "letters": 10329,
+   "sha256": "d0c75f571070911586144b3720c115ead6773ae3c9f3968440244a2bc6a577bd"
+  },
+  {
+   "id": "nltk_brown:cc08",
+   "letters": 9450,
+   "sha256": "28354fd8921afed5184fe26bab86cf3280e87dfcb6cb3cfe8471f3988e95a556"
+  },
+  {
+   "id": "nltk_brown:cc09",
+   "letters": 9627,
+   "sha256": "8ac42b33a9cc335e64ac51d6462e8ad5acfc04c4331c1b6462340298d6eebcc1"
+  },
+  {
+   "id": "nltk_brown:cc10",
+   "letters": 9639,
+   "sha256": "5a3a6858502afb62bec6b90b1a92ecf527f54a5fb1a37d2033f629f24f3b591a"
+  },
+  {
+   "id": "nltk_brown:cc11",
+   "letters": 10424,
+   "sha256": "10d4f7e318a32a30d18386dcbb39f6d55cbe00675e5ce24b0be1a5cbc4e039ea"
+  },
+  {
+   "id": "nltk_brown:cc12",
+   "letters": 10127,
+   "sha256": "cd307158cd1434ecd007ebff1311d83c48850f11e0708b87cf78e933abb20423"
+  },
+  {
+   "id": "nltk_brown:cc13",
+   "letters": 9812,
+   "sha256": "d4292010a11252d071bc6a6b70bc86318e229494d3b055877c6bafe4ebefc00a"
+  },
+  {
+   "id": "nltk_brown:cc14",
+   "letters": 10945,
+   "sha256": "7b0618cc3aa310e14d6c39b49edc21647ef06efe8733e4e90caad2773c4a20e1"
+  },
+  {
+   "id": "nltk_brown:cc15",
+   "letters": 10242,
+   "sha256": "c49f97be6b72b5d48a952a17ad6fa89d5dddaeb7df5ccd8330916becd932c0b7"
+  },
+  {
+   "id": "nltk_brown:cc16",
+   "letters": 9699,
+   "sha256": "f13a4f9a535ac01d53d955d7d989be4174195e2b1c1e6e16d521ec8c1bc1cc77"
+  },
+  {
+   "id": "nltk_brown:cc17",
+   "letters": 9999,
+   "sha256": "a45e76695d587667f4f0f8bc7ad6cb678b5be05a47284243833bf2e18e50ea91"
+  },
+  {
+   "id": "nltk_brown:cd01",
+   "letters": 9185,
+   "sha256": "a2d6c42b4f98d371cdc6e71b23e9b26af1b17a7205450ff26e70515c22ccaa06"
+  },
+  {
+   "id": "nltk_brown:cd02",
+   "letters": 9894,
+   "sha256": "066048d6e61145517c2cb23a85bbe4014654c7b5946baa48fa06bcab7c0908e5"
+  },
+  {
+   "id": "nltk_brown:cd03",
+   "letters": 10236,
+   "sha256": "824b07ca3540bcd177b9dde7614f8605e961af9cb0c168efc5fd561dc2ff02ae"
+  },
+  {
+   "id": "nltk_brown:cd04",
+   "letters": 9072,
+   "sha256": "1f2dcc40dcec38cb626edf64dcf5d263b7aaf1fc63f5e65ace35e709fe59c91f"
+  },
+  {
+   "id": "nltk_brown:cd05",
+   "letters": 10281,
+   "sha256": "6c5859249dab95d2f4fe5718b7e37de1b83b4e1e14ddb4292dc0c622c3d25380"
+  },
+  {
+   "id": "nltk_brown:cd06",
+   "letters": 8583,
+   "sha256": "42c3a364cfea218fee389116948084065797158eac82e6b3746aee02b5ff6a99"
+  },
+  {
+   "id": "nltk_brown:cd07",
+   "letters": 8435,
+   "sha256": "99e825990db59b6eb194844cfbf551aab15cdbb5b920b2cf1d9cf4fa1b7a82db"
+  },
+  {
+   "id": "nltk_brown:cd08",
+   "letters": 9520,
+   "sha256": "21617897bbd6a23c0a400f14442ee1a3eca2c48bdac54035f22611a2a43d4008"
+  },
+  {
+   "id": "nltk_brown:cd09",
+   "letters": 10260,
+   "sha256": "bf2948967281cca93b6fb94ab3ca280b8e0071503bf3923913f8198c2ae2431b"
+  },
+  {
+   "id": "nltk_brown:cd10",
+   "letters": 10383,
+   "sha256": "25f87e7d2245132046a756b271cdef300e9291ff76a0f8431f3e9dab4581193a"
+  },
+  {
+   "id": "nltk_brown:cd11",
+   "letters": 9564,
+   "sha256": "2f72e2a32967faea87ca1c387e580e438146faebf4813f76cdc728d64e1387c6"
+  },
+  {
+   "id": "nltk_brown:cd12",
+   "letters": 10703,
+   "sha256": "5501dec2a869aa5fe54e7a61033142f0fd1a30a57d9b4d5b06f7ade9077b6450"
+  },
+  {
+   "id": "nltk_brown:cd13",
+   "letters": 8478,
+   "sha256": "64350ee556295a0bba4d8a0da709938039d146b0b7b45f47763d00c3c4fdf1c0"
+  },
+  {
+   "id": "nltk_brown:cd14",
+   "letters": 10330,
+   "sha256": "fdf0fe49647cbcad9b4ef1c54db2e8129796c9e03cd19f86137564edf49154b4"
+  },
+  {
+   "id": "nltk_brown:cd15",
+   "letters": 10029,
+   "sha256": "d73f3ebd7de4b4186cc222efdba19ffc6492dd71ecc1d4ea8cc09d2bff2e274c"
+  },
+  {
+   "id": "nltk_brown:cd16",
+   "letters": 7869,
+   "sha256": "118a219154cc5f5e6a7ab68f6fe96733a1defbe7d9100478aa7d2bbd55106803"
+  },
+  {
+   "id": "nltk_brown:cd17",
+   "letters": 9143,
+   "sha256": "7ee3510ed4891fe72241a4d2721048fb3c73379a27cc1a06eda06f8e5216146b"
+  },
+  {
+   "id": "nltk_brown:ce01",
+   "letters": 9525,
+   "sha256": "7d21c8c17197725a0a9e64bd9f65505f4e0422944b70109d3fdd9b196704f58a"
+  },
+  {
+   "id": "nltk_brown:ce02",
+   "letters": 8846,
+   "sha256": "754d4bb35f8c1c02189f19a7e30646c7106465f196216dcd2646624a27d30c6b"
+  },
+  {
+   "id": "nltk_brown:ce03",
+   "letters": 9940,
+   "sha256": "da80c0f6d010777ea7072c8f1c09f43bb873fd7a185b7efeb91747c00cfbc64a"
+  },
+  {
+   "id": "nltk_brown:ce04",
+   "letters": 10322,
+   "sha256": "3b8a451bc4c01ab97b1c61a6b84165ef77e0d77ea8e4a263b9a2eda938da03d3"
+  },
+  {
+   "id": "nltk_brown:ce05",
+   "letters": 9158,
+   "sha256": "9b5ff62d9b2a04208cd075451a62c00245cec69fdb78b663fca2827248e2a864"
+  },
+  {
+   "id": "nltk_brown:ce06",
+   "letters": 9525,
+   "sha256": "ecbf10ac6ebe7244ae1c4076ea0cadafa1a1ba638890f310e4eb1203f2365d54"
+  },
+  {
+   "id": "nltk_brown:ce07",
+   "letters": 8617,
+   "sha256": "bad66a54c4cbde9be59d32bf9fd2ef70163fc9aa89053244fc07e9edae80ad83"
+  },
+  {
+   "id": "nltk_brown:ce08",
+   "letters": 9566,
+   "sha256": "a3865ade24a35e536ad1ba75a628338603d1bd7149f144b88dc9ace36c8136e6"
+  },
+  {
+   "id": "nltk_brown:ce09",
+   "letters": 8452,
+   "sha256": "2d82e942b5f3738eb864230418f4b1593bfe88acf13265f8a6a38e727faa902d"
+  },
+  {
+   "id": "nltk_brown:ce10",
+   "letters": 9273,
+   "sha256": "21fcf0b2da4551c19a4f0ee38ec9bd83d25ebdc6447c9c6cfa46aeb7558e9925"
+  },
+  {
+   "id": "nltk_brown:ce11",
+   "letters": 9104,
+   "sha256": "89e7a4bd892735a506fb0c9c2d1a122e417f88163a44bf901b0b1b81d91c1153"
+  },
+  {
+   "id": "nltk_brown:ce12",
+   "letters": 9979,
+   "sha256": "ef4aa407d895c0c9204cd1aadb68d28db0872d7c4e84fbeda29a5d7d86d5a868"
+  },
+  {
+   "id": "nltk_brown:ce13",
+   "letters": 8962,
+   "sha256": "076487c47b3235231a4d0a0dba3a1bdb284e3c2d616d5952ad6ca3aa3558ff3f"
+  },
+  {
+   "id": "nltk_brown:ce14",
+   "letters": 9202,
+   "sha256": "a64f1f4a8cd8045d563ac616406b95ca9959f4ffd4ef7a65b08a7c4fe134a71e"
+  },
+  {
+   "id": "nltk_brown:ce15",
+   "letters": 9053,
+   "sha256": "87b730cb8918753d41b1d83ac09007650c473e8f5eff8494ea458ff0263e1360"
+  },
+  {
+   "id": "nltk_brown:ce16",
+   "letters": 8677,
+   "sha256": "6543fcbb59a25aa6072786bcba1ed4f5c5324dc4e3d672be90e6861a4147375f"
+  },
+  {
+   "id": "nltk_brown:ce17",
+   "letters": 9045,
+   "sha256": "4ae175c028602dd1cf81ed4bce32d4aff22a02972860d51dafef64558a6b9ef9"
+  },
+  {
+   "id": "nltk_brown:ce18",
+   "letters": 9394,
+   "sha256": "dab7266f2978beb8896586a47c413fca5529145e6c97a1a4250b1f8107930297"
+  },
+  {
+   "id": "nltk_brown:ce19",
+   "letters": 9047,
+   "sha256": "7881bcf55829ca5d340e5600904f3c74359528c22fac6109f0006fa7b204e73a"
+  },
+  {
+   "id": "nltk_brown:ce20",
+   "letters": 9171,
+   "sha256": "1a1e5b4c99c78cc93225b73ac0115a69ed5751d11d772ca7bec0b2cd044c459b"
+  },
+  {
+   "id": "nltk_brown:ce21",
+   "letters": 9339,
+   "sha256": "53ffa508af8a7cc507404833ef69555b84faf151d4e790f6b04344ecab3a9da2"
+  },
+  {
+   "id": "nltk_brown:ce22",
+   "letters": 10508,
+   "sha256": "b6c018c3bc9ebcc43da3c185393a0bc589b2118ab200ed437100ab30100be987"
+  },
+  {
+   "id": "nltk_brown:ce23",
+   "letters": 9410,
+   "sha256": "f2ed185ab08e1190ffd3d884fabc878f532630b5645ccf15067c0206645754b2"
+  },
+  {
+   "id": "nltk_brown:ce24",
+   "letters": 9257,
+   "sha256": "3c8efed1a4f068fe7dab0b1f7c8ee692f2ad7f572b3b71d03cb5866f33e681f2"
+  },
+  {
+   "id": "nltk_brown:ce25",
+   "letters": 10329,
+   "sha256": "0dbaf270d51bfe9ca6c16060bb402389e880ef0b7e1c1eea81c7546a83d4022b"
+  },
+  {
+   "id": "nltk_brown:ce26",
+   "letters": 9862,
+   "sha256": "036782f79167c7534753fc851e272e8c679a85889010a25c9edec35fa431e65d"
+  },
+  {
+   "id": "nltk_brown:ce27",
+   "letters": 9649,
+   "sha256": "b9d38525105ea88418161d857cc04d156110bfa316fd6373b0fda981a3ff4aee"
+  },
+  {
+   "id": "nltk_brown:ce28",
+   "letters": 10629,
+   "sha256": "058354cbec6e2c5fb789d60ce026b3295607199518dd43b0f7e82092d208e64b"
+  },
+  {
+   "id": "nltk_brown:ce29",
+   "letters": 10367,
+   "sha256": "c7779b257130daa04996b31a0ecbf50551b2dec967a93dd9cbb45ad3032b16e7"
+  },
+  {
+   "id": "nltk_brown:ce30",
+   "letters": 10295,
+   "sha256": "353e710ac83a970c16a90fc1f49ebbd2791dafe4b1201e5c8018a9f71f70e0c2"
+  },
+  {
+   "id": "nltk_brown:ce31",
+   "letters": 10183,
+   "sha256": "cc3e2d3f2b96251cb13944e86c54858b90ee276b54b4c24a85c3f633ab1bad1e"
+  },
+  {
+   "id": "nltk_brown:ce32",
+   "letters": 10880,
+   "sha256": "d0e2599da42447310c67fad03387254c1a9c2c1355a4f763964c48a0e937e686"
+  },
+  {
+   "id": "nltk_brown:ce33",
+   "letters": 9261,
+   "sha256": "5c384f2bd9d19ab5b1d6c14a18fa34e35da579fc77124a9d814f3ea56f601c11"
+  },
+  {
+   "id": "nltk_brown:ce34",
+   "letters": 10231,
+   "sha256": "20a2bbd8ec8f8a39e106e161f4604abea1270b4c7263bcc8f6206aa1d2b41337"
+  },
+  {
+   "id": "nltk_brown:ce35",
+   "letters": 8924,
+   "sha256": "f151963084cfecd93a9cf498bc35ade3f51760735acb2ade3aa2322150bb380e"
+  },
+  {
+   "id": "nltk_brown:ce36",
+   "letters": 9041,
+   "sha256": "81331ad2d9d6aa95b4c6294e2edbfca94c756a30d95dddada3f1534f5249cf47"
+  },
+  {
+   "id": "nltk_brown:cf01",
+   "letters": 10058,
+   "sha256": "b244f7c1b94a3a682a4ec577048fbea172c2e4c69c273e6adfc1af08c580a5f3"
+  },
+  {
+   "id": "nltk_brown:cf02",
+   "letters": 9073,
+   "sha256": "63c7cb857cdaa7df0dd9332238310f189a10891e73a49f624a6fe21d2a117c54"
+  },
+  {
+   "id": "nltk_brown:cf03",
+   "letters": 9933,
+   "sha256": "b36f97fb34206b59327175442124b94198e84d7c0fede2f09c14d61b476f9238"
+  },
+  {
+   "id": "nltk_brown:cf04",
+   "letters": 9415,
+   "sha256": "808ceb096ef61246172bc22ad4103e06a92ddc8d888db589ddece28f8c7ab1a6"
+  },
+  {
+   "id": "nltk_brown:cf05",
+   "letters": 9344,
+   "sha256": "97e2ad2a6a5157293e5f4765c5d5aec0d9a014ad53b73d6419c0ff6fa17e1556"
+  },
+  {
+   "id": "nltk_brown:cf06",
+   "letters": 8739,
+   "sha256": "552669620cf5877f89d47e0328ca6e77cafe18f57f01cc3bf976b21e48d1504c"
+  },
+  {
+   "id": "nltk_brown:cf07",
+   "letters": 9882,
+   "sha256": "f210c149fdfdf4aa81108b556b93e66f354e5f3dd20ef30f30c6d52b81f011ac"
+  },
+  {
+   "id": "nltk_brown:cf08",
+   "letters": 9746,
+   "sha256": "b18d5a9fd1536a92e843fe47e83f788c02a54d9ca55a4879ad18dd6c301961ac"
+  },
+  {
+   "id": "nltk_brown:cf09",
+   "letters": 8864,
+   "sha256": "5ce201ee113799910558ba8700c6737fbf3256a561fdbcc757dd61e0f91317a9"
+  },
+  {
+   "id": "nltk_brown:cf10",
+   "letters": 9407,
+   "sha256": "5e20ab462639b8e7634bc08fcc5b7e143b24a533aa9809daa5f8ebb09cdbbda9"
+  },
+  {
+   "id": "nltk_brown:cf11",
+   "letters": 9566,
+   "sha256": "bf2d25e6e2868d55eef5a505273eb591e4160b8e4568680b98400a4ac4a5fc5f"
+  },
+  {
+   "id": "nltk_brown:cf12",
+   "letters": 9331,
+   "sha256": "0e42d417c3328bdc3880101e276c5423988e80aebe1cddf384266f94f79149e7"
+  },
+  {
+   "id": "nltk_brown:cf13",
+   "letters": 9182,
+   "sha256": "505655eb481cb685f2110e9640e86774451c8f4bbffd27d24f031f898bd55068"
+  },
+  {
+   "id": "nltk_brown:cf14",
+   "letters": 9949,
+   "sha256": "bf157a6294d5e488d4395a17908a3291d2b5695e52e4b32e89bae7343b69f91f"
+  },
+  {
+   "id": "nltk_brown:cf15",
+   "letters": 10466,
+   "sha256": "ee3a6b2c398f357e08a7eb121e1cde310bd3ccb5bbe1a47cf2b60c7dee3dfea2"
+  },
+  {
+   "id": "nltk_brown:cf16",
+   "letters": 9152,
+   "sha256": "363abfd10589862dafa493afcfb2fb7efcc3167eef40aae0c0ba3b12e5339674"
+  },
+  {
+   "id": "nltk_brown:cf17",
+   "letters": 9209,
+   "sha256": "5707d41dffb6de34a46b7012fb1dac50e669c2506ae5e0353f18f8e2c36ea879"
+  },
+  {
+   "id": "nltk_brown:cf18",
+   "letters": 8934,
+   "sha256": "cc4e55b6d8d52fe62f94a8af12941c50ca82de14978fc51b695998068eeb584e"
+  },
+  {
+   "id": "nltk_brown:cf19",
+   "letters": 10378,
+   "sha256": "b9499a9736199b8d2b3c4f15bc043c52bfd53a6172aad94e646101fcabba7eb3"
+  },
+  {
+   "id": "nltk_brown:cf20",
+   "letters": 9619,
+   "sha256": "f4946c10f9089062486e3864bb6f42d542b6cad884586cf14d1d1e8781ff0a83"
+  },
+  {
+   "id": "nltk_brown:cf21",
+   "letters": 9234,
+   "sha256": "2661361fe5d27d1a76d2689b8defd69aafd2cc06e56e187e92634a54042fdafc"
+  },
+  {
+   "id": "nltk_brown:cf22",
+   "letters": 9667,
+   "sha256": "110028a1c201c1f9665b9d219f91f577a145c98e6a5643bb53b60ec801f10776"
+  },
+  {
+   "id": "nltk_brown:cf23",
+   "letters": 9845,
+   "sha256": "062008528fac324ab95c0b42913a294b01bc83fd97278cb924d11d1c76400501"
+  },
+  {
+   "id": "nltk_brown:cf24",
+   "letters": 9104,
+   "sha256": "2238c64778e5c8c145ebc2c4468c906414cdb18b554914dc82ab51951ba9bc03"
+  },
+  {
+   "id": "nltk_brown:cf25",
+   "letters": 10011,
+   "sha256": "33bc4d4c935b68a2b68b38889018bc5e2b536a2a43e256383e94dbfa446531eb"
+  },
+  {
+   "id": "nltk_brown:cf26",
+   "letters": 8688,
+   "sha256": "1943cebaf1945e93da7f3a3907510fa890c869928a7899acd2f6a1c69cf5ca86"
+  },
+  {
+   "id": "nltk_brown:cf27",
+   "letters": 9077,
+   "sha256": "8abcb2a8194d170bf2e93c455bdae1d8224009ca8a4986a66e432d64708c9484"
+  },
+  {
+   "id": "nltk_brown:cf28",
+   "letters": 9616,
+   "sha256": "dd7544cb63b4769ba89a02314bceb218895865775ec3e71294bc02707a2f5eb8"
+  },
+  {
+   "id": "nltk_brown:cf29",
+   "letters": 10042,
+   "sha256": "1a220b8bca40d55f36162ded9831b91bebecf61000dad90c0f4ce1c30d1567ed"
+  },
+  {
+   "id": "nltk_brown:cf30",
+   "letters": 9608,
+   "sha256": "ef2ef28dc8dd8b94799ae148917648ff0d1baa7acaf23e889741a57744c6c752"
+  },
+  {
+   "id": "nltk_brown:cf31",
+   "letters": 9050,
+   "sha256": "1980037cb7656ae5523f996ecec06d0ce36b76309d291faed19e149d75f60bba"
+  },
+  {
+   "id": "nltk_brown:cf32",
+   "letters": 9099,
+   "sha256": "fa8a4f92b6d85add8f131fdff067a6fdb450ac45c8389ff74bd43eb1cf365c2f"
+  },
+  {
+   "id": "nltk_brown:cf33",
+   "letters": 9657,
+   "sha256": "3c72bd9ca058a01a52169c757e86a31d162e26548591b30085c2c2a83660c18f"
+  },
+  {
+   "id": "nltk_brown:cf34",
+   "letters": 9633,
+   "sha256": "8bcf4234ee9c706ebd8e23e2425efa0c191289fc75dad70b271d88cd40788215"
+  },
+  {
+   "id": "nltk_brown:cf35",
+   "letters": 8851,
+   "sha256": "671ad2c058334b6b2dfb50bef374d0ea7c874e804ec93477f8076921ca0bbd54"
+  },
+  {
+   "id": "nltk_brown:cf36",
+   "letters": 8491,
+   "sha256": "094236feecae389a22798090abbaaee870163b6798db933dcf1e64847a66bca2"
+  },
+  {
+   "id": "nltk_brown:cf37",
+   "letters": 9656,
+   "sha256": "d965faa181dca151bfd7cb47672c47913c6dbc8669f93e0a268ec17da3ba0c56"
+  },
+  {
+   "id": "nltk_brown:cf38",
+   "letters": 9666,
+   "sha256": "7098acb0e37a6f330536eed428a49d21fba1bafde5d21e1e681bd171dcb67b11"
+  },
+  {
+   "id": "nltk_brown:cf39",
+   "letters": 11417,
+   "sha256": "3711b4b25871194dc6ba1a6bb16308d4e4183e25e0c7cda7fbe194969359b37e"
+  },
+  {
+   "id": "nltk_brown:cf40",
+   "letters": 10247,
+   "sha256": "d7a77f28739b74e603176ddbde5e98c6a94d2047a6f716dad5e475a18d350e94"
+  },
+  {
+   "id": "nltk_brown:cf41",
+   "letters": 9241,
+   "sha256": "99991dfbb88e84c60efa8973894513331b063bd95f5b6e9b9e93c3a04900d909"
+  },
+  {
+   "id": "nltk_brown:cf42",
+   "letters": 9330,
+   "sha256": "34fb0ee12f4ff7fb18b662db671beb38674b1d9300e46794ff97d10e60fd3fe7"
+  },
+  {
+   "id": "nltk_brown:cf43",
+   "letters": 9324,
+   "sha256": "eee588c152ecb97cfd0ee0d5f124afbc4a23685c65d40506f47f109a439dc287"
+  },
+  {
+   "id": "nltk_brown:cf44",
+   "letters": 10991,
+   "sha256": "b554cee8d6086fdccc39d269b19f190b95f39a2413266d12e788f75dfe2e2c89"
+  },
+  {
+   "id": "nltk_brown:cf45",
+   "letters": 9705,
+   "sha256": "d62de18af0371c8d043a835b8e6cd916a7091d72122527c443f412a985916b81"
+  },
+  {
+   "id": "nltk_brown:cf46",
+   "letters": 10256,
+   "sha256": "5853de98839b55265a856d89ba7c4d538b31204df484e98703e0cd03e664cfcf"
+  },
+  {
+   "id": "nltk_brown:cf47",
+   "letters": 8879,
+   "sha256": "b61616f0eefe35d6249ef2f2ee7053cd02fac8536c927b4e1d5dedf584210bd1"
+  },
+  {
+   "id": "nltk_brown:cf48",
+   "letters": 9893,
+   "sha256": "6180e682789297c5ee8127c5a0dec49567f85fdfa0b757fd85db6d060e16d386"
+  },
+  {
+   "id": "nltk_brown:cg01",
+   "letters": 10014,
+   "sha256": "aab3bdeec4e498ce705c8987e8a5c933d880fddd407ed51940d94ec719dfabcf"
+  },
+  {
+   "id": "nltk_brown:cg02",
+   "letters": 10698,
+   "sha256": "fa514528abe3522e29e21278ed65e20120cad42a9b4cc60276e40f3987250ab8"
+  },
+  {
+   "id": "nltk_brown:cg03",
+   "letters": 9935,
+   "sha256": "1277647c8b877e3e90111d357bede5648d6f27dde0e8c9d199145954afadf01c"
+  },
+  {
+   "id": "nltk_brown:cg04",
+   "letters": 8934,
+   "sha256": "476dfb51e3fd9d8b15deb609e14aabfc765611f76de8bd7dc55355f002917d76"
+  },
+  {
+   "id": "nltk_brown:cg05",
+   "letters": 9248,
+   "sha256": "26839eb3823c74d1b8e80aae0916dbb9c3684abaf3420bf5939fa29cf76cc623"
+  },
+  {
+   "id": "nltk_brown:cg06",
+   "letters": 9935,
+   "sha256": "fecdbd4344ab95a803259b8d2ff332240f9570017b8ad693899bbf0da8179b7b"
+  },
+  {
+   "id": "nltk_brown:cg07",
+   "letters": 10367,
+   "sha256": "1fb1e7e02dc4250e70de7380048ca6261db9350f563c44264b2be2510a4f5369"
+  },
+  {
+   "id": "nltk_brown:cg08",
+   "letters": 10141,
+   "sha256": "6f7edf92673965bbc2b6050de164412b3cf1b3a2662a6fe4c4ff96bf61c9a390"
+  },
+  {
+   "id": "nltk_brown:cg09",
+   "letters": 9811,
+   "sha256": "483bbda8645afbc1f74738721e40ff2fcf564f10dbac57d571b1ca8c80441d7d"
+  },
+  {
+   "id": "nltk_brown:cg10",
+   "letters": 9869,
+   "sha256": "26b7898174755d35a2e2d4ebf548fc7d9040a8531e42af327b64768b70bfa12c"
+  },
+  {
+   "id": "nltk_brown:cg11",
+   "letters": 9946,
+   "sha256": "19de340126f16f15eab1dd4451b5e498e4737369e7418388d31f3af103084004"
+  },
+  {
+   "id": "nltk_brown:cg12",
+   "letters": 8719,
+   "sha256": "11eb2e7a85a1a7df9412830d31abb4966a7b12afade1742d7b142f97cfc20d14"
+  },
+  {
+   "id": "nltk_brown:cg13",
+   "letters": 9718,
+   "sha256": "4f945f332cca0782871cc1991f368750ce6b11980ca53b6d717f20be36fc0b6d"
+  },
+  {
+   "id": "nltk_brown:cg14",
+   "letters": 9093,
+   "sha256": "6daa36a1c9b66c8fefaa89545443b4746b8b37e541ec64479c0df67290dd641a"
+  },
+  {
+   "id": "nltk_brown:cg15",
+   "letters": 9961,
+   "sha256": "abcc9c97238ec35c3949b7e2fed56937ce3622dbc6e608effd90cf3825a382ee"
+  },
+  {
+   "id": "nltk_brown:cg16",
+   "letters": 10321,
+   "sha256": "2bcb884cb65c5b4c7e738a6bd2778174dd02e7facfa1332be617b731ba15c9ed"
+  },
+  {
+   "id": "nltk_brown:cg17",
+   "letters": 9665,
+   "sha256": "d5770099e45e89a031941f952f428e114173cf3627983e78a9ae8f6a59d7f03d"
+  },
+  {
+   "id": "nltk_brown:cg18",
+   "letters": 9144,
+   "sha256": "40b36f6db0f0044c67dd30b8a6c40e7d12e598850436303eba249f5cecd414d0"
+  },
+  {
+   "id": "nltk_brown:cg19",
+   "letters": 9679,
+   "sha256": "418a04dfe75477b4e5a69478b6ae456c25fe4dce3c376b6cd836a8c28863edf9"
+  },
+  {
+   "id": "nltk_brown:cg20",
+   "letters": 9930,
+   "sha256": "bcf370ea426b1e259032a57a7d2b1be57f1b074a35b25a86017f39dc15a2f7f4"
+  },
+  {
+   "id": "nltk_brown:cg21",
+   "letters": 9688,
+   "sha256": "b7972976d8801a228095616aba04359c113af259eda933e6ee281183e8b9f600"
+  },
+  {
+   "id": "nltk_brown:cg22",
+   "letters": 10416,
+   "sha256": "9ee46d1830d847c2d0c5c7f248430f776c5c1b0f441111f356697fc3adbeb7e9"
+  },
+  {
+   "id": "nltk_brown:cg23",
+   "letters": 9685,
+   "sha256": "b5d55a240b27890207add54bb4755fcd674bc238012293d4b02e926dfbf03c9f"
+  },
+  {
+   "id": "nltk_brown:cg24",
+   "letters": 9917,
+   "sha256": "acdc5dfc343f805947155144ea82f9eba122d3ce13fb53449a312aee00855f11"
+  },
+  {
+   "id": "nltk_brown:cg25",
+   "letters": 10119,
+   "sha256": "eb2a30cdee2eface953d8abd236cbce065de034f2fb045bbf99770c757753cdb"
+  },
+  {
+   "id": "nltk_brown:cg26",
+   "letters": 9279,
+   "sha256": "ec4be9af440f1e5648fc13cd44e66897d9b66de6e3fb34170f19d24a69bfe968"
+  },
+  {
+   "id": "nltk_brown:cg27",
+   "letters": 9351,
+   "sha256": "ad688a7ee9a6735607d1907bde6bc381bcdd7de9964c490c4f16af30c8a075ea"
+  },
+  {
+   "id": "nltk_brown:cg28",
+   "letters": 9831,
+   "sha256": "2254b8c5d39b618f38d6a80d47e22fcab5ab137406004f93dca508b5f1236609"
+  },
+  {
+   "id": "nltk_brown:cg29",
+   "letters": 9589,
+   "sha256": "ec97f80c18c12be53bb90d233502032725fc524b8ddad9bf1389da8a21eb310c"
+  },
+  {
+   "id": "nltk_brown:cg30",
+   "letters": 10759,
+   "sha256": "42cf89399e0b2889180bd432c03ba368e03b8c6cf862f77ea39628c54cbbc3b5"
+  },
+  {
+   "id": "nltk_brown:cg31",
+   "letters": 9499,
+   "sha256": "32e26eb7773704734fc9a2a33bcb387c58ac043961cade4d94d27dcc2fb28c66"
+  },
+  {
+   "id": "nltk_brown:cg32",
+   "letters": 9133,
+   "sha256": "c64d729bfdadb12747a0a3342759644eb5bf8b7d13acefb92f202dd74cb5a85b"
+  },
+  {
+   "id": "nltk_brown:cg33",
+   "letters": 8960,
+   "sha256": "2e40cbbd264aa68160b9114806cc3da925dad9bd1757c8b1f97d14e8c3aa5e86"
+  },
+  {
+   "id": "nltk_brown:cg34",
+   "letters": 9375,
+   "sha256": "b9cfa05878df5de047cc35955c692703691e32ae43105eede248541787d7ec16"
+  },
+  {
+   "id": "nltk_brown:cg35",
+   "letters": 10427,
+   "sha256": "acdac2c5bc4d97a67831198f7c5912fee6c3927cb62cab0ee7b60e374f97857f"
+  },
+  {
+   "id": "nltk_brown:cg36",
+   "letters": 9285,
+   "sha256": "dde2a32207169ab3ac7f789c6eb6b9e2cb6f13803d57271872888902a9a6f8fd"
+  },
+  {
+   "id": "nltk_brown:cg37",
+   "letters": 9250,
+   "sha256": "693990a6c5216691425f3d0ca9f46ef1def2282a4293f502593e46830c67c2b1"
+  },
+  {
+   "id": "nltk_brown:cg38",
+   "letters": 9456,
+   "sha256": "2a9d47e2fddfaa7a546406bedaa00fb6652cc52cf4a9d4192673e1ffd923a788"
+  },
+  {
+   "id": "nltk_brown:cg39",
+   "letters": 9461,
+   "sha256": "58c059a49f6fa2c33cb677cb04b12afe77e65de4636e920cfbdc2b95e9ceb005"
+  },
+  {
+   "id": "nltk_brown:cg40",
+   "letters": 8962,
+   "sha256": "a4761cf25c3511207af2f83fe197ea0373d3655a3a1f65a9e72fbc5a76200d2e"
+  },
+  {
+   "id": "nltk_brown:cg41",
+   "letters": 8531,
+   "sha256": "a3fc3d45da7559a766f0c8cd0c619ffc83924d8eb5ef09043457d0725a547987"
+  },
+  {
+   "id": "nltk_brown:cg42",
+   "letters": 10644,
+   "sha256": "ae7e6c385f1f0fd1c86db4f3b9f3a883998ac05d09a2a405747a7c5c959dfe42"
+  },
+  {
+   "id": "nltk_brown:cg43",
+   "letters": 9639,
+   "sha256": "58448e81f10f1053b6cd5e07e6a3a0cd6fb0387d84f5f7dc0f6249b6ca098bb2"
+  },
+  {
+   "id": "nltk_brown:cg44",
+   "letters": 10072,
+   "sha256": "ddeb0fd4dec8f7a0348bfb48023f23963ed1175ffc47928405df86811e9eb99d"
+  },
+  {
+   "id": "nltk_brown:cg45",
+   "letters": 9384,
+   "sha256": "0dce864a4b7b5aa4e18cb128ae87f693df4c68c2b170d900b8c22035a093c8dd"
+  },
+  {
+   "id": "nltk_brown:cg46",
+   "letters": 10121,
+   "sha256": "e24fb414a3d74917d4f07d24fb0568cbc68966db939a02e38c13e938817b0178"
+  },
+  {
+   "id": "nltk_brown:cg47",
+   "letters": 8845,
+   "sha256": "877f4ab9563aa4f7bae469cde1d1af9d42c8fc188cf6b7a308994f0afd8eae56"
+  },
+  {
+   "id": "nltk_brown:cg48",
+   "letters": 9619,
+   "sha256": "704bbae099f0f26ddc760bde8fdea5cbf20433d226d8c4fa7790822d1214c582"
+  },
+  {
+   "id": "nltk_brown:cg49",
+   "letters": 9405,
+   "sha256": "dd16001a57f64b0e7d7b679028a2733944931ac5ea10de8e9a552ef2916d23e4"
+  },
+  {
+   "id": "nltk_brown:cg50",
+   "letters": 9590,
+   "sha256": "e759d327d4de901b2eaa56532522152cc330ca77218d2af525d7325aa6e62890"
+  },
+  {
+   "id": "nltk_brown:cg51",
+   "letters": 9194,
+   "sha256": "1a7e0b8bde8a57464c28fbf298ff3ffe656ac4584f4844a21c1b7830a602c7f0"
+  },
+  {
+   "id": "nltk_brown:cg52",
+   "letters": 9476,
+   "sha256": "18d07d2f9e04f938a8e50108f522098cf43650e56fbf5404939bb7bfc950c2e2"
+  },
+  {
+   "id": "nltk_brown:cg53",
+   "letters": 9507,
+   "sha256": "7c23e7ff299a57255820d65b1b92e3aa0d96022a24ba88b865c16c800c587534"
+  },
+  {
+   "id": "nltk_brown:cg54",
+   "letters": 8671,
+   "sha256": "aad8828e7526bc295f37913e952809bf8edbc7ee45c68d471e4861d2485d7809"
+  },
+  {
+   "id": "nltk_brown:cg55",
+   "letters": 9040,
+   "sha256": "571014bf5ac375f68e1f46189e4dabc7751f6492cee6631611dc094f4194859c"
+  },
+  {
+   "id": "nltk_brown:cg56",
+   "letters": 9306,
+   "sha256": "667cb36918e7e0eb3ca277d908bf2f85320a8835e612de9a8d6ccb7b52a4de0c"
+  },
+  {
+   "id": "nltk_brown:cg57",
+   "letters": 10871,
+   "sha256": "2383fa96ddf9afb11249e573d5a3a5aebc7bae790cf354e0f8c7031b598a2f09"
+  },
+  {
+   "id": "nltk_brown:cg58",
+   "letters": 9606,
+   "sha256": "dd15d35210c9a39a5d157e84f298c50cf1deb6a6f0efb7b8c6056fc770287f01"
+  },
+  {
+   "id": "nltk_brown:cg59",
+   "letters": 9728,
+   "sha256": "5358be8c2a00ecae95724e950c6d414cf4e3f3e9d0f2c96ded5fa606aa417dec"
+  },
+  {
+   "id": "nltk_brown:cg60",
+   "letters": 8299,
+   "sha256": "af54b8dc1df8e00ad431b969b0fc5dbec5527ca7a0ff086f7c3c05bab58560ca"
+  },
+  {
+   "id": "nltk_brown:cg61",
+   "letters": 10291,
+   "sha256": "443fed6942576dca167bded2dd0eb88eac6838079e858f23adfa7fb8ca45f3bb"
+  },
+  {
+   "id": "nltk_brown:cg62",
+   "letters": 9926,
+   "sha256": "a839c28a7cbdfdad79ac11d06c1fb09d68ea7dffa4550ce09d4e942ade75dfa2"
+  },
+  {
+   "id": "nltk_brown:cg63",
+   "letters": 9794,
+   "sha256": "1a88cebf6b1803885714d9b234212490d7a839b9ff90c9b0cda7528d66e59338"
+  },
+  {
+   "id": "nltk_brown:cg64",
+   "letters": 8929,
+   "sha256": "71e04579b83a732793bc5dfecea7868fcac3d4392c503e5398e4c3a62e071c53"
+  },
+  {
+   "id": "nltk_brown:cg65",
+   "letters": 10368,
+   "sha256": "b0b0a7eda7207d41f4231f5e72b611934d545037723c272717276cb6100b77d0"
+  },
+  {
+   "id": "nltk_brown:cg66",
+   "letters": 8788,
+   "sha256": "1048c65e97be0709040ab78932f5a2a84d82ad08fef13ece7e7928d185d3667d"
+  },
+  {
+   "id": "nltk_brown:cg67",
+   "letters": 9279,
+   "sha256": "bf8baeabb56a85d8a144523f7b950f0eb38b881eddc8a4d8bc61a1118fd40260"
+  },
+  {
+   "id": "nltk_brown:cg68",
+   "letters": 9705,
+   "sha256": "ce9d87189dd454dcc9b2fa34276baa48442abe8117ddb36f9d169ce0cde36287"
+  },
+  {
+   "id": "nltk_brown:cg69",
+   "letters": 10493,
+   "sha256": "886b6f9344d8a4f6740c98ca194a47650813d4195cca25fd98bb4f19d7cc9f4b"
+  },
+  {
+   "id": "nltk_brown:cg70",
+   "letters": 8972,
+   "sha256": "f827eabe2f4e9570ab699a30e23ea9a2f75fe67bcbf114e1d06e7f08b38cd33a"
+  },
+  {
+   "id": "nltk_brown:cg71",
+   "letters": 9478,
+   "sha256": "b43970f060984133af515baa8f9ff4333a1bf9ff6575fcd7d88e3ec019d906b7"
+  },
+  {
+   "id": "nltk_brown:cg72",
+   "letters": 10013,
+   "sha256": "32cd47159555b6f4838a3b7d4f64de295716bcb951c71993c8596a1a44bda8e9"
+  },
+  {
+   "id": "nltk_brown:cg73",
+   "letters": 9704,
+   "sha256": "0fc1b533f225f7d36ad2692c90044a5fbac0927ca65e348066880089f1553307"
+  },
+  {
+   "id": "nltk_brown:cg74",
+   "letters": 9943,
+   "sha256": "cb491b15e53b3ac8d40d9de6d53c08e7f0eb48ce563bc1dacc5e3aa4a3335878"
+  },
+  {
+   "id": "nltk_brown:cg75",
+   "letters": 8569,
+   "sha256": "e6a64b7909e6350848e651fdb6785e9762ff042faebba80b5c14e26196431f20"
+  },
+  {
+   "id": "nltk_brown:ch01",
+   "letters": 11482,
+   "sha256": "f998555f626fa85929b6f0a88a82463c48b60f8c8167489cdcf4d6f7dfca46ca"
+  },
+  {
+   "id": "nltk_brown:ch02",
+   "letters": 11104,
+   "sha256": "e9b188107766ea10aab3d3b2de6ef19f728b94d021c536421b7a6dc29b97b969"
+  },
+  {
+   "id": "nltk_brown:ch03",
+   "letters": 9220,
+   "sha256": "32881f1a520b427ef7a5312581ae8c44bbe7503c8cd3a8777f9c6a52325ce023"
+  },
+  {
+   "id": "nltk_brown:ch04",
+   "letters": 10799,
+   "sha256": "2665e7a11b7957f21013ecb5e3c361a534c1b36ba200a3a3a095d7d30c6e3469"
+  },
+  {
+   "id": "nltk_brown:ch05",
+   "letters": 9973,
+   "sha256": "17f429b099fd40d3cf0ba2523a8e700323ee82d7e46e3be5d7c8da522687df1b"
+  },
+  {
+   "id": "nltk_brown:ch06",
+   "letters": 11532,
+   "sha256": "7ea9a5d0eef39df865a9d7f44c5635b06ba3d752f42a3b933e80affd868df944"
+  },
+  {
+   "id": "nltk_brown:ch07",
+   "letters": 10764,
+   "sha256": "9f8964f8da20cf33ed021f85cbb46924deb63d4b843eed0c2669867cb92ee20e"
+  },
+  {
+   "id": "nltk_brown:ch08",
+   "letters": 9585,
+   "sha256": "45be361615b7042b34931e5ad43377e2ac187e4fbfac9086c0805e7c2a8b70d7"
+  },
+  {
+   "id": "nltk_brown:ch09",
+   "letters": 10448,
+   "sha256": "8b38e6c10f5490bde7198da9a459ed814f6802e9ad08b4e209271255c02ead17"
+  },
+  {
+   "id": "nltk_brown:ch10",
+   "letters": 11223,
+   "sha256": "ef6ef16c65208380aaf953353fe3172da9d1849e7607affbc590916dcb207950"
+  },
+  {
+   "id": "nltk_brown:ch11",
+   "letters": 10995,
+   "sha256": "39ab866820491d5a4d708751f4a17c6ae502546c2bfeccce503a3c15c9d9ade4"
+  },
+  {
+   "id": "nltk_brown:ch12",
+   "letters": 9811,
+   "sha256": "9ce6334cef04fc8ab598898674d20614c35fdaa8f7215329a9d994ad1e749d1c"
+  },
+  {
+   "id": "nltk_brown:ch13",
+   "letters": 10180,
+   "sha256": "4bd58459348c2311852159469caadca4eb34a8d7300123015840e987e3c15172"
+  },
+  {
+   "id": "nltk_brown:ch14",
+   "letters": 10036,
+   "sha256": "ecff6edb8b8b35a6e56e1d1c30532bb5ba341c61abb66e3e605c637ccf97e405"
+  },
+  {
+   "id": "nltk_brown:ch15",
+   "letters": 9957,
+   "sha256": "706f416442c97da37af478e72208657687cc8c9f534b4d65b06b23f15d20cef4"
+  },
+  {
+   "id": "nltk_brown:ch16",
+   "letters": 10326,
+   "sha256": "52ae455576f6d1f3a866603dc5f749a46b228b3615a22a19d2e0a1869a7cd2c4"
+  },
+  {
+   "id": "nltk_brown:ch17",
+   "letters": 10555,
+   "sha256": "2e8bece738e9bae3e9fadf31a4b01bee6185be01e9d21381f02dcf7deaba784c"
+  },
+  {
+   "id": "nltk_brown:ch18",
+   "letters": 9760,
+   "sha256": "e505419f5227ca35179c9a09c5f70d34f0dbb489eb3fcb4258ceb1da0e14356b"
+  },
+  {
+   "id": "nltk_brown:ch19",
+   "letters": 10001,
+   "sha256": "3c7f6d180cdd2131a7971163cdcf444a7f296b14c4de0abe4b6e560e8e85025c"
+  },
+  {
+   "id": "nltk_brown:ch20",
+   "letters": 11216,
+   "sha256": "a2a66b6225318029ddb51b63e65020fc1e567da1028e9ef6a4cff969ce0d8d83"
+  },
+  {
+   "id": "nltk_brown:ch21",
+   "letters": 10706,
+   "sha256": "1cae84240794d366857ad923d0efa4905fb59fac18502f81076a71dd7c8d4098"
+  },
+  {
+   "id": "nltk_brown:ch22",
+   "letters": 11329,
+   "sha256": "bca0900fe5e574a6719480436045ee5db53239d81b51df16eddbb651f8e3ca94"
+  },
+  {
+   "id": "nltk_brown:ch23",
+   "letters": 10576,
+   "sha256": "7c4d7426b95d7a37efcf46bacc084e8c256b36642e27f1079a90805d6803edf9"
+  },
+  {
+   "id": "nltk_brown:ch24",
+   "letters": 9585,
+   "sha256": "a155adde7482659e51e9411c6225645e80ac134a065fda8f1241a7783b8f5ae8"
+  },
+  {
+   "id": "nltk_brown:ch25",
+   "letters": 9810,
+   "sha256": "58033a8a4f7aa851243a16733a64df7c29ac5f75679bbb5599c8051bfd9cd1db"
+  },
+  {
+   "id": "nltk_brown:ch26",
+   "letters": 9863,
+   "sha256": "3b56b91fab416bf0d9f817dc84606aa021ce1b16c93a29496336842fa4d43d68"
+  },
+  {
+   "id": "nltk_brown:ch27",
+   "letters": 10631,
+   "sha256": "f37849b177e0fcef5806155986ed9465e4e0eae35f01430a0aa42e04c329373d"
+  },
+  {
+   "id": "nltk_brown:ch28",
+   "letters": 11070,
+   "sha256": "7aff8c15e3b50940f4091f613b2b31d94210be0cae4a52831b73eee1ceba562d"
+  },
+  {
+   "id": "nltk_brown:ch29",
+   "letters": 10027,
+   "sha256": "bad081026d82932e5239a1ddae5412e1f3bd66720eac33f79afcc21d741b585b"
+  },
+  {
+   "id": "nltk_brown:ch30",
+   "letters": 10795,
+   "sha256": "b8d6160334159621cb22ce5afce6f676b2c1e1a256c32fe4b87d454e2e3cb010"
+  },
+  {
+   "id": "nltk_brown:cj01",
+   "letters": 9814,
+   "sha256": "b8d32c9dd3013f7b5fdc8b90aa3a7710b226320401b53414972dc0ca78124a57"
+  },
+  {
+   "id": "nltk_brown:cj02",
+   "letters": 9662,
+   "sha256": "ea2937eed3421053b12778f233373fc5932783fe5abbe8f82aecb66bfaaac0cb"
+  },
+  {
+   "id": "nltk_brown:cj03",
+   "letters": 9404,
+   "sha256": "f1c92c717d19d58dd6c03a016d84361db323307da7de0dd6775394a08ac636e7"
+  },
+  {
+   "id": "nltk_brown:cj04",
+   "letters": 10290,
+   "sha256": "cf28b6458b53a6d62af4d41e8b123a58c4cfd2dee1de9b5fbbf44bc825ec8526"
+  },
+  {
+   "id": "nltk_brown:cj05",
+   "letters": 10929,
+   "sha256": "b71fc267e3ce2b8b71417ac1d4da3f7c380cdd93e6e63476ef1bc939ea40a6fd"
+  },
+  {
+   "id": "nltk_brown:cj06",
+   "letters": 10311,
+   "sha256": "841afae210e3c62030788902c290e4e6f1a36674737962f30622267a23c6ac56"
+  },
+  {
+   "id": "nltk_brown:cj07",
+   "letters": 10519,
+   "sha256": "762e3766715097ee8c2a45c7527897e31d906aaf8469581e61ab0d7506c9f3b4"
+  },
+  {
+   "id": "nltk_brown:cj08",
+   "letters": 10401,
+   "sha256": "335f7ff440a7859fd54c1648810444f47a0c6e61c5f914ebd1cf40390d9603c0"
+  },
+  {
+   "id": "nltk_brown:cj09",
+   "letters": 10095,
+   "sha256": "d332cbe2746ea3d6c0d2649c4f4838845b40ad688f3b6cdfcd884c3475d4dd55"
+  },
+  {
+   "id": "nltk_brown:cj10",
+   "letters": 8973,
+   "sha256": "dbba6a2060bf2279f2e6bab3479dccb24c3363f71c29a41e2b7bb097fea1547a"
+  },
+  {
+   "id": "nltk_brown:cj11",
+   "letters": 9513,
+   "sha256": "2511d8eb7c9c5129c6e545ae1ec56cd39f05bdf193cc63ec9d5186f4cb9e26c3"
+  },
+  {
+   "id": "nltk_brown:cj12",
+   "letters": 10034,
+   "sha256": "c712480be04f9d0dfa2cdee1a2f091eac9d9ca0842e4a291172fc576a102713e"
+  },
+  {
+   "id": "nltk_brown:cj13",
+   "letters": 9429,
+   "sha256": "a6aba8eb7f6b320c4a39ad61250c74f3ee11e7405aa4253a98d34283c9955dd1"
+  },
+  {
+   "id": "nltk_brown:cj14",
+   "letters": 10635,
+   "sha256": "a652987d45872546de20f237ad4980ba299dfb16d7e835e54c58537ae021f2ff"
+  },
+  {
+   "id": "nltk_brown:cj15",
+   "letters": 10609,
+   "sha256": "9f35d540a301ad0a7bf7ef4bf679b740e995c0c8b64daad6cd49855c8197437a"
+  },
+  {
+   "id": "nltk_brown:cj16",
+   "letters": 10260,
+   "sha256": "a9400688f9ed2b46c63490118b5926b9148af6273fc2b1b1d84f89c9a71cb7bc"
+  },
+  {
+   "id": "nltk_brown:cj17",
+   "letters": 12112,
+   "sha256": "887dc5118db833289ad1974db13f77f08fe83c0836eb7219ce395ba21cd4eb7c"
+  },
+  {
+   "id": "nltk_brown:cj18",
+   "letters": 8383,
+   "sha256": "e9cc3c8a078c92433e6b6f66547d5301bfd80564f07a28c7bd9e587aa041743e"
+  },
+  {
+   "id": "nltk_brown:cj19",
+   "letters": 9161,
+   "sha256": "514868566f485c592ffe8eb5810bafae19c1e6b1e97fb2a03f7caa63d5e8d68d"
+  },
+  {
+   "id": "nltk_brown:cj20",
+   "letters": 8476,
+   "sha256": "b7c4a598e946f1aa18e18661c2f1260cd53e8459d30a90f8bafaf49533b7fae5"
+  },
+  {
+   "id": "nltk_brown:cj21",
+   "letters": 8391,
+   "sha256": "085dad61ce9a99cf64cf7c14ea4118831a2275f10ee9e5702dbf05ff5f0d3580"
+  },
+  {
+   "id": "nltk_brown:cj22",
+   "letters": 10895,
+   "sha256": "2f7a72951a4aa4813dfe132cb570a184297a56cd47c60c1193b0e5f1669c515d"
+  },
+  {
+   "id": "nltk_brown:cj23",
+   "letters": 10683,
+   "sha256": "4a09c89d41b25ea55a5e06ddcc2e21bbd8f2a3a822ba3a5935f5b5e6f20ae0fc"
+  },
+  {
+   "id": "nltk_brown:cj24",
+   "letters": 10831,
+   "sha256": "9312c9ef5f1d0302caacf3a514bd0b7c17875a534e2f8a6f1fcad30f5ee883f4"
+  },
+  {
+   "id": "nltk_brown:cj25",
+   "letters": 10821,
+   "sha256": "d3fb357bd2d35b0697f7583d75b41033e2a5e7257b0486cea67412c5b09e8289"
+  },
+  {
+   "id": "nltk_brown:cj26",
+   "letters": 10722,
+   "sha256": "f5c1e059ab6c343fdad7b875015ef2977ee5b82036267dc5e39218f6d4a38b5b"
+  },
+  {
+   "id": "nltk_brown:cj27",
+   "letters": 9737,
+   "sha256": "4fdb6da4a65e7854aff01c4e8b4f3f50a352bcf995f89f358d6ca44cdd7b71d7"
+  },
+  {
+   "id": "nltk_brown:cj28",
+   "letters": 10589,
+   "sha256": "238f53cd352fa5d9b9f7d6bb405c3556c899b4ed0f48b4d935c0f9756c5b1b23"
+  },
+  {
+   "id": "nltk_brown:cj29",
+   "letters": 10932,
+   "sha256": "5a53dc93dc56e6c7bbb722347cdc097a2d449585a6315877043d799db377c96a"
+  },
+  {
+   "id": "nltk_brown:cj30",
+   "letters": 9788,
+   "sha256": "5463c0ac3c06e32ba42cf0e43f5980bf5c09e2f3275a12935b44117fe5fc6615"
+  },
+  {
+   "id": "nltk_brown:cj31",
+   "letters": 9585,
+   "sha256": "74c87196d14d6486db44bd87aa20f662949c5936b8e65b7daf2e62f7d2cd7ee2"
+  },
+  {
+   "id": "nltk_brown:cj32",
+   "letters": 9484,
+   "sha256": "89fa095ccf6c95fcd6584c87b5ed737703412075fce869b12a55e25c3de513a1"
+  },
+  {
+   "id": "nltk_brown:cj33",
+   "letters": 9340,
+   "sha256": "c9d38ff8c30c666bbb4aad5193ef4138c66302d776ab181024b6b318e3aaaeff"
+  },
+  {
+   "id": "nltk_brown:cj34",
+   "letters": 10446,
+   "sha256": "5bd33d0d1b32bb6bf8b6231d5545a40c90d9fafc19bd6aa2429bf9cc8a22c0f6"
+  },
+  {
+   "id": "nltk_brown:cj35",
+   "letters": 9825,
+   "sha256": "5756d82597191b89c8dd3965ce5bca2a4050a46b8dd5757a7f8137a0927fd2e6"
+  },
+  {
+   "id": "nltk_brown:cj36",
+   "letters": 9794,
+   "sha256": "d52ce00f6fbfa8a0fe4b37f87ab69512f6efefab820129b89ccc29d39c7bacc5"
+  },
+  {
+   "id": "nltk_brown:cj37",
+   "letters": 10724,
+   "sha256": "b83f19bd3bd63fd12c5269afd6493f82d35cde1f528d1a64989165b695bfae6d"
+  },
+  {
+   "id": "nltk_brown:cj38",
+   "letters": 10610,
+   "sha256": "d2980488e7e7e81c7c3e59c33f32b23571c2da18e0d61fbd6346944a0d3da0b5"
+  },
+  {
+   "id": "nltk_brown:cj39",
+   "letters": 9895,
+   "sha256": "b39ace1b9b6463626c382fb62409ebde4ddab73a63d0aa61c1b136df438ce781"
+  },
+  {
+   "id": "nltk_brown:cj40",
+   "letters": 9763,
+   "sha256": "5d1415cf4af24cb13e92e62220da95ff76b6216e88e2d75fd9238fa2c6a3e608"
+  },
+  {
+   "id": "nltk_brown:cj41",
+   "letters": 9829,
+   "sha256": "e62e7a217b3631a806690a590115138c05be24d3e1d0a3be9d29966aa5737798"
+  },
+  {
+   "id": "nltk_brown:cj42",
+   "letters": 10615,
+   "sha256": "7a03f418604261359854d150f7881b4c8476ffe9121702ecd4888d8fc5a7ae7d"
+  },
+  {
+   "id": "nltk_brown:cj43",
+   "letters": 10309,
+   "sha256": "c80778f450b534c7b213515264fe5f6f759763482fbfcd00ed814ed87e233130"
+  },
+  {
+   "id": "nltk_brown:cj44",
+   "letters": 10276,
+   "sha256": "12ef54a2d65ea322363d116df06b157ad30a243d0d6520569247fb16e3c8b967"
+  },
+  {
+   "id": "nltk_brown:cj45",
+   "letters": 10092,
+   "sha256": "20a94cd8f5258b525e6a38990bb0616ef8ee0fa9f4c3c89f1ae08fa4afd2dd40"
+  },
+  {
+   "id": "nltk_brown:cj46",
+   "letters": 9966,
+   "sha256": "b586648f699efcb6eaccd0f4a4173c4f779a5ffd2d26e0d701437e143a9df49d"
+  },
+  {
+   "id": "nltk_brown:cj47",
+   "letters": 10349,
+   "sha256": "333d225850f9c96f01285110ca15fc277c5e5c5862e6a1fbe64931cc9f576b96"
+  },
+  {
+   "id": "nltk_brown:cj48",
+   "letters": 10152,
+   "sha256": "0b9104121c19b5010ac37c84256489369f4587189c18cb4d509b1abe676f7d13"
+  },
+  {
+   "id": "nltk_brown:cj49",
+   "letters": 10648,
+   "sha256": "63326f2214a6f93edc942977d784f466dbc568d07c55727cb2c44ebe4983af14"
+  },
+  {
+   "id": "nltk_brown:cj50",
+   "letters": 10300,
+   "sha256": "4257eb217498f460755200806d48f268b8b2d84d2945f12c977cb22153f488f5"
+  },
+  {
+   "id": "nltk_brown:cj51",
+   "letters": 10569,
+   "sha256": "90b702a64ea90aaafaa254a240634a66157449e31bcb01d2fc8020e8b300357e"
+  },
+  {
+   "id": "nltk_brown:cj52",
+   "letters": 8635,
+   "sha256": "3644f96ac5bfae0794cdb613d6e346cdacfe6304db94d2dbd130903659c433f8"
+  },
+  {
+   "id": "nltk_brown:cj53",
+   "letters": 9605,
+   "sha256": "7b6a6304151b9b85d631a15e0d548dd739377270079842f93a038d9428f2547b"
+  },
+  {
+   "id": "nltk_brown:cj54",
+   "letters": 9881,
+   "sha256": "b7613cbfffc76496ae227af0da8d44ec6e6fe4979ccff379a90a5343d40bbaa2"
+  },
+  {
+   "id": "nltk_brown:cj55",
+   "letters": 9142,
+   "sha256": "71c50e423686ee7603d83c48ac385d06113e7d7673448f698ab37e073b95f764"
+  },
+  {
+   "id": "nltk_brown:cj56",
+   "letters": 9659,
+   "sha256": "3eaa289691d0962fbedc3746abc5e0dc98b467f8e5a841d07edbae1b44264957"
+  },
+  {
+   "id": "nltk_brown:cj57",
+   "letters": 9542,
+   "sha256": "c1f6afba266d691782d6e139a8dbbf258e9488da9dbc51314dfc5d87b2f2e857"
+  },
+  {
+   "id": "nltk_brown:cj58",
+   "letters": 9876,
+   "sha256": "5adfba38bf14b81ef1123c55f54680438af17ea4c5859c03b69b71d77483a63a"
+  },
+  {
+   "id": "nltk_brown:cj59",
+   "letters": 9679,
+   "sha256": "4ed1a60ddcee9ad980933b718b0051088ffe90594693bad692f2a91cde653076"
+  },
+  {
+   "id": "nltk_brown:cj60",
+   "letters": 10111,
+   "sha256": "c7696c71d5c12a0aeb655f7c9b1efa31618676cfda3a79e128d635b22251ad36"
+  },
+  {
+   "id": "nltk_brown:cj61",
+   "letters": 9462,
+   "sha256": "aba97cbb47c6faa06aaeea2b0f419455b9b5a583c69d5a787c78837fe8e79a29"
+  },
+  {
+   "id": "nltk_brown:cj62",
+   "letters": 9536,
+   "sha256": "5dcc47315dae396fa99da73c50ded09812fd2462df5a0af269949e9634d13034"
+  },
+  {
+   "id": "nltk_brown:cj63",
+   "letters": 10045,
+   "sha256": "ca6074d4a6e4d92a9362dc91aadb41d338d06e7f1b8d6913222e68610fae016e"
+  },
+  {
+   "id": "nltk_brown:cj64",
+   "letters": 9597,
+   "sha256": "608291e6f8f8465749ed34f585d6f888f9d12aa3587f9d7b61700961f3fa9ef0"
+  },
+  {
+   "id": "nltk_brown:cj65",
+   "letters": 8851,
+   "sha256": "aede4d2380bf342fef0ea4efce38cfc82940a8cc7aee5c15ff9ffdccdc23e075"
+  },
+  {
+   "id": "nltk_brown:cj66",
+   "letters": 9747,
+   "sha256": "3d1d570b6102bbbaa35606d0284f6c3caf0b1828192f42718a8541648ac58df3"
+  },
+  {
+   "id": "nltk_brown:cj67",
+   "letters": 9867,
+   "sha256": "bd94829488dd8f659ab5ebb9ebdc56937ffea7fdb0c55fec1e5ea2985f4371c8"
+  },
+  {
+   "id": "nltk_brown:cj68",
+   "letters": 9703,
+   "sha256": "af7c7560d1ff82825565449100b23e984f4a95eacb25a04be1b6a246aac65b95"
+  },
+  {
+   "id": "nltk_brown:cj69",
+   "letters": 9869,
+   "sha256": "e2bfbea2993a20b20e67fcb04e53428d89bcda55f04d6313d1cb11d3b66a5ec4"
+  },
+  {
+   "id": "nltk_brown:cj70",
+   "letters": 9837,
+   "sha256": "631c3ea16d6534143edd5cdad34c1c2595049610590e7170f8715539581a384c"
+  },
+  {
+   "id": "nltk_brown:cj71",
+   "letters": 11115,
+   "sha256": "25a7ca5991dcee1df4f097197d16050015d948661b0151fbb77a09cac7af69b1"
+  },
+  {
+   "id": "nltk_brown:cj72",
+   "letters": 11592,
+   "sha256": "c9fd87230d5224dd3715904b4e49f618147b609cf4447323a9249002be17cbee"
+  },
+  {
+   "id": "nltk_brown:cj73",
+   "letters": 11059,
+   "sha256": "6b9d4e8e5bce6c6e54bd2185d07e1e94b2d357b91992119a846480a59566384c"
+  },
+  {
+   "id": "nltk_brown:cj74",
+   "letters": 11233,
+   "sha256": "3d94e8a4f6ebb83de003e950a32b033d43d58011c78590be5c7680b4f6743ad1"
+  },
+  {
+   "id": "nltk_brown:cj75",
+   "letters": 9701,
+   "sha256": "95cffb7c6d0e182baf2a9e36b396c20766fa4d3927a3b85946becb22fcff34f2"
+  },
+  {
+   "id": "nltk_brown:cj76",
+   "letters": 10594,
+   "sha256": "bc5648057fc8bcecbcbd847ae9919fbaa82e9bd6bfaaf3c545d4915174996a34"
+  },
+  {
+   "id": "nltk_brown:cj77",
+   "letters": 10559,
+   "sha256": "49384969e33e4a7a6be3f976f41db75eed3be0dba9d8a07c2363c4d6b1bffb66"
+  },
+  {
+   "id": "nltk_brown:cj78",
+   "letters": 10787,
+   "sha256": "d39db37fddbca05a61f788541fe1681403e6ab572c768e669a21283651b7771b"
+  },
+  {
+   "id": "nltk_brown:cj79",
+   "letters": 9078,
+   "sha256": "fac91d224e2378c37b0fb99e7678f90d77789bd4f499b9b0faf1c57dd6d20e7d"
+  },
+  {
+   "id": "nltk_brown:cj80",
+   "letters": 10314,
+   "sha256": "1210ba8978da055be0c99696088e6a5dead30c08b76e52a41a50800fa421e79e"
+  },
+  {
+   "id": "nltk_brown:ck01",
+   "letters": 8865,
+   "sha256": "cf9af4491f331e7ec92abd9b9ed71b5ed63760566f88141b81d411c8d0909f2e"
+  },
+  {
+   "id": "nltk_brown:ck02",
+   "letters": 8885,
+   "sha256": "652deea011b9d2f156265805dfdc49cdda004ac9e353b8211fcb322b49c6b586"
+  },
+  {
+   "id": "nltk_brown:ck03",
+   "letters": 8431,
+   "sha256": "dcc9ea4722ac0324b6d41b7c66206b8e586fb1cb72e29b030faaacab95c5edbe"
+  },
+  {
+   "id": "nltk_brown:ck04",
+   "letters": 9007,
+   "sha256": "96cb9fb7461425dcdbc40cd42daaedc87a0bec07960cad0c538126b76f7ef379"
+  },
+  {
+   "id": "nltk_brown:ck05",
+   "letters": 8380,
+   "sha256": "245cc87c09a27ea0007e81f492a58705effc538e246bbdc47947a74ce4e82480"
+  },
+  {
+   "id": "nltk_brown:ck06",
+   "letters": 9250,
+   "sha256": "eb9556069165e0553999429354aa93107c4e25c8b9d97f9382915be4d98d5a59"
+  },
+  {
+   "id": "nltk_brown:ck07",
+   "letters": 8105,
+   "sha256": "6244e1b0cbb0373b7691ac49208240c5089ccfc5dae310270e501bb07f5a45fb"
+  },
+  {
+   "id": "nltk_brown:ck08",
+   "letters": 8859,
+   "sha256": "9406f72600476fdcae85c478e22adae880c73093c2ff2cfb34b70f7973a4a573"
+  },
+  {
+   "id": "nltk_brown:ck09",
+   "letters": 8277,
+   "sha256": "a9e59fe1b84c71ab6b6f83e2395c021bc45de1236b771440cd0f43c526cb75ee"
+  },
+  {
+   "id": "nltk_brown:ck10",
+   "letters": 8959,
+   "sha256": "e1b8c41606acc0bac65ad2f511d2f1cb58e7e7ab746fec7b2892f3215f2908b8"
+  },
+  {
+   "id": "nltk_brown:ck11",
+   "letters": 8364,
+   "sha256": "f94175025c1bd42d15f0a99888e087d35b9ce673874a234fb8a2f94f36c01fa8"
+  },
+  {
+   "id": "nltk_brown:ck12",
+   "letters": 9385,
+   "sha256": "56f8308f8b3f698b1dd7c3f05b2cd83a584f53d93068f1f76d9ae097150e0eb5"
+  },
+  {
+   "id": "nltk_brown:ck13",
+   "letters": 8703,
+   "sha256": "46c1e9b3c3db6c8d10b41fcb54e70ae27092aafc6f1f48b9b63ef85eb7859979"
+  },
+  {
+   "id": "nltk_brown:ck14",
+   "letters": 9137,
+   "sha256": "478a9e914197d243f214610b95c4763f234ec90c94c6598ec8bb2fe02c0929fd"
+  },
+  {
+   "id": "nltk_brown:ck15",
+   "letters": 8912,
+   "sha256": "ec9c3b0348d6c59ec752745150d2f56b77d77867c409b96abfa4663b9b0d20c9"
+  },
+  {
+   "id": "nltk_brown:ck16",
+   "letters": 9001,
+   "sha256": "ec2218630bce25a3cc8cc1fa9dae1184e25d7061c5c8077ccea6c9a4bd60d486"
+  },
+  {
+   "id": "nltk_brown:ck17",
+   "letters": 8758,
+   "sha256": "2fc094c76b0d76fca7c4fe03cffc35a4c5a8d4a4c568f76a1b41ff0811eba8ca"
+  },
+  {
+   "id": "nltk_brown:ck18",
+   "letters": 8298,
+   "sha256": "4704857c2f5b59fb5883d0271b2598fd7492ea41da4ef471e39af0a3e05db6e7"
+  },
+  {
+   "id": "nltk_brown:ck19",
+   "letters": 8911,
+   "sha256": "27a86c9515f843d3152fba91b7be076d7f0fc289fe03c6c001f30ab178b5b0f2"
+  },
+  {
+   "id": "nltk_brown:ck20",
+   "letters": 8929,
+   "sha256": "7b11afd54da5172c66c572cb312bc21b9519d3aa6cbfd68d9ecb0b54505da28f"
+  },
+  {
+   "id": "nltk_brown:ck21",
+   "letters": 8786,
+   "sha256": "98aa264d9f3def1f41518a20abf89a771113eef3c795b8cc6421042cf6d9557d"
+  },
+  {
+   "id": "nltk_brown:ck22",
+   "letters": 8664,
+   "sha256": "398318b63fd3db257a42bd9e916a2357e38b0be0ebe22e0bee012b54e9bbe113"
+  },
+  {
+   "id": "nltk_brown:ck23",
+   "letters": 9085,
+   "sha256": "74246c0a78731d6fa102608216a2d6e160616785e1c1a81043d6c98ad19507ef"
+  },
+  {
+   "id": "nltk_brown:ck24",
+   "letters": 7486,
+   "sha256": "40ba72154ad011780a910b6c6cfec42fd3a87bbc646558c230ef9b471df35475"
+  },
+  {
+   "id": "nltk_brown:ck25",
+   "letters": 8797,
+   "sha256": "88b11f679e4a2444297ff44e0ebf98e48076514d724680b83fa583ce9e5eb5c3"
+  },
+  {
+   "id": "nltk_brown:ck26",
+   "letters": 8231,
+   "sha256": "704017e445f7155605317cc3a0c4d509786c17dd631073b90fa437153678a2f2"
+  },
+  {
+   "id": "nltk_brown:ck27",
+   "letters": 9220,
+   "sha256": "87b88536bce7b778de293e7663346b9796ec120dd60cc6fd5786429aacff7567"
+  },
+  {
+   "id": "nltk_brown:ck28",
+   "letters": 8175,
+   "sha256": "ff66bafee089c5850666d3093f8d0473e0f4fb9ca1ace28533c244859f78fa34"
+  },
+  {
+   "id": "nltk_brown:ck29",
+   "letters": 8914,
+   "sha256": "07916144c4b4ded9a049059a2a0ef638ad5ec813b062db2b053a5895aa025310"
+  },
+  {
+   "id": "nltk_brown:cl01",
+   "letters": 8194,
+   "sha256": "2d2feeaa975b6ca204089ddbaf6ea700465160e6e7d4496cdbd4f8faf6579ba3"
+  },
+  {
+   "id": "nltk_brown:cl02",
+   "letters": 8148,
+   "sha256": "86431baafc11d2de3029e47b4d42e64c32310ea4cfd3073697079aa8b1395833"
+  },
+  {
+   "id": "nltk_brown:cl03",
+   "letters": 8236,
+   "sha256": "4b47245f55365a085346aaef38f3cfdc2478a54991afa58a3e349410c00bf075"
+  },
+  {
+   "id": "nltk_brown:cl04",
+   "letters": 8497,
+   "sha256": "31a87a5f1daf17ffaee5f00e77b84a50f7560621a88842f0a7d5d0c38028e887"
+  },
+  {
+   "id": "nltk_brown:cl05",
+   "letters": 8547,
+   "sha256": "62a777c5e2ace6fedfd07e00d384c2a970468216ee7406df6cf3fde6f36adb98"
+  },
+  {
+   "id": "nltk_brown:cl06",
+   "letters": 8283,
+   "sha256": "6cb84daf05ee0d6597039ff362133a9bd978991e9079aae25ba458e2e57727e9"
+  },
+  {
+   "id": "nltk_brown:cl07",
+   "letters": 8724,
+   "sha256": "2e6eeda65aa9d1f9d9f2cf2def757dd3abea126ae3a55d49192de048a72fd69c"
+  },
+  {
+   "id": "nltk_brown:cl08",
+   "letters": 8308,
+   "sha256": "17139e3f0a00aeab51482292743616922efeb00f43ca7f6aaa10c33b19c15aed"
+  },
+  {
+   "id": "nltk_brown:cl09",
+   "letters": 8703,
+   "sha256": "0ac592538378d2303632b15b4ae18e9d81294546d78bce6488b33f553c132945"
+  },
+  {
+   "id": "nltk_brown:cl10",
+   "letters": 8801,
+   "sha256": "42471cab778c390c6c6c39e72532f2254d9481e36e58865b1882bb7b57e9a908"
+  },
+  {
+   "id": "nltk_brown:cl11",
+   "letters": 8721,
+   "sha256": "a0cc738c74e06c27cb55cfc8d70d3dedde0dfb7c6dbc65555fb1044b8f3e7db5"
+  },
+  {
+   "id": "nltk_brown:cl12",
+   "letters": 8935,
+   "sha256": "dee3ef292a38381f73bcb2cac0624750967fa04072fc4e863b215845bf260764"
+  },
+  {
+   "id": "nltk_brown:cl13",
+   "letters": 8317,
+   "sha256": "2cf8c1d4e4b4dd4c0b44dd2eac19e3a3e9aeb94f8162ed4d70a37f434be81858"
+  },
+  {
+   "id": "nltk_brown:cl14",
+   "letters": 8851,
+   "sha256": "08d89bc86adca9cf53308e5b334642c941b9be7d83c71cb641a8cc7373685832"
+  },
+  {
+   "id": "nltk_brown:cl15",
+   "letters": 9141,
+   "sha256": "f18bfe09548dc00b059f9cfe96dcf55a2a066d7b374b27aec8d8a71fbc8c5194"
+  },
+  {
+   "id": "nltk_brown:cl16",
+   "letters": 8698,
+   "sha256": "fb9e0e24124ea69ccdadc68ec9f9d54cb1fb11b6af588f57f3dc13599a6213c1"
+  },
+  {
+   "id": "nltk_brown:cl17",
+   "letters": 8994,
+   "sha256": "650c5fbb1156ec44f7e0b596f5fa74ee003e5ed92b8dfe4d72d96d0dd7a591b9"
+  },
+  {
+   "id": "nltk_brown:cl18",
+   "letters": 8285,
+   "sha256": "3ad696b7e145f2e53227536f785be6874889ecb735bd30a542b30f4d41e4ac1a"
+  },
+  {
+   "id": "nltk_brown:cl19",
+   "letters": 8836,
+   "sha256": "2babe69ae1ec3b3d2390d798e23fefdbdf17494347da2a7edd38c62d1206393e"
+  },
+  {
+   "id": "nltk_brown:cl20",
+   "letters": 7951,
+   "sha256": "82399348774d462aa96169c0f0a74516b4210b261f0966ce27434ea022e1c6fe"
+  },
+  {
+   "id": "nltk_brown:cl21",
+   "letters": 8714,
+   "sha256": "ec2a2cf01e33ca85241f7753309a04d7f29189423e58f7f009e9c34a1a6a761b"
+  },
+  {
+   "id": "nltk_brown:cl22",
+   "letters": 8396,
+   "sha256": "8655c1c40849390b051170d049b857e3b60dec8d56909647f2243740af5574fc"
+  },
+  {
+   "id": "nltk_brown:cl23",
+   "letters": 8485,
+   "sha256": "6302569e95de4f02db6d1f9cc6bdd6c2e02b3da88eaab6192b0a514c7b0a9e0d"
+  },
+  {
+   "id": "nltk_brown:cl24",
+   "letters": 8182,
+   "sha256": "f7a0ff4cdb17338c4888b47ae67cf202a4d9b2c69a4f179278eb11d87bd1733d"
+  },
+  {
+   "id": "nltk_brown:cm01",
+   "letters": 8947,
+   "sha256": "d025c21f02ccd28e71006f64808babef4a334f4bbf8bc54712de2fe205fe066a"
+  },
+  {
+   "id": "nltk_brown:cm02",
+   "letters": 9179,
+   "sha256": "fb4203ed810fb6d712f36495988c0ac778fb7d324e0515a86c10b1257aa388bb"
+  },
+  {
+   "id": "nltk_brown:cm03",
+   "letters": 8826,
+   "sha256": "5952b21cf66dcb59df54bd0cb82ed1bf4f5cd6b9dfbc05147acea43bb85ff325"
+  },
+  {
+   "id": "nltk_brown:cm04",
+   "letters": 8777,
+   "sha256": "2af52656801eb012383f4daae9a599a9d458deea5c524ed30e53747751277d66"
+  },
+  {
+   "id": "nltk_brown:cm05",
+   "letters": 10022,
+   "sha256": "0e9e4908c68b7cfd0aa7087df1b7a15ff70f2df76bfe6537cb533a5108deabfa"
+  },
+  {
+   "id": "nltk_brown:cm06",
+   "letters": 8682,
+   "sha256": "13666f5cff55f2c59230460fa7c2a3c62c4557a0e68eca9ba7661f34430c8f34"
+  },
+  {
+   "id": "nltk_brown:cn01",
+   "letters": 7978,
+   "sha256": "9f6a18db7f035d0efd7a0ee2044817cefc6ebad1127213704a97f5d0889994f0"
+  },
+  {
+   "id": "nltk_brown:cn02",
+   "letters": 8172,
+   "sha256": "86908f091c261b57bbf68cbab56d50a0d4e7d782a7ce3d9eb64ce41a6cd17ef2"
+  },
+  {
+   "id": "nltk_brown:cn03",
+   "letters": 8612,
+   "sha256": "b747cce7c0e579fdd40e8fb0756f630c345b348fd7d90856ff30b1a09cc8d029"
+  },
+  {
+   "id": "nltk_brown:cn04",
+   "letters": 8499,
+   "sha256": "b741c20d9c09afa2badcbc39969c6006a11ecf2a5ca0cfdc759e8b18fe189b16"
+  },
+  {
+   "id": "nltk_brown:cn05",
+   "letters": 8193,
+   "sha256": "86912721cf249159fc73110c43d7987da11c6d2a93681c507d4a682120a85479"
+  },
+  {
+   "id": "nltk_brown:cn06",
+   "letters": 8685,
+   "sha256": "1c4f28df51f21f1d8a9baa0efc89e594215b0a72f2fe83428838a141e43922c7"
+  },
+  {
+   "id": "nltk_brown:cn07",
+   "letters": 8773,
+   "sha256": "54eb84653e30c5008f6659ca4537b2209a3c45f5f43631836edf35bef81494cc"
+  },
+  {
+   "id": "nltk_brown:cn08",
+   "letters": 9225,
+   "sha256": "10a51117092ef60e6cc2740d547dfd7506528c83433ca401491165d8d240497d"
+  },
+  {
+   "id": "nltk_brown:cn09",
+   "letters": 8550,
+   "sha256": "547ca8b6cb4307c5ff83b612f75ec0ebab3e10c47ad2070d2c4a310ac20220fd"
+  },
+  {
+   "id": "nltk_brown:cn10",
+   "letters": 8547,
+   "sha256": "d69f1f314e1fe12f7d9f321f0dbd747e99cd8d8f53e073a1adcfd77111e22e85"
+  },
+  {
+   "id": "nltk_brown:cn11",
+   "letters": 8955,
+   "sha256": "59e6056227d323ffea6f836f94f732a6c815634dd8b1c33c8b2ca9806fc0d42e"
+  },
+  {
+   "id": "nltk_brown:cn12",
+   "letters": 8461,
+   "sha256": "386b6507c3963e3a4a10ebaeef1d86410a95f2d2e2e31f245b44e0504f5dfc83"
+  },
+  {
+   "id": "nltk_brown:cn13",
+   "letters": 8734,
+   "sha256": "3d9a01fa6ea732d5f3eb74b6c426f9bec53a24deb855fe2607c9701730eb95b3"
+  },
+  {
+   "id": "nltk_brown:cn14",
+   "letters": 8891,
+   "sha256": "bd441b558d453dc78a8895ba1e1035e74addcc2cb67b1c4e6775c678b67a2edf"
+  },
+  {
+   "id": "nltk_brown:cn15",
+   "letters": 8732,
+   "sha256": "d49a98e11073eeb398ca2bfe8b0bde938520b2ea41ad340f66a0b2ecbf2574c2"
+  },
+  {
+   "id": "nltk_brown:cn16",
+   "letters": 9121,
+   "sha256": "e6fd384dd2fee7d39e0a1a35ceb73197580f714fda51e5c4f17b29936b86a0b7"
+  },
+  {
+   "id": "nltk_brown:cn17",
+   "letters": 8200,
+   "sha256": "e9affa196f88328ddd0396abe1105577f595456f37bfdfb0f47db9ec822a8e7d"
+  },
+  {
+   "id": "nltk_brown:cn18",
+   "letters": 8029,
+   "sha256": "90f3021bf241cd273b9890edc9a813ac9ab351f040710bdbada072d4435bbd4d"
+  },
+  {
+   "id": "nltk_brown:cn19",
+   "letters": 8785,
+   "sha256": "8cc95087678dd5a9ec632533cdfa338db16ea7cd629ed8ae3b0415446d7d41bc"
+  },
+  {
+   "id": "nltk_brown:cn20",
+   "letters": 8637,
+   "sha256": "1f7e894a96cf28351ffd6e6d600dadb81e7a161fb15c29e31e45917faf08b46c"
+  },
+  {
+   "id": "nltk_brown:cn21",
+   "letters": 8790,
+   "sha256": "176f34fd000e454eec9642ead6fce3e01c0a46a7234b37b5ac7db9e43633783e"
+  },
+  {
+   "id": "nltk_brown:cn22",
+   "letters": 8487,
+   "sha256": "24abec68f1bd83244847f87b3498958b84b09c5e8fc2d9419b67e63d05167461"
+  },
+  {
+   "id": "nltk_brown:cn23",
+   "letters": 8644,
+   "sha256": "c93892be130eb7c012a3e2bb811a7a2f5500d30ae0860d57b7804f4e9eaaf28b"
+  },
+  {
+   "id": "nltk_brown:cn24",
+   "letters": 8313,
+   "sha256": "f6bb0869caf72beba26421800876e84e3954b1f931f0cbac9b1be77cec79b575"
+  },
+  {
+   "id": "nltk_brown:cn25",
+   "letters": 9139,
+   "sha256": "5c323e398e4962f2ed2f54828b2f496836b135b07da80701d97b31adb39871b9"
+  },
+  {
+   "id": "nltk_brown:cn26",
+   "letters": 9004,
+   "sha256": "20f230c04c84c5b300c1922440d090e475fe664fe0361bf60a1a8bad6802254a"
+  },
+  {
+   "id": "nltk_brown:cn27",
+   "letters": 8521,
+   "sha256": "1bc5e95560741856a33aa53ef8995d69137830136ecaa0be56dbd4756c55eefe"
+  },
+  {
+   "id": "nltk_brown:cn28",
+   "letters": 9306,
+   "sha256": "ebea660a01f27aaab014e4679b538d849732b53869168747627fef45b82d6879"
+  },
+  {
+   "id": "nltk_brown:cn29",
+   "letters": 8531,
+   "sha256": "252a672e36055fd0e600947e5cd54a2bf644cc2b8c725151950859caadc83eee"
+  },
+  {
+   "id": "nltk_brown:cp01",
+   "letters": 8830,
+   "sha256": "fcbabd2bc75518b22ee8b47b6f48c275e6d1a4027da5392e3de4fae445162122"
+  },
+  {
+   "id": "nltk_brown:cp02",
+   "letters": 8733,
+   "sha256": "858575a0353b4b2eb718e90402e656c484aff9b9617be1247e385049d9c6a2df"
+  },
+  {
+   "id": "nltk_brown:cp03",
+   "letters": 8441,
+   "sha256": "bb315ebc8df01b3b197e9176cd49eeac974dacfed5474be71afcb929742eecd4"
+  },
+  {
+   "id": "nltk_brown:cp04",
+   "letters": 9464,
+   "sha256": "1f38d2deb35e08a3f9a89bf20b9016fc1ef7256dbb0decde25d27bb287e3a53d"
+  },
+  {
+   "id": "nltk_brown:cp05",
+   "letters": 8943,
+   "sha256": "d3ff9747dcdcc14fae602c7cc79138f0b9d53b96146d8f75ce6e2053bbbfac5f"
+  },
+  {
+   "id": "nltk_brown:cp06",
+   "letters": 8980,
+   "sha256": "ec51c116e4dce2261230bd9aad1bb41b9c9f8a0645657c34deb11ae61fe7ce4d"
+  },
+  {
+   "id": "nltk_brown:cp07",
+   "letters": 9058,
+   "sha256": "34c3c1d1e2a2efe2fdfd28202ec1d1ec4f932b0d6a3c5e0d6b69414058ffa63e"
+  },
+  {
+   "id": "nltk_brown:cp08",
+   "letters": 8280,
+   "sha256": "94ab2517c904d5eb39bdbedfece168de2bc495de5077248325417397c98f82dc"
+  },
+  {
+   "id": "nltk_brown:cp09",
+   "letters": 8026,
+   "sha256": "80d97a1141125cf8c7c3bc6cbd76f7db7c9333fcf433847f48b8497642d8c75b"
+  },
+  {
+   "id": "nltk_brown:cp10",
+   "letters": 8687,
+   "sha256": "143b20e40bee2a0f657bd5e67cd5817d33c42fca65cf91b8e42a23e9eeaadbaf"
+  },
+  {
+   "id": "nltk_brown:cp11",
+   "letters": 8309,
+   "sha256": "25b2e819aeabf8cbb7f129cc3b7393cd8af2e070cc4e2413e7e9ad40b1c50d2b"
+  },
+  {
+   "id": "nltk_brown:cp12",
+   "letters": 8228,
+   "sha256": "7bfa6485f625aa7685a7290e9c60929c9c3f80e6937f6b7c2724e1ab9adc8b69"
+  },
+  {
+   "id": "nltk_brown:cp13",
+   "letters": 8756,
+   "sha256": "b449730dfca5b92cbd701bc9101b9cd98fb5b21ede67a020bf53b43797f7b42d"
+  },
+  {
+   "id": "nltk_brown:cp14",
+   "letters": 8384,
+   "sha256": "5383a423fb9f5bae9f2414e8878968fdec0d31b12eb1cd1b3f885160a37709d9"
+  },
+  {
+   "id": "nltk_brown:cp15",
+   "letters": 8645,
+   "sha256": "e70d95802fe29cb71639a2388ca6d2e240de6975bcf2e14693f934554ebcc522"
+  },
+  {
+   "id": "nltk_brown:cp16",
+   "letters": 8448,
+   "sha256": "799d0a807c3fc5b99bea7cdd73e20ed25bc5b80cf11c982885a6bb039ef99550"
+  },
+  {
+   "id": "nltk_brown:cp17",
+   "letters": 8819,
+   "sha256": "ff7d44414cd1f8ed2482d1b30b7723c3dd21e8de550ca44552aa06de5c8ebbf8"
+  },
+  {
+   "id": "nltk_brown:cp18",
+   "letters": 8074,
+   "sha256": "024a9d9d147dbdc316e1cb65dee8a301d00e8f9a5454d43ef7b78b1dd114966e"
+  },
+  {
+   "id": "nltk_brown:cp19",
+   "letters": 7979,
+   "sha256": "9f6781147c63e7e8d91205530146f7664efd2d67c5233d68ebd1f7070f277bf1"
+  },
+  {
+   "id": "nltk_brown:cp20",
+   "letters": 7946,
+   "sha256": "7db4b172fdc4a9902da1f2a839bcd878e0386685e37a6e6f28b6e0f027ad0533"
+  },
+  {
+   "id": "nltk_brown:cp21",
+   "letters": 9626,
+   "sha256": "ac4611097a9eb587c38475592b3932311c4599a07cee8f4b275461424cb15906"
+  },
+  {
+   "id": "nltk_brown:cp22",
+   "letters": 8268,
+   "sha256": "1d0d9a3e67cfddfbcb2f0ea3ccf05d491b7197f38b2b8e4d87cdf66582675d41"
+  },
+  {
+   "id": "nltk_brown:cp23",
+   "letters": 8917,
+   "sha256": "84fed65e10c0c501174532f2a75b2f0557d8847dcba50b1307ec6405109c023d"
+  },
+  {
+   "id": "nltk_brown:cp24",
+   "letters": 8410,
+   "sha256": "a13165db56ffbc8a13ba6181e8aaad06bdde703bb8ab0101d82aa9beaa55b388"
+  },
+  {
+   "id": "nltk_brown:cp25",
+   "letters": 8747,
+   "sha256": "f3f3d3da4acfc1851c441e180d6985fd59eea2c83e864b5b33f03e383169f7f9"
+  },
+  {
+   "id": "nltk_brown:cp26",
+   "letters": 8165,
+   "sha256": "cfb6904724686c9bb3b1dd9252bee77a9e59f110b1ecbfbbcd50dd3da0b05563"
+  },
+  {
+   "id": "nltk_brown:cp27",
+   "letters": 8561,
+   "sha256": "a64fc780fbdc6e7db7cf861c0634d871222c7e8f61e5fd1ab5a265a6afc9ebf9"
+  },
+  {
+   "id": "nltk_brown:cp28",
+   "letters": 8864,
+   "sha256": "19a3f39c3c07558858fbb62ad97a510e5378e73d1503fdef105da9cbec5cec16"
+  },
+  {
+   "id": "nltk_brown:cp29",
+   "letters": 9570,
+   "sha256": "886d66e0ae2512b8b454d03a076ceb8fa239effca57a4bf13957314f52db9083"
+  },
+  {
+   "id": "nltk_brown:cr01",
+   "letters": 9055,
+   "sha256": "2158d18b171f1cb9ca38ec042220d43355136a803fb75c80923d82c0254e04bb"
+  },
+  {
+   "id": "nltk_brown:cr02",
+   "letters": 9293,
+   "sha256": "3a3f28c3e5bc68cbdc80672851f27c508e8d5919c18ec57f6118e3f6302a3f7a"
+  },
+  {
+   "id": "nltk_brown:cr03",
+   "letters": 9938,
+   "sha256": "b7b5ca7f3abbde200aab829b85e47b68ff968e869f214d4032daab53772112c7"
+  },
+  {
+   "id": "nltk_brown:cr04",
+   "letters": 8470,
+   "sha256": "79f6bb85fd373a1569717cf71b663159f4ff98a7c5a61a21f9e41e6dd062e803"
+  },
+  {
+   "id": "nltk_brown:cr05",
+   "letters": 9248,
+   "sha256": "a632a56c6383a9ba316d8b58e23fc6d3bcc911ed1dbf8bf4ce788d1bad5525f6"
+  },
+  {
+   "id": "nltk_brown:cr06",
+   "letters": 8747,
+   "sha256": "1579931dcca864c0190994ea07691239aad5014cfcf49bdddfb9b463ac4de786"
+  },
+  {
+   "id": "nltk_brown:cr07",
+   "letters": 8783,
+   "sha256": "bca188897727689507ee99899fd5ea7585e0e3a0ac1d8d595ca5abc888168250"
+  },
+  {
+   "id": "nltk_brown:cr08",
+   "letters": 10094,
+   "sha256": "76ecb3e7bf1e5bd39fe193d5916de19a4b55975415de737e694e720d99eef8d8"
+  },
+  {
+   "id": "nltk_brown:cr09",
+   "letters": 9234,
+   "sha256": "8da25e06a1ce4351c1db1cefc40f7c9ec965e9dbbf52e4cef9b35bdac348c9d6"
+  },
+  {
+   "id": "nltk_webtext:firefox.txt",
+   "letters": 451486,
+   "sha256": "146f41ba64a2cca4e27a74b3c2e2428fbab3076057931d3e76ca1037345cd6ec"
+  },
+  {
+   "id": "nltk_webtext:grail.txt",
+   "letters": 46855,
+   "sha256": "1e2f67aeb7892686a2c3b68ff35b7adf26fd206cf36111812c061e25261bff04"
+  },
+  {
+   "id": "nltk_webtext:overheard.txt",
+   "letters": 608091,
+   "sha256": "4bac55fecc36a22f8bee38708af50c1b19cae84624b5cc76c4dc143a2c8d06f3"
+  },
+  {
+   "id": "nltk_webtext:pirates.txt",
+   "letters": 72677,
+   "sha256": "1d000592dcbfd46ffd117e1509821f01f167b31e5f55c7484dda9e80eb7263e6"
+  },
+  {
+   "id": "nltk_webtext:singles.txt",
+   "letters": 15966,
+   "sha256": "c44b711733fcb887daf2168dcd995bec192ef3461a708ec830fba3b805420003"
+  },
+  {
+   "id": "nltk_webtext:wine.txt",
+   "letters": 112127,
+   "sha256": "25bd1a4ce45eb10593e99de3e700fc86075047eb8845c8247db3967ddf4125ff"
+  },
+  {
+   "id": "nltk_inaugural:1789-Washington.txt",
+   "letters": 7070,
+   "sha256": "c7049a87be60d44cc017ad4bbe3ec0248c66b1d90fa9da2542dd5167c6eecdec"
+  },
+  {
+   "id": "nltk_inaugural:1793-Washington.txt",
+   "letters": 640,
+   "sha256": "a528eec7db8596fb8b928dafec6c41d8849d9d3eea7f04e964237d9fa2fbd18f"
+  },
+  {
+   "id": "nltk_inaugural:1797-Adams.txt",
+   "letters": 11281,
+   "sha256": "15fe3a3bc6757d2ff79f429b89d3d0ce33fad8cb8dc9d3661a3ee78ca75b4f63"
+  },
+  {
+   "id": "nltk_inaugural:1801-Jefferson.txt",
+   "letters": 8191,
+   "sha256": "b361f75ee51cc581c5f3bd8abffee8393d2961e74beed91fbe39f36db0d67d08"
+  },
+  {
+   "id": "nltk_inaugural:1805-Jefferson.txt",
+   "letters": 10510,
+   "sha256": "4cced16dfb24eba70b2070702da6075b4e324e7fe020eb6ed200daa99b277a7a"
+  },
+  {
+   "id": "nltk_inaugural:1809-Madison.txt",
+   "letters": 5728,
+   "sha256": "2122f9471a86ee3f4496b8522f3b8d2dbc7911b864a457bc0a6491a8983c52f4"
+  },
+  {
+   "id": "nltk_inaugural:1813-Madison.txt",
+   "letters": 5844,
+   "sha256": "5496b3327eb9d8f8da7966ce0fcfb59cc04628c6cf058606ec8adbbe212452f7"
+  },
+  {
+   "id": "nltk_inaugural:1817-Monroe.txt",
+   "letters": 16176,
+   "sha256": "43c362d1cd76291ea3a8ad1206da9d7cfa0cc09d77114b1fe88c6d78602b6d6b"
+  },
+  {
+   "id": "nltk_inaugural:1821-Monroe.txt",
+   "letters": 21345,
+   "sha256": "595ba6f8eb5c7a867e1a36be9c7952b5c8e4f8a735b6032d48669184c5e3dfef"
+  },
+  {
+   "id": "nltk_inaugural:1825-Adams.txt",
+   "letters": 14570,
+   "sha256": "3a828e363f23fdbac92b45ccb41de42d53a3e453941bfb8bc1d646a1e910ea2e"
+  },
+  {
+   "id": "nltk_inaugural:1829-Jackson.txt",
+   "letters": 5594,
+   "sha256": "a0ce7f26ce2be72e39997ea683880c5c5d1f40a014936b39f7f4c7050d39c1a5"
+  },
+  {
+   "id": "nltk_inaugural:1833-Jackson.txt",
+   "letters": 5778,
+   "sha256": "71238295d76067057dd567b011f2ff3df0f2f50c9bfa8d2659f504bb38b4333d"
+  },
+  {
+   "id": "nltk_inaugural:1837-VanBuren.txt",
+   "letters": 19220,
+   "sha256": "d71469699ae9e8e1c79af4d9beeac20229d6190f161b36e1d67400e16cc6d674"
+  },
+  {
+   "id": "nltk_inaugural:1841-Harrison.txt",
+   "letters": 40527,
+   "sha256": "095175beb204d67e39b29ad6411db061024d0165bec51aad06d3cc85c949e685"
+  },
+  {
+   "id": "nltk_inaugural:1845-Polk.txt",
+   "letters": 23476,
+   "sha256": "89011f6cc36069bb2e93f8e20e1d10110818ceda291e5417552fee06dc40350f"
+  },
+  {
+   "id": "nltk_inaugural:1849-Taylor.txt",
+   "letters": 5413,
+   "sha256": "3ff2369ff8503c19497581e2fab9d564ce38030b43630174b08d667618aff630"
+  },
+  {
+   "id": "nltk_inaugural:1853-Pierce.txt",
+   "letters": 16404,
+   "sha256": "0288572dee2850a6ec86e5e4a2fca885ffa264214bd6be361ac710069c2d61e1"
+  },
+  {
+   "id": "nltk_inaugural:1857-Buchanan.txt",
+   "letters": 13694,
+   "sha256": "1b696cc4941533079e8211b245b076e5fbc5c8c38382feaa0c4e4ece38f70320"
+  },
+  {
+   "id": "nltk_inaugural:1861-Lincoln.txt",
+   "letters": 16947,
+   "sha256": "440172e9544a10e9738f33e7f6ad416e6d10e3fe3507c587447af8ec499f8c68"
+  },
+  {
+   "id": "nltk_inaugural:1865-Lincoln.txt",
+   "letters": 3141,
+   "sha256": "3e37bfa0fa2d1b2cb7d366fe0b8712c97f4171f809b5aa286d3e9f2c1fa2c2a8"
+  },
+  {
+   "id": "nltk_inaugural:1869-Grant.txt",
+   "letters": 5247,
+   "sha256": "14bf4fda1bdea07266b35813c5e716184c5ddf7e87018d5fd8b12df564048eb5"
+  },
+  {
+   "id": "nltk_inaugural:1873-Grant.txt",
+   "letters": 6229,
+   "sha256": "a93f59659c035fbfb00276621808964c70503e64b9030fe44e57a9891a4d4ec9"
+  },
+  {
+   "id": "nltk_inaugural:1877-Hayes.txt",
+   "letters": 12171,
+   "sha256": "9e4835ce3f048c98fb01b427e38b08d7ad8dafc69bb404cb0e18110534da5b34"
+  },
+  {
+   "id": "nltk_inaugural:1881-Garfield.txt",
+   "letters": 14478,
+   "sha256": "0f05cd85f139d16f29c5880ee23c2d057fdb72b27cb711f86b39a8d817c5a658"
+  },
+  {
+   "id": "nltk_inaugural:1885-Cleveland.txt",
+   "letters": 8299,
+   "sha256": "5a4022a1464d8cb0f60d6fbff7653942d353c156cad2aa65a5873ec78dcf73ae"
+  },
+  {
+   "id": "nltk_inaugural:1889-Harrison.txt",
+   "letters": 21393,
+   "sha256": "94ad9d5925cdb08a8386d31d0b4fc19af98c3eb18f3424e6db03d74998c1caf9"
+  },
+  {
+   "id": "nltk_inaugural:1893-Cleveland.txt",
+   "letters": 10186,
+   "sha256": "c4cd373248795c9c9c3969fb81e03892c04c48309aa2e6b3840e63e57821cee3"
+  },
+  {
+   "id": "nltk_inaugural:1897-McKinley.txt",
+   "letters": 19240,
+   "sha256": "9059bb5ac89aa82de788dcb543ed6aab625258f6a9bdaae828cb8a3ab286fe86"
+  },
+  {
+   "id": "nltk_inaugural:1901-McKinley.txt",
+   "letters": 10916,
+   "sha256": "c318e3b6878e786668dc2ed28db32d7e6c9db0b7c8dc1d9b3b0b8c50e27ae3d8"
+  },
+  {
+   "id": "nltk_inaugural:1905-Roosevelt.txt",
+   "letters": 4480,
+   "sha256": "936eb99068e0efd48136847f1b29e526f783bc50a3860451a19e06ccd88c99a9"
+  },
+  {
+   "id": "nltk_inaugural:1909-Taft.txt",
+   "letters": 26271,
+   "sha256": "8db8a3c4dc068c6b51aa78676cca83094cabc546e7ab1f5821b9810973a1ac8b"
+  },
+  {
+   "id": "nltk_inaugural:1913-Wilson.txt",
+   "letters": 7659,
+   "sha256": "c083b570aa2c8b44869a0ff4e38ed2636fe7d3d0cf03e6facf21a085aed5edd5"
+  },
+  {
+   "id": "nltk_inaugural:1917-Wilson.txt",
+   "letters": 6717,
+   "sha256": "e277eb8c0480333a4fc12f640e8196f9ca41b3a008eab88b838a9adc321ce83a"
+  },
+  {
+   "id": "nltk_inaugural:1921-Harding.txt",
+   "letters": 16520,
+   "sha256": "8af6f235308b9c4de402587dc8abb333f7926b967c0effd6af2b12c2a5aa342e"
+  },
+  {
+   "id": "nltk_inaugural:1925-Coolidge.txt",
+   "letters": 19480,
+   "sha256": "077d4b5b29396cac6a144c817c00504739307dfae1847a747ad56d410f5693a1"
+  },
+  {
+   "id": "nltk_inaugural:1929-Hoover.txt",
+   "letters": 17832,
+   "sha256": "242847fc2be1e1b91db63ba4fb1770ac9dc5c9dd87711fc3b3b9b73fd1585f78"
+  },
+  {
+   "id": "nltk_inaugural:1933-Roosevelt.txt",
+   "letters": 8805,
+   "sha256": "29e25e2a21660e92963d31199175f4974ac818e9a5090c6c47517ec5f74ff091"
+  },
+  {
+   "id": "nltk_inaugural:1937-Roosevelt.txt",
+   "letters": 8541,
+   "sha256": "d22ae8e35b5e5886d8f06d3c5a8a1cc17f3eba3cc6e045cd35cc46c4ef2b2b83"
+  },
+  {
+   "id": "nltk_inaugural:1941-Roosevelt.txt",
+   "letters": 5948,
+   "sha256": "6a604a9bbdb2b096ee0047fa93ef0ae725c1b66dba394ab305cc8e933462ec87"
+  },
+  {
+   "id": "nltk_inaugural:1945-Roosevelt.txt",
+   "letters": 2349,
+   "sha256": "140e2249d8dd66c312718ec1ad83d031dd2ebc986ce2b3c2f2eb37e2a0381926"
+  },
+  {
+   "id": "nltk_inaugural:1949-Truman.txt",
+   "letters": 11075,
+   "sha256": "cda87914214395350ebb2c628af1d847c4b6d8a0b79694f459b20c6489ec1043"
+  },
+  {
+   "id": "nltk_inaugural:1953-Eisenhower.txt",
+   "letters": 11109,
+   "sha256": "e2eb0d0d87e9ac37edbed7498ed8928b852b846f80dd2fb89b90b1a648004da7"
+  },
+  {
+   "id": "nltk_inaugural:1957-Eisenhower.txt",
+   "letters": 7192,
+   "sha256": "d489929d5672f5709c3f8b7272badc1d18e241bbd3ded5dc3a5e8de8884a79f5"
+  },
+  {
+   "id": "nltk_inaugural:1961-Kennedy.txt",
+   "letters": 5991,
+   "sha256": "fb633cfc33c1dbc992a97a21dc6df00d0d8bda5f9d7b3bbd7d89f8cdf546bb58"
+  },
+  {
+   "id": "nltk_inaugural:1965-Johnson.txt",
+   "letters": 6410,
+   "sha256": "8c94183b081a2fe1dd6e3bf0c52c2566dbc49e15f6c86ef7f5b3bd142abeee84"
+  },
+  {
+   "id": "nltk_inaugural:1969-Nixon.txt",
+   "letters": 9084,
+   "sha256": "73acbd0c5b6b9fc8ae4e6ed4ed0a6648419e5d094caab5c1eb8271aa1e7993d7"
+  },
+  {
+   "id": "nltk_inaugural:1973-Nixon.txt",
+   "letters": 7885,
+   "sha256": "2d6425ca759f88631bc0f381a4a75466897bda880c23bab3a66cafecaacf7c8e"
+  },
+  {
+   "id": "nltk_inaugural:1977-Carter.txt",
+   "letters": 5452,
+   "sha256": "c19f295146c31f46686a4abda9b0ba9967eb622868a6da946e1a34742936953d"
+  },
+  {
+   "id": "nltk_inaugural:1981-Reagan.txt",
+   "letters": 10876,
+   "sha256": "f8d2b2f8178e763fa89e7c0b828985f74dd76a5160a8b34401efded77c07186f"
+  },
+  {
+   "id": "nltk_inaugural:1985-Reagan.txt",
+   "letters": 11528,
+   "sha256": "5b13a8d2e139f966b516a6a4eba10e642c9ba5f15588ffbb86c9a0500baa62d1"
+  },
+  {
+   "id": "nltk_inaugural:1989-Bush.txt",
+   "letters": 9778,
+   "sha256": "c8a619b9afdb9877cd7b192d458e8c7cbacfda1530e12feee217c86d8320237b"
+  },
+  {
+   "id": "nltk_inaugural:1993-Clinton.txt",
+   "letters": 7248,
+   "sha256": "cdf79cdbc8ced1344f9d312290e08311d8db6246eef462c8e6a403231a1118c5"
+  },
+  {
+   "id": "nltk_inaugural:1997-Clinton.txt",
+   "letters": 9688,
+   "sha256": "9d6175df5cb1b31e391c1851e34e8e796339b41403a38b0c037d4d67ed7e9062"
+  },
+  {
+   "id": "nltk_inaugural:2001-Bush.txt",
+   "letters": 7138,
+   "sha256": "06fc05eee9e55cfbb97cf5b433b01942bbaacf5150cb66afb374c761ff20254b"
+  },
+  {
+   "id": "nltk_inaugural:2005-Bush.txt",
+   "letters": 9590,
+   "sha256": "223d4ecd3f876de33a855ab950bf6b3e62328ac1e06bc6ed91015fae62c7f687"
+  },
+  {
+   "id": "nltk_inaugural:2009-Obama.txt",
+   "letters": 10643,
+   "sha256": "ca535bb61ec0e7eb6a33aa0857b99d80536ecec5f45d39b5cc010da8212896c1"
+  },
+  {
+   "id": "nltk_inaugural:2013-Obama.txt",
+   "letters": 9547,
+   "sha256": "d1bde2ae1554595e9b11e9602ab435446562567ae9b01ef593b639f568ee1f60"
+  },
+  {
+   "id": "nltk_inaugural:2017-Trump.txt",
+   "letters": 6726,
+   "sha256": "ce5513633e37e972a18fa41090242ccb2495f18bd1b6168264b3336120b41cd9"
+  },
+  {
+   "id": "nltk_inaugural:2021-Biden.txt",
+   "letters": 10823,
+   "sha256": "6f3a155b1eccf1c0ae5f178e547127fe2f097001bb18d167c7ba79a7ea1910dc"
+  },
+  {
+   "id": "nltk_inaugural:2025-Trump.txt",
+   "letters": 13439,
+   "sha256": "fd291abe083c0fd9456280527751c770e63724f1461cdd818ae0819ddf4389ce"
+  },
+  {
+   "id": "nltk_state_union:1945-Truman.txt",
+   "letters": 8779,
+   "sha256": "f8bb028ec429949ab69e9f53218b822f44ec59d7a0ff9a8d8547461681efb66a"
+  },
+  {
+   "id": "nltk_state_union:1946-Truman.txt",
+   "letters": 139311,
+   "sha256": "f6dba757da05c743b40911e7e772076148fcb9491c582d5e826b6b3e6236cffa"
+  },
+  {
+   "id": "nltk_state_union:1947-Truman.txt",
+   "letters": 30457,
+   "sha256": "454e87ad9d1f5ae608e1de2ba2b6cd1b76fa9b931bf154abd2e774231becc90b"
+  },
+  {
+   "id": "nltk_state_union:1948-Truman.txt",
+   "letters": 24676,
+   "sha256": "f886e4c22a1866c0d93082d4d9f1cb32daf3ec4944561fb9f905a2ad8ab158dd"
+  },
+  {
+   "id": "nltk_state_union:1949-Truman.txt",
+   "letters": 16920,
+   "sha256": "f518965630fd962a53c6eb5e77afd3e854a538748c62fecfde9c489629f13daf"
+  },
+  {
+   "id": "nltk_state_union:1950-Truman.txt",
+   "letters": 24689,
+   "sha256": "f0e82a9997fb6814718ffc3acd29ffae4d73e39170c0ad5181deff03381ec3f9"
+  },
+  {
+   "id": "nltk_state_union:1951-Truman.txt",
+   "letters": 18363,
+   "sha256": "bdd83e7423899e975c4fc1d0c57096841cb0f1c2624389a2b91621d0dae8c261"
+  },
+  {
+   "id": "nltk_state_union:1953-Eisenhower.txt",
+   "letters": 35572,
+   "sha256": "acc2a0a1bfece8eb4e1b86149809539040977aea36a24952134f40649863307f"
+  },
+  {
+   "id": "nltk_state_union:1954-Eisenhower.txt",
+   "letters": 30929,
+   "sha256": "26f5249763f2b6ec29d2e1937266b479d7906af64c7408a1de729edf74c25e65"
+  },
+  {
+   "id": "nltk_state_union:1955-Eisenhower.txt",
+   "letters": 38243,
+   "sha256": "9cc413f841c1036cd3609c089ba242d100cfd2ce861126d6be3b7f1464e04f17"
+  },
+  {
+   "id": "nltk_state_union:1956-Eisenhower.txt",
+   "letters": 42688,
+   "sha256": "56f7c3d9bfedde073d71da3463d7c79a47a513e01a4d221b9c25dee4c5449750"
+  },
+  {
+   "id": "nltk_state_union:1957-Eisenhower.txt",
+   "letters": 21169,
+   "sha256": "75b38032ba6c5c438316f35f4fcb852e95e7d465176f8c5204fe821950292792"
+  },
+  {
+   "id": "nltk_state_union:1958-Eisenhower.txt",
+   "letters": 24607,
+   "sha256": "932ae79de7e8681a98f5ef8ef62d98199e006d93f6546b2020ed94ce038ca2e9"
+  },
+  {
+   "id": "nltk_state_union:1959-Eisenhower.txt",
+   "letters": 25151,
+   "sha256": "5a7699cf06b46d6dc0d113a2d8fd9b38116180345351a2e099d4a34eb19d7705"
+  },
+  {
+   "id": "nltk_state_union:1960-Eisenhower.txt",
+   "letters": 28520,
+   "sha256": "ab6f3fb13c384de2e387bd049528cf943caadbe447d11f87085444c33a023a7f"
+  },
+  {
+   "id": "nltk_state_union:1961-Kennedy.txt",
+   "letters": 28367,
+   "sha256": "d7b9340789953d2e40b83fae983d627cd869a36d1c59d0c1e8b096ab973a805c"
+  },
+  {
+   "id": "nltk_state_union:1962-Kennedy.txt",
+   "letters": 32039,
+   "sha256": "d0e35f128fde249d8736796000e3b62c6bd5f8eee84106e010f06e3612524b5f"
+  },
+  {
+   "id": "nltk_state_union:1963-Johnson.txt",
+   "letters": 7290,
+   "sha256": "2507014ce1b1db9678b6f9b161a719bc74f7f7f090e21f25abb9c68e6075ee9b"
+  },
+  {
+   "id": "nltk_state_union:1963-Kennedy.txt",
+   "letters": 25760,
+   "sha256": "f4c09a8e9631e5f27e6c8c9e4061adde4922556f026f1f8a10a686bb46578844"
+  },
+  {
+   "id": "nltk_state_union:1964-Johnson.txt",
+   "letters": 14886,
+   "sha256": "6e3bad5adb0fca16ddbba9d3c9f50ead42c1d7dd09672c8b9b25afb22e44e3e2"
+  },
+  {
+   "id": "nltk_state_union:1965-Johnson-1.txt",
+   "letters": 20348,
+   "sha256": "aaf358506bd639aa61b4ad717da7a6e721963b586fdc4f6edd6edf1908479674"
+  },
+  {
+   "id": "nltk_state_union:1965-Johnson-2.txt",
+   "letters": 16115,
+   "sha256": "a5797f0019a589a197539a65c3e9fb29b2038cf6109df668cbadd20afe7f814d"
+  },
+  {
+   "id": "nltk_state_union:1966-Johnson.txt",
+   "letters": 25482,
+   "sha256": "53399e15c7df0d7177019db764ba70ea9d6b7dc5e0ecbf4a73e8d40e5fec6f02"
+  },
+  {
+   "id": "nltk_state_union:1967-Johnson.txt",
+   "letters": 33606,
+   "sha256": "1dee3e8b579cdf4dacff38c7f5d468f718db8433c316eb234fd6fe27e2a0672e"
+  },
+  {
+   "id": "nltk_state_union:1968-Johnson.txt",
+   "letters": 22831,
+   "sha256": "77714d7a641a0d6157abf03a5acaa441661df25b5b12ec93d7e151f7d8a991a2"
+  },
+  {
+   "id": "nltk_state_union:1969-Johnson.txt",
+   "letters": 18655,
+   "sha256": "4d00f9358457418a34b5222586cf759c338cc69d2385100966bdf448677370c3"
+  },
+  {
+   "id": "nltk_state_union:1970-Nixon.txt",
+   "letters": 20508,
+   "sha256": "5351faa7d78be94c4496f7856ae78365b9606500f1e7ff305440398d98d7e869"
+  },
+  {
+   "id": "nltk_state_union:1971-Nixon.txt",
+   "letters": 18941,
+   "sha256": "5f62d51d90a7a42eed67a9073ccebc4b620ba6ec70a54078e7113827bfbfe554"
+  },
+  {
+   "id": "nltk_state_union:1972-Nixon.txt",
+   "letters": 18751,
+   "sha256": "72b20871d782c7bf41040d1866362b7702db40ebbb0974fc779fb9775d3888be"
+  },
+  {
+   "id": "nltk_state_union:1973-Nixon.txt",
+   "letters": 8095,
+   "sha256": "23d0d30ea3378ff3e3b6de12e896939c7aaf4c58bcb3df87df02061cac5bc7e3"
+  },
+  {
+   "id": "nltk_state_union:1974-Nixon.txt",
+   "letters": 23813,
+   "sha256": "ebb5d088903172bdfee383ede3a29fd03c8e9b8bc824fa5a762e9d340c39c591"
+  },
+  {
+   "id": "nltk_state_union:1975-Ford.txt",
+   "letters": 19873,
+   "sha256": "2f8668c4edfd92cf56433837c23cae01f4a789f746f6de2d34048df57a707c1b"
+  },
+  {
+   "id": "nltk_state_union:1976-Ford.txt",
+   "letters": 23783,
+   "sha256": "88f0bdc6c99df59b2cfa66e5ac1b8b45f21fb6a58fcd446835c9a761f8a38ec5"
+  },
+  {
+   "id": "nltk_state_union:1977-Ford.txt",
+   "letters": 22956,
+   "sha256": "ccd7a35f4be90af7f1aa093641fdb6a5155f95ff5f20760d2fd369fe919673b9"
+  },
+  {
+   "id": "nltk_state_union:1978-Carter.txt",
+   "letters": 21263,
+   "sha256": "cb9a5aa5d14b3d74a95ef7f99cc3df63d7887f11a402ae6bb7c0263ddbdc1ad5"
+  },
+  {
+   "id": "nltk_state_union:1979-Carter.txt",
+   "letters": 15746,
+   "sha256": "114791d094bb10c8598f5d9ba4b48f3b9c9fd8c8304d53af6c59e0e441d3b2c9"
+  },
+  {
+   "id": "nltk_state_union:1980-Carter.txt",
+   "letters": 16236,
+   "sha256": "4e69de6c494f9e1e8c873c3fb5b8c6a58055cb596b1545a81837291b2479467e"
+  },
+  {
+   "id": "nltk_state_union:1981-Reagan.txt",
+   "letters": 21358,
+   "sha256": "0d54b84dd762f58fc70282437dd0be85eba0ea5204f88da702f95d7a1910ad1c"
+  },
+  {
+   "id": "nltk_state_union:1982-Reagan.txt",
+   "letters": 24888,
+   "sha256": "b7ece579cd2727fd08d7558e6658f772924fb7370ad24ce722804d2c4a08ba8c"
+  },
+  {
+   "id": "nltk_state_union:1983-Reagan.txt",
+   "letters": 26575,
+   "sha256": "dd11151bec8cdb2686cc166ee3cf84a7e11c3479e451062692b9fc64dfb663f0"
+  },
+  {
+   "id": "nltk_state_union:1984-Reagan.txt",
+   "letters": 23645,
+   "sha256": "8ac22d17bf9234c724fa5a1ffa40bdfe8c56e262fcb576c1aa3957be722f3f6e"
+  },
+  {
+   "id": "nltk_state_union:1985-Reagan.txt",
+   "letters": 20203,
+   "sha256": "9eb6a8bdeb397b04b92e0032315e8f5ac6d968ffc23a74f51663e04faf267ba3"
+  },
+  {
+   "id": "nltk_state_union:1986-Reagan.txt",
+   "letters": 16179,
+   "sha256": "3a21532ddd3ed8248dffd4d1f0d8414ac409b86bdff20f45aa94ec9c80be8ce8"
+  },
+  {
+   "id": "nltk_state_union:1987-Reagan.txt",
+   "letters": 17764,
+   "sha256": "606c1af6579cbd5d656d6a3401fbed1c7a9ae1b549812a6effad82d14c43afd6"
+  },
+  {
+   "id": "nltk_state_union:1988-Reagan.txt",
+   "letters": 22731,
+   "sha256": "c906ad8bd47cb34efec8dd9461c4bb84319b77deeaae511f131351ae845c8d05"
+  },
+  {
+   "id": "nltk_state_union:1989-Bush.txt",
+   "letters": 22155,
+   "sha256": "d16a20048b311210440b06140287836af10d5f6c7e3c3ab10fbe68f17f946db7"
+  },
+  {
+   "id": "nltk_state_union:1990-Bush.txt",
+   "letters": 16940,
+   "sha256": "2f24bae6815671f076ec42e1beb4b004ef3965ae751c872081fd8e411c3b97ef"
+  },
+  {
+   "id": "nltk_state_union:1991-Bush-1.txt",
+   "letters": 18653,
+   "sha256": "279804afcfa2ed120aa21a645257873984a6873f1c56ad629c8678b5344eacc4"
+  },
+  {
+   "id": "nltk_state_union:1991-Bush-2.txt",
+   "letters": 12909,
+   "sha256": "cdee4d5cfee36f787810dc0c20b7df5d684c3ae225bd9ed1b03c0434f9815d31"
+  },
+  {
+   "id": "nltk_state_union:1992-Bush.txt",
+   "letters": 22574,
+   "sha256": "13c0297efa9f918e2011562a813959d4dd7062916188564ad99f7a619c72fc48"
+  },
+  {
+   "id": "nltk_state_union:1993-Clinton.txt",
+   "letters": 31220,
+   "sha256": "a707a064264f48aebf6855bfb72992d3baf589a723a31619adef774089c075e5"
+  },
+  {
+   "id": "nltk_state_union:1994-Clinton.txt",
+   "letters": 33502,
+   "sha256": "24e6705c0df7c778af6a321155eaa73348dda8e1990d73f37ae21d822b392ab4"
+  },
+  {
+   "id": "nltk_state_union:1995-Clinton.txt",
+   "letters": 40520,
+   "sha256": "b6d9558b319377df56278dd1dd04848bc82ea22a8d5b815ab639eb1a7be22bb5"
+  },
+  {
+   "id": "nltk_state_union:1996-Clinton.txt",
+   "letters": 29068,
+   "sha256": "b6567efc479655999d2998ebd3f7b19e808b3c0b13540de93c922bb5514db733"
+  },
+  {
+   "id": "nltk_state_union:1997-Clinton.txt",
+   "letters": 30972,
+   "sha256": "7d2d6d2aa1f1b523673b1bce4c629880a1cec3e4b4e9ba4020c7d9312fe8b2ae"
+  },
+  {
+   "id": "nltk_state_union:1998-Clinton.txt",
+   "letters": 33620,
+   "sha256": "27d6f0fc31087fc143a1ee9434c652e8095a7bcc5eb1b2bd0076161baa6b5a08"
+  },
+  {
+   "id": "nltk_state_union:1999-Clinton.txt",
+   "letters": 34630,
+   "sha256": "1074b5eff3763238ea204fc2ebec58f743288fe35dd361aaf2ccd7905f2cc04e"
+  },
+  {
+   "id": "nltk_state_union:2000-Clinton.txt",
+   "letters": 41443,
+   "sha256": "d29780907bf469f06ccd60a2acd393825bb562051ce1bcde14e9b14f2cadd51e"
+  },
+  {
+   "id": "nltk_state_union:2001-GWBush-1.txt",
+   "letters": 20939,
+   "sha256": "6e1aeea7764b33bd4a000db1434ae41f9ce3f61636be676dc1aec9941fc5030c"
+  },
+  {
+   "id": "nltk_state_union:2001-GWBush-2.txt",
+   "letters": 14109,
+   "sha256": "c350a954066219428d8023416d31a77bdea814ec9920f8369e58b57a657d66ef"
+  },
+  {
+   "id": "nltk_state_union:2002-GWBush.txt",
+   "letters": 18860,
+   "sha256": "30e66f509a304a84f7822c001aeaba99bd5d6ac9e4cfa91bdecfdaa9ac5c91c9"
+  },
+  {
+   "id": "nltk_state_union:2003-GWBush.txt",
+   "letters": 25758,
+   "sha256": "f453dc8a6e885229b5609b53a35e5e604ee082f13ac840b80f7eea4294c35dcb"
+  },
+  {
+   "id": "nltk_state_union:2004-GWBush.txt",
+   "letters": 25256,
+   "sha256": "b3a0291add0db8550f2d112989566fb28c1e4360eb8904de6b50e22fdf2f76be"
+  },
+  {
+   "id": "nltk_state_union:2005-GWBush.txt",
+   "letters": 24648,
+   "sha256": "8e95e2ef4561ad13b31be88e46b00b8a01476a7c523b6e6d8bde4dc0f22b333e"
+  },
+  {
+   "id": "nltk_state_union:2006-GWBush.txt",
+   "letters": 26578,
+   "sha256": "c7d0f385c83a4f1bf4912eee05cb4cd74703d3b667df9672881ebfc5bf3f5807"
+  },
+  {
+   "id": "nltk_gutenberg:austen-persuasion.txt",
+   "letters": 364897,
+   "sha256": "3b6e7eafb32d18c40c957209642be4ba3498488a643886b8f77dd340bf5ca8a8"
+  },
+  {
+   "id": "nltk_gutenberg:bible-kjv.txt",
+   "letters": 3224239,
+   "sha256": "f72205812d2ffa45a2657422e1718ea7f117f0008625b236e2e7f4a48c51e909"
+  },
+  {
+   "id": "nltk_gutenberg:blake-poems.txt",
+   "letters": 27793,
+   "sha256": "487ccbdffeea820ff93f4827ebcca3eb0ff132fcab3485e7b60a2fb1008591b7"
+  },
+  {
+   "id": "nltk_gutenberg:bryant-stories.txt",
+   "letters": 184331,
+   "sha256": "7b1130faa82bb0e1354677313357dfbd50bd467c0b71a00a291a4183935e4654"
+  },
+  {
+   "id": "nltk_gutenberg:burgess-busterbrown.txt",
+   "letters": 63820,
+   "sha256": "ce00c4f7ecb6cfe8cdc5902a7d363b2c0e7eb066a8b827a1f5c8cdb840da6be1"
+  },
+  {
+   "id": "nltk_gutenberg:chesterton-ball.txt",
+   "letters": 354139,
+   "sha256": "88ec0b666de2f73ba232ed00a5daa8a24248d46cbe7b7b9340ef068fd0589910"
+  },
+  {
+   "id": "nltk_gutenberg:chesterton-brown.txt",
+   "letters": 311545,
+   "sha256": "5a5966dc6a9d764eb43fa283c9f33cd7d6f3e38832c7890f526e5cdfc887a6e8"
+  },
+  {
+   "id": "nltk_gutenberg:chesterton-thursday.txt",
+   "letters": 249109,
+   "sha256": "fd95c6a4726a8ce0c9a9b9d1fbf2163490920543342cb376bf3ccaff1d705d82"
+  },
+  {
+   "id": "nltk_gutenberg:edgeworth-parents.txt",
+   "letters": 693532,
+   "sha256": "a4b32d985c968d606a65b96aeddd62c58e2cde4d38d5d7a608969f59cbf3c054"
+  },
+  {
+   "id": "nltk_gutenberg:milton-paradise.txt",
+   "letters": 359767,
+   "sha256": "c45142d6220d90751f92d2464c0c75a159868704a740ddd09e8fe61c9e7e9080"
+  },
+  {
+   "id": "nltk_gutenberg:shakespeare-caesar.txt",
+   "letters": 83936,
+   "sha256": "e97e3eea227429d270de793c4cb97b416e8b91c2706c69044e63f3783fcdcf06"
+  },
+  {
+   "id": "nltk_gutenberg:shakespeare-hamlet.txt",
+   "letters": 122304,
+   "sha256": "8d0c948a5f0872c80f39de3ca1a21360180b141a3f71f851dc9cd73385acf0a4"
+  },
+  {
+   "id": "nltk_gutenberg:shakespeare-macbeth.txt",
+   "letters": 75317,
+   "sha256": "aceefe136a0df96390b88c4c2016411ce93c412771783432700e7a0f9a73a2fd"
+  },
+  {
+   "id": "nltk_gutenberg:whitman-leaves.txt",
+   "letters": 542291,
+   "sha256": "745bb7f23c64dcbe5553cafc0b59fb95a07fff17cfb05e2ded60b35b5d9e0934"
+  }
+ ]
+}
