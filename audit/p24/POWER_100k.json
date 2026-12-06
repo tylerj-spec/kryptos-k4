@@ -1,0 +1,269 @@
+{
+ "settings": 4503599627370496,
+ "variants": 8,
+ "samples_per_convention": 100000,
+ "seed": 2400001,
+ "TS": {
+  "1": {
+   "E": 1.029e-16,
+   "max_distinct_seen": 1,
+   "upper_bound": 1.029e-16
+  },
+  "2": {
+   "E": 2.674e-15,
+   "max_distinct_seen": 2,
+   "upper_bound": 2.674e-15
+  },
+  "3": {
+   "E": 6.954e-14,
+   "max_distinct_seen": 3,
+   "upper_bound": 6.954e-14
+  },
+  "4": {
+   "E": 1.807e-12,
+   "max_distinct_seen": 4,
+   "upper_bound": 1.808e-12
+  },
+  "5": {
+   "E": 4.683e-11,
+   "max_distinct_seen": 5,
+   "upper_bound": 4.701e-11
+  },
+  "6": {
+   "E": 1.202e-09,
+   "max_distinct_seen": 6,
+   "upper_bound": 1.222e-09
+  },
+  "7": {
+   "E": 2.99e-08,
+   "max_distinct_seen": 7,
+   "upper_bound": 3.178e-08
+  },
+  "8": {
+   "E": 7.074e-07,
+   "max_distinct_seen": 8,
+   "upper_bound": 8.262e-07
+  },
+  "9": {
+   "E": 1.596e-05,
+   "max_distinct_seen": 9,
+   "upper_bound": 2.148e-05
+  },
+  "10": {
+   "E": 0.0003294,
+   "max_distinct_seen": 10,
+   "upper_bound": 0.0005585
+  },
+  "11": {
+   "E": 0.006502,
+   "max_distinct_seen": 11,
+   "upper_bound": 0.01452
+  },
+  "12": {
+   "E": 0.0976,
+   "max_distinct_seen": 12,
+   "upper_bound": 0.3775
+  },
+  "13": {
+   "E": 2.242,
+   "max_distinct_seen": 13,
+   "upper_bound": 9.816
+  },
+  "14": {
+   "E": 42.9,
+   "max_distinct_seen": 14,
+   "upper_bound": 255.2
+  },
+  "15": {
+   "E": 774.7,
+   "max_distinct_seen": 15,
+   "upper_bound": 6636.0
+  },
+  "16": {
+   "E": 9923.0,
+   "max_distinct_seen": 16,
+   "upper_bound": 172500.0
+  },
+  "17": {
+   "E": 111500.0,
+   "max_distinct_seen": 17,
+   "upper_bound": 4486000.0
+  },
+  "18": {
+   "E": 1320000.0,
+   "max_distinct_seen": 18,
+   "upper_bound": 116600000.0
+  },
+  "19": {
+   "E": 21660000.0,
+   "max_distinct_seen": 19,
+   "upper_bound": 3032000000.0
+  },
+  "20": {
+   "E": 216100000.0,
+   "max_distinct_seen": 20,
+   "upper_bound": 78840000000.0
+  },
+  "21": {
+   "E": 1882000000.0,
+   "max_distinct_seen": 21,
+   "upper_bound": 2050000000000.0
+  },
+  "22": {
+   "E": 12230000000.0,
+   "max_distinct_seen": 22,
+   "upper_bound": 53300000000000.0
+  },
+  "23": {
+   "E": 17980000000.0,
+   "max_distinct_seen": 22,
+   "upper_bound": 1386000000000000.0
+  },
+  "24": {
+   "E": 45510000000.0,
+   "max_distinct_seen": 23,
+   "upper_bound": 3.603e+16
+  },
+  "25": {
+   "E": 56660000000.0,
+   "max_distinct_seen": 23,
+   "upper_bound": 3.603e+16
+  },
+  "26": {
+   "E": 242900000000.0,
+   "max_distinct_seen": 24,
+   "upper_bound": 3.603e+16
+  }
+ },
+ "ST": {
+  "1": {
+   "E": 1.029e-16,
+   "distinct": 1
+  },
+  "2": {
+   "E": 2.674e-15,
+   "distinct": 2
+  },
+  "3": {
+   "E": 6.954e-14,
+   "distinct": 3
+  },
+  "4": {
+   "E": 1.808e-12,
+   "distinct": 4
+  },
+  "5": {
+   "E": 4.701e-11,
+   "distinct": 5
+  },
+  "6": {
+   "E": 1.222e-09,
+   "distinct": 6
+  },
+  "7": {
+   "E": 3.178e-08,
+   "distinct": 7
+  },
+  "8": {
+   "E": 8.262e-07,
+   "distinct": 8
+  },
+  "9": {
+   "E": 2.148e-05,
+   "distinct": 9
+  },
+  "10": {
+   "E": 0.0005585,
+   "distinct": 10
+  },
+  "11": {
+   "E": 0.01452,
+   "distinct": 11
+  },
+  "12": {
+   "E": 0.3775,
+   "distinct": 12
+  },
+  "13": {
+   "E": 9.816,
+   "distinct": 13
+  },
+  "14": {
+   "E": 9.816,
+   "distinct": 13
+  },
+  "15": {
+   "E": 6636.0,
+   "distinct": 15
+  },
+  "16": {
+   "E": 172500.0,
+   "distinct": 16
+  },
+  "17": {
+   "E": 4486000.0,
+   "distinct": 17
+  },
+  "18": {
+   "E": 4486000.0,
+   "distinct": 17
+  },
+  "19": {
+   "E": 6636.0,
+   "distinct": 15
+  },
+  "20": {
+   "E": 9.816,
+   "distinct": 13
+  },
+  "21": {
+   "E": 9.816,
+   "distinct": 13
+  },
+  "22": {
+   "E": 6636.0,
+   "distinct": 15
+  },
+  "23": {
+   "E": 4486000.0,
+   "distinct": 17
+  },
+  "24": {
+   "E": 3032000000.0,
+   "distinct": 19
+  },
+  "25": {
+   "E": 2050000000000.0,
+   "distinct": 21
+  },
+  "26": {
+   "E": 1386000000000000.0,
+   "distinct": 23
+  }
+ },
+ "decided_TS": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "decided_ST": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ]
+}
