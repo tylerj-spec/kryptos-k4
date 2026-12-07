@@ -3,7 +3,7 @@
 **Status: FROZEN** at the commit that adds `audit/p33/PROTOCOL.sha256` (the freeze commit, F).
 - No file listed in `PROTOCOL.sha256` changes after F. `reveal_check.py` refuses to score if one does.
 - Corrections after F are additive: a new file, never an edit to a listed one.
-- Design and history: `DESIGN.md` §§1–9.7. Development evidence for every frozen choice: `PILOT.md`.
+- Design and history: `DESIGN.md` §§1–9.8. Development evidence for every frozen choice: `PILOT.md`.
 
 **Scope:** synthetic only. No K4 ciphertext, published letter or position is read by the builder, the solver or the
 evaluator. A K4 run (P35) is not authorised by this document; §2 says what a result would license.
@@ -50,8 +50,8 @@ at the standards Tyler set on 6 Dec (§6)?
 - **Classifier:** `solver/classify33.py` with the frozen calibration `solver/CAL.json` (§5).
 - **Language data:** `k4kit/data/quad_log10.f32`, `k4kit/data/word_model_orth.tsv` and R59's order-6 model
   (training text from `r59/corpus/build_corpus.py`). No document-search component: a window cannot be looked up.
-- **CPU budget:** 300 CPU-s per challenge, all solvers together (development set 3: median 67, maximum 76). A run whose largest
-  per-challenge time exceeds the budget is reported as over budget; its answers stand.
+- **CPU budget:** 300 CPU-s per challenge, all solvers together (development set 3: median 67, maximum 76). A run
+  whose largest per-challenge time exceeds the budget is reported as over budget; its answers stand.
 
 ## 5. Calibration and c* (development data only)
 - `solver/CAL.json` = `classify33.py calibrate` on development set 3 (`P33_DEV_SEED_3`, 230 challenges) with the
@@ -59,9 +59,13 @@ at the standards Tyler set on 6 Dec (§6)?
   byte from the committed features (`pilot/dev3/features.jsonl`, `pilot/shuffled_features.jsonl`).
 - Rules in the classifier (DESIGN §9.8): a family must beat both nulls by z ≥ 4; D1/D4 and D2/D3 nesting; O3 read
   by its order-6 score; O3 considered only when its lag is at most 33/97 of the text.
-- **c\* = 0.50.** Rule, fixed before any development-set-3 answer existed: the smallest value on a 0.05 grid that is above every
-  in-menu confidence given to a development-set-3 negative, and at least 0.5. It was then checked once on development
-  set 4 (`P33_DEV_SEED_4`), which played no part in calibration (PILOT.md §7).
+- **c\* = 0.50.** Rule, fixed before any development-set-3 answer existed: the smallest value on a 0.05 grid that is
+  above every in-menu confidence given to a development-set-3 negative, and at least 0.5. It was then checked once on
+  development set 4 (`P33_DEV_SEED_4`), which played no part in calibration (PILOT.md §7). Set 4 results:
+  - negatives: 0 of 110 confidently false;
+  - pooled: confident top-1 104/120, exact within 97/104;
+  - O3: 19/24 confident, one short of its family bar at that size; all 5 misses were carving omissions or
+    Germanic respellings.
 
 ## 6. Metrics and standards (DESIGN §4 with §9.7's confident top-1; `FROZEN.json`)
 A top-1 identification counts only when the named family is right **and** its confidence is at least c*.
@@ -116,7 +120,8 @@ is committed; never feed the acceptance ciphertexts to anything but the frozen s
 Sanborn's K1, 97-letter windows of carved K2 and of K3 (`solver/anchors33.py`), answered by the frozen classifier
 (PILOT.md §8): K1 D1, 63/63 letters; all 9 K2 windows D1 with every letter recovered (up to the carving omission in
 the window that crosses it); all 6 K3 windows ABSTAIN. These were seen before the freeze and shaped two rules (the
-shuffled-English null and the O3 length guard), so they are reported as recognition checks, not as evidence. A solver that mislabels Sanborn's own K2 windows does not proceed to P35, whatever its synthetic score.
+shuffled-English null and the O3 length guard), so they are reported as recognition checks, not as evidence. A
+solver that mislabels Sanborn's own K2 windows does not proceed to P35, whatever its synthetic score.
 
 ## 10. Stop conditions
 - `reveal_check.py` fails: nothing is scored; the failure is reported as it stands.
@@ -132,3 +137,12 @@ This file; `FROZEN.json`; `BUILDER_STEPS.md`; `sealing.py`, `builder.py`, `fetch
 `solver/classify33.py`, `solver/run_frozen.py`, `solver/CAL.json`; and the files they read: `audit/p32/grammar.py`,
 `r118/masks118.py`, `k4kit/data/word_model_orth.tsv`, `k4kit/data/quad_log10.f32`, `r59/blind/LM_SHA256` (which pins
 R59's order-6 model); and `.github/workflows/p33-reveal.yml`. Check: `sha256sum -c audit/p33/PROTOCOL.sha256`.
+
+## 12. Prediction, recorded before any acceptance challenge exists
+From both development sets (PILOT.md §7):
+- the pooled standards will be met, and confidently false negatives will be 0 or 1 of 250;
+- O3's certification is **uncertain**. Development O3 confident top-1 is 42/48 (Wilson 0.75–0.94). The chance of at
+  least 32/40 is about 0.94 at the point estimate and 0.59 at 0.80.
+- D3 and D4 may miss their family bars. That licenses or blocks nothing (DESIGN §6).
+
+If O3 is not certified, the result is SOLVER_NO_POWER for O3 under this menu. No K4 run follows from it.

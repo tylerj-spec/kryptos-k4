@@ -2,7 +2,7 @@
 
 **Development data only** (DESIGN §7). Every challenge here was built with a public development seed from the six
 development-pool books (R59 non-training texts; sha256 in §10). Nothing here counts toward acceptance, and no K4
-file was read. The decisions this evidence supports are recorded in DESIGN §9.7 (Amendment 2) and frozen in
+file was read. The decisions this evidence supports are recorded in DESIGN §§9.7–9.8 (Amendments 2 and 3) and frozen in
 `PREREGISTRATION.md`.
 
 ## 1. Pilot v1 (menu 1, solver v1): what failed
@@ -166,7 +166,55 @@ and O3 meet their own stratum's standard; D4 does not (19/24). Pooled standards:
 numbers; they certify nothing).
 
 ## 7. Validation (development set 4, `P33_DEV_SEED_4`; not used for any choice)
-TBD_DEV4
+Development set 4: built like set 3 with its own public seed, 230 challenges, same counts. Its features were computed
+while set 3 was being calibrated and were first scored after `solver/CAL.json` and c* were committed (commit
+fb2cbe65 and the FROZEN.json draft), once, with `classify33.py answer` and `evaluate.py --c-star 0.5`
+(`pilot/dev4/`). Nothing was changed after it.
+
+| Family | n | Confident top-1 | top-1 ignoring confidence | Exact 97/97 | Exact within confident top-1 | Witness valid |
+|---|---|---|---|---|---|---|
+| D1 | 24 | 21/24 [0.69, 0.96] | 21/24 [0.69, 0.96] | 20/24 [0.64, 0.93] | 20/21 [0.77, 0.99] | 21/24 [0.69, 0.96] |
+| D2 | 24 | 23/24 [0.80, 0.99] | 23/24 [0.80, 0.99] | 21/24 [0.69, 0.96] | 21/23 [0.73, 0.98] | 23/24 [0.80, 0.99] |
+| D3 | 24 | 19/24 [0.60, 0.91] | 19/24 [0.60, 0.91] | 19/24 [0.60, 0.91] | 19/19 [0.83, 1.00] | 19/24 [0.60, 0.91] |
+| D4 | 24 | 22/24 [0.74, 0.98] | 22/24 [0.74, 0.98] | 21/24 [0.69, 0.96] | 21/22 [0.78, 0.99] | 22/24 [0.74, 0.98] |
+| N1 | 20 | 0/20 [0.00, 0.16] | 0/20 [0.00, 0.16] | - | - | 0/20 [0.00, 0.16] |
+| N2 | 20 | 0/20 [0.00, 0.16] | 0/20 [0.00, 0.16] | - | - | 0/20 [0.00, 0.16] |
+| N3 | 30 | 0/30 [0.00, 0.11] | 0/30 [0.00, 0.11] | - | - | 0/30 [0.00, 0.11] |
+| O1 | 20 | 0/20 [0.00, 0.16] | 0/20 [0.00, 0.16] | - | - | 0/20 [0.00, 0.16] |
+| O2 | 20 | 0/20 [0.00, 0.16] | 0/20 [0.00, 0.16] | - | - | 0/20 [0.00, 0.16] |
+| O3 | 24 | 19/24 [0.60, 0.91] | 19/24 [0.60, 0.91] | 16/24 [0.47, 0.82] | 16/19 [0.62, 0.94] | 19/24 [0.60, 0.91] |
+| pooled recoverable | 120 | 104/120 [0.79, 0.92] | 104/120 [0.79, 0.92] | 97/120 [0.73, 0.87] | 97/104 [0.87, 0.97] | 104/120 [0.79, 0.92] |
+| Condition | n | Confident top-1 | Exact within confident top-1 |
+|---|---|---|---|
+| error:misspell | 13 | 12/13 [0.67, 0.99] | 11/12 [0.65, 0.99] |
+| error:omit | 8 | 3/8 [0.14, 0.69] | 1/3 [0.06, 0.79] |
+| error:slip | 6 | 6/6 [0.61, 1.00] | 5/6 [0.44, 0.97] |
+| masked:G | 12 | 3/12 [0.09, 0.53] | 3/3 [0.44, 1.00] |
+| masked:T | 14 | 14/14 [0.78, 1.00] | 13/14 [0.69, 0.99] |
+| plain | 67 | 66/67 [0.92, 1.00] | 64/66 [0.90, 0.99] |
+
+**What set 4 shows**
+- **Negatives:** 0 of 110 confidently false, and none received an in-menu label at all. The c* rule holds out of
+  sample. Over both sets the count is 0 of 220 (one-sided 95% upper bound 1.4%).
+- **Pooled standards:** met (104/120 confident top-1, 87%; exact within 97/104, 93%).
+- **O3's own stratum: 19/24 confident (79%), one short of the 80% bar at this size**, with 16/19 exact. All 5 misses
+  are hard conditions, and on every other condition O3 is 19/19:
+  - two carving omissions: a missing ciphertext letter splits one autokey chain and adds a free letter, which the
+    chain DP does not model; the solver chose the wrong lag and abstained;
+  - three Germanic respellings: the order-6 model does not read respelled English as English; recovered 46, 59 and
+    83 letters, all abstained.
+- **D3 19/24** (abstentions under masking and omission) and **D2 23/24**; D1 and D4 meet their bars. D families
+  license no K4 run.
+
+**Both development sets together, O3:** confident top-1 42/48 (87.5%; Wilson 95% interval 0.75–0.94), exact within
+33/42. At 40 acceptance challenges O3 needs 32. The chance of reaching that is about 0.94 if the true rate is 0.875,
+0.86 at 0.85, and 0.59 at 0.80. So the acceptance run can fail O3 on sampling alone. That would be reported as
+SOLVER_NO_POWER for O3 under the frozen menu, not argued away.
+
+**Not changed in response to set 4.** Handling an omission inside the O3 chain (about 97 times the present O3 cost,
+beyond the 300 CPU-s budget) and a Germanic-aware model are possible v3 work. Doing either now would use set 4 to tune
+the solver and leave no clean validation. The rehearsal (PREREGISTRATION §8: 450 fresh challenges, 40 of them O3)
+is the next independent look before any acceptance build.
 
 ## 8. Anchors (Sanborn's K1–K3; public, not blind)
 `solver/anchors33.py` → `pilot/anchors/anchors.json` (K1 63 letters; K2 windows every 34 letters, scored up to the
@@ -188,7 +236,7 @@ Two earlier versions of the classifier failed here, and both failures are why th
 ## 9. CPU
 Development set 3, 230 challenges, 4 processes on 4 cores (seconds per challenge, all solvers together): median 67.2,
 maximum 76.0, against the budget of 300. O3 is most of it (median 46.8); then D1W 9.8, D1O 8.0, D3 0.8, D4 0.9,
-D4O 0.7, D1 0.4, D2 < 0.1.
+D4O 0.7, D1 0.4, D2 < 0.1. Development set 4 (3 processes): median 67.3, maximum 72.0.
 
 ## 10. Development pool and contamination check
 Development pool: the six R59 development and holdout books, pinned in `r59/corpus/build_corpus.py`:
