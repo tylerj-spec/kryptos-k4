@@ -1,0 +1,8946 @@
+{
+ "answers": [
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "ASHEN",
+    "mode": "VIG"
+   },
+   "confidence": 0.9914,
+   "family": "D1",
+   "id": "C0001",
+   "plaintext": "ANDITSCOMMENCEMENTWASATASPOTROUGHLYSPEAKINGABYUTAMILEANDAHALFBELOWKURTZSSTATIONWEHADJUSTFLOUNDERE",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 8.764,
+    "D2": -14.986,
+    "D3": -3.216,
+    "O3": -0.861
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0002",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.925,
+    "D2": -13.335,
+    "D3": -2.477,
+    "O3": -0.566
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0003",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -0.851,
+    "D2": 3.183,
+    "O3": -0.7
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0004",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.159,
+    "D2": -11.381,
+    "D3": -4.241,
+    "O3": 1.609
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0005",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.144,
+    "D2": -14.503,
+    "D3": -2.067,
+    "O3": -0.406
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D4",
+    "keyword": "UQERNBRVQLUA",
+    "mode": "VIG",
+    "route_clockwise": true,
+    "route_widths": [
+     5,
+     12
+    ]
+   },
+   "confidence": 0.5774,
+   "family": "D4",
+   "id": "C0006",
+   "plaintext": "ASPECTOXTONOTONERFONADEDOOPHEEDGEOFEANARRYFEIGALESODAHGGREENASLOBEALMOSOBLACKFRINGEDWITHLHITESURD",
+   "ranking": [
+    "D4",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.889,
+    "D2": -12.611,
+    "D3": -3.112,
+    "D4": 4.39,
+    "O3": -1.247
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0007",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.901,
+    "D2": -15.594,
+    "D3": -4.223,
+    "O3": -0.586
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 33,
+    "mode": "VIG",
+    "primer": "NAYSINVADENAOKDOESWOVEENHANCINGGO"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0008",
+   "plaintext": "AGENTLEMANANDYOUMAYLAYTOTHATWECOULDSEETHEMANWHOCARRIEDTHEFLAGOFTRUCEATTEMPTINGTOHOLDSILVERBACKNOR",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.963,
+    "D2": -16.941,
+    "D3": -2.227,
+    "O3": 21.966
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "clockwise": false,
+    "family": "D3",
+    "keyword": "IDIOMS",
+    "mode": "VIG",
+    "widths": [
+     5,
+     22
+    ]
+   },
+   "confidence": 0.9999,
+   "family": "D3",
+   "id": "C0009",
+   "plaintext": "WASSTAGGEREDBYTHESENEWDISCOVERIESHITHERTOIHADMERELYTHOUGHTMYSELFIMPEDEDBYTHECHILDISHSIMPLICITYOFT",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.639,
+    "D2": -13.004,
+    "D3": 11.232,
+    "O3": -1.211
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": true,
+    "family": "D3",
+    "keyword": "JWOSNSIYWNYW",
+    "mode": "VIG",
+    "widths": [
+     24,
+     20
+    ]
+   },
+   "confidence": 0.9999,
+   "family": "D3",
+   "id": "C0010",
+   "plaintext": "EVENSILVEREATINGAWAYWITHCAPTAINFLINTUPONHISSHOULDERHADNOTAWORDOFBLAMEFORTHEIRRECKLESSNESSANDTHIST",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.952,
+    "D2": -12.214,
+    "D3": 11.777,
+    "O3": -0.714
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D4",
+    "keyword": "GEISER",
+    "mode": "BEAU",
+    "route_clockwise": true,
+    "route_widths": [
+     22
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D4",
+   "id": "C0011",
+   "plaintext": "ABOUTMEWEREMOSTLYUNINJUREDBYTHECOLLEGEARMSADARKHEAPLAYINTHEROADDOWNTHEROADTOWARDSMAYBURYBRIDGETHE",
+   "ranking": [
+    "D4",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.547,
+    "D2": -10.197,
+    "D3": -1.373,
+    "D4": 12.936,
+    "O3": -1.62
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0012",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.958,
+    "D2": -11.732,
+    "D3": -3.609,
+    "O3": 2.035
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0013",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": 0.092,
+    "D2": -12.125,
+    "D3": -4.149,
+    "O3": 0.79
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0014",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.065,
+    "D2": -11.702,
+    "D3": -3.518,
+    "O3": 0.096
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0015",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.606,
+    "D2": -10.195,
+    "D3": -3.181,
+    "O3": -1.38
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0016",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.246,
+    "D2": -13.07,
+    "D3": -2.25,
+    "O3": -0.313
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0017",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -4.003,
+    "D2": -13.8,
+    "D3": -4.636,
+    "O3": -1.511
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0018",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -0.786,
+    "D2": -11.166,
+    "D3": -2.744,
+    "O3": -0.552
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0019",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.986,
+    "D2": -12.418,
+    "D3": -2.468,
+    "O3": -0.765
+   }
+  },
+  {
+   "claim": {
+    "clockwise": false,
+    "family": "D2",
+    "widths": [
+     20,
+     19
+    ]
+   },
+   "confidence": 0.9948,
+   "family": "D2",
+   "id": "C0020",
+   "plaintext": "PASTNINETHATNIGHTTOMANDSIDWERESENTTOBEDASUSUALTHEYSAIDTHEIRPRAYERSANDSIDWASSOONASLEEPTOMLAYAWAKEA",
+   "ranking": [
+    "D2",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": 2.01,
+    "D2": 9.121,
+    "O3": 1.337
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "KILBURN",
+    "mode": "VIG"
+   },
+   "confidence": 1.0,
+   "family": "D1",
+   "id": "C0021",
+   "plaintext": "MYEXPERIENCESTOPITSEEMEDSOMEHOWTOTHROWKINDLIGHTONEVERYTHINGABOUTMEANDINTOMYTHOUGHTSSTOPITWASSOMBR",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 12.322,
+    "D2": -10.65,
+    "D3": -1.729,
+    "O3": 0.727
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "WORD",
+    "alphabet_word": "ENGAGEMENT",
+    "family": "D1",
+    "keyword": "UNEMPLOYMENT",
+    "mode": "BEAU"
+   },
+   "confidence": 1.0,
+   "family": "D1",
+   "id": "C0022",
+   "plaintext": "TOMETOBETHEONETHINGIHAVEBEENLOOKINGFORALLMYLIFEHEWASFLUSHEDWITHEXCITEMENTANDPLEASUREANDLOOKEDEXTR",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 12.636,
+    "D2": -12.547,
+    "D3": -3.581,
+    "O3": -1.164
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0023",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.471,
+    "D2": -10.349,
+    "D3": -4.141,
+    "O3": -0.423
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     5,
+     14
+    ]
+   },
+   "confidence": 0.9896,
+   "family": "D2",
+   "id": "C0024",
+   "plaintext": "LATTICEDROOMWITHAVERMILIONANDGOLDCEILINGANDWALLSOFOLIVEGREENLACQUERHEUSEDTOGIVECURIOUSCONCERTSINW",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -0.631,
+    "D2": 8.626,
+    "O3": -0.581
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     14,
+     23
+    ]
+   },
+   "confidence": 0.9752,
+   "family": "D2",
+   "id": "C0025",
+   "plaintext": "STOPYOULIKEEVERYONETHATISTOSAYYOUAREINDIFFERENTTOEVERYONESTOPHOWHORRIBLYUNJUSTYOUCRIEDLORDHENRYTI",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -0.93,
+    "D2": 7.926,
+    "O3": 1.207
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0026",
+   "ranking": [
+    "O3",
+    "D4",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.264,
+    "D2": -10.842,
+    "D3": -4.309,
+    "D4": -0.403,
+    "O3": 0.022
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0027",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.51,
+    "D2": -12.087,
+    "D3": -4.017,
+    "O3": -1.199
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "O3",
+    "lag": 27,
+    "mode": "VIG",
+    "primer": "TOPLOTBINDBEALLIESNECKMATTE"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0028",
+   "plaintext": "SHUTANDHISJAWSASSTRONGASIRONITWASAHAPPYRELIEFFORUSWHENTHEDOOROPENEDANDDOCTORLIVESEYCAMEINONHISVIS",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.271,
+    "D2": -10.382,
+    "D3": -3.6,
+    "O3": 19.079
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "O3",
+    "lag": 31,
+    "mode": "VARB",
+    "primer": "HISCONSTANCYPOUCHESAMPSANTARANG"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0029",
+   "plaintext": "THATCHERSENTMESSAGESOFHOPEANDENCOURAGEMENTFROMTHECAVEBUTTHEYCONVEYEDNOREALCHEERTHEOLDWELSHMANCAME",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.502,
+    "D2": -12.829,
+    "D3": -3.728,
+    "O3": 19.092
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "WORD",
+    "alphabet_word": "DURINGS",
+    "family": "D1",
+    "keyword": "REFERENDUMS",
+    "mode": "BEAU"
+   },
+   "confidence": 0.9942,
+   "family": "D1",
+   "id": "C0030",
+   "plaintext": "MOVEDAWAYANDJOINEDAGROUIOFBOYSANDGIRLSANDBEGANTOTALKSOONHEOBSERVEDTHATSHEWASTRIPPINGGAYLYBACKANDF",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 9.054,
+    "D2": -11.326,
+    "D3": -2.606,
+    "O3": -0.474
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 31,
+    "mode": "VIG",
+    "primer": "DEPARTUREPERDEREANKLEDOMMSTICSI"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0031",
+   "plaintext": "HADEVERHEARDFROMITBEFOREITISBECAUSEIAMGOINGTOBEGOODHEANSWEREDSMILINGIAMALITTLECHANGEDALREADYYOUCA",
+   "ranking": [
+    "O3",
+    "D4",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.487,
+    "D2": -16.49,
+    "D3": -2.107,
+    "D4": -0.672,
+    "O3": 23.325
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0032",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.412,
+    "D2": -12.706,
+    "D3": -2.672,
+    "O3": -1.716
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0033",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.802,
+    "D2": -10.453,
+    "D3": -2.976,
+    "O3": -1.72
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0034",
+   "ranking": [
+    "D3",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": -1.82,
+    "D2": -11.261,
+    "D3": -1.1,
+    "O3": -1.962
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0035",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.817,
+    "D2": -11.502,
+    "D3": -3.25,
+    "O3": -0.468
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0036",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.389,
+    "D2": -13.348,
+    "D3": -3.861,
+    "O3": 1.362
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0037",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.463,
+    "D2": -9.021,
+    "D3": -1.809,
+    "O3": -0.534
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0038",
+   "ranking": [
+    "D4",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.75,
+    "D2": -10.256,
+    "D3": -2.519,
+    "D4": -1.194,
+    "O3": -1.461
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0039",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.943,
+    "D2": -16.368,
+    "D3": -3.789,
+    "O3": -0.021
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0040",
+   "ranking": [
+    "D4",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.828,
+    "D2": -13.408,
+    "D3": -2.765,
+    "D4": -0.544,
+    "O3": -1.463
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0041",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.974,
+    "D2": -15.399,
+    "D3": -4.73,
+    "O3": -1.713
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0042",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.848,
+    "D2": -17.363,
+    "D3": -2.982,
+    "O3": 0.221
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     16,
+     4
+    ]
+   },
+   "confidence": 0.9931,
+   "family": "D2",
+   "id": "C0043",
+   "plaintext": "WEALLSAWLEVERTURNSTOPIAMABSOLUTELYCERTAINTHEREWASFORTHMODELTIMEMACHINEONITSINTERMINABLEVOYAGESTOP",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": 1.273,
+    "D2": 8.929,
+    "O3": 1.439
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0044",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.96,
+    "D2": -11.177,
+    "D3": -2.797,
+    "O3": -1.572
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0045",
+   "ranking": [
+    "O3",
+    "D4",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.782,
+    "D2": -7.564,
+    "D3": -2.891,
+    "D4": -1.54,
+    "O3": -0.455
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0046",
+   "ranking": [
+    "D1",
+    "D3",
+    "O3"
+   ],
+   "z": {
+    "D1": -2.744,
+    "D2": -10.676,
+    "D3": -3.102,
+    "O3": -3.125
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0047",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.151,
+    "D2": -14.656,
+    "D3": -1.638,
+    "O3": -1.952
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0048",
+   "ranking": [
+    "D4",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.107,
+    "D2": -12.911,
+    "D3": -2.86,
+    "D4": -1.257,
+    "O3": -2.235
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0049",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.362,
+    "D2": -11.534,
+    "D3": -1.238,
+    "O3": -0.878
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D1",
+    "keyword": "SNHWJYTANUW",
+    "mode": "VIG"
+   },
+   "confidence": 1.0,
+   "family": "D1",
+   "id": "C0050",
+   "plaintext": "ONTHETABLETHEBUNDLEWASSEWNTOGETHERANDTHEDOCTORHADTOGETOUTHISINSTRUMENTCASEANDCUTTHESTITCHESWITHHI",
+   "ranking": [
+    "D1",
+    "D3",
+    "O3"
+   ],
+   "z": {
+    "D1": 15.061,
+    "D2": -10.938,
+    "D3": -0.482,
+    "O3": -1.418
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 24,
+    "mode": "VIG",
+    "primer": "PREYBEZUKHOVLUSTREREFERR"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0051",
+   "plaintext": "ROUNDTHEMSCAREDANDWRETCHEDANDFLEDATMYBROTHERSTHREATSOMUCHASTHEYCOULDSEEOFTHEROADLONDONWARDBETWEEN",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -0.87,
+    "D2": -13.327,
+    "D3": -4.377,
+    "O3": 21.172
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0052",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.363,
+    "D2": -11.612,
+    "D3": -2.011,
+    "O3": -2.34
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0053",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.864,
+    "D2": -13.744,
+    "D3": -2.761,
+    "O3": -1.189
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0054",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.825,
+    "D2": -14.713,
+    "D3": -3.375,
+    "O3": -1.732
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D4",
+    "keyword": "CART",
+    "mode": "VIG",
+    "route_clockwise": true,
+    "route_widths": [
+     4,
+     17
+    ]
+   },
+   "confidence": 0.9988,
+   "family": "D4",
+   "id": "C0055",
+   "plaintext": "MYTERRORSUNTILSLEEPATLASTSUPERVENEDANDINMYSEATOSSEDCORACLEILAYANDDREAMEDOFHOMEANDTHEOLDADMIRALBEN",
+   "ranking": [
+    "D4",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.166,
+    "D2": -10.96,
+    "D3": -2.977,
+    "D4": 10.057,
+    "O3": -1.35
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0056",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.902,
+    "D2": -15.385,
+    "D3": -3.469,
+    "O3": -0.799
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0057",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.821,
+    "D2": -13.989,
+    "D3": -3.001,
+    "O3": -2.148
+   }
+  },
+  {
+   "claim": {
+    "clockwise": false,
+    "family": "D2",
+    "widths": [
+     24,
+     20
+    ]
+   },
+   "confidence": 0.9844,
+   "family": "D2",
+   "id": "C0058",
+   "plaintext": "HIMSTOPHEHADNOTPAINTEDITSTOPWHATWASITTOHIMHOWVILEANDFULLSHAMEITLOOKEDEVENIFHETOLDTHEMWOULDTHEYBEL",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": 0.357,
+    "D2": 8.308,
+    "O3": 1.981
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "O3",
+    "lag": 29,
+    "mode": "BEAU",
+    "primer": "DOTFUSEDTWORATMYMTTHRILLEDDAY"
+   },
+   "confidence": 0.9999,
+   "family": "O3",
+   "id": "C0059",
+   "plaintext": "INHISNEWBOBENDULINGFORLUXURYHEHADJUSTHANUMBERATEDFORHIMSELFANDHUNGWIDYANCECURIOUSRENAISSANCETAPES",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.464,
+    "D2": -10.741,
+    "D3": -2.824,
+    "O3": 11.457
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0060",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.776,
+    "D2": -9.046,
+    "D3": -4.467,
+    "O3": -0.738
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0061",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.793,
+    "D2": -14.32,
+    "D3": -2.754,
+    "O3": -2.603
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "DILEMMA",
+    "mode": "VIG"
+   },
+   "confidence": 1.0,
+   "family": "D1",
+   "id": "C0062",
+   "plaintext": "ALLTHREEONEAFTERTHEOTHERANDEACHWITHABOWDRANKMYGOODHEALTHANDTHEIRSERVICETOMEFORMYLUCKANDCOURAGENOW",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 12.146,
+    "D2": -12.296,
+    "D3": -3.072,
+    "O3": 1.532
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0063",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.953,
+    "D2": -11.082,
+    "D3": -1.785,
+    "O3": -1.473
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": false,
+    "family": "D3",
+    "keyword": "DEPRIVE",
+    "mode": "BEAU",
+    "widths": [
+     20,
+     14
+    ]
+   },
+   "confidence": 0.9923,
+   "family": "D3",
+   "id": "C0064",
+   "plaintext": "THEBUNDLEOFPAPERSGIVENMEBYKURTZNOTKNOWINGEXACTLYWHATTODOWITHITHISMOTHERHADDIEDLATELYWATCHEDOVERAS",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.461,
+    "D2": -11.705,
+    "D3": 8.848,
+    "O3": -0.946
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0065",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.55,
+    "D2": -11.616,
+    "D3": -4.154,
+    "O3": -0.887
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0066",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.999,
+    "D2": -14.172,
+    "D3": -4.719,
+    "O3": -1.82
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "BIOGRAPHY",
+    "mode": "VIG"
+   },
+   "confidence": 0.5912,
+   "family": "D1",
+   "id": "C0067",
+   "plaintext": "STEAMHIDEVERIJTHINGAGAINTVOJELLEDTHEKAPTAINEVERIJONEVASSJOUTINGTHEVHOLESTEAMERVROMENDTOENDRANGVIT",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 4.461,
+    "D2": -16.026,
+    "D3": -3.405,
+    "O3": -0.887
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0068",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.871,
+    "D2": -15.567,
+    "D3": -2.886,
+    "O3": 0.826
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "O3",
+    "lag": 24,
+    "mode": "BEAU",
+    "primer": "MSEYSPEAKSAUGUSTINSOREPA"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0069",
+   "plaintext": "POTTLEINTHEDIRECTIONOFCHOLMEMEVIDENTLYTHEYSHAREDMIRINTALCONFLICTTHEREWEREPJANEARMEONEMANIAPPROACH",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.63,
+    "D2": -11.724,
+    "D3": -1.561,
+    "O3": 16.082
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 33,
+    "mode": "VIG",
+    "primer": "SLEEPERBRAINSWOECOUGHEDSIIMPUDENT"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0070",
+   "plaintext": "ITSPLACEHEWASDETERMINEDTOFINDOUTBASILHALLWARDSMYSTERYLETUSSITDOWNDORIANSAIDTHEPAINTERLOOKINGTROUB",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.666,
+    "D2": -13.038,
+    "D3": -4.076,
+    "O3": 20.852
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0071",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.87,
+    "D2": -9.913,
+    "D3": -3.495,
+    "O3": 0.246
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     7,
+     7
+    ]
+   },
+   "confidence": 0.9968,
+   "family": "D2",
+   "id": "C0072",
+   "plaintext": "THEOUDDENREALISATIONOFMYIGNORANCEOFTHEIRWAYSOFTHINKINGANDDOINGCAMEHOMETOMEVERYVIVIDLYINTHEDARKNES",
+   "ranking": [
+    "D2",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": 1.034,
+    "D2": 9.446,
+    "O3": -2.029
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0073",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.142,
+    "D2": -13.586,
+    "D3": -1.542,
+    "O3": -0.49
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0074",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.632,
+    "D2": -13.682,
+    "D3": -3.696,
+    "O3": -0.992
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0075",
+   "ranking": [
+    "D1",
+    "D2",
+    "O3"
+   ],
+   "z": {
+    "D1": 2.011,
+    "D2": 1.278,
+    "D3": 0.14,
+    "O3": 0.782
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D1",
+    "keyword": "IMPSXSVSWX",
+    "mode": "VIG",
+    "omit_index": 64,
+    "plaintext_full": "DISTANCEFROMMYLITTLELAWNTOTHEPEDESTALOFTHEWHITESPHINXINTOWHICHTHEMORLOCKSHADCARRIEDMYMACHINEFORATI"
+   },
+   "confidence": 0.9989,
+   "family": "D1",
+   "id": "C0076",
+   "plaintext": "DISTANCEFROMMYLITTLELAWNTOTHEPEDESTALOFTHEWHITESPHINXINTOWHICHTHMORLOCKSHADCARRIEDMYMACHINEFORATI",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 10.148,
+    "D2": -15.86,
+    "D3": -1.928,
+    "O3": -0.83
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0077",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.071,
+    "D2": -10.975,
+    "D3": -1.541,
+    "O3": 0.011
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0078",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -0.963,
+    "D2": -14.11,
+    "D3": -2.084,
+    "O3": 3.669
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D4",
+    "keyword": "ZMSPWX",
+    "mode": "VIG",
+    "route_clockwise": true,
+    "route_widths": [
+     7,
+     12
+    ]
+   },
+   "confidence": 0.9988,
+   "family": "D4",
+   "id": "C0079",
+   "plaintext": "ASTHEROASTINGCAMPFIREAINTITGAYSAIDJOEITSNUTSSAIDTOMWHATWOULDTHEBOYSSAYIFTHEYCOULDSEEUSSAYWELLTHEY",
+   "ranking": [
+    "D4",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.711,
+    "D2": -14.623,
+    "D3": -2.356,
+    "D4": 10.07,
+    "O3": -0.907
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D4",
+    "keyword": "ALTAR",
+    "mode": "VIG",
+    "route_clockwise": true,
+    "route_widths": [
+     8
+    ]
+   },
+   "confidence": 0.9993,
+   "family": "D4",
+   "id": "C0080",
+   "plaintext": "GOINTOITITISNOTFITFORYOUTOSEESIRITISNOTINDEEDIDONTWANTITPUTSTRAIGHTLEAFIONLYWANTTHEKEYWELLSIRYOUL",
+   "ranking": [
+    "D4",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": 2.673,
+    "D2": -12.209,
+    "D3": -2.196,
+    "D4": 10.355,
+    "O3": -0.54
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0081",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.579,
+    "D2": -14.275,
+    "D3": -3.462,
+    "O3": -0.144
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0082",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.643,
+    "D2": -10.27,
+    "D3": -2.53,
+    "O3": -1.269
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D4",
+    "keyword": "PARDON",
+    "mode": "VIG",
+    "route_clockwise": true,
+    "route_widths": [
+     7,
+     4
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D4",
+   "id": "C0083",
+   "plaintext": "WAXREPEATEDSEVERALTIMESTHATTHESITUATIONWASVERYGRAVEVERYGRAVETHEREWERERUMOURSTHATAVERYIMPORTANTSTA",
+   "ranking": [
+    "D4",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": -1.396,
+    "D2": -15.428,
+    "D3": -2.861,
+    "D4": 14.463,
+    "O3": -2.304
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 30,
+    "mode": "VIG",
+    "primer": "DIRTAPPROVEFURIOUSELBAPONDENTP"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0084",
+   "plaintext": "BYTHISTIMETHEWHOLECHURCHORSREDFACEDANDSUFFOCATINGWITHSGAPRESSEDLAUGHTERANDTHESERMONHISCOMETOADEAD",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.672,
+    "D2": -16.251,
+    "D3": -3.47,
+    "O3": 21.915
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0085",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.121,
+    "D2": -13.351,
+    "D3": -4.266,
+    "O3": -2.585
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0086",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.213,
+    "D2": -13.615,
+    "D3": -2.846,
+    "O3": 0.33
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0087",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.32,
+    "D2": -14.56,
+    "D3": -2.876,
+    "O3": -1.548
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0088",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.912,
+    "D2": -18.714,
+    "D3": -2.924,
+    "O3": -1.723
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": true,
+    "family": "D3",
+    "keyword": "LMYQOAJQWX",
+    "mode": "VIG",
+    "widths": [
+     11,
+     20
+    ]
+   },
+   "confidence": 0.9993,
+   "family": "D3",
+   "id": "C0089",
+   "plaintext": "WEHADSEENBEFOREORANOTHERFARAWAYACROSSTHEMEADOWSINTHEDIRECTIONOFKEWLODGEFOURORFIVELITTLEBLACKFIGUR",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.598,
+    "D2": -12.603,
+    "D3": 10.355,
+    "O3": -0.509
+   }
+  },
+  {
+   "claim": {
+    "clockwise": false,
+    "family": "D2",
+    "widths": [
+     9,
+     6
+    ]
+   },
+   "confidence": 0.9975,
+   "family": "D2",
+   "id": "C0090",
+   "plaintext": "AWAYFROMHISLIPSANDTHEGOLDSTEALFROMHISHAIRTHELIFETHATWASTOMAKEHISSOULWOULDMARHISBODYHEWOULDBECOMED",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -0.639,
+    "D2": 9.614,
+    "O3": 0.798
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0091",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.185,
+    "D2": -13.059,
+    "D3": -4.374,
+    "O3": 0.264
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0092",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.126,
+    "D2": -16.353,
+    "D3": -2.242,
+    "O3": 0.07
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 29,
+    "mode": "VIG",
+    "primer": "ROWSOARENVOYSAUXDIETEDCOANNOY"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0093",
+   "plaintext": "TOOURRIGHTUNSEENBECAUSEOFTHETREESTOOKUPTHECHORUSFIRINGHEAVILYONEAFTARTHEOTHERAWOMANSCREAMEDEVERYO",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.312,
+    "D2": -13.876,
+    "D3": -1.258,
+    "O3": 14.197
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0094",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.638,
+    "D2": -11.606,
+    "D3": -2.525,
+    "O3": -0.811
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D4",
+    "keyword": "BUVFIZCNAJ",
+    "mode": "VIG",
+    "route_clockwise": true,
+    "route_widths": [
+     11
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D4",
+   "id": "C0095",
+   "plaintext": "HOWFASTHECOULDMOVEHISGRIZZLEDHAIRTUMBLINGOVERHISFACEANDHISFACEITSELFASREDASAREDENSIGNWITHHISHASTE",
+   "ranking": [
+    "D4",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": 7.367,
+    "D2": -11.458,
+    "D3": -1.422,
+    "D4": 11.831,
+    "O3": -1.447
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D1",
+    "keyword": "HIWJQMF",
+    "mode": "VIG"
+   },
+   "confidence": 1.0,
+   "family": "D1",
+   "id": "C0096",
+   "plaintext": "TRAVELLERCAMEBAIKHEWASDRESSEDINORDINARYEVENINGCLOTHESANDNOTHINGSAVEHISHAGGARDLOOKREMAINEDOFTHECHA",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 11.919,
+    "D2": -16.861,
+    "D3": -2.49,
+    "O3": -1.512
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "clockwise": false,
+    "family": "D3",
+    "keyword": "QFICCQ",
+    "mode": "VIG",
+    "widths": [
+     7,
+     7
+    ]
+   },
+   "confidence": 0.9998,
+   "family": "D3",
+   "id": "C0097",
+   "plaintext": "AMARTIANHEHADSWEPTITOUTOFEXISTENCEASITSEEMEDWITHOUTANYPROVOCATIONASABOYMIGHTCRUSHANANTHILLINTHEME",
+   "ranking": [
+    "D3",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": 1.237,
+    "D2": -15.823,
+    "D3": 11.135,
+    "O3": -1.365
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "clockwise": false,
+    "family": "D3",
+    "keyword": "MORGAN",
+    "mode": "VIG",
+    "widths": [
+     6,
+     24
+    ]
+   },
+   "confidence": 0.9971,
+   "family": "D3",
+   "id": "C0098",
+   "plaintext": "OBLIVIONDENSHORRORWHEREMEMORYOLDSINSCOULDWOULDTRYITAGAINNOWSTOPTHEREWEREOPIUMDENSWHEREONECOULDBUY",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.329,
+    "D2": -17.553,
+    "D3": 9.522,
+    "O3": -1.707
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0099",
+   "ranking": [
+    "D2",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -0.164,
+    "D2": 0.633,
+    "D3": -0.203,
+    "O3": -0.662
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0100",
+   "ranking": [
+    "D4",
+    "D3",
+    "O3"
+   ],
+   "z": {
+    "D1": -2.978,
+    "D2": -14.648,
+    "D3": -2.421,
+    "D4": -0.056,
+    "O3": -2.502
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     6,
+     16
+    ]
+   },
+   "confidence": 0.9966,
+   "family": "D2",
+   "id": "C0101",
+   "plaintext": "OLOGYANDSTRUCTUREISPURELYSCIENTIFICAQUESTIONOFGRAVERANDUNIVEQSALINTERESTISTHEPOSSIBILITTHEIRPHYSI",
+   "ranking": [
+    "D2",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": 0.858,
+    "D2": 9.422,
+    "O3": -1.135
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0102",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 0.546,
+    "D2": -6.733,
+    "D3": -1.53,
+    "O3": -0.132
+   }
+  },
+  {
+   "claim": {
+    "clockwise": false,
+    "family": "D2",
+    "widths": [
+     11,
+     22
+    ]
+   },
+   "confidence": 0.9916,
+   "family": "D2",
+   "id": "C0103",
+   "plaintext": "STOPTOLDMESOHIMSELFSTOPSHELAUGHEDATHIMANDTHEREWASNTGIRLINLONDONATTIMEWHOWASNTAFTERHIMSTOPANDBYWAY",
+   "ranking": [
+    "D2",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": -0.495,
+    "D2": 8.781,
+    "O3": -0.499
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0104",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.597,
+    "D2": -13.272,
+    "D3": -2.645,
+    "O3": -1.367
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0105",
+   "ranking": [
+    "D4",
+    "D2",
+    "O3"
+   ],
+   "z": {
+    "D1": -1.55,
+    "D2": 0.854,
+    "D3": -0.574,
+    "D4": 1.026,
+    "O3": 0.257
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "GEWISS",
+    "mode": "VIG"
+   },
+   "confidence": 0.9983,
+   "family": "D1",
+   "id": "C0106",
+   "plaintext": "SMILEIRECKONICANSHOWYOUYOUJUSTWAITAMINUTETOMRANOUTOFDOORSTHECOMPANYLOOKEDATEACHOTHERWITHAPERPLEXE",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 9.855,
+    "D2": -14.868,
+    "D3": -2.031,
+    "O3": -1.033
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D1",
+    "keyword": "YTAVSNU",
+    "mode": "VIG"
+   },
+   "confidence": 0.9853,
+   "family": "D1",
+   "id": "C0107",
+   "plaintext": "ANAMERICANDRYGOODSSTORESAIDSIRTHOMASBURDONLOOKINGSUPERCILIOUSMYUNCLEHASALREADYSUGGESTEDPORKPACKIN",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 8.357,
+    "D2": -12.558,
+    "D3": -3.057,
+    "O3": 0.524
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0108",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.094,
+    "D2": -13.394,
+    "D3": -3.069,
+    "O3": -2.216
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     16,
+     17
+    ]
+   },
+   "confidence": 0.99,
+   "family": "D2",
+   "id": "C0109",
+   "plaintext": "YOUTHATTURNWHATWEREYOUEXPECTINGWEDFOUNDHUCKWASINACLOSEPLACETHEINQUIRINGEYEWASUPONHIMHEWOULDHAVEGI",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -0.937,
+    "D2": 8.65,
+    "O3": -0.319
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0110",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.834,
+    "D2": -12.2,
+    "D3": -3.441,
+    "O3": -0.057
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0111",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -0.816,
+    "D2": -15.52,
+    "D3": -3.382,
+    "O3": -1.607
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0112",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.451,
+    "D2": -14.076,
+    "D3": -1.992,
+    "O3": -0.48
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "clockwise": true,
+    "family": "D3",
+    "keyword": "CYGNE",
+    "mode": "VIG",
+    "widths": [
+     14,
+     17
+    ]
+   },
+   "confidence": 0.9982,
+   "family": "D3",
+   "id": "C0113",
+   "plaintext": "ASIFINPURSUITDORIANGRAYHURRIEDALONGTHEQUAYTHROUGHTHEDRIZZLINGRAINHISMEETINGWITHADRIANSINGLETONHAD",
+   "ranking": [
+    "D3",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": -1.516,
+    "D2": -16.515,
+    "D3": 9.808,
+    "O3": -2.079
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D1",
+    "keyword": "HORSECLOTHS",
+    "mode": "BEAU"
+   },
+   "confidence": 1.0,
+   "family": "D1",
+   "id": "C0114",
+   "plaintext": "ANDWASNOWFARFALLENINTODECAYTHETOOPERFECTSECURITYOFTHEOVERWORLDERSHADLEDTHEMTOASLOWMOVEMENTOFDEGEN",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 11.969,
+    "D2": -11.533,
+    "D3": -1.798,
+    "O3": 0.256
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D1",
+    "keyword": "SPRAY",
+    "mode": "BEAU"
+   },
+   "confidence": 0.9868,
+   "family": "D1",
+   "id": "C0115",
+   "plaintext": "FROMPYRFORDCHURCHBEHINDMEANDTHENCAMETHESILHOUETTEOFMAYBURYHILLWITHITSTREETOPSANDROOFSBLACKANDSHAR",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 8.441,
+    "D2": -10.11,
+    "D3": -2.362,
+    "O3": -1.52
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0116",
+   "ranking": [
+    "O3",
+    "D4",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.758,
+    "D2": -13.473,
+    "D3": -3.621,
+    "D4": -1.486,
+    "O3": -1.199
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     10,
+     17
+    ]
+   },
+   "confidence": 0.951,
+   "family": "D2",
+   "id": "C0117",
+   "plaintext": "KOULDGOTOTHERIGHTORTOTHELEFTOFTHISIDIDNTKNOVEITHERKHANNELOFKOURSETHEBANKSLOEKEDPRETTIJVELLALIKETH",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": 0.1,
+    "D2": 7.309,
+    "O3": 0.604
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0118",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 3.34,
+    "D2": -16.949,
+    "D3": -2.651,
+    "O3": -0.331
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0119",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.985,
+    "D2": -13.282,
+    "D3": -2.248,
+    "O3": 0.539
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0120",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.197,
+    "D2": -13.991,
+    "D3": -1.94,
+    "O3": -0.619
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "WORD",
+    "alphabet_word": "INTOTHE",
+    "family": "D1",
+    "keyword": "REDISTRIBUTE",
+    "mode": "BEAU"
+   },
+   "confidence": 0.9982,
+   "family": "D1",
+   "id": "C0121",
+   "plaintext": "THATSEEMEDLIKELYTOFASCINATEAGIRLANDWINHERAPPLAUSEHISEXALTATIONHADBUTONEALLOYTHEMEMBRYOFHISHUMILIA",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 9.806,
+    "D2": -10.522,
+    "D3": -2.177,
+    "O3": 0.664
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0122",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.469,
+    "D2": -15.488,
+    "D3": -2.362,
+    "O3": -1.04
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D1",
+    "keyword": "IGITYTWFIQS",
+    "mode": "VIG"
+   },
+   "confidence": 0.9911,
+   "family": "D1",
+   "id": "C0123",
+   "plaintext": "TOOCHARMINGANDLORDHENRYFLUNGHIMSELFDOWNONTHEDIVANANDOPENEDHISCIGARETTECASETHEPAIFTERHADBEENBUSYMI",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 8.737,
+    "D2": -15.002,
+    "D3": -1.575,
+    "O3": -0.845
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0124",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.81,
+    "D2": -13.796,
+    "D3": -4.042,
+    "O3": 0.015
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0125",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.504,
+    "D2": -12.658,
+    "D3": -2.529,
+    "O3": -1.766
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0126",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.901,
+    "D2": -12.069,
+    "D3": -2.717,
+    "O3": -2.732
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0127",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.775,
+    "D2": -8.514,
+    "D3": -3.342,
+    "O3": -1.019
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D1",
+    "keyword": "DISGRACES",
+    "mode": "VIG"
+   },
+   "confidence": 1.0,
+   "family": "D1",
+   "id": "C0128",
+   "plaintext": "TOWINGPATHTHENSUDDENLYTHEWHITEFLASHESOFTHEHEATRAYCAMELEAPINGTOWARUSMETHEHOUSESCAVEDINASTHEYDISSOL",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 12.174,
+    "D2": -8.142,
+    "D3": -1.13,
+    "O3": 2.075
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0129",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.068,
+    "D2": -8.209,
+    "D3": -3.259,
+    "O3": 0.067
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": true,
+    "family": "D3",
+    "keyword": "POTEMKIN",
+    "mode": "BEAU",
+    "widths": [
+     11,
+     13
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D3",
+   "id": "C0130",
+   "plaintext": "FLAMESTOPHATSANDDRESSESCAUGHTFIRESTOPTHENCAMECRYINGFROMCOMMONSTOPTHEREWERESHRIEKSANDSHOUTSANDSUDD",
+   "ranking": [
+    "D3",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": -1.287,
+    "D2": -13.609,
+    "D3": 11.99,
+    "O3": -1.458
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0131",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.68,
+    "D2": -16.315,
+    "D3": -0.857,
+    "O3": 0.257
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "clockwise": false,
+    "family": "D3",
+    "keyword": "MORTGAGE",
+    "mode": "VIG",
+    "widths": [
+     4,
+     13
+    ]
+   },
+   "confidence": 0.9591,
+   "family": "D3",
+   "id": "C0132",
+   "plaintext": "KOASTTHEREVASNTEVENASJEDTHEREANDSJEVASSJELLINGTHEBUSJITAPPEARSTHEVRENKHHADONEOFTHEIRVARSGOINGONTH",
+   "ranking": [
+    "D3",
+    "D4",
+    "O3"
+   ],
+   "z": {
+    "D1": -1.997,
+    "D2": -15.722,
+    "D3": 7.481,
+    "D4": -0.053,
+    "O3": -1.462
+   }
+  },
+  {
+   "claim": {
+    "clockwise": false,
+    "family": "D2",
+    "widths": [
+     14,
+     16
+    ]
+   },
+   "confidence": 0.8239,
+   "family": "D2",
+   "id": "C0133",
+   "plaintext": "STOPPEDVERIJGENTLIJANDSATUPONTHETIMEMAKHINELOEKINGROUNDTHESKIJVASNOLONGERBLUENORTHEASTVARDITVASIN",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": 0.439,
+    "D2": 5.86,
+    "O3": 0.916
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 29,
+    "mode": "VARB",
+    "primer": "PORTRAITTHUNDEREDLENGTHSEXUDA"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0134",
+   "plaintext": "FAILEDTOINTERPRETFLUCTUATINGAPPEARANCESMARKINGSTHEYMAPPEDSOWELLSTOPALLTHATTIMEMARTIANSMUSTHAVEBEE",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.399,
+    "D2": -16.437,
+    "D3": -2.06,
+    "O3": 23.578
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0135",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.354,
+    "D2": -13.068,
+    "D3": -2.931,
+    "O3": -2.233
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0136",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.2,
+    "D2": -11.509,
+    "D3": -4.142,
+    "O3": -1.334
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0137",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.343,
+    "D2": -16.517,
+    "D3": -2.547,
+    "O3": -1.939
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0138",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.835,
+    "D2": -14.596,
+    "D3": -4.511,
+    "O3": -0.873
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0139",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -0.72,
+    "D2": -14.098,
+    "D3": -3.459,
+    "O3": -2.18
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0140",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -4.148,
+    "D2": -15.116,
+    "D3": -3.365,
+    "O3": -0.054
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0141",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.734,
+    "D2": -14.283,
+    "D3": -3.36,
+    "O3": -1.045
+   }
+  },
+  {
+   "claim": {
+    "clockwise": false,
+    "family": "D2",
+    "widths": [
+     22,
+     16
+    ]
+   },
+   "confidence": 0.9901,
+   "family": "D2",
+   "id": "C0142",
+   "plaintext": "TOOHIGHSTRUNGITHINKSEVENTEENPAGESOFCLOSEWRITINGHEHADFOUNDTIMEFORBUTTHISMUSTHAVEBEENBEFTREHISLETUS",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -0.431,
+    "D2": 8.658,
+    "O3": 0.358
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0143",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.14,
+    "D2": -11.54,
+    "D3": -2.525,
+    "O3": -1.956
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": false,
+    "family": "D3",
+    "keyword": "CHERISHING",
+    "mode": "VIG",
+    "widths": [
+     10,
+     18
+    ]
+   },
+   "confidence": 0.9995,
+   "family": "D3",
+   "id": "C0144",
+   "plaintext": "SUDDENMOVEMENTBACKWARDANDIFEARFULTHATWEWEREOBSERVEDCROUCHEDINASPASMOFTERRORHECAMESLIDINGDOWNTHERU",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.465,
+    "D2": -11.36,
+    "D3": 10.549,
+    "O3": -0.21
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0145",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.241,
+    "D2": -13.914,
+    "D3": -1.909,
+    "O3": -1.565
+   }
+  },
+  {
+   "claim": {
+    "clockwise": false,
+    "family": "D2",
+    "widths": [
+     5,
+     15
+    ]
+   },
+   "confidence": 0.9999,
+   "family": "D2",
+   "id": "C0146",
+   "plaintext": "INVESTIGATIONSINTHEAFTERNOONTHEAPPEARANCEOFTHECOMMONHADALTEREDVERYMUCHTHUEARLYEDITIONSOFTHEEVENIN",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": 0.259,
+    "D2": 11.364,
+    "O3": 1.532
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0147",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.244,
+    "D2": -11.196,
+    "D3": -3.217,
+    "O3": -0.529
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "ARTILLERYMEN",
+    "mode": "BEAU"
+   },
+   "confidence": 1.0,
+   "family": "D1",
+   "id": "C0148",
+   "plaintext": "HADANDSOFORTHTHEBEECHTREESBELOWTHEHOUSEWEREBURNINGWHILEIDIDTHISANDTHEPALINGSUPTHEROADGLOWEDREDWHI",
+   "ranking": [
+    "D1",
+    "D3",
+    "O3"
+   ],
+   "z": {
+    "D1": 13.006,
+    "D2": -12.562,
+    "D3": -0.623,
+    "O3": -0.76
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0149",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.542,
+    "D2": -14.613,
+    "D3": -2.995,
+    "O3": -2.244
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D1",
+    "keyword": "ENDANGERING",
+    "mode": "BEAU"
+   },
+   "confidence": 0.9656,
+   "family": "D1",
+   "id": "C0150",
+   "plaintext": "ILOOKEDAHEADPILOTINGCLKSETHESHUTTERSAIDKURTZSUDDENLYONEDAYICANTBEARTOLOOKATTHISIDIDSOTHEREWASASIL",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 7.64,
+    "D2": -13.858,
+    "D3": -1.669,
+    "O3": -0.401
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     6,
+     18
+    ]
+   },
+   "confidence": 0.6148,
+   "family": "D2",
+   "id": "C0151",
+   "plaintext": "SAIDATVIRSTOLDVANSJUIJTENVOULDTELLMETOGOTOTHEDEVILHENARRATEDVITHKEENENJOIJMENTBUTISTUKTOHIMANDTAL",
+   "ranking": [
+    "D2",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": 0.377,
+    "D2": 4.584,
+    "O3": 0.168
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "O3",
+    "lag": 26,
+    "mode": "VIG",
+    "primer": "SHOOTINGCOMMANDERTIREWEANE"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0152",
+   "plaintext": "MYNIGHTSLODGINGHEBROKEFROMHERWITHANOATHANDRUSHEDTOTHECORNEROFTHESTREETBUTDORIANGRAYHADDISAPPEARED",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.491,
+    "D2": -11.843,
+    "D3": -3.795,
+    "O3": 28.136
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0153",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.413,
+    "D2": -15.275,
+    "D3": -3.023,
+    "O3": 0.88
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0154",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.489,
+    "D2": -12.823,
+    "D3": -3.182,
+    "O3": 0.014
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0155",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.444,
+    "D2": -10.0,
+    "D3": -2.936,
+    "O3": -0.093
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D4",
+    "keyword": "BOWED",
+    "mode": "BEAU",
+    "route_clockwise": true,
+    "route_widths": [
+     8
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D4",
+   "id": "C0156",
+   "plaintext": "THINGSREVEALEDTHEMERESHAPESANDPATTERNSOFTHINGSBECOMINGASITWEREREFINEDANDGAININGAKINDOFSYMBOLICALV",
+   "ranking": [
+    "D4",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": 0.204,
+    "D2": -15.872,
+    "D3": -3.077,
+    "D4": 14.526,
+    "O3": 0.486
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": true,
+    "family": "D3",
+    "keyword": "CRAMMED",
+    "mode": "VIG",
+    "widths": [
+     9,
+     5
+    ]
+   },
+   "confidence": 0.9788,
+   "family": "D3",
+   "id": "C0157",
+   "plaintext": "IGOTUPANDVENTDOVNINTOTHEGREATHALLANDSOOUTUPONTHEVLAGSTONESINVRONTOFTHEPALAZEITHOUGHTIVOULDMAKEAVI",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.198,
+    "D2": -14.069,
+    "D3": 8.058,
+    "O3": -1.433
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0158",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.991,
+    "D2": -11.543,
+    "D3": -4.287,
+    "O3": -0.849
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D4",
+    "keyword": "PHPFFFEEEBBB",
+    "mode": "VIG",
+    "route_clockwise": false,
+    "route_widths": [
+     6,
+     6
+    ]
+   },
+   "confidence": 0.9232,
+   "family": "D4",
+   "id": "C0159",
+   "plaintext": "THESTARSVORTHENIGHTVASVERIOISEARIVELTAZERTAINSENSEOFVRIENDLTOKOMFORTINTHEIRTVINKLINGALLTHEOSZIONS",
+   "ranking": [
+    "D4",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.085,
+    "D2": -16.571,
+    "D3": -2.24,
+    "D4": 6.854,
+    "O3": -1.294
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D4",
+    "keyword": "OPHTHALMIA",
+    "mode": "VIG",
+    "route_clockwise": true,
+    "route_widths": [
+     5,
+     12
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D4",
+   "id": "C0160",
+   "plaintext": "THELIGHTTHATCAMEINTOTHESCULLERYWASNOLONGERGREYBUTREDTOMYDISORDEREDIMAGINATIONITSEEMEDTHECOLOUROFB",
+   "ranking": [
+    "D4",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.677,
+    "D2": -8.853,
+    "D3": -1.977,
+    "D4": 13.924,
+    "O3": -1.798
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "O3",
+    "lag": 24,
+    "mode": "BEAU",
+    "primer": "SENORRIPPLINGCRICKETSREV"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0161",
+   "plaintext": "VERYLOVELYANDIFSHEKNOWSASLITTLEABOUTLIFEASSHEDOESABOUTACTINGSHEWILLBEADELIGHTFULEXPERIENCETHEREAR",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.3,
+    "D2": -9.085,
+    "D3": -2.566,
+    "O3": 27.5
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D4",
+    "keyword": "CULNC",
+    "mode": "VIG",
+    "route_clockwise": true,
+    "route_widths": [
+     7
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D4",
+   "id": "C0162",
+   "plaintext": "SPORTGREWININTERESTMOMENTLYSOONTOMSAIDTHATTHEYWEREINTERFERINGWITHEACHOTHERANDNEITHERGETTINGTHEFUL",
+   "ranking": [
+    "D4",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": 2.374,
+    "D2": -16.412,
+    "D3": -3.175,
+    "D4": 16.874,
+    "O3": -0.256
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0163",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.787,
+    "D2": -14.895,
+    "D3": -2.34,
+    "O3": -1.228
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0164",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.198,
+    "D2": -17.214,
+    "D3": -4.225,
+    "O3": -0.086
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0165",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.189,
+    "D2": -12.97,
+    "D3": -2.562,
+    "O3": 0.732
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 32,
+    "mode": "BEAU",
+    "primer": "LACKEYSPLUGSFLOWINGEMPIAFTMBPOST"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0166",
+   "plaintext": "TOCONVEYTHESTILLNESSOFITALLTHESOUNDSOFMANTHEBLEATINGOFSHEEPTHECRIESOFBIRDSTHEHUMOFINSECTSTHESTIRT",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.545,
+    "D2": -13.412,
+    "D3": -2.97,
+    "O3": 18.411
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0167",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.371,
+    "D2": -11.62,
+    "D3": -3.945,
+    "O3": -0.81
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0168",
+   "ranking": [
+    "D1",
+    "D3",
+    "O3"
+   ],
+   "z": {
+    "D1": -0.652,
+    "D2": -13.124,
+    "D3": -1.165,
+    "O3": -1.877
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0169",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.221,
+    "D2": -7.917,
+    "D3": -3.035,
+    "O3": -1.124
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0170",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.971,
+    "D2": -12.512,
+    "D3": -2.456,
+    "O3": -0.285
+   }
+  },
+  {
+   "claim": {
+    "clockwise": false,
+    "family": "D2",
+    "widths": [
+     6,
+     12
+    ]
+   },
+   "confidence": 0.9998,
+   "family": "D2",
+   "id": "C0171",
+   "plaintext": "ENDATTHENECKANDCHEEKTHEREWASNOTTHEFAINTESTSUGGESTIONOFITONTHEFACEANDTHEIREARSWERESINGULARLYMINUTE",
+   "ranking": [
+    "D2",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": 1.334,
+    "D2": 11.219,
+    "O3": 0.559
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0172",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.994,
+    "D2": -17.461,
+    "D3": -2.953,
+    "O3": -2.497
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0173",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.554,
+    "D2": -16.903,
+    "D3": -1.987,
+    "O3": -0.442
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D1",
+    "keyword": "AOYANLMYC",
+    "mode": "VIG",
+    "omit_index": 13,
+    "plaintext_full": "ANDVENTTHEREAANDLOEKEDBUTITMUSTHAVEVALLENSJORTORGONETOEVARSOHETRIEDTVIZEMORETHELASTREPETITIONVASSU"
+   },
+   "confidence": 0.9868,
+   "family": "D1",
+   "id": "C0174",
+   "plaintext": "ANDVENTTHEREANDLOEKEDBUTITMUSTHAVEVALLENSJORTORGONETOEVARSOHETRIEDTVIZEMORETHELASTREPETITIONVASSU",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 8.439,
+    "D2": -13.769,
+    "D3": -2.406,
+    "O3": -1.483
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0175",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.328,
+    "D2": -14.253,
+    "D3": -2.61,
+    "O3": 0.202
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0176",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.032,
+    "D2": -15.435,
+    "D3": -3.691,
+    "O3": -0.412
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0177",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.454,
+    "D2": -14.791,
+    "D3": -4.329,
+    "O3": -0.719
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0178",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -4.234,
+    "D2": -14.772,
+    "D3": -3.31,
+    "O3": -1.095
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": true,
+    "family": "D3",
+    "keyword": "UGOZMSP",
+    "mode": "VIG",
+    "widths": [
+     23,
+     11
+    ]
+   },
+   "confidence": 0.9999,
+   "family": "D3",
+   "id": "C0179",
+   "plaintext": "THINBLUEPETALSOFFLAMETHEYSEEMEDRIMMEDWITHWHITEFIREHETURNEDTHEMOUTANDHAVINGTHROWNHISHATANDCAPEONTH",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.952,
+    "D2": -14.509,
+    "D3": 11.533,
+    "O3": -1.256
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0180",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.027,
+    "D2": -11.023,
+    "D3": -1.47,
+    "O3": -2.036
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0181",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.622,
+    "D2": -13.245,
+    "D3": -3.164,
+    "O3": -0.003
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     16,
+     22
+    ]
+   },
+   "confidence": 0.9787,
+   "family": "D2",
+   "id": "C0182",
+   "plaintext": "BEENGOTINBUTNOTENOUGHFORTHECAPQAINSFANCYANDHESHOOKHISHEADOVERITANDTOLDUSWEMUSTGETBACKTOTHISTOMORR",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -0.84,
+    "D2": 8.055,
+    "O3": -0.527
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0183",
+   "ranking": [
+    "D1",
+    "D3",
+    "O3"
+   ],
+   "z": {
+    "D1": -1.6,
+    "D2": -15.887,
+    "D3": -2.142,
+    "O3": -2.441
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0184",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.725,
+    "D2": -14.777,
+    "D3": -2.271,
+    "O3": -1.767
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0185",
+   "ranking": [
+    "D4",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.775,
+    "D2": -13.708,
+    "D3": -3.705,
+    "D4": -0.78,
+    "O3": -2.172
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0186",
+   "ranking": [
+    "O3",
+    "D4",
+    "D3"
+   ],
+   "z": {
+    "D1": -4.394,
+    "D2": -16.369,
+    "D3": -3.654,
+    "D4": -1.846,
+    "O3": -0.063
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D4",
+    "keyword": "FORDS",
+    "mode": "BEAU",
+    "route_clockwise": true,
+    "route_widths": [
+     18
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D4",
+   "id": "C0187",
+   "plaintext": "YOULATERTHATEVENTHEPROCESSESOFPUTREFACTIONANDDECAYHADBEENPROFOUNDLYAFFECTEDBYTHESECHANGESSOCIALTR",
+   "ranking": [
+    "D4",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.523,
+    "D2": -19.495,
+    "D3": -3.021,
+    "D4": 15.238,
+    "O3": 0.568
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D4",
+    "keyword": "HAZARDOUS",
+    "mode": "VIG",
+    "route_clockwise": false,
+    "route_widths": [
+     9
+    ]
+   },
+   "confidence": 0.9994,
+   "family": "D4",
+   "id": "C0188",
+   "plaintext": "IWASVIOLENTLYTUGGEDBACKWARDILITMYLASTMATCHANDITINCONTINENTLYWENTOUTBUTIHADMYHANDONTHECLIMBINGBARS",
+   "ranking": [
+    "D4",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.806,
+    "D2": -15.122,
+    "D3": -3.443,
+    "D4": 10.446,
+    "O3": -0.984
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "WORD",
+    "alphabet_word": "SPOILING",
+    "family": "D1",
+    "keyword": "FIBROMATOSIS",
+    "mode": "BEAU"
+   },
+   "confidence": 0.9999,
+   "family": "D1",
+   "id": "C0189",
+   "plaintext": "DETAILSOFWHICHIWELLREMEMBEREDSITTINGBYTHEFIREINTHEHOUSEKEEPERSROOMIAPPROACHEDTHATISLANDINMYFANCYF",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 11.748,
+    "D2": -13.196,
+    "D3": -1.674,
+    "O3": -0.171
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "ZIBEAJQ",
+    "mode": "VIG"
+   },
+   "confidence": 0.9997,
+   "family": "D1",
+   "id": "C0190",
+   "plaintext": "OUTCRYIFIHADBELIEVEDMYEYESBUTIDIDNTBELIEVETHEMATFIRSTTHETHINGSEEMEDSOIMPOSSIBLETHEFACTISIWASCOMPL",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 10.91,
+    "D2": -13.938,
+    "D3": -4.585,
+    "O3": -0.16
+   }
+  },
+  {
+   "claim": {
+    "clockwise": false,
+    "family": "D2",
+    "widths": [
+     9,
+     9
+    ]
+   },
+   "confidence": 0.9921,
+   "family": "D2",
+   "id": "C0191",
+   "plaintext": "DAYTHREEMILESBELOWTOWNTHEFERRYBOATSTOPPEDATTHEMOUTHOFAWOODYHOLLOWANDTIEDUPTHECROWDSWARMEDASHOREAN",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -0.315,
+    "D2": 8.829,
+    "O3": 0.565
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     6,
+     10
+    ]
+   },
+   "confidence": 0.9964,
+   "family": "D2",
+   "id": "C0192",
+   "plaintext": "CRUELTYHASITSPLACETHATHEUSEDTOREADTHELATTERPARTOFTHEBOOKWITHITSRYALLYTRAGICIFSOMEWHATOVEREMPHASIZ",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -0.542,
+    "D2": 9.368,
+    "O3": -0.364
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0193",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -4.2,
+    "D2": -13.489,
+    "D3": -3.257,
+    "O3": 1.584
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0194",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.184,
+    "D2": -12.357,
+    "D3": -2.303,
+    "O3": -1.583
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0195",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.888,
+    "D2": -17.973,
+    "D3": -4.477,
+    "O3": -0.373
+   }
+  },
+  {
+   "claim": {
+    "clockwise": false,
+    "family": "D2",
+    "widths": [
+     5,
+     22
+    ]
+   },
+   "confidence": 0.9992,
+   "family": "D2",
+   "id": "C0196",
+   "plaintext": "METHERIGHTBUNDLEIRATHERSUSPECTHEWANTEDBETOTAKECAREOFANOTHERBATCHOFHISPAPERSWHICHAFTERHISDEATHISAW",
+   "ranking": [
+    "D2",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": 0.232,
+    "D2": 10.29,
+    "O3": -0.177
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D4",
+    "keyword": "WRITER",
+    "mode": "BEAU",
+    "route_clockwise": false,
+    "route_widths": [
+     22,
+     24
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D4",
+   "id": "C0197",
+   "plaintext": "ENVIRONMENTISAPERFECTMECHANISMNATURENEVERAPPEALSTOINTELLIGENCEUNTILHABITANDINSTINCTAREUSELESSTHER",
+   "ranking": [
+    "D4",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.012,
+    "D2": -9.289,
+    "D3": -2.616,
+    "D4": 12.555,
+    "O3": -0.928
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0198",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.956,
+    "D2": -12.144,
+    "D3": -3.241,
+    "O3": 1.096
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0199",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.966,
+    "D2": -11.576,
+    "D3": -2.567,
+    "O3": 0.591
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0200",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.242,
+    "D2": -13.156,
+    "D3": -3.96,
+    "O3": 0.645
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": false,
+    "family": "D3",
+    "keyword": "ROTH",
+    "mode": "BEAU",
+    "widths": [
+     18,
+     9
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D3",
+   "id": "C0201",
+   "plaintext": "GRAVELYSTOPISOMETIMESTHINKHARRYTHATTHEREAREONLYTWOERASANYIMPORTANCEINWORLDSHISTORYSTOPFIRSTISAPPE",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.524,
+    "D2": -13.978,
+    "D3": 12.081,
+    "O3": -0.166
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     4,
+     5
+    ]
+   },
+   "confidence": 0.9971,
+   "family": "D2",
+   "id": "C0202",
+   "plaintext": "COMMONSMOULDERINGINPLACESANDWITHFEWDARKDIMLYSEENOBJECTSLYINGINCONTORTEDATTITUDESHEREANDTHERESTOPH",
+   "ranking": [
+    "D2",
+    "D4",
+    "O3"
+   ],
+   "z": {
+    "D1": -1.623,
+    "D2": 9.512,
+    "D4": 0.963,
+    "O3": -0.302
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0203",
+   "ranking": [
+    "D3",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": -2.684,
+    "D2": -10.345,
+    "D3": -2.468,
+    "O3": -3.224
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0204",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.051,
+    "D2": -11.663,
+    "D3": -3.328,
+    "O3": -1.349
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 33,
+    "mode": "VIG",
+    "primer": "ACNEBLUSHESSAFEGUARDLECHBASALCHAM"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0205",
+   "plaintext": "ORKEYHOLESBUTPOSSIBLYTHEPANELSIFTHEYWEREDOORSASISUPPOSEDOPENEDFROMWITHINONETHINGWASCLEARENOUGHTOM",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.863,
+    "D2": -14.25,
+    "D3": -2.316,
+    "O3": 20.646
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0206",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.176,
+    "D2": -11.658,
+    "D3": -1.53,
+    "O3": -1.313
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0207",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -4.109,
+    "D2": -14.282,
+    "D3": -4.628,
+    "O3": -2.145
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D4",
+    "keyword": "CAPITALIST",
+    "mode": "BEAU",
+    "route_clockwise": false,
+    "route_widths": [
+     23
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D4",
+   "id": "C0208",
+   "plaintext": "SIBYLVANEFORYOUWITHOUTHERYOUWOULDHAVEBEENINCOMPLETETHANKSBASILANSWEREDDORIANGRAYPRESSINGHISHANDIK",
+   "ranking": [
+    "D4",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": -0.884,
+    "D2": -11.323,
+    "D3": -3.788,
+    "D4": 12.447,
+    "O3": -1.424
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0209",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.191,
+    "D2": -12.241,
+    "D3": -2.024,
+    "O3": -0.737
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 33,
+    "mode": "VARB",
+    "primer": "OZMAKEAPETHETZINCXHNEFXFEURISYEND"
+   },
+   "confidence": 0.9069,
+   "family": "O3",
+   "id": "C0210",
+   "plaintext": "IUSVAROQUEINLORDHENRYPUTTINGHISHANFMTDAISYDSSHOULDERANDSMILINGASHESOMELYCASLETUSSITDOWNANDTRYWHAT",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.789,
+    "D2": -12.533,
+    "D3": -3.667,
+    "O3": 6.643
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0211",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.693,
+    "D2": -14.237,
+    "D3": -3.872,
+    "O3": -0.409
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "O3",
+    "lag": 33,
+    "mode": "VARB",
+    "primer": "ACADEMYTUBULARJAWCLOSURESOAMISSLA"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0212",
+   "plaintext": "EXCEPTFORTHEPALEGLOWFROMTHEHENDLINGMACHINEANDTHEBARSANDPATCHESOFWHITEMOONLIGHTTHEPITWASINDARKNESS",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -0.509,
+    "D2": -10.46,
+    "D3": -3.441,
+    "O3": 22.432
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "clockwise": true,
+    "family": "D3",
+    "keyword": "GODLY",
+    "mode": "VIG",
+    "widths": [
+     4,
+     12
+    ]
+   },
+   "confidence": 0.9106,
+   "family": "D3",
+   "id": "C0213",
+   "plaintext": "BITHOPESILVERIFWEBOTHGETALIVEOUTTHISWOLFTRAPILLDOMYBESTTOSAVEYOUSHORTPERJURYSTOPSILVERSFACEWASRAD",
+   "ranking": [
+    "D3",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": -1.158,
+    "D2": -16.347,
+    "D3": 6.689,
+    "O3": -1.298
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0214",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.967,
+    "D2": -11.197,
+    "D3": -2.79,
+    "O3": -1.718
+   }
+  },
+  {
+   "claim": {
+    "clockwise": false,
+    "family": "D2",
+    "widths": [
+     4,
+     12
+    ]
+   },
+   "confidence": 0.9877,
+   "family": "D2",
+   "id": "C0215",
+   "plaintext": "FORASHIPISHOULDTHINKTHEHARDESTWORKONEARTHBUTTIMEBUTAFTERABITIDIDGETTIREDOFRESTIIGTHENIBEGANTOLOOK",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -0.261,
+    "D2": 8.497,
+    "O3": 0.841
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0216",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.767,
+    "D2": -9.605,
+    "D3": -2.973,
+    "O3": 1.059
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "WORD",
+    "alphabet_word": "INAUDIBLE",
+    "family": "D1",
+    "keyword": "DUPE",
+    "mode": "VIG"
+   },
+   "confidence": 1.0,
+   "family": "D1",
+   "id": "C0217",
+   "plaintext": "WOMENANDCHILDRENTHROUGHTHEBUSHANDTHEYHADNEVERRETURNEDWHATBECAMEOFTHEHENSIDONTKNOWEITHERISHOULDTHI",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 15.258,
+    "D2": -14.711,
+    "D3": -1.749,
+    "O3": 0.608
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0218",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.572,
+    "D2": -10.434,
+    "D3": -3.509,
+    "O3": -0.797
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": true,
+    "family": "D3",
+    "keyword": "CYGNE",
+    "mode": "VIG",
+    "widths": [
+     24,
+     19
+    ]
+   },
+   "confidence": 0.9999,
+   "family": "D3",
+   "id": "C0219",
+   "plaintext": "SEENDAYBREAKTHATWASWHATITWASTHOUGHTITOHAVETHECAPTAINWOUNDEDANDAGAINIBLAMEDMYSELFSHARPLYFORLEAVING",
+   "ranking": [
+    "D3",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": -1.59,
+    "D2": -12.046,
+    "D3": 11.299,
+    "O3": -2.682
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0220",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.711,
+    "D2": -12.047,
+    "D3": -1.048,
+    "O3": -0.815
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D4",
+    "keyword": "ENTREAT",
+    "mode": "VIG",
+    "route_clockwise": true,
+    "route_widths": [
+     23,
+     17
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D4",
+   "id": "C0221",
+   "plaintext": "OTHERSKNEWOFTHEMSOMETHINGMUSTREMAINHISWORDSATLEASTHAVENOTDIEDHISWORDSWILLREMAINISAIDANDHISEXAMPLE",
+   "ranking": [
+    "D4",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.154,
+    "D2": -9.785,
+    "D3": -2.496,
+    "D4": 14.728,
+    "O3": -0.691
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0222",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.183,
+    "D2": -13.767,
+    "D3": -1.872,
+    "O3": -0.55
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D4",
+    "keyword": "KGAPSVC",
+    "mode": "VIG",
+    "route_clockwise": false,
+    "route_widths": [
+     14
+    ]
+   },
+   "confidence": 0.9986,
+   "family": "D4",
+   "id": "C0223",
+   "plaintext": "IASKEDYOUWHENWEWEREINTHEGARDENTHISMORNINGIHAVEFORGOTTENITITRUSTYOUIWISHICOULDTRUSTMYSELFSAIDLORDH",
+   "ranking": [
+    "D4",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.929,
+    "D2": -9.703,
+    "D3": -4.76,
+    "D4": 9.979,
+    "O3": 0.38
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     23,
+     17
+    ]
+   },
+   "confidence": 0.9561,
+   "family": "D2",
+   "id": "C0224",
+   "plaintext": "DONOWANDTHENHARRYEXCEPTINAMERICAREJOINEDLORDHENRYLANGUIDLYBUTIDIDNTSAYHEWASMKRRIEDISAIDHEWASENGAG",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": 0.26,
+    "D2": 7.415,
+    "O3": 1.329
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0225",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.417,
+    "D2": -8.597,
+    "D3": -2.504,
+    "O3": -2.105
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0226",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.861,
+    "D2": -18.492,
+    "D3": -2.254,
+    "O3": -1.261
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0227",
+   "ranking": [
+    "D4",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.32,
+    "D2": -10.512,
+    "D3": -1.841,
+    "D4": -0.12,
+    "O3": -1.813
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0228",
+   "ranking": [
+    "D1",
+    "D2",
+    "D3"
+   ],
+   "z": {
+    "D1": 2.073,
+    "D2": 1.526,
+    "D3": 0.624,
+    "O3": -0.642
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "WORD",
+    "alphabet_word": "INFECTION",
+    "family": "D1",
+    "keyword": "AVBIGA",
+    "mode": "VIG"
+   },
+   "confidence": 0.9727,
+   "family": "D1",
+   "id": "C0229",
+   "plaintext": "LIFEFORASHEWASNEWTOTHEWORKIHADAHUNDREDOPPORTUNITIESOFSETTINGHIMRIGHTANDPUTTINGHIMDONVLNGSAALYMPLU",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 7.844,
+    "D2": -12.506,
+    "D3": -2.37,
+    "O3": -1.546
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0230",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.813,
+    "D2": -11.869,
+    "D3": -2.044,
+    "O3": -1.708
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0231",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.097,
+    "D2": -12.744,
+    "D3": -3.793,
+    "O3": -1.34
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0232",
+   "ranking": [
+    "D4",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.528,
+    "D2": -16.044,
+    "D3": -1.523,
+    "D4": -0.148,
+    "O3": -0.766
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D1",
+    "keyword": "LWJOANWNHPC",
+    "mode": "VIG"
+   },
+   "confidence": 1.0,
+   "family": "D1",
+   "id": "C0233",
+   "plaintext": "THEPEOPLEWERECOMINGOUTOFTHEIRHOUSESASTONISHEDHOWAREWETOGETTOLEATHERHEADSHESAIDDOWNTHEHILLISAWABEV",
+   "ranking": [
+    "D1",
+    "D3",
+    "O3"
+   ],
+   "z": {
+    "D1": 13.984,
+    "D2": -12.399,
+    "D3": -0.733,
+    "O3": -1.46
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D4",
+    "keyword": "RASGULYAY",
+    "mode": "BEAU",
+    "route_clockwise": true,
+    "route_widths": [
+     22,
+     12
+    ]
+   },
+   "confidence": 0.9813,
+   "family": "D4",
+   "id": "C0234",
+   "plaintext": "ITGAVEHIMAVEIRDLIJVORAZIOUSASPEKTASTHOUGHHEHADVANTEDTOSVALLOVALLTHEAIRALLTHEEARTHALLTHEMENBEFOREH",
+   "ranking": [
+    "D4",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -4.519,
+    "D2": -10.927,
+    "D3": -4.571,
+    "D4": 8.165,
+    "O3": -1.091
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0235",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.249,
+    "D2": -11.035,
+    "D3": -3.567,
+    "O3": -1.555
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D4",
+    "keyword": "FSNXSYAHWX",
+    "mode": "VIG",
+    "route_clockwise": true,
+    "route_widths": [
+     12,
+     13
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D4",
+   "id": "C0236",
+   "plaintext": "THEMASTDOYOUMEANHEDRINKSCRIEDTHESQUIRENOSIRREPLIEDTHECAPTAINONLYTHATHESTOOFAMILIARWELLNOWANDTHESH",
+   "ranking": [
+    "D4",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.296,
+    "D2": -11.648,
+    "D3": -2.08,
+    "D4": 12.4,
+    "O3": -0.25
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0237",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.638,
+    "D2": -12.941,
+    "D3": -1.887,
+    "O3": 0.027
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0238",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.231,
+    "D2": -8.889,
+    "D3": -2.764,
+    "O3": 0.542
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0239",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.333,
+    "D2": -13.646,
+    "D3": -3.623,
+    "O3": 0.2
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0240",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.476,
+    "D2": -10.801,
+    "D3": -3.618,
+    "O3": -0.469
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 27,
+    "mode": "BEAU",
+    "primer": "UGHHAHASNDOCKYARDMINEGASESZ"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0241",
+   "plaintext": "PORCELAINANDTHEPOLISHEDGLEAMOFITSWALLSCAMEBACKTOMYMEMORYANDINTHEEVENINGTAKINGWEENALIKEACHILDUPONM",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.606,
+    "D2": -14.895,
+    "D3": -1.995,
+    "O3": 18.833
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "clockwise": false,
+    "family": "D3",
+    "keyword": "ZIVELOCNVIJ",
+    "mode": "VIG",
+    "widths": [
+     5,
+     11
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D3",
+   "id": "C0242",
+   "plaintext": "PASTUPONTHELOWERREACHESOFTHETHAMESTHETIDALCURRENTRUNSTOANDFROINITSUNCEASINGSERVICECROWDEDWITHMEMO",
+   "ranking": [
+    "D3",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": -1.156,
+    "D2": -11.279,
+    "D3": 12.368,
+    "O3": -1.867
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0243",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 1.935,
+    "D2": -12.776,
+    "D3": -2.894,
+    "O3": -1.756
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0244",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.832,
+    "D2": -18.463,
+    "D3": -4.536,
+    "O3": -1.029
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0245",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.939,
+    "D2": -11.832,
+    "D3": -3.13,
+    "O3": -0.411
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     12,
+     16
+    ]
+   },
+   "confidence": 0.9989,
+   "family": "D2",
+   "id": "C0246",
+   "plaintext": "CERTAINCOLOURSHAVESAIDOFANEWMANNERIFINDHIMINTHECURVESOFCERTAINLINESINTHELOVELINESSANDSUBTLETIESOF",
+   "ranking": [
+    "D2",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": 0.991,
+    "D2": 10.111,
+    "O3": -0.599
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 30,
+    "mode": "VARB",
+    "primer": "KADINASHESSUSANSEPTICFLEXINGSA"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0247",
+   "plaintext": "OFTHEWOODSWHEREYOUKNOWTHERESASPUNKWATERSTUMPANDJUSTASITSMIDNIGHTYOUBACKUPAGAINSTTHESTUMPANDJAMYOU",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -4.484,
+    "D2": -12.955,
+    "D3": -4.532,
+    "O3": 18.549
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0248",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 0.44,
+    "D2": -0.95,
+    "D3": -0.762,
+    "O3": -0.507
+   }
+  },
+  {
+   "claim": {
+    "clockwise": false,
+    "family": "D2",
+    "widths": [
+     4,
+     14
+    ]
+   },
+   "confidence": 0.9783,
+   "family": "D2",
+   "id": "C0249",
+   "plaintext": "OFCITIESTHOSEWHOHAVEONLYSEENLONDONVEILEDINHERSOMBREROBESOFSMOKECANSCARCELYIMAGINETHENAKEDCLEARNES",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": 0.44,
+    "D2": 8.042,
+    "O3": 2.011
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0250",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.512,
+    "D2": -15.368,
+    "D3": -3.851,
+    "O3": -1.668
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "EALOZNMCI",
+    "mode": "VIG"
+   },
+   "confidence": 0.9988,
+   "family": "D1",
+   "id": "C0251",
+   "plaintext": "INTHEREBUTISITNOTSOMEHOAXISAIDDOIOUREALLYTRAVELTHROUGHTIMEREALLYANDTRULYIDOANDHELOOKEDFRANKLYINTO",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 10.09,
+    "D2": -17.35,
+    "D3": -1.862,
+    "O3": -0.776
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0252",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.858,
+    "D2": -13.237,
+    "D3": -3.616,
+    "O3": -1.589
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0253",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.842,
+    "D2": -13.526,
+    "D3": -2.036,
+    "O3": -0.384
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0254",
+   "ranking": [
+    "D4",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.06,
+    "D2": -12.115,
+    "D3": -3.55,
+    "D4": -0.449,
+    "O3": -0.825
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     24,
+     20
+    ]
+   },
+   "confidence": 0.9641,
+   "family": "D2",
+   "id": "C0255",
+   "plaintext": "ANDDOINGEVERYTHINGAFELLERSTOLDNOTTODOIMIGHTABEENGOODLIKESIDIFIDATRIEDBUTNOIWOULDNIOFCOURSEBUTIFEV",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -0.773,
+    "D2": 7.601,
+    "O3": -0.532
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D4",
+    "keyword": "TACKING",
+    "mode": "BEAU",
+    "route_clockwise": false,
+    "route_widths": [
+     7,
+     11
+    ]
+   },
+   "confidence": 0.9999,
+   "family": "D4",
+   "id": "C0256",
+   "plaintext": "THISQUARRELWASSAVINGUSFORWHILEITWASSTILLRAGINGANOTHERSOUNDCAMEFROMTOPHILLONSIDEHAMLETTRAMPHORSESG",
+   "ranking": [
+    "D4",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.835,
+    "D2": -13.937,
+    "D3": -2.836,
+    "D4": 11.266,
+    "O3": -1.216
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0257",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.403,
+    "D2": -14.176,
+    "D3": -2.428,
+    "O3": 1.948
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0258",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.71,
+    "D2": -11.41,
+    "D3": -3.611,
+    "O3": -1.799
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     7,
+     10
+    ]
+   },
+   "confidence": 0.9949,
+   "family": "D2",
+   "id": "C0259",
+   "plaintext": "BEGANQUIETLYMOVINGNORTHWARDANDINAFEWSTEPSHADPUTTHEHOLLOWBETWEENUSTWOANDTHEOTHERFIVETHENHELOOKEDAT",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -0.79,
+    "D2": 9.132,
+    "O3": 0.25
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0260",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.139,
+    "D2": -11.988,
+    "D3": -3.6,
+    "O3": 0.503
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0261",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.236,
+    "D2": -14.234,
+    "D3": -2.809,
+    "O3": -1.498
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0262",
+   "ranking": [
+    "O3",
+    "D1",
+    "D2"
+   ],
+   "z": {
+    "D1": -1.19,
+    "D2": -1.545,
+    "D3": -2.207,
+    "O3": -0.237
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D4",
+    "keyword": "LMLGPSIHI",
+    "mode": "VIG",
+    "route_clockwise": true,
+    "route_widths": [
+     16,
+     4
+    ]
+   },
+   "confidence": 0.5096,
+   "family": "D4",
+   "id": "C0263",
+   "plaintext": "VEEKORILLTANJOUSJEVASSOOVERKOMEBIJTHESPLENDOROFHISAKHIEVEMENTTHATSJETOEKHIMINTOTHEKLOSETANDSELEKT",
+   "ranking": [
+    "D4",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.755,
+    "D2": -15.945,
+    "D3": -1.28,
+    "D4": 4.048,
+    "O3": -0.923
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0264",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.295,
+    "D2": -7.605,
+    "D3": -4.274,
+    "O3": -0.924
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0265",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.809,
+    "D2": -15.01,
+    "D3": -3.786,
+    "O3": -0.721
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 32,
+    "mode": "VIG",
+    "primer": "FLAGELLALUXURIESSOWNCASTANETSWAR"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0266",
+   "plaintext": "INTHEDIMNESSIALMOSTWALKEDINTOALITTLERIVERTHISIWADEDANDWENTUPTHEOPPOSITESIDEOFTHEVALLEYPASTANUMBER",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.195,
+    "D2": -14.639,
+    "D3": -2.709,
+    "O3": 23.362
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0267",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.598,
+    "D2": -13.073,
+    "D3": -4.474,
+    "O3": -0.895
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0268",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.22,
+    "D2": -9.252,
+    "D3": -0.77,
+    "O3": -0.87
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0269",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.821,
+    "D2": -14.846,
+    "D3": -3.286,
+    "O3": 0.18
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0270",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.169,
+    "D2": -17.294,
+    "D3": -1.065,
+    "O3": -1.048
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0271",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.423,
+    "D2": -14.428,
+    "D3": -3.917,
+    "O3": 0.526
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0272",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.293,
+    "D2": -11.602,
+    "D3": -2.367,
+    "O3": -0.935
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0273",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.77,
+    "D2": -10.694,
+    "D3": -2.548,
+    "O3": -0.532
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 31,
+    "mode": "VIG",
+    "primer": "ACCIDENTORDLESSERPESYEDESIGNEDW"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0274",
+   "plaintext": "CORNERWHEREHEHADMETRAPPEDWITHALLTHEDECKTODODGEABOUTJUSTFORWARDOFTHEMAINMASTISTOPPEDDREWAPISTOLFRO",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -0.084,
+    "D2": -12.948,
+    "D3": -2.723,
+    "O3": 21.51
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     6,
+     18
+    ]
+   },
+   "confidence": 0.9973,
+   "family": "D2",
+   "id": "C0275",
+   "plaintext": "SEASONALLTHETIMEIWASTHEREAFLOURYTHINGINATHREESIDEDHUSKWASESPECIALLYGOODANDIMADEITMYSTAPLEATFIRSTI",
+   "ranking": [
+    "D2",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": 1.978,
+    "D2": 9.567,
+    "O3": -0.215
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     24,
+     21
+    ]
+   },
+   "confidence": 0.9044,
+   "family": "D2",
+   "id": "C0276",
+   "plaintext": "ITUNSOUNDMETHODWITHOUTDOUBTHEEXCLAIMEDHOTLYDONTYOUNOMETHODATALLIMURMUREDAFTERAWHILEEXACTLYHEEXULT",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -0.749,
+    "D2": 6.614,
+    "O3": -0.417
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0277",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.914,
+    "D2": -12.201,
+    "D3": -2.288,
+    "O3": 0.362
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "clockwise": false,
+    "family": "D3",
+    "keyword": "TAPPED",
+    "mode": "VIG",
+    "widths": [
+     7,
+     11
+    ]
+   },
+   "confidence": 0.8653,
+   "family": "D3",
+   "id": "C0278",
+   "plaintext": "SLANTINGANDVLUTTERINGUPINTOTHESKIJANDZIRKLINGDISAPPEAROVERSOMELOVHILLOKSBEIJONDTHESOUNDOFITSVOIZE",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.996,
+    "D2": -16.002,
+    "D3": 6.209,
+    "O3": -0.173
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "UNOBTRUSIVE",
+    "mode": "BEAU"
+   },
+   "confidence": 0.9968,
+   "family": "D1",
+   "id": "C0279",
+   "plaintext": "THESHADEOFANEIGHBORINGELMTORESTANDHAVEASMOKEILIKETHISSAIDTOMSODOISAYHUCKIFWEFINDATREASUREHEREWHAT",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 9.45,
+    "D2": -13.061,
+    "D3": -1.493,
+    "O3": -1.152
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0280",
+   "ranking": [
+    "O3",
+    "D4",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.714,
+    "D2": -15.203,
+    "D3": -2.592,
+    "D4": -1.074,
+    "O3": -0.996
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0281",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.225,
+    "D2": -15.337,
+    "D3": -3.239,
+    "O3": -0.027
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "WORD",
+    "alphabet_word": "TREPHINED",
+    "family": "D1",
+    "keyword": "ROWS",
+    "mode": "BEAU"
+   },
+   "confidence": 1.0,
+   "family": "D1",
+   "id": "C0282",
+   "plaintext": "THEPOSSIBILITIESITPRESENTEDEVENMYPREOCCUPATIONABOUTTHETIMEMACHINERECEDEDALITTLEFROMMYMINDTOJUDGEF",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 12.275,
+    "D2": -12.472,
+    "D3": -2.6,
+    "O3": -0.811
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0283",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -0.083,
+    "D2": -14.302,
+    "D3": -4.334,
+    "O3": -2.065
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": false,
+    "family": "D3",
+    "keyword": "ERROR",
+    "mode": "BEAU",
+    "widths": [
+     6,
+     11
+    ]
+   },
+   "confidence": 0.9999,
+   "family": "D3",
+   "id": "C0284",
+   "plaintext": "BEENSEENATHIGHGATEANDEVENITWASSAIDATNEASDENBUTTHEYDIDNOTCOMEINTOMYBROTHERSVIEWUNTILTHEMORROWTHATD",
+   "ranking": [
+    "D3",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": -0.785,
+    "D2": -13.118,
+    "D3": 11.462,
+    "O3": -0.816
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0285",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.631,
+    "D2": -15.322,
+    "D3": -3.506,
+    "O3": -1.076
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D1",
+    "keyword": "DESTROYED",
+    "mode": "VIG"
+   },
+   "confidence": 0.9999,
+   "family": "D1",
+   "id": "C0286",
+   "plaintext": "THEOTHERSMYTEMPERGOTTHEBETTEROFMEINTHREESTRIDESIWASAFTERHIMHADHIMBYTHNLOOSEPARTOFHISROBEROUNDTHEN",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 11.232,
+    "D2": -17.493,
+    "D3": -1.227,
+    "O3": -0.508
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0287",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.696,
+    "D2": -10.386,
+    "D3": -3.194,
+    "O3": 1.085
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "WZUJEGEUQOQ",
+    "mode": "VIG"
+   },
+   "confidence": 0.9997,
+   "family": "D1",
+   "id": "C0288",
+   "plaintext": "TOMETHANMODELORSITTERSTOPIWONTTELLYOUTHATIAMDISSATISFIEDWITHWHATIHAVEDONEHIMORTHATHISBEAUTYISSUCH",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 10.931,
+    "D2": -13.476,
+    "D3": -1.103,
+    "O3": -0.427
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0289",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.002,
+    "D2": -13.823,
+    "D3": -2.254,
+    "O3": -1.327
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": false,
+    "family": "D3",
+    "keyword": "EYLAU",
+    "mode": "BEAU",
+    "widths": [
+     24,
+     4
+    ]
+   },
+   "confidence": 0.9999,
+   "family": "D3",
+   "id": "C0290",
+   "plaintext": "SAWALITTLEREDSPARKGODRIFTINGACROSSAGAPOFSTARLIGHTBETWEENTHEBRANCHESANDVANISHANDATTHATIUNDERSTOODT",
+   "ranking": [
+    "D3",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": -2.279,
+    "D2": -10.593,
+    "D3": 11.287,
+    "O3": -2.875
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0291",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -4.044,
+    "D2": -13.16,
+    "D3": -2.728,
+    "O3": -0.478
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0292",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.481,
+    "D2": -14.138,
+    "D3": -1.769,
+    "O3": -1.346
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0293",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.005,
+    "D2": -13.04,
+    "D3": -2.766,
+    "O3": -0.642
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D4",
+    "keyword": "DISREPUTABLE",
+    "mode": "BEAU",
+    "route_clockwise": false,
+    "route_widths": [
+     13
+    ]
+   },
+   "confidence": 0.9999,
+   "family": "D4",
+   "id": "C0294",
+   "plaintext": "FORSOMEREASONFILLEDTHOSESAVAGESWITHUNRESTRAINEDGRIEFTHEDANGERIFANYIEXPOUNDEDWASFROMOURPROXIMITYTO",
+   "ranking": [
+    "D4",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.104,
+    "D2": -13.551,
+    "D3": -4.393,
+    "D4": 11.739,
+    "O3": -0.894
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0295",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.216,
+    "D2": -14.553,
+    "D3": -3.169,
+    "O3": -1.949
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "O3",
+    "lag": 31,
+    "mode": "BEAU",
+    "primer": "DEFTLYDOFFEDDISPREVENTSSCOWHELP"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0296",
+   "plaintext": "TOARTANDTOEROTICISMANDTHENCOMELANGUORANDDECAYEVENTHISARTISTICIMPETUSWOULDATLASTDIEAWAYHADALMOSTDI",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.435,
+    "D2": -12.894,
+    "D3": -4.28,
+    "O3": 16.028
+   }
+  },
+  {
+   "claim": {
+    "clockwise": false,
+    "family": "D2",
+    "widths": [
+     18,
+     13
+    ]
+   },
+   "confidence": 0.9984,
+   "family": "D2",
+   "id": "C0297",
+   "plaintext": "TKNOWWHATHASHAPPENEDHELOOKEDATMEDOUBTFULLYTHENSTARTEDANDLOOKEDWITHACHANGEDEXPRESSIONIVENOWISHTOST",
+   "ranking": [
+    "D2",
+    "O3",
+    "D4"
+   ],
+   "z": {
+    "D1": -1.836,
+    "D2": 9.885,
+    "D4": 0.391,
+    "O3": 2.222
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0298",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.251,
+    "D2": -13.667,
+    "D3": -2.871,
+    "O3": -1.016
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0299",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.593,
+    "D2": -11.035,
+    "D3": -3.443,
+    "O3": -0.52
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "clockwise": true,
+    "family": "D3",
+    "keyword": "CHILDLIKE",
+    "mode": "VIG",
+    "widths": [
+     13,
+     23
+    ]
+   },
+   "confidence": 0.9996,
+   "family": "D3",
+   "id": "C0300",
+   "plaintext": "INMYPOCKETFORTHEMATCHBOXANDITHADGONETHENTHEYGRIPPEDANDCLOSEDWITHMEAGAININAMOMENTIKNEWWHATHADHAPPE",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.413,
+    "D2": -15.538,
+    "D3": 10.749,
+    "O3": -1.105
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D4",
+    "keyword": "ZPAOWPWIIPC",
+    "mode": "VIG",
+    "route_clockwise": true,
+    "route_widths": [
+     20
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D4",
+   "id": "C0301",
+   "plaintext": "WASTHECAPTAINANDAMIGHTYREBELLIOUSCREWHEHADOFITTHEHONESTHANDSANDIWASSOONTOSEEITPROVEDTHATTHEREWERE",
+   "ranking": [
+    "D4",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.052,
+    "D2": -13.067,
+    "D3": -3.202,
+    "D4": 15.102,
+    "O3": -0.51
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0302",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.069,
+    "D2": -6.697,
+    "D3": -2.894,
+    "O3": 1.253
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "O3",
+    "lag": 27,
+    "mode": "VARB",
+    "primer": "OPTICOHOHOSPITALRETAILINGRY"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0303",
+   "plaintext": "INWHEREWEMUSTPUTUPWITHSIGHTSWITHSOUNDSWITHSMELLSTOOBYJOVEBREATHEDEADHIPPOSOTOSPEAKANDNOTBECONTAMI",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.242,
+    "D2": -14.652,
+    "D3": -3.241,
+    "O3": 18.885
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0304",
+   "ranking": [
+    "O3",
+    "D2",
+    "D1"
+   ],
+   "z": {
+    "D1": -0.652,
+    "D2": 0.006,
+    "D3": -0.793,
+    "O3": 0.565
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "O3",
+    "lag": 27,
+    "mode": "BEAU",
+    "primer": "GLIEVENINGRUSTICCAWHHUMANMI"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0305",
+   "plaintext": "TVESANDAFLASHOFSHARPTEETHWEIZHIMGIVEIMTOUSTOYOUEHIASEISTHATWOULDYOUDOWITHTHEMEANMBEESAIDCURTLYAND",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.449,
+    "D2": -12.116,
+    "D3": -2.215,
+    "O3": 12.097
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": true,
+    "family": "D3",
+    "keyword": "CROWDS",
+    "mode": "BEAU",
+    "widths": [
+     12,
+     13
+    ]
+   },
+   "confidence": 0.9933,
+   "family": "D3",
+   "id": "C0306",
+   "plaintext": "HERPOWERAGAININTHISINTREPIDWAYHESAIDMAYNTIGOANDPLAYNOWAUNTWHATAREADYHOWMUCHHAVEYOUDONEITSALLDONEA",
+   "ranking": [
+    "D3",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": -2.133,
+    "D2": -11.302,
+    "D3": 8.945,
+    "O3": -2.181
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": true,
+    "family": "D3",
+    "keyword": "CWPPSNU",
+    "mode": "VIG",
+    "widths": [
+     9,
+     23
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D3",
+   "id": "C0307",
+   "plaintext": "THELOGHOUSEWHERETHETRUNKSEROSSEDANDMADEANANGLETHENCLIMBINGONTHEROOFHEHADWITHHISOWNHANDBENTANDRUNU",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.05,
+    "D2": -11.478,
+    "D3": 11.831,
+    "O3": -2.971
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0308",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.437,
+    "D2": -11.815,
+    "D3": -4.936,
+    "O3": 0.831
+   }
+  },
+  {
+   "claim": {
+    "clockwise": false,
+    "family": "D2",
+    "widths": [
+     24,
+     10
+    ]
+   },
+   "confidence": 0.9823,
+   "family": "D2",
+   "id": "C0309",
+   "plaintext": "SPERRITSDONTRECKONFORMUCHBYWHATIVESEENILLCHANCEITWITHTHESPERRITSJIMANDNOWYOUVESPOKEUPFREEANDILLTA",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.286,
+    "D2": 8.208,
+    "O3": -0.135
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0310",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.525,
+    "D2": -9.624,
+    "D3": -1.802,
+    "O3": -0.849
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0311",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -0.932,
+    "D2": -11.386,
+    "D3": -4.318,
+    "O3": -1.062
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D4",
+    "keyword": "NANQVUBUVEL",
+    "mode": "VIG",
+    "route_clockwise": false,
+    "route_widths": [
+     20
+    ]
+   },
+   "confidence": 0.9998,
+   "family": "D4",
+   "id": "C0312",
+   "plaintext": "LITTLEANSWEREDTHATORIGINALIMPERTURBABLYIHAVEALITTLETHEORYWHICHYOUMESSIEURSWHOGOOUTTHEREMUSTHPLPME",
+   "ranking": [
+    "D4",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.114,
+    "D2": -15.269,
+    "D3": -3.61,
+    "D4": 11.046,
+    "O3": -0.428
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0313",
+   "ranking": [
+    "O3",
+    "D4",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.782,
+    "D2": -11.407,
+    "D3": -3.395,
+    "D4": -1.296,
+    "O3": 0.017
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 29,
+    "mode": "VIG",
+    "primer": "HAZINESSSCULPTORDOGSSZHSWORNL"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0314",
+   "plaintext": "HOISTEDASTRINGOFVAGGEESETOFSMOKESPRANGOUTOFHERSINHARSSOMEOFTHEPASSENGERSVERREFDAONIONTHATTHISVIRI",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.955,
+    "D2": -14.597,
+    "D3": -3.163,
+    "O3": 16.448
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 32,
+    "mode": "BEAU",
+    "primer": "CREPTSUPREMACYJOKEDDISTENDSCHOSS"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0315",
+   "plaintext": "THESQUIREYOUAREALWAYSINTHERIGHTOFITILLBEASSILENTASTHEGRAVEPARTTWOTHESEACOOKIGOTOBRISTOLITWASLONGE",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.612,
+    "D2": -11.798,
+    "D3": -3.247,
+    "O3": 16.331
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": true,
+    "family": "D3",
+    "keyword": "SONYA",
+    "mode": "VIG",
+    "widths": [
+     12,
+     20
+    ]
+   },
+   "confidence": 0.9983,
+   "family": "D3",
+   "id": "C0316",
+   "plaintext": "HORRIBLELAUGHTERSTOPINOTHERSDRUNKARDSBRAWLEDANDSCREAMEDSTOPLYINGBACKINHANSOMWITHHISHATPULLEDOVERH",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.283,
+    "D2": -14.029,
+    "D3": 9.854,
+    "O3": -1.511
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0317",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.6,
+    "D2": -11.068,
+    "D3": -2.948,
+    "O3": -0.869
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0318",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.278,
+    "D2": -13.842,
+    "D3": -4.093,
+    "O3": -2.183
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "O3",
+    "lag": 26,
+    "mode": "VARB",
+    "primer": "SHYNESSPENANELTHOSESESHEAF"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0319",
+   "plaintext": "WEWEREFIRINGUNDERCOVERATANEXPOSEDENEMYNOWITWASWEWHOLAYUNCOVEREDANDCOULDNOTRETURNABLOWTHELOGHOUSEW",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.028,
+    "D2": -10.388,
+    "D3": -4.55,
+    "O3": 19.227
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0320",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.6,
+    "D2": -15.393,
+    "D3": -3.042,
+    "O3": -0.96
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0321",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.151,
+    "D2": -8.838,
+    "D3": -0.761,
+    "O3": 1.951
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0322",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.205,
+    "D2": -10.407,
+    "D3": -1.665,
+    "O3": -2.057
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0323",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.551,
+    "D2": -11.174,
+    "D3": -2.321,
+    "O3": -0.302
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0324",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.249,
+    "D2": -12.697,
+    "D3": -0.747,
+    "O3": 0.439
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0325",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.7,
+    "D2": -12.002,
+    "D3": -3.777,
+    "O3": -1.525
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D4",
+    "keyword": "BISKRA",
+    "mode": "VIG",
+    "route_clockwise": false,
+    "route_widths": [
+     11
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D4",
+   "id": "C0326",
+   "plaintext": "TOHAVETHESAMELIFEHARRYANDYOUMUSTNOTSAYTHESEEXTRAVAGANTTHINGSTOMEYOUDONTKNOWEVERYTHINGABOUTMEITHIN",
+   "ranking": [
+    "D4",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.08,
+    "D2": -7.733,
+    "D3": -2.979,
+    "D4": 13.616,
+    "O3": -0.466
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0327",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.606,
+    "D2": -13.145,
+    "D3": -3.472,
+    "O3": -1.651
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D4",
+    "keyword": "WOAV",
+    "mode": "VIG",
+    "route_clockwise": true,
+    "route_widths": [
+     12
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D4",
+   "id": "C0328",
+   "plaintext": "UNDERSTANDTHISIASKEDHEKEPTONLOOKINGOUTPASTMEWITHFIERYLONGINGEYESWITHAMINGLEDEXPRESSIONOFWISTFULNE",
+   "ranking": [
+    "D4",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.422,
+    "D2": -11.514,
+    "D3": -1.472,
+    "D4": 11.953,
+    "O3": -1.366
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0329",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.375,
+    "D2": -12.555,
+    "D3": -3.302,
+    "O3": -0.961
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": true,
+    "family": "D3",
+    "keyword": "HWNXWJI",
+    "mode": "VIG",
+    "widths": [
+     7,
+     23
+    ]
+   },
+   "confidence": 0.9703,
+   "family": "D3",
+   "id": "C0330",
+   "plaintext": "YOURACTUALRELATIONSWITHSIBYLVANEDORIANGRAYLEAPEDTOHISFEETEITHFLUSHEDCHEEKSANDBURNINGEYESHARRYSIBY",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.435,
+    "D2": -9.375,
+    "D3": 7.769,
+    "O3": -1.378
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0331",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.538,
+    "D2": -15.072,
+    "D3": -1.74,
+    "O3": 0.039
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D1",
+    "keyword": "WNUJMIIWX",
+    "mode": "VIG",
+    "omit_index": 23,
+    "plaintext_full": "USFROMTHEFIRETHATBREAKFASTWASREADYANDWEWERESOONSEATEDHEREANDTHEREABOUTTHESANDOVERBISCUITANDFRIEDJU"
+   },
+   "confidence": 1.0,
+   "family": "D1",
+   "id": "C0332",
+   "plaintext": "USFROMTHEFIRETHATBREAKFSTWASREADYANDWEWERESOONSEATEDHEREANDTHEREABOUTTHESANDOVERBISCUITANDFRIEDJU",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 14.045,
+    "D2": -12.736,
+    "D3": -2.753,
+    "O3": -0.26
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": false,
+    "family": "D3",
+    "keyword": "PLUGGED",
+    "mode": "BEAU",
+    "widths": [
+     22,
+     10
+    ]
+   },
+   "confidence": 0.9988,
+   "family": "D3",
+   "id": "C0333",
+   "plaintext": "ASAILORTHATDOESNOTSMOKETHEPIPESOOTHEDHIMANDGRADUALLYIMADEOUTHEHADRUNAWAYFROMSCHOOLHADGONETOSEAINA",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.083,
+    "D2": -12.184,
+    "D3": 10.059,
+    "O3": -0.541
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0334",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -0.209,
+    "D2": -11.869,
+    "D3": -2.655,
+    "O3": -0.383
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 25,
+    "mode": "BEAU",
+    "primer": "SEABOARDCORNEUMNEATNESSBO"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0335",
+   "plaintext": "WITHHISDEADCATTHEBOYSMOVEDOFFANDDISAPPEAREDINTHEGLOOMATTHEENDOFHALFANHOURTHEYWEREWADINGTHROUGHTHE",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.685,
+    "D2": -18.05,
+    "D3": -3.208,
+    "O3": 25.592
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": true,
+    "family": "D3",
+    "keyword": "IHJWNUHTWNWX",
+    "mode": "VIG",
+    "widths": [
+     16,
+     21
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D3",
+   "id": "C0336",
+   "plaintext": "TOTHEIRORIGINALPOSITIONUPONHORSELLCOMMONANDINTHEIRHASTEANDENCUMBEREDWITHTHEDEBRISOFTHEIRSMASHEDCO",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.964,
+    "D2": -11.246,
+    "D3": 13.901,
+    "O3": 0.967
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     12,
+     9
+    ]
+   },
+   "confidence": 0.9891,
+   "family": "D2",
+   "id": "C0337",
+   "plaintext": "IWASCLEARMYDANGEROUSNEIGHBOURANDJUSTASIGAVELASTIMPULSIONMYHANDSCAMEACROSSLIGHTCORDTHATWASTRAILING",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -0.326,
+    "D2": 8.589,
+    "O3": 0.004
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": true,
+    "family": "D3",
+    "keyword": "CAAAAAAACAAA",
+    "mode": "VIG",
+    "widths": [
+     23,
+     24
+    ]
+   },
+   "confidence": 0.1319,
+   "family": "D3",
+   "id": "C0338",
+   "plaintext": "MSERSPAVEDBATHROEMTHEKMELHOCONANELABORATEDRESSGJIKTNOFSILKEMBROIDEREDINTHEREVOELPASSEDINTOTHEYEAI",
+   "ranking": [
+    "D3",
+    "D2",
+    "D1"
+   ],
+   "z": {
+    "D1": 0.582,
+    "D2": 4.501,
+    "D3": 4.893,
+    "O3": -1.479
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0339",
+   "ranking": [
+    "D3",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": -1.245,
+    "D2": -15.016,
+    "D3": -0.204,
+    "O3": -1.472
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0340",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -0.208,
+    "D2": -0.474,
+    "D3": -0.021,
+    "O3": -0.091
+   }
+  },
+  {
+   "claim": {
+    "clockwise": false,
+    "family": "D2",
+    "widths": [
+     8,
+     16
+    ]
+   },
+   "confidence": 0.9956,
+   "family": "D2",
+   "id": "C0341",
+   "plaintext": "URUZWASINTHEREIHADHEARDASWELLWHATWASINTHEREICOULDSEEALITTLEIVORYCOMINGOUTFROMTHEREANDIHADHEARDMRK",
+   "ranking": [
+    "D2",
+    "D4",
+    "O3"
+   ],
+   "z": {
+    "D1": -2.158,
+    "D2": 9.235,
+    "D4": 1.715,
+    "O3": -0.161
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D4",
+    "keyword": "TILSIT",
+    "mode": "BEAU",
+    "route_clockwise": true,
+    "route_widths": [
+     21,
+     7
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D4",
+   "id": "C0342",
+   "plaintext": "THROUGHANDSOINTENSETHEHEATUPONTHEWATERTHENMYFEARSGOTTHEBETTEROFMEAGAINANDIRESUMEDMYPADDLINGTHESUN",
+   "ranking": [
+    "D4",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": 0.306,
+    "D2": -10.407,
+    "D3": -1.315,
+    "D4": 14.235,
+    "O3": -2.083
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "ELOCUTION",
+    "mode": "BEAU"
+   },
+   "confidence": 1.0,
+   "family": "D1",
+   "id": "C0343",
+   "plaintext": "REQUIREDANEEDLESSLENGTHOFTUNNELANDJUSTASIWASBEGINNINGTOFACETHESETHINGSTHEARTILLERYMANSTOPPEDDIGGI",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 12.789,
+    "D2": -15.717,
+    "D3": -2.71,
+    "O3": 0.082
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D1",
+    "keyword": "XSIIWNISMNI",
+    "mode": "VIG"
+   },
+   "confidence": 1.0,
+   "family": "D1",
+   "id": "C0344",
+   "plaintext": "SMACKTOMATCHWOODBUTNOONEHEEDEDTHATVERYMUCHATTHESIGHTOFTHEMARTIANSCOLLAPSETHECAPTAINONTHEBRIDGEYEL",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 12.435,
+    "D2": -12.793,
+    "D3": -1.458,
+    "O3": -1.164
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "UQQEHX",
+    "mode": "VIG"
+   },
+   "confidence": 0.9697,
+   "family": "D1",
+   "id": "C0345",
+   "plaintext": "TODEATHIDWBETANYTHINGITWASASTRAYDOGTHEDOGHOWLEDAGAINTHEBOYSHEARTSSANKONCEMOREOHMYTHATAINTNOBULLHA",
+   "ranking": [
+    "D1",
+    "D3",
+    "O3"
+   ],
+   "z": {
+    "D1": 7.754,
+    "D2": -13.907,
+    "D3": -0.21,
+    "O3": -1.743
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0346",
+   "ranking": [
+    "O3",
+    "D4",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.621,
+    "D2": -13.691,
+    "D3": -3.688,
+    "D4": -1.469,
+    "O3": -0.547
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0347",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.916,
+    "D2": -14.202,
+    "D3": -3.335,
+    "O3": -0.768
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0348",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.147,
+    "D2": -12.548,
+    "D3": -3.248,
+    "O3": -1.116
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0349",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.452,
+    "D2": -17.656,
+    "D3": -3.541,
+    "O3": -0.719
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0350",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.524,
+    "D2": -13.133,
+    "D3": -4.166,
+    "O3": -1.947
+   }
+  },
+  {
+   "claim": {
+    "clockwise": false,
+    "family": "D2",
+    "widths": [
+     21,
+     12
+    ]
+   },
+   "confidence": 0.9672,
+   "family": "D2",
+   "id": "C0351",
+   "plaintext": "CARRYMYIDEASOUTYETIWILLRETURNILLSHOWYOUWHATCANBEDONEYOUWITHYOURLITTLEPEDDLINGNOTIONSYOUAREINTERFE",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -0.787,
+    "D2": 7.682,
+    "O3": -0.364
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 25,
+    "mode": "VIG",
+    "primer": "EXPULSIONPERVIOUSCRANKRAY"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0352",
+   "plaintext": "UPONTHEMANDSJAKINGTHEMUPTOGETHERITMUSTHAVEBEENVERIJKVEERTOTHEMSOMELAUGHEDMOSTOFTHEMLOEKEDSORELIJV",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.039,
+    "D2": -10.968,
+    "D3": -3.839,
+    "O3": 12.587
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0353",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.606,
+    "D2": -13.258,
+    "D3": -2.659,
+    "O3": -0.823
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0354",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.787,
+    "D2": -14.736,
+    "D3": -3.147,
+    "O3": -1.482
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0355",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.134,
+    "D2": -8.203,
+    "D3": -1.508,
+    "O3": -0.067
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0356",
+   "ranking": [
+    "O3",
+    "D4",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.527,
+    "D2": -13.046,
+    "D3": -3.111,
+    "D4": 0.301,
+    "O3": 0.902
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0357",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.846,
+    "D2": -15.507,
+    "D3": -3.632,
+    "O3": -0.292
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 30,
+    "mode": "BEAU",
+    "primer": "BUSHOOTINGTICELAUNSOLVEDSAYCON"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0358",
+   "plaintext": "STEAMROSEFROMTHEHORSEASITSPLASHEDUPTHEPUDDLESTHESIDEWINDOWSOFTHEHANSOMWERECLOGGEDWITHAGREYFLATNEL",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -4.247,
+    "D2": -12.179,
+    "D3": -2.206,
+    "O3": 17.752
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0359",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.556,
+    "D2": -13.074,
+    "D3": -4.396,
+    "O3": -2.685
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0360",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -0.206,
+    "D2": -10.798,
+    "D3": -3.503,
+    "O3": -0.251
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0361",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.882,
+    "D2": -13.007,
+    "D3": -4.085,
+    "O3": -0.633
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D1",
+    "keyword": "VLAS",
+    "mode": "BEAU"
+   },
+   "confidence": 0.9981,
+   "family": "D1",
+   "id": "C0362",
+   "plaintext": "THISEVENINGANDSOUTHWESTERNFORAFTERNOONILLJUSTBEOBLEEGEDTOMAKEHIMWORKTOMORROWTOPUNISHHIMITSMIGHTYH",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 9.789,
+    "D2": -7.148,
+    "D3": -1.28,
+    "O3": -1.089
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0363",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.251,
+    "D2": -10.302,
+    "D3": -1.78,
+    "O3": -0.249
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0364",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.597,
+    "D2": -10.1,
+    "D3": -3.499,
+    "O3": -1.313
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "O3",
+    "lag": 30,
+    "mode": "VIG",
+    "primer": "THYYEPSTORESDOWRYIMPLIEDLEGBLA"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0365",
+   "plaintext": "AFELLOWSODENSELYSTUPIDICOULDEASILYCONCEALMYSUSPICIONSTOTHEENDSOMEWINEISAIDFARBETTERWILLYOUHAVEWHI",
+   "ranking": [
+    "O3",
+    "D4",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.964,
+    "D2": -13.95,
+    "D3": -3.028,
+    "D4": -1.34,
+    "O3": 20.625
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0366",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.936,
+    "D2": -12.684,
+    "D3": -3.595,
+    "O3": -0.087
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0367",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.218,
+    "D2": -12.817,
+    "D3": -2.662,
+    "O3": -0.799
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0368",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.74,
+    "D2": -11.662,
+    "D3": -3.218,
+    "O3": -2.135
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D4",
+    "keyword": "SUBMERGED",
+    "mode": "BEAU",
+    "route_clockwise": false,
+    "route_widths": [
+     20,
+     8
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D4",
+   "id": "C0369",
+   "plaintext": "STOPIHADBEENRESTLESSDREAMINGMOSTDISAGREEABLYTHATIWASDROWNEDANDTHATSEAANEMONESWEREFEELINGOVERMYFAC",
+   "ranking": [
+    "D4",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -4.043,
+    "D2": -13.37,
+    "D3": -3.11,
+    "D4": 12.168,
+    "O3": -0.208
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0370",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.466,
+    "D2": -14.724,
+    "D3": -1.893,
+    "O3": -0.407
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": true,
+    "family": "D3",
+    "keyword": "MMBSNU",
+    "mode": "VIG",
+    "widths": [
+     22,
+     4
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D3",
+   "id": "C0371",
+   "plaintext": "SLIGHTLYTHEEYESFORGOTTOWINKITWASVERYCURIOUSTOSEETHECONTRASTOFEXPRESSIONSOFTHEWHICEMENANDOFTHEBLAC",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.977,
+    "D2": -11.663,
+    "D3": 13.563,
+    "O3": -0.581
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     8,
+     11
+    ]
+   },
+   "confidence": 0.9999,
+   "family": "D2",
+   "id": "C0372",
+   "plaintext": "THECONGESTIONOFTHEHOMECOUNTIESTHEREWASALSOAPLACARDINCHIPPINGONGARANNOUNCINGTHATLARGESTORESOFFLOUR",
+   "ranking": [
+    "D2",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": 0.593,
+    "D2": 11.283,
+    "O3": 0.053
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D4",
+    "keyword": "ZIQWUAJIAV",
+    "mode": "VIG",
+    "omit_index": 79,
+    "plaintext_full": "ALONGPAUSEHOWDOMRSILVERPRETTYWELLITHANKYESAYSYOUBENBENMURMUREDSILVERTOTHINKASYONDHEDONEMETHEDOCTOR",
+    "route_clockwise": true,
+    "route_widths": [
+     11
+    ]
+   },
+   "confidence": 0.9148,
+   "family": "D4",
+   "id": "C0373",
+   "plaintext": "ALONGPAUSEHOWDOMRSILVERPRETTYWELLITHANKYESAYSYOUBENBENMURMUREDSILVERTOTHINKASYODHEDONEMETHEDOCTOR",
+   "ranking": [
+    "D4",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": 3.595,
+    "D2": -13.518,
+    "D3": -2.593,
+    "D4": 6.742,
+    "O3": -1.435
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0374",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.579,
+    "D2": -16.41,
+    "D3": -3.129,
+    "O3": -0.054
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0375",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.972,
+    "D2": -12.601,
+    "D3": -1.611,
+    "O3": -1.897
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0376",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.139,
+    "D2": -14.786,
+    "D3": -3.617,
+    "O3": -0.075
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "GOQV",
+    "mode": "VIG",
+    "omit_index": 69,
+    "plaintext_full": "INTOTHEENCLOSURETWOBACKONTHEOUTSIDEBUTOFTHESEONEWASEVIDENTLYMOREFRIGHTENEDTHANHURTFORHEWASONHISFEE"
+   },
+   "confidence": 1.0,
+   "family": "D1",
+   "id": "C0377",
+   "plaintext": "INTOTHEENCLOSURETWOBACKONTHEOUTSIDEBUTOFTHESEONEWASEVIDENTLYMOREFRIGHENEDTHANHURTFORHEWASONHISFEE",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 13.59,
+    "D2": -12.111,
+    "D3": -1.575,
+    "O3": -1.178
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D4",
+    "keyword": "POLLSPOLLS",
+    "mode": "VIG",
+    "route_clockwise": false,
+    "route_widths": [
+     9
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D4",
+   "id": "C0378",
+   "plaintext": "BUTTHECRACKLINGTWIGSUNDERMYFEETTHEFAINTRUSTLEOFTHEBREEZEABOVEANDMYOWNBREATHINGANDTHETHROBOFTHEBLO",
+   "ranking": [
+    "D4",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": 6.859,
+    "D2": -14.847,
+    "D3": -1.502,
+    "D4": 12.368,
+    "O3": -1.429
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D4",
+    "keyword": "WERT",
+    "mode": "BEAU",
+    "route_clockwise": true,
+    "route_widths": [
+     18
+    ]
+   },
+   "confidence": 0.9999,
+   "family": "D4",
+   "id": "C0379",
+   "plaintext": "DAILYPAPERANDTHEREUPONDOCTORRANGBELLSTOPPSYCHOLOGISTWASONLYPERSONBESIDESDOCTORANDMYSELFWHOHADATTE",
+   "ranking": [
+    "D4",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.084,
+    "D2": -18.969,
+    "D3": -4.052,
+    "D4": 11.688,
+    "O3": -0.062
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0380",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.315,
+    "D2": -15.428,
+    "D3": -1.841,
+    "O3": -2.02
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0381",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.131,
+    "D2": -12.321,
+    "D3": -3.662,
+    "O3": -1.458
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": true,
+    "family": "D3",
+    "keyword": "BLADE",
+    "mode": "VIG",
+    "widths": [
+     10,
+     4
+    ]
+   },
+   "confidence": 0.9999,
+   "family": "D3",
+   "id": "C0382",
+   "plaintext": "REMINISCENCEOFTHECWILDISHDAYSWHENIUSEDTOBEFORBIDDENTOMEDDLEICAMEBACKTHROUGHTHECORRIDORTHETIMETRAV",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.766,
+    "D2": -10.921,
+    "D3": 11.554,
+    "O3": 0.018
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0383",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.475,
+    "D2": -10.279,
+    "D3": -2.259,
+    "O3": -0.479
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "clockwise": false,
+    "family": "D3",
+    "keyword": "LIPOMA",
+    "mode": "VIG",
+    "widths": [
+     4,
+     10
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D3",
+   "id": "C0384",
+   "plaintext": "THOUSANDFORMSANDWITHATHOUSANDDIABOLICALEXPRESSIONSNOWTHELEGWOULDBECUTOFFATTHEKNEENOWATTHEHIPNOWHE",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.295,
+    "D2": -15.136,
+    "D3": 12.314,
+    "O3": -0.256
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0385",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.334,
+    "D2": -11.847,
+    "D3": -3.382,
+    "O3": -0.636
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D4",
+    "keyword": "TREASURES",
+    "mode": "BEAU",
+    "route_clockwise": false,
+    "route_widths": [
+     4,
+     10
+    ]
+   },
+   "confidence": 0.9983,
+   "family": "D4",
+   "id": "C0386",
+   "plaintext": "STRETCHESOFBROWNCOMMONTOWARDSCHERTSEYSETWITHBLACKPINETREESSEEMEDTODARKENABRUPTLYASTHESEPUFFSAROSE",
+   "ranking": [
+    "D4",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.795,
+    "D2": -10.02,
+    "D3": -3.996,
+    "D4": 9.864,
+    "O3": -0.006
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "D4",
+    "keyword": "XJGNQAJX",
+    "mode": "VIG",
+    "route_clockwise": true,
+    "route_widths": [
+     13
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D4",
+   "id": "C0387",
+   "plaintext": "AREINDEEDNOLONGERWEAKBETTEREQUIPPEDINDEEDTHEYAREFORTHESTRONGWOULDBEFRETTEDBYANENERGYFORWHICHTHERE",
+   "ranking": [
+    "D4",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": -0.838,
+    "D2": -11.788,
+    "D3": -1.771,
+    "D4": 14.1,
+    "O3": -1.319
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0388",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.292,
+    "D2": -9.664,
+    "D3": -3.92,
+    "O3": -1.952
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "clockwise": true,
+    "family": "D3",
+    "keyword": "SNARE",
+    "mode": "BEAU",
+    "widths": [
+     20,
+     6
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D3",
+   "id": "C0389",
+   "plaintext": "THECOMMONSIDEOFTHETHREEVILLAGESANDTHEPEOPLETHEREKEPTAWAKETILLDAWNACURIOUSCROWDLINGEREDRESTLESSLYP",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.083,
+    "D2": -15.075,
+    "D3": 11.882,
+    "O3": -0.867
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0390",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.593,
+    "D2": -12.863,
+    "D3": -4.055,
+    "O3": 0.421
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0391",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.77,
+    "D2": -16.901,
+    "D3": -2.347,
+    "O3": -0.184
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0392",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.849,
+    "D2": -13.988,
+    "D3": -1.682,
+    "O3": -1.66
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0393",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.648,
+    "D2": -12.31,
+    "D3": -3.006,
+    "O3": 0.906
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0394",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.15,
+    "D2": -7.187,
+    "D3": -2.092,
+    "O3": -0.876
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0395",
+   "ranking": [
+    "O3",
+    "D4",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.099,
+    "D2": -12.85,
+    "D3": -2.473,
+    "D4": -0.692,
+    "O3": -0.576
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0396",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.04,
+    "D2": -14.829,
+    "D3": -3.41,
+    "O3": -0.184
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "O3",
+    "lag": 30,
+    "mode": "VIG",
+    "primer": "DRIVENSKITTLESDINTACCEPTSTOWEL"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0397",
+   "plaintext": "ASTRANGETHINGOCCURREDITISNOUSESAIDAVOICETHEHOUSEISDESERTEDNOONEHASBEENHERETHESETENDAYSDONOTSTAYHE",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.928,
+    "D2": -13.746,
+    "D3": -2.626,
+    "O3": 23.161
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "clockwise": false,
+    "family": "D3",
+    "keyword": "BETRAYALS",
+    "mode": "BEAU",
+    "widths": [
+     5,
+     12
+    ]
+   },
+   "confidence": 0.9451,
+   "family": "D3",
+   "id": "C0398",
+   "plaintext": "VIOLETRIBANDTHROUGHTHENAKREKOLOUREDAIRINTHEHUGEGILTVENETIANLANTERNSPOILOFSOMEDOGESBARGETHATHUNGVR",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -0.94,
+    "D2": -11.563,
+    "D3": 7.198,
+    "O3": -0.935
+   }
+  },
+  {
+   "claim": {
+    "clockwise": true,
+    "family": "D2",
+    "widths": [
+     16,
+     23
+    ]
+   },
+   "confidence": 0.9919,
+   "family": "D2",
+   "id": "C0399",
+   "plaintext": "BIRDSHAVEGONETOTHEOPENIDARESAYITWILLBEBETTERAFTERLUNCHWHENWEGETTONEWGROUNDDORDANSTROLLEDALONGBYHI",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.029,
+    "D2": 8.812,
+    "O3": 0.03
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0400",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.936,
+    "D2": -12.379,
+    "D3": -2.09,
+    "O3": 0.886
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0401",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.082,
+    "D2": -13.353,
+    "D3": -2.765,
+    "O3": -1.207
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "O3",
+    "lag": 31,
+    "mode": "VIG",
+    "primer": "STROLLEDCARLOFISHINGCONHOTRADON"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0402",
+   "plaintext": "MEWITHHERHANDANDRUSHEDPASTMESTOPITURNEDWITHRUSHPEOPLEBUTIWASNOTTOOTERRIFIEDFORTHOUGHTSTOPTERRIBLE",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.442,
+    "D2": -10.905,
+    "D3": -2.054,
+    "O3": 20.324
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "WORD",
+    "alphabet_word": "SEVERALLY",
+    "family": "D1",
+    "keyword": "BALK",
+    "mode": "BEAU"
+   },
+   "confidence": 0.9999,
+   "family": "D1",
+   "id": "C0403",
+   "plaintext": "HEARTILYASANYTHREEMILESFARTHERJUSTINSIDETHEMOUTHOFNORTHINLETWHATSHOULDWEMEETBUTTHEHISPANIOLACRUIS",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 11.282,
+    "D2": -12.524,
+    "D3": -1.285,
+    "O3": -1.169
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0404",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.74,
+    "D2": -13.689,
+    "D3": -3.054,
+    "O3": -0.677
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0405",
+   "ranking": [
+    "D1",
+    "D2",
+    "O3"
+   ],
+   "z": {
+    "D1": 1.005,
+    "D2": 0.077,
+    "D3": -1.396,
+    "O3": -0.217
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0406",
+   "ranking": [
+    "D4",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.498,
+    "D2": -13.657,
+    "D3": -3.323,
+    "D4": 2.99,
+    "O3": 0.142
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0407",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.225,
+    "D2": -10.174,
+    "D3": -3.421,
+    "O3": -0.45
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0408",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -0.978,
+    "D2": -11.532,
+    "D3": -1.687,
+    "O3": -0.86
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0409",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.747,
+    "D2": -10.04,
+    "D3": -2.047,
+    "O3": 1.826
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "O3",
+    "lag": 25,
+    "mode": "VIG",
+    "primer": "RETEUNLESSDEYTONESLANDSME"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0410",
+   "plaintext": "MUCHFORSPEECHANDSUDDENLYHEBROKEDOWNIDONTUNDERSTANDHEGROANEDIVEBEENDOINGMYBESTTOKEEPHIMALIVEANDTHA",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.532,
+    "D2": -17.276,
+    "D3": -2.081,
+    "O3": 24.447
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0411",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.402,
+    "D2": -16.851,
+    "D3": -2.302,
+    "O3": -1.037
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0412",
+   "ranking": [
+    "D3",
+    "D2",
+    "D1"
+   ],
+   "z": {
+    "D1": 0.228,
+    "D2": 2.59,
+    "D3": 3.325,
+    "O3": 0.147
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "O3",
+    "lag": 31,
+    "mode": "VARB",
+    "primer": "SATWALPOLEATTRACTSRIGHTLESSVALI"
+   },
+   "confidence": 1.0,
+   "family": "O3",
+   "id": "C0413",
+   "plaintext": "BRAINWEREHAUNTEDBYSHADOWYIMAGESNOWIMAGESOFWEALTHANDFAMEREVOLKINGOBSEQUIOUSLYROUNDHISUNEXTINGUISHA",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.212,
+    "D2": -14.151,
+    "D3": -3.389,
+    "O3": 18.066
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0414",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.799,
+    "D2": -12.039,
+    "D3": -3.166,
+    "O3": -0.513
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0415",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.583,
+    "D2": -14.289,
+    "D3": -3.211,
+    "O3": 0.244
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0416",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.731,
+    "D2": -12.296,
+    "D3": -2.632,
+    "O3": -1.75
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0417",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.495,
+    "D2": -12.98,
+    "D3": -3.328,
+    "O3": -2.204
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "clockwise": false,
+    "family": "D3",
+    "keyword": "ANNA",
+    "mode": "VIG",
+    "widths": [
+     9,
+     7
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D3",
+   "id": "C0418",
+   "plaintext": "THEINCREASINGREFINEMENTOFTHEIREDUCATIONANDTHEWIDENINGGULFBETWEENTHEMANDTHERUDEVIOLENCEOFTHEPOORIS",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.598,
+    "D2": -14.538,
+    "D3": 15.256,
+    "O3": -0.262
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0419",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.598,
+    "D2": -15.307,
+    "D3": -2.985,
+    "O3": -2.087
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D4",
+    "keyword": "BIIKCX",
+    "mode": "VIG",
+    "omit_index": 91,
+    "plaintext_full": "THISWASADAMPERANDCONVERSATIONDIEDAGAINPRESENTLYTOMSEIZEDHISCOMRADESARMANDSAIDSHWHATISITTOMAINTHETW",
+    "route_clockwise": false,
+    "route_widths": [
+     19
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D4",
+   "id": "C0420",
+   "plaintext": "THISWASADAMPERANDCONVERSATIONDIEDAGAINPRESENTLYTOMSEIZEDHISCOMRADESARMANDSAIDSHWHATISITTOMANTHETW",
+   "ranking": [
+    "D4",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": 7.029,
+    "D2": -7.598,
+    "D3": 1.19,
+    "D4": 13.605,
+    "O3": 0.053
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0421",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.11,
+    "D2": -11.803,
+    "D3": -3.155,
+    "O3": -1.065
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0422",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.769,
+    "D2": -12.237,
+    "D3": -4.348,
+    "O3": -0.134
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0423",
+   "ranking": [
+    "O3",
+    "D2",
+    "D1"
+   ],
+   "z": {
+    "D1": -0.06,
+    "D2": 0.32,
+    "D3": -1.262,
+    "O3": 0.572
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0424",
+   "ranking": [
+    "D4",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.361,
+    "D2": -10.439,
+    "D3": -3.292,
+    "D4": -0.997,
+    "O3": -1.936
+   }
+  },
+  {
+   "claim": {
+    "clockwise": false,
+    "family": "D2",
+    "widths": [
+     11,
+     10
+    ]
+   },
+   "confidence": 0.975,
+   "family": "D2",
+   "id": "C0425",
+   "plaintext": "MIRRORSDIVERSITYOFOPINIONABOUTAWORKOFARTSHOWSTHATTHEWORKISNEWCOMPLEXLNDVITALWHENCRITICSDISAGREETH",
+   "ranking": [
+    "D2",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": 0.115,
+    "D2": 7.921,
+    "O3": 0.535
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "AZ",
+    "family": "O3",
+    "lag": 24,
+    "mode": "VIG",
+    "primer": "TWIRLINGPRINYOUTELLETGET"
+   },
+   "confidence": 0.8811,
+   "family": "O3",
+   "id": "C0426",
+   "plaintext": "HALFAMILEVIFNHUTMEETINGASOULANDTHENZUPJDOVNAGAININTHESJADOVALTHEDGEISEEMTOREMEMBERTOFRINGVANDERIN",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.895,
+    "D2": -12.904,
+    "D3": -3.736,
+    "O3": 6.361
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0427",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.665,
+    "D2": -15.272,
+    "D3": -3.136,
+    "O3": -1.066
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0428",
+   "ranking": [
+    "D3",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": -1.513,
+    "D2": -13.704,
+    "D3": -0.545,
+    "O3": -1.899
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0429",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -0.214,
+    "D2": -11.338,
+    "D3": -1.167,
+    "O3": -0.951
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0430",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -1.344,
+    "D2": -13.659,
+    "D3": -2.496,
+    "O3": -0.919
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "SUBLIMITY",
+    "mode": "VIG"
+   },
+   "confidence": 0.9995,
+   "family": "D1",
+   "id": "C0431",
+   "plaintext": "HEATRAYHADSHAVEDTHECHIMNEYTOPSANDPASSEDYETSAVEOURSELVESTHEREDIDNOTSEEMTOBEALIVINGSOULONMAYBURYHIL",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 10.558,
+    "D2": -12.8,
+    "D3": -2.767,
+    "O3": -1.65
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0432",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.109,
+    "D2": -14.418,
+    "D3": -0.596,
+    "O3": 0.449
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0433",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.272,
+    "D2": -14.189,
+    "D3": -2.832,
+    "O3": -0.362
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0434",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.227,
+    "D2": -12.186,
+    "D3": -2.419,
+    "O3": 0.523
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0435",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -0.724,
+    "D2": -9.752,
+    "D3": -3.93,
+    "O3": -1.433
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0436",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.269,
+    "D2": -14.878,
+    "D3": -2.127,
+    "O3": -0.721
+   }
+  },
+  {
+   "claim": {
+    "clockwise": false,
+    "family": "D2",
+    "widths": [
+     6,
+     6
+    ]
+   },
+   "confidence": 0.9994,
+   "family": "D2",
+   "id": "C0437",
+   "plaintext": "HISBROTHERMANOUTOFTHEEASEANDTHESUNSHINEANDNOWTHATBROTHERWASCOMINGBACKCHANGEDALREADYTHEELOIHADBEGU",
+   "ranking": [
+    "D2",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": 1.187,
+    "D2": 10.46,
+    "O3": 1.057
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0438",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.784,
+    "D2": -11.405,
+    "D3": -3.174,
+    "O3": -2.592
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0439",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.346,
+    "D2": -15.322,
+    "D3": -4.568,
+    "O3": -1.787
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0440",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.32,
+    "D2": -14.469,
+    "D3": -1.925,
+    "O3": -1.622
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0441",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -3.952,
+    "D2": -14.529,
+    "D3": -4.476,
+    "O3": -1.641
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0442",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.834,
+    "D2": -11.713,
+    "D3": -2.749,
+    "O3": -1.219
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "clockwise": false,
+    "family": "D3",
+    "keyword": "BUCKLES",
+    "mode": "BEAU",
+    "widths": [
+     9,
+     5
+    ]
+   },
+   "confidence": 1.0,
+   "family": "D3",
+   "id": "C0443",
+   "plaintext": "NEVERSAILEDALONGOFHIMFIRSTWITHENGLANDTHENWITHFLINTTHATSMYSTORYANDNOWHEREONMYOWNACCOUNTINAMANNEROF",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -1.681,
+    "D2": -11.058,
+    "D3": 12.357,
+    "O3": -0.83
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0444",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.809,
+    "D2": -14.228,
+    "D3": -1.944,
+    "O3": -1.431
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0445",
+   "ranking": [
+    "O3",
+    "D1",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.105,
+    "D2": -13.29,
+    "D3": -2.75,
+    "O3": -0.081
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0446",
+   "ranking": [
+    "O3",
+    "D4",
+    "D3"
+   ],
+   "z": {
+    "D1": -2.127,
+    "D2": -10.067,
+    "D3": -1.987,
+    "D4": -0.264,
+    "O3": 0.755
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0447",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": -0.722,
+    "D2": -13.136,
+    "D3": -3.489,
+    "O3": -2.3
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0448",
+   "ranking": [
+    "D3",
+    "O3",
+    "D1"
+   ],
+   "z": {
+    "D1": -3.127,
+    "D2": -9.785,
+    "D3": -1.283,
+    "O3": -1.327
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "FEZI",
+    "mode": "VIG"
+   },
+   "confidence": 0.9457,
+   "family": "D1",
+   "id": "C0449",
+   "plaintext": "RUDDERSLAMMEDTOTHEVHOLESJIPGAVEASIKENINGHEAVEANDSJUDDERANDATTHESAMEMOMENTTHEMAINBOEMSVUNGINBOARDT",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 7.209,
+    "D2": -15.643,
+    "D3": -1.319,
+    "O3": 0.918
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "C0450",
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "z": {
+    "D1": -2.25,
+    "D2": -12.324,
+    "D3": -1.859,
+    "O3": -0.697
+   }
+  }
+ ],
+ "c_star": 0.5,
+ "cal_sha256": "bb1a21d713659fe0d4d00e06d077974f53f88fa769e0cca27591cb9ec431d69b",
+ "challenges_sha256": "344910261766685a86d6462d28eb880877af4f337f6509d703c76dea668a3602",
+ "features_sha256": "b3a31526775893f2d0be0171c26a054bff5743a2d88b6b019c6ede5ef53f3360",
+ "protocol_sha256": "800da4887114ec2e2b0cbaf694d8dd04d62f5acd5c5bf16bc56bde4ae05b6c50",
+ "schema": "p33-answers-v1",
+ "solver": "p33-solver-v2"
+}
