@@ -10,7 +10,8 @@
   3. D1 periodic and D2 two-turn solvers recover a window exactly.
   4. The chain-aware beam under a model returns hypotheses in descending score order with scores that equal the
      recomputed model score.
-  5. Classifier rules: D2/D3 and D1/D4 nesting, O3 read by its order-6 score, a family must beat both nulls.
+  5. Classifier rules: D2/D3 and D1/D4 nesting, O3 read by its order-6 score, the O3 lag-to-length guard, and
+     a family must beat both nulls.
 Needs numpy and k4kit/data/quad_log10.f32 (both in CI). R59's 1.3 GB model is not needed.
 """
 import itertools
@@ -144,6 +145,17 @@ def classifier_checks():
     a = C.answer_one(row(O3=-5.5, lm6=-0.85), cal)
     check("O3 is read by its order-6 score: an English-like order-6 text is named O3",
           a["family"] == "O3" and a["confidence"] > 0.99)
+    r = row(O3=-5.5, lm6=-0.85, D1=-4.3)
+    for f in r["cands"]:
+        r["cands"][f]["plaintext"] = "A" * 63
+    r["cands"]["O3"]["claim"]["lag"] = 29
+    a = C.answer_one(r, cal)
+    check("length guard: O3 at lag 29 on a 63-letter text (primer 46% of it) is set aside", a["family"] == "D1"
+          and "O3" not in a["z"])
+    r["cands"]["O3"]["claim"]["lag"] = 21
+    r["cands"]["D1"]["score"] = -5.5
+    check("length guard: O3 at lag 21 on 63 letters (within 33/97) is still read",
+          C.answer_one(r, cal)["family"] == "O3")
     cal2 = dict(cal, null_shuffled={"D2": {"mean": -4.6, "sd": 0.1, "n": 40, "max": -4.4}})
     a = C.answer_one(row(D2=-4.5), cal2)
     check("two nulls: a D2 score far above random letters but within shuffled English abstains",

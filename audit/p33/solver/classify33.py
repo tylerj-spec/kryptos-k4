@@ -17,6 +17,11 @@ Calibration uses development data only:
                    simpler one's by at most NEST_EPS per quadgram, it adds nothing and is set aside, so the simpler
                    family is named (pilot, development set 3: D3 - D2 is 0.000 on all 24 true D2 and >= 1.7 on true
                    D3; on true D1 about half the D4 scores are within 0.04 of D1, true D4 beats D1 by >= 0.5).
+  length guard     O3 is considered only when its lag is at most 33/97 of the text length: the menu's largest lag at
+                   97 letters, inside the identifiable region of the lag table (PILOT.md section 2). At 97 letters
+                   this removes nothing; on a shorter text the free primer is a larger share of it and the order-6
+                   score is not comparable with the 97-letter nulls (K1, 63 letters, was confidently named O3 without
+                   this guard).
   feature          each family is read by its candidate's quadgram score per quadgram, except O3, which is read by its
                    order-6 score per letter (`lm6`): the autokey solver maximises quadgrams itself, so its quadgram
                    score is high on nonsense too (development set 3: O3 members' order-6 median -0.81 per letter,
@@ -37,6 +42,7 @@ import lm33 as L  # noqa: E402
 FAMS = ("D1", "D2", "D3", "D4", "O3", "O1")
 NESTED = (("D1", "D4"), ("D2", "D3"))   # (simpler family, family that can reproduce it)
 FEATURE = {"O3": "lm6"}                 # family -> candidate field read by the classifier (default "score")
+O3_MAX_LAG_FRACTION = 33 / 97           # O3 is identifiable only while its free primer is a small enough part of the text
 NEST_EPS = 0.05
 SIMPLER = {"D2": 0, "D1": 1, "D3": 2, "D4": 3, "O3": 4, "O1": 5}
 
@@ -112,7 +118,7 @@ def calibrate(features, truth, z_min=4.0, margin=2.0, q=0.95, shuffled=()):
                 shuf[f].append(feature(f, cand))
     return {"schema": "p33-cal-v3", "null": null_stats(nulls), "null_shuffled": null_stats(shuf), "z_min": z_min,
             "margin": margin, "omit_penalty": pen, "feature": dict(FEATURE), "nested": [list(x) for x in NESTED],
-            "nest_eps": NEST_EPS}
+            "nest_eps": NEST_EPS, "o3_max_lag_fraction": O3_MAX_LAG_FRACTION}
 
 
 def phi(x):
@@ -121,6 +127,9 @@ def phi(x):
 
 def answer_one(row, cal):
     cands = family_cands(row, cal.get("omit_penalty"))
+    o3 = cands.get("O3")
+    if o3 and o3["claim"].get("lag", 0) > cal.get("o3_max_lag_fraction", O3_MAX_LAG_FRACTION) * len(o3["plaintext"]):
+        del cands["O3"]
     for simple, general in cal.get("nested", NESTED):
         if simple in cands and general in cands and \
                 cands[general]["score"] - cands[simple]["score"] <= cal.get("nest_eps", NEST_EPS):
