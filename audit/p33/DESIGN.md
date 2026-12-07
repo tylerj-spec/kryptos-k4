@@ -160,3 +160,126 @@ Sanborn's own K2 windows does not proceed to P35, whatever its synthetic score.
    - review this design adversarially, especially whether any O family is secretly a D family on K4, and whether N3 is
      hard enough;
    - review P31's historical inferences.
+
+## 9. Amendment 1 (Claude Code, 7 Dec 2026; additive): implementation, menu `p33-dev-menu-1`, and a correction to the seal
+Status is unchanged: **DESIGN DRAFT, not frozen**. Nothing in this section is a threshold change; §4's proposed
+values stand. Sections 1–8 above are kept as written; where this section corrects them, it says so.
+
+### 9.1 What now exists (all synthetic; none reads a K4 file)
+| File | Role |
+|---|---|
+| `audit/p33/sealing.py` | Seed handling, HMAC-SHA256 counter-mode generator (cryptographic, so ciphertexts reveal nothing about other draws), salted per-challenge commitments, encrypt-then-MAC sealing of the truth (SHAKE-256 keystream + HMAC-SHA256), standard library only |
+| `audit/p33/builder.py` | Public, deterministic generator on the P32 grammar. Development builds use public seed names `P33_DEV_SEED_*` and write the truth in clear; sealed builds take a 64-hex seed and write only `challenges.json` + `truth.sealed`, print counts and hashes only, and suppress error details |
+| `audit/p33/evaluate.py` | Independent ciphers (own formulations; imports neither `grammar.py` nor `builder.py`, checked in CI), commitment checks, a builder audit (re-encrypts every truth record), scoring with Wilson intervals, the negatives' one-sided Clopper–Pearson bound, family certification and the pooled standards |
+| `audit/p33/fetch_pool.py` | Acceptance plaintext pool, run by the builder only (§9.3) |
+| `audit/p33/test_p33.py` | 27 checks: determinism, builder audit on 400 records, sealed path, leak checks, commitment tamper tests, oracle / abstain / greedy answer files, pair rule, independence, mutation |
+| `audit/p32/grammar.py` (addition) | `irregular_turn_perm`, `IrregularSheetTurns` (INF): K3's quarter turns on a sheet whose last row is short, because 97 is prime and has no complete rectangle; equals the complete-sheet turn whenever the sheet is complete and reproduces carved K3 (`test_p32.py`, 4 new checks) |
+
+A development stress build (1,050 challenges, 20 development books) re-encrypts 1,050/1,050 under the evaluator's
+independent ciphers.
+
+### 9.2 Menu `p33-dev-menu-1` (development ranges; the freeze may narrow them after the pilot)
+Every challenge is exactly 97 letters A–Z, as K4 is. Alphabets: AZ, KA (KRYPTOS) or, in D1 only, a keyword alphabet
+(prefix form) from a dictionary word of 5–10 letters; the key alphabet equals the cipher alphabet (K1/K2 type).
+Keywords are words of the stated length among the 30,000 most frequent standard spellings of
+`k4kit/data/word_model_orth.tsv`.
+
+| Code | Construction in the builder |
+|---|---|
+| D1 | Tableau, mode VIG/VARB/BEAU, periodic dictionary keyword of 4–12 letters, alphabet AZ/KA/keyword |
+| D2 | Two quarter turns (both clockwise or both anticlockwise) of irregular sheets of widths w1, w2 in 4–24 |
+| D3 | D2's turns, then D1's tableau with alphabet AZ/KA |
+| D4 | Tableau AZ/KA; keyword of 4–12 letters written repeatedly and scrambled by one or two irregular quarter turns (widths 4–24): `key[j] = W[route[j] mod m]` (R76 H2 form) |
+| O1 | Tableau AZ/KA, VIG/VARB/BEAU, running key = a 97-letter window of a different pool document |
+| O2 | O1 with a uniformly random plaintext alphabet (cipher and key alphabet AZ/KA) |
+| O3 | Tableau AZ/KA, plaintext autokey, lag L in 24–33 or 48–72 (L188's weak and OPEN lags for one tier alphabet), primer = L letters of concatenated dictionary words |
+| N1 | Tableau AZ/KA with a uniformly random key (pad) |
+| N2 | Uniformly random letters |
+| N3 | One of: keyed irregular columnar transposition; Porta (periodic, 4–12); Bifid (keyed 5 × 5, period 5–9); Hill 2 × 2 on 96 letters + 1 null; Playfair (keyed, standard preparation) on 96 letters + 1 null; progressive-key Vigenère (keyword shifted by a fixed step each period) |
+
+Conditions (recoverable families): plain 2/4; masked 1/4 (R118's G or T form of the source text, before the window is
+cut); hand error 1/4, uniformly one of the family's applicable errors: **slip** (one key letter replaced; D1, D3, D4,
+O3), **misspell** (one plaintext letter replaced before encryption; all), **omit** (98 letters encrypted, one
+ciphertext letter at index 5–92 deleted, K2 type; D1, D3, D4, O1, O2, O3). Windows start at a word boundary.
+
+### 9.3 Scoring rules made explicit (were implicit in §4)
+- **Plaintext** = the 97 letters actually enciphered and aligned with the ciphertext: the misspelt text for
+  misspellings; for omissions, the 98 letters minus the one at the omitted index (an answer may add the 98-letter text
+  and the index for its witness).
+- **Running-key pair rule (O1, O2).** Plaintext and key are both English, and under VIG (or VARB ↔ BEAU) they cannot
+  be told apart from the ciphertext. Letters are scored against whichever of the two streams the answer matches
+  better, and the row records which. Exact recovery of the key stream counts as exact.
+- **Witness** = the evaluator encrypts the answer's plaintext with the answer's claimed workflow, using its own ciphers,
+  and must obtain the ciphertext. For O1/O2 a witness is weak by construction (any plaintext has a key), so their
+  credit rests on the letters.
+- **Confidently false** = a negative (N1–N3) labelled with an in-menu family at confidence ≥ c*. OTHER and ABSTAIN
+  are never false on a negative.
+
+### 9.4 Correction to §3: where the seal can actually be
+I checked this on 7 Dec, read-only. This session's GitHub access acts as the repository owner's own account, with
+admin rights.
+- The GitHub endpoint that approves a waiting deployment answered a read request from this session.
+- The environments and secrets endpoints are refused by the session's proxy.
+
+Two consequences follow.
+1. A repository Actions secret is not sealed from Claude Code, because any workflow pushed to a branch can read it.
+2. An Environment whose only required reviewer is that same account is a **log, not a barrier**.
+
+So the seal moves to the builder's own computer, using commit and reveal.
+
+**Recommended: Option L, commit and reveal on Tyler's computer.**
+1. Tyler generates a 256-bit seed on a computer this session is not attached to, and keeps it out of every chat and
+   every GitHub page.
+2. He runs `fetch_pool.py` and `builder.py` there (both are public and pinned by the freeze).
+3. He commits `challenges.json` and `truth.sealed` to `audit/p33/acceptance/<label>/`. Both are safe to publish.
+4. The solver's `answers.json` is merged on `main`.
+5. Tyler then commits `SEED_REVEAL.txt`.
+6. CI checks the order:
+   - the last commit that changed the answers is an ancestor of the reveal commit;
+   - the build files are unchanged since before the answers.
+7. CI then evaluates publicly. Anyone can repeat the evaluation from the revealed seed.
+
+The truth never exists anywhere this session can read until after the answers are frozen.
+
+**Alternative: Option E.**
+- A GitHub Environment `p33-sealed` holds `P33_SEED`.
+- Deployments are restricted to `main`.
+- The required reviewer is an account **other than** the one this session uses, with "prevent self-review" on.
+- Without a separate reviewer account, Option E gives an audit trail only.
+
+**Claude Code's standing commitments while an acceptance seed is unrevealed:**
+- never request attachment of Tyler's computer;
+- never call any deployment-approval endpoint;
+- never change a build file or the reveal checker after the build is committed;
+- never feed the acceptance ciphertexts to anything but the frozen solver.
+
+Each of these is visible in git history or in GitHub's deployment log.
+
+**Precondition for any acceptance build:** `PREREGISTRATION.md` is frozen, with `PROTOCOL.sha256` covering
+`sealing.py`, `builder.py`, `fetch_pool.py`, `evaluate.py`, `audit/p32/grammar.py`, the frozen menu, c*, the counts
+and the reveal-order checker. The checker and its CI workflow are written with the freeze. A rehearsal with a
+throwaway seed, revealed at once, exercises the whole flow as a positive control before the real build.
+
+### 9.5 Acceptance pool (`fetch_pool.py`)
+- The seed draws Project Gutenberg ebook numbers uniformly from 1000–74999.
+- It skips every number that appears anywhere in this repository. On 7 Dec the scan finds 56 numbers; over-exclusion
+  is harmless.
+- It keeps the first 40 books that meet all of these:
+  - they download;
+  - they declare `Language: English`;
+  - they have at least 30,000 letters after the licence boilerplate is removed.
+- It prints counts only.
+- The pool's sha256 manifest is sealed inside the truth and is published at the reveal.
+
+**Residual risk:** another edition of a book used elsewhere could still be drawn. The acceptance solver may therefore
+use only aggregate letter n-gram tables (order ≤ 6) and word lists. It has no document-search component, so a window
+cannot be looked up.
+
+### 9.6 Open items for review (ChatGPT)
+- The N3 generators were written by the solver developer, so their types are known to the solver. At least one
+  out-of-menu generator written and run by someone else (e.g. ChatGPT, contributing committed negatives) would make N3
+  a real test.
+- Is O3 at lags 24–33 and 48–72 the right reading of "lags the ledger leaves OPEN or FEAS"? L188 is one tier alphabet;
+  L189/L190 leave other lags open for other alphabet structures.
+- Does the keyword-alphabet arm of D1 (Quagmire III with an unknown keyword, at 97 letters) belong in the menu? If the
+  pilot shows it is not recoverable, it is dropped and the drop is recorded (§7).
