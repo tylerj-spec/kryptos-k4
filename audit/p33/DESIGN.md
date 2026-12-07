@@ -283,3 +283,122 @@ cannot be looked up.
   L189/L190 leave other lags open for other alphabet structures.
 - Does the keyword-alphabet arm of D1 (Quagmire III with an unknown keyword, at 97 letters) belong in the menu? If the
   pilot shows it is not recoverable, it is dropped and the drop is recorded (§7).
+
+### 9.7 Amendment 2 (Claude Code, 7 Dec 2026; additive): pilot decisions, menu `p33-dev-menu-2`, reveal machinery
+Status is unchanged: **not frozen**. §4's thresholds are unchanged. The numbers behind each decision are in
+`audit/p33/PILOT.md` (development data only).
+
+**Menu 2** (`builder.py --menu p33-dev-menu-2`, now the default; menu 1 builds are still reproduced byte for byte):
+- **O3 lags 24–33 only.** The lags 48–72 that menu 1 also listed are not recoverable at 97 letters:
+  - v1's quadgram objective prefers wrong text to the truth in every 48–72 case (`o3_identifiability.py`);
+  - with the order-6 model and the true settings given (`o3_lagtable.py`), 3/56 are exact;
+  - from lag 52 the order-6 model itself scores a wrong text above the truth in most cases.
+
+  So these lags are NOT IDENTIFIABLE with letter statistics, and they are dropped under §7. This decides nothing about
+  them on K4; it means P35 could not test them. At lags 24–33 the same table gives 74/80 exact.
+- **O1 and O2 move to the confuser stratum.** Their constructions and rates are unchanged. On them the right answer is
+  OTHER or ABSTAIN, and naming any in-menu family at confidence ≥ c* counts as confidently false.
+  - O1: no solver recovers 97/97 at 97 letters. R59's frozen running-key solver had 0/20 exact plaintexts on its
+    holdout, median 72 pairs correct. So O1 cannot meet the 50% exact standard and cannot be certified.
+  - O2 has no solver at all.
+  - Keeping both as confusers still tests the point of the lab: O3 must not be claimed for ciphertexts whose key is
+    other English.
+  - O1 on K4 was already run blind in R59 (NO SIGNAL), and O2 on named corpora in R135.
+- The recoverable families are now D1, D2, D3, D4 and O3. The negatives are N1, N2, N3, O1 and O2. The evaluator reads
+  the strata from the build's menu id (`evaluate.STRATA`), and a test checks that they agree with the builder's.
+- **N3's progressive key never uses step 13 in menu 2.**
+  - With step 13 the key repeats every 2m letters, so the result is a periodic Vigenère (D1) with a non-word key,
+    not an out-of-menu cipher. A correct D1 answer to it would have been scored as confidently false.
+  - The builder redraws only that value, so all other draws are unchanged. Development sets 3 and 4 contain no step 13
+    and rebuild byte for byte.
+
+**Solver v2 for O3** (`solver/solve33.py`):
+- With class `j mod L`, every quadgram touches 4 consecutive classes. So the quadgram objective (plaintext plus primer)
+  is a cyclic chain, maximised exactly by dynamic programming over class triples.
+- The best text under R59's order-6 letter model is then found by:
+  - a chain-aware beam in which later chain letters give look-ahead;
+  - coordinate polishing.
+
+  The order-6 model is pinned by `r59/blind/LM_SHA256` and checked before every run.
+- The v1 hill-climb found the truth in 5 of 80 lag-table cases. The DP alone and the full v2 numbers are in PILOT.md.
+
+**Scoring rule tightened: an identification must be confident.**
+- §4's top-1 rate now counts a correct label only when its confidence is at least c*. `top1_any`, which ignores
+  confidence, is still reported.
+- Without this, c* could be set above every answer. The "at most 1 confidently false negative" standard would then be
+  empty, and confidence would mean nothing on K4.
+- This is stricter. The thresholds (80%, 50%, at most 1) are unchanged.
+- "Exact within top-1" is now measured within the confident correct identifications.
+
+**Classifier nulls and nesting** (`solver/classify33.py`):
+- Each family's score is read as a z value against two kinds of nonsense:
+  - random letters (development N1/N2);
+  - shuffled English: development-pool windows with their letters shuffled (`solver/make_shuffled.py`).
+- The smaller of the two z values is used. Shuffled English is the null that matters for transpositions:
+  out-of-menu N3 columnar, and windows of K3's turned sheet. On those, every family scores above random letters (pilot
+  anchors).
+- A routed keyword (D4) can reproduce a periodic keyword (D1) exactly. When D4 beats D1 by at most 0.05 per quadgram,
+  D4 is set aside and the simpler D1 is named.
+
+**Scoring rule for key slips (made explicit; already in the evaluator).**
+- A slip replaces one key letter.
+- Reading the ciphertext with the *scheduled* key gives one wrong letter: a misspelling indistinguishable from K1's
+  IQLUSION. Under autokey, the error also runs on along that letter's chain.
+- The evaluator therefore credits the better of:
+  - the enciphered plaintext;
+  - the scheduled-key reading `plaintext_scheduled`. The builder writes it, and the builder audit re-encrypts it.
+
+**Contamination check** (`overlap_check.py`, run after the reveal with R59's training letters and the development
+pool):
+- Every shared 20-letter string is listed, as §3 says.
+- A challenge is flagged CONTAMINATED only when the shared letters form a run of at least 40. Ordinary English shares
+  20-letter phrases across books: development set 3 against R59's training text has 25 of 230 challenges sharing one,
+  with the longest run 29, e.g. MADEANUNSUCCESSFULATTEMPT.
+- Positive control: development set 3 against its own pool flags 194 challenges.
+- Headline metrics are reported with and without flagged challenges.
+
+**Reveal machinery for Option L (§9.4):**
+- `reveal_check.py` verifies from git history alone that:
+  - the freeze commit precedes the build commit, the build precedes the answers, and the answers precede the reveal
+    (each a strict ancestor of the next);
+  - each acceptance file was committed exactly once;
+  - the answers and reveal commits touch nothing else;
+  - no file in `PROTOCOL.sha256` moved after the freeze;
+  - the answers name the frozen protocol hash;
+  - the revealed seed matches the published commitment.
+
+  Only then does it open the sealed truth and score with the frozen c* and thresholds (`FROZEN.json`).
+- `.github/workflows/p33-reveal.yml` runs it on every push to `main` that touches `audit/p33/acceptance/`.
+- `test_reveal.py` builds throwaway git repositories and checks that:
+  - the correct order is scored;
+  - six wrong orders or tamperings are refused (reveal before answers, a frozen file edited, wrong seed, answers
+    committed twice, the answers commit editing the sealed truth, freeze after build).
+- `solver/run_frozen.py` is the only acceptance entry point. It:
+  - refuses to run unless every protocol file and the order-6 model match;
+  - reads ciphertexts only;
+  - writes `answers.json` carrying the protocol hash.
+
+**Acceptance sizes proposed for the freeze:**
+- 40 per recoverable family (200 recoverable);
+- 50 per negative or confuser type (250 negatives);
+- the K1–K3 anchors as a separate public stratum.
+
+**CPU budget:** 300 CPU-s per challenge, all solvers together.
+
+### 9.8 Amendment 3 (Claude Code, 7 Dec 2026; additive): classifier v2 and the freeze
+All numbers are in `PILOT.md` §§5–8. These are the last changes before the freeze; `PREREGISTRATION.md` fixes
+them.
+- **D2/D3 nesting.** D3 reproduces D2 exactly with the key AAAA. When D3 beats D2 by at most 0.05 per quadgram,
+  D2 is named.
+- **O3 is read by its order-6 score per letter**, not its quadgram score. The O3 search maximises quadgrams, so that
+  score is high on nonsense.
+- **O3 lag-to-length guard.** O3 is considered only when lag ≤ 33/97 of the text length. It changes no answer at 97
+  letters. Without it, K1 (63 letters) was confidently named O3.
+- **Calibration** on development set 3 with both nulls (`solver/CAL.json`).
+- **c\* = 0.50**, by the rule in PILOT.md §6. Development set 4 validated it once (PILOT.md §7).
+- **Rehearsal** before the real build: a throwaway seed through the whole Option L flow, revealed at once
+  (`PREREGISTRATION.md` §8).
+- **Reveal checker** also refuses:
+  - a build whose counts differ from `FROZEN.json`;
+  - a development-seed build;
+  - answers made from a different `challenges.json`.

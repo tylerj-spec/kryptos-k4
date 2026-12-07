@@ -28,9 +28,20 @@ import sealing as S  # noqa: E402
 
 LET = [chr(65 + i) for i in range(26)]
 LETTERS = "".join(LET)
-RECOVERABLE = ("D1", "D2", "D3", "D4", "O1", "O2", "O3")
-NEGATIVE = ("N1", "N2", "N3")
+# Scoring strata of each registered menu: (recoverable families, negatives/confusers). Menu 2 (DESIGN 9.7) scores
+# the running-key constructions O1/O2 as confusers: on them the right answer is OTHER or ABSTAIN.
+STRATA = {
+    "p33-dev-menu-1": (("D1", "D2", "D3", "D4", "O1", "O2", "O3"), ("N1", "N2", "N3")),
+    "p33-dev-menu-2": (("D1", "D2", "D3", "D4", "O3"), ("N1", "N2", "N3", "O1", "O2")),
+}
+RECOVERABLE, NEGATIVE = STRATA["p33-dev-menu-1"]          # menu-1 names, kept for older callers
 LABELS = RECOVERABLE + ("OTHER", "ABSTAIN")
+
+
+def strata(menu):
+    """(recoverable, negative, valid labels) of a registered menu id."""
+    rec, neg = STRATA[menu]
+    return rec, neg, rec + ("OTHER", "ABSTAIN")
 
 
 # ---------------------------------------------------------------- independent ciphers
@@ -291,6 +302,10 @@ def builder_audit(truth):
     for rec in truth["truths"]:
         try:
             ok = reencrypt_truth(rec) == rec["ciphertext"] and len(rec["ciphertext"]) == 97
+            if ok and rec.get("plaintext_scheduled"):
+                c = truth_claim(rec)
+                c.pop("slip", None)
+                ok = encrypt_claim(c, rec["plaintext_scheduled"]) == rec["ciphertext"]
         except Exception as e:  # noqa: BLE001
             ok = False
             rec = dict(rec, _err=str(e))
@@ -316,17 +331,24 @@ def aligned_key(rec):
 
 def score_one(rec, ans, c_star):
     fam = rec["family"]
+    RECOVERABLE, _, LABELS = strata(rec["menu"])  # noqa: N806
     lab = ans.get("family", "ABSTAIN") if ans else "ABSTAIN"
     if lab not in LABELS:
         lab = "ABSTAIN"
     conf = float(ans.get("confidence", 0.0)) if ans else 0.0
     ranking = (ans.get("ranking") or [lab]) if ans else ["ABSTAIN"]
     pt = (ans.get("plaintext") or "") if ans else ""
+    # An identification counts only when it is made with confidence >= c* (DESIGN 9.7): otherwise c* could be set
+    # above every answer and the confident-false standard on negatives would be empty. top1_any ignores confidence.
     out = {"id": rec["id"], "family": fam, "condition": rec["condition"], "label": lab, "confidence": conf,
-           "confident": conf >= c_star, "top1": lab == fam, "top3": fam in ranking[:3]}
+           "confident": conf >= c_star, "top1": lab == fam and conf >= c_star, "top1_any": lab == fam,
+           "top3": fam in ranking[:3]}
     if fam in RECOVERABLE:
         letters = agree(pt, rec["plaintext"])
         role = "plaintext"
+        alt = rec.get("plaintext_scheduled")
+        if alt and agree(pt, alt) > letters:
+            letters, role = agree(pt, alt), "scheduled-key reading (slip rule)"
         key = aligned_key(rec)
         if fam in ("O1", "O2") and key and agree(pt, key) > letters:
             letters, role = agree(pt, key), "key_text (pair rule)"
@@ -349,7 +371,8 @@ def score_one(rec, ans, c_star):
 def summarize(rows, sel):
     r = [x for x in rows if sel(x)]
     n = len(r)
-    d = {"n": n, "top1": rate(sum(x["top1"] for x in r), n), "top3": rate(sum(x["top3"] for x in r), n),
+    d = {"n": n, "top1": rate(sum(x["top1"] for x in r), n), "top1_any": rate(sum(x["top1_any"] for x in r), n),
+         "top3": rate(sum(x["top3"] for x in r), n),
          "abstain": rate(sum(x["abstain"] for x in r), n), "confident_wrong": rate(sum(x["confident_wrong"] for x in r), n),
          "witness_valid": rate(sum(x["witness_valid"] for x in r), n)}
     if r and "letters" in r[0]:
@@ -362,10 +385,14 @@ def summarize(rows, sel):
 
 
 def evaluate(truth, answers, c_star, th):
+    RECOVERABLE, NEGATIVE, _ = strata(truth["menu"])  # noqa: N806
+    if any(r["menu"] != truth["menu"] for r in truth["truths"]):
+        raise SystemExit("truth records disagree with the build's menu")
     amap = {a["id"]: a for a in answers.get("answers", [])}
     rows = [score_one(rec, amap.get(rec["id"]), c_star) for rec in truth["truths"]]
     fams = sorted({x["family"] for x in rows})
-    res = {"c_star": c_star, "thresholds": th, "per_family": {f: summarize(rows, lambda x, f=f: x["family"] == f) for f in fams}}
+    res = {"c_star": c_star, "thresholds": th, "strata": {"recoverable": list(RECOVERABLE), "negative": list(NEGATIVE)},
+           "per_family": {f: summarize(rows, lambda x, f=f: x["family"] == f) for f in fams}}
     conds = sorted({x["condition"] for x in rows if x["family"] in RECOVERABLE})
     res["per_condition"] = {c: summarize(rows, lambda x, c=c: x["family"] in RECOVERABLE and x["condition"] == c)
                             for c in conds}

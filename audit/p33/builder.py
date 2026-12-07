@@ -35,11 +35,12 @@ import grammar as G  # noqa: E402
 import masks118 as M118  # noqa: E402
 import sealing as S  # noqa: E402
 
-MENU_VERSION = "p33-dev-menu-1"
 N = 97
 AZ = G.AZ
 KA = G.keyed_alphabet("KRYPTOS")
 MODES = ("VIG", "VARB", "BEAU")
+# Constructions with an English plaintext (they take text and error conditions). Which of them are *scored* as
+# recoverable families and which as confusers is the menu's "strata" (menu 2 moves O1/O2 to the confusers).
 RECOVERABLE = ("D1", "D2", "D3", "D4", "O1", "O2", "O3")
 NEGATIVE = ("N1", "N2", "N3")
 FAMILIES = RECOVERABLE + NEGATIVE
@@ -47,7 +48,8 @@ N3_TYPES = ("columnar", "porta", "bifid", "hill2", "playfair", "progressive")
 WORDS_FILE = ROOT / "k4kit" / "data" / "word_model_orth.tsv"
 
 # Registered ranges of the development menu. PREREGISTRATION.md freezes a menu version before acceptance.
-MENU = {
+MENU_V1 = {
+    "id": "p33-dev-menu-1",
     "keyword_len": (4, 12),            # D1/D3/D4 periodic keyword (K1 PALIMPSEST 10, K2 ABSCISSA 8)
     "sheet_width": (4, 24),            # D2/D3/D4 sheet widths (K3 used 42 and 14 on 336 letters)
     "o3_lags": tuple(range(24, 34)) + tuple(range(48, 73)),   # L188 weak/OPEN lags for one tier alphabet
@@ -59,7 +61,18 @@ MENU = {
         "O3": ("slip", "misspell", "omit"),
     },
     "omit_range": (5, 92),             # carving omission index range in the 98-letter ciphertext
+    "strata": {"recoverable": RECOVERABLE, "negative": NEGATIVE},
 }
+# Menu 2 (DESIGN 9.7, pilot findings): O3 only at lags 24-33 (48-72 are not identifiable at 97 letters);
+# O1/O2 are built exactly as in menu 1 but scored as confusers (no solver recovers them exactly at 97 letters:
+# R59 holdout 0/20 exact; O2 has no solver), so the right answer on them is OTHER or ABSTAIN.
+# N3's progressive key with step 13 repeats every 2m letters: it is a periodic Vigenere (D1) with a non-word key,
+# not an out-of-menu cipher, so menu 2 redraws that step (other draws are unchanged).
+MENU_V2 = dict(MENU_V1, id="p33-dev-menu-2", o3_lags=tuple(range(24, 34)), progressive_exclude=(13,),
+               strata={"recoverable": ("D1", "D2", "D3", "D4", "O3"), "negative": ("N1", "N2", "N3", "O1", "O2")})
+MENUS = {m["id"]: m for m in (MENU_V1, MENU_V2)}
+MENU_VERSION = MENU_V2["id"]
+MENU = MENUS[MENU_VERSION]
 DEV_COUNTS = {"D1": 8, "D2": 8, "D3": 8, "D4": 8, "O1": 8, "O2": 8, "O3": 8, "N1": 8, "N2": 8, "N3": 12}
 
 
@@ -268,16 +281,16 @@ def progressive(pt, word, step):
 
 
 # ---------------------------------------------------------------- one challenge
-def choose_condition(rng, fam):
+def choose_condition(rng, fam, menu=MENU):
     if fam not in RECOVERABLE:
         return "plain"
-    r = MENU["condition_rates"]
+    r = menu["condition_rates"]
     x = rng.randbelow(sum(r.values()))
     if x < r["plain"]:
         return "plain"
     if x < r["plain"] + r["masked"]:
         return "masked:" + rng.choice(("G", "T"))
-    return "error:" + rng.choice(MENU["errors"][fam])
+    return "error:" + rng.choice(menu["errors"][fam])
 
 
 def tableau_stage(sched, alph, mode, slips=None, pa=None):
@@ -285,12 +298,13 @@ def tableau_stage(sched, alph, mode, slips=None, pa=None):
     return G.Tableau(sched, pa or a, a, a, mode, slips)
 
 
-def build_one(rng, fam, pool, words):
-    cond = choose_condition(rng, fam)
+def build_one(rng, fam, pool, words, menu=MENU):
+    MENU = menu  # noqa: N806 (the registered ranges of this build's menu)
+    cond = choose_condition(rng, fam, menu)
     err = cond.split(":")[1] if cond.startswith("error:") else None
     kind = cond.split(":")[1] if cond.startswith("masked:") else "U"
     n_pt = N + 1 if err == "omit" else N
-    rec = {"family": fam, "condition": cond, "menu": MENU_VERSION}
+    rec = {"family": fam, "condition": cond, "menu": menu["id"]}
 
     if fam == "N2":
         ct = rng.letters(N)
@@ -344,6 +358,8 @@ def build_one(rng, fam, pool, words):
         else:
             word = pick_word(rng, words, *MENU["keyword_len"])
             step = rng.randint(1, 25)
+            while step in MENU.get("progressive_exclude", ()):     # menu 2: step 13 gives a periodic key (D1)
+                step = rng.randint(1, 25)
             ct = progressive(pt, word, step)
             params.update({"keyword": word, "step": step})
         rec.update({"params": params, "plaintext": pt, "ciphertext": ct})
@@ -410,6 +426,13 @@ def build_one(rng, fam, pool, words):
     ct, trail = wf.encrypt(pt)
     assert wf.decrypt(ct, trail) == pt
     assert len(ct) == N, (fam, cond, len(ct))
+    if err == "slip":
+        # the reading of the ciphertext under the scheduled key (no slip): indistinguishable from a one-letter
+        # misspelling (K1's IQLUSION), so the evaluator accepts it as well as the true plaintext (DESIGN 9.7)
+        tab = stages[-1]
+        tab.slips = {}
+        rec["plaintext_scheduled"] = wf.decrypt(ct, trail)
+        tab.slips = slips
     if err == "omit":
         rec["plaintext_full"] = pt
         params["omitted_letter"] = trail[-1]["letter"]
@@ -434,7 +457,8 @@ def parse_counts(text):
     return out
 
 
-def build(seed, docs, counts, seed_kind, dev_name=None):
+def build(seed, docs, counts, seed_kind, dev_name=None, menu=MENU_VERSION):
+    m = MENUS[menu]
     words = keyword_list()
     pool = Pool(docs)
     fams = [f for f in FAMILIES for _ in range(counts.get(f, 0))]
@@ -443,13 +467,13 @@ def build(seed, docs, counts, seed_kind, dev_name=None):
     truths, public = [], []
     for i, fam in enumerate(fams):
         cid = f"C{i + 1:0{width}d}"
-        rec = build_one(S.DRBG(seed, f"challenge/{i}"), fam, pool, words)
+        rec = build_one(S.DRBG(seed, f"challenge/{i}"), fam, pool, words, m)
         rec["id"] = cid
         truths.append(rec)
         public.append({"id": cid, "ciphertext": rec["ciphertext"], "commitment": S.commitment(seed, cid, rec)})
     manifest = pool_manifest(docs)
     head = {
-        "schema": "p33-challenges-v1", "menu": MENU_VERSION, "seed_kind": seed_kind,
+        "schema": "p33-challenges-v1", "menu": menu, "seed_kind": seed_kind,
         "dev_seed_name": dev_name, "seed_commitment": S.seed_commitment(seed),
         "pool_commitment": hashlib.sha256(S.derive(seed, "salt/pool") + S.canonical(manifest)).hexdigest(),
         "pool_documents": len(docs), "counts": {f: counts.get(f, 0) for f in FAMILIES}, "n": len(public),
@@ -472,6 +496,7 @@ def main(argv=None):
     ap.add_argument("--pool", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--counts", default="")
+    ap.add_argument("--menu", default=MENU_VERSION, choices=sorted(MENUS))
     a = ap.parse_args(argv)
     sealed = a.seed_env is not None or a.seed_file is not None
     try:
@@ -485,7 +510,8 @@ def main(argv=None):
             seed = S.dev_seed(a.dev_seed)
         docs = load_pool(Path(a.pool).expanduser())
         counts = parse_counts(a.counts)
-        challenges, truth = build(seed, docs, counts, "sealed" if sealed else "dev", None if sealed else a.dev_seed)
+        challenges, truth = build(seed, docs, counts, "sealed" if sealed else "dev", None if sealed else a.dev_seed,
+                                  a.menu)
         out = Path(a.out).expanduser()
         out.mkdir(parents=True, exist_ok=True)
         write_json(out / "challenges.json", challenges)
@@ -501,7 +527,7 @@ def main(argv=None):
             return 2
         raise e
     h = hashlib.sha256((out / "challenges.json").read_bytes()).hexdigest()
-    print(f"P33 build {'sealed' if sealed else 'dev'}: {challenges['n']} challenges, menu {MENU_VERSION}, "
+    print(f"P33 build {'sealed' if sealed else 'dev'}: {challenges['n']} challenges, menu {challenges['menu']}, "
           f"seed commitment {challenges['seed_commitment']}, challenges.json sha256 {h}")
     return 0
 

@@ -1,0 +1,333 @@
+{
+ "answers": [
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "WNCEBWQIQV",
+    "mode": "VARB"
+   },
+   "confidence": 0.9968,
+   "family": "D1",
+   "id": "K1",
+   "plaintext": "BETWEENSUBTLESHADINGANDTHEABSENCEOFLIGHTLIESTHENUANCEOFIQLUSION",
+   "ranking": [
+    "D1",
+    "D3",
+    "D2"
+   ],
+   "z": {
+    "D1": 9.45,
+    "D2": -16.619,
+    "D3": 3.059
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "ABSCISSA",
+    "mode": "VIG"
+   },
+   "confidence": 1.0,
+   "family": "D1",
+   "id": "K2-w000",
+   "plaintext": "ITWASTOTALLYINVISIBLEHOWSTHATPOSSIBLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDT",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 12.905,
+    "D2": -17.432,
+    "D3": -2.883,
+    "O3": -1.221
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "SCISSAAB",
+    "mode": "VIG"
+   },
+   "confidence": 0.9996,
+   "family": "D1",
+   "id": "K2-w034",
+   "plaintext": "BLETHEYUSEDTHEEARTHSMAGNETICFIELDXTHEINFORMATIONWASGATHEREDANDTRANSMITTEDUNDERGRUUNDTOANUNKNOWNLO",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 10.64,
+    "D2": -15.765,
+    "D3": -1.535,
+    "O3": -0.416
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "ISSAABSC",
+    "mode": "VIG"
+   },
+   "confidence": 0.9999,
+   "family": "D1",
+   "id": "K2-w068",
+   "plaintext": "THEINFORMATIONWASGATHEREDANDTRANSMITTEDUNDERGRUUNDTOANUNKNOWNLOCATIONXDOESLANGLEYKNOWABOUTTHISTHE",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 11.531,
+    "D2": -14.39,
+    "D3": -3.816,
+    "O3": -1.023
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "SAABSCIS",
+    "mode": "VIG"
+   },
+   "confidence": 0.9997,
+   "family": "D1",
+   "id": "K2-w102",
+   "plaintext": "ITTEDUNDERGRUUNDTOANUNKNOWNLOCATIONXDOESLANGLEYKNOWABOUTTHISTHEYSHOULDITSBURIEDOUTTHERESOMEWHEREX",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 10.901,
+    "D2": -13.822,
+    "D3": -1.721,
+    "O3": -0.787
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "ABSCISSA",
+    "mode": "VIG"
+   },
+   "confidence": 0.9997,
+   "family": "D1",
+   "id": "K2-w136",
+   "plaintext": "NXDOESLANGLEYKNOWABOUTTHISTHEYSHOULDITSBURIEDOUTTHERESOMEWHEREXWHOKNOWSTHEEXACTLOCATIONONLYWWTHIS",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 10.86,
+    "D2": -14.785,
+    "D3": -1.571,
+    "O3": -0.496
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "SCISSAAB",
+    "mode": "VIG"
+   },
+   "confidence": 0.9979,
+   "family": "D1",
+   "id": "K2-w170",
+   "plaintext": "LDITSBURIEDOUTTHERESOMEWHEREXWHOKNOWSTHEEXACTLOCATIONONLYWWTHISWASHISLASTMESSAGEXTHIRTYEIGHTDEGRE",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 9.737,
+    "D2": -14.241,
+    "D3": -2.057,
+    "O3": -0.57
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "ISSAABSC",
+    "mode": "VIG"
+   },
+   "confidence": 0.9838,
+   "family": "D1",
+   "id": "K2-w204",
+   "plaintext": "OWSTHEEXACTLOCATIONONLYWWTHISWASHISLASTMESSAGEXTHIRTYEIGHTDEGREESFIFTYSEVENMINUTESSIXPOINTFIVESEC",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 8.28,
+    "D2": -15.435,
+    "D3": -2.014,
+    "O3": -1.511
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "SAABSCIS",
+    "mode": "VIG"
+   },
+   "confidence": 0.9917,
+   "family": "D1",
+   "id": "K2-w238",
+   "plaintext": "SLASTMESSAGEXTHIRTYEIGHTDEGREESFIFTYSEVENMINUTESSIXPOINTFIVESECONDSNORTHSEVENTYSEVENDEGREESEIGHTM",
+   "ranking": [
+    "D1",
+    "D3",
+    "O3"
+   ],
+   "z": {
+    "D1": 8.791,
+    "D2": -14.898,
+    "D3": -0.903,
+    "O3": -1.643
+   }
+  },
+  {
+   "claim": {
+    "alphabet": "KA",
+    "family": "D1",
+    "keyword": "ABSCISSA",
+    "mode": "VIG"
+   },
+   "confidence": 0.9991,
+   "family": "D1",
+   "id": "K2-w272",
+   "plaintext": "TYSEVENMINUTESSIXPOINTFIVESECONDSNORTHSEVENTYSEVENDEGREESEIGHTMINUTESFORTYFOURSECONDSWESTIDBYROWS",
+   "ranking": [
+    "D1",
+    "O3",
+    "D3"
+   ],
+   "z": {
+    "D1": 10.229,
+    "D2": -14.287,
+    "D3": -1.708,
+    "O3": 0.051
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "K3-w000",
+   "ranking": [
+    "D3",
+    "D1",
+    "O3"
+   ],
+   "z": {
+    "D1": 0.11,
+    "D2": -0.875,
+    "D3": 0.696,
+    "O3": -0.199
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "K3-w040",
+   "ranking": [
+    "D1",
+    "D3",
+    "O3"
+   ],
+   "z": {
+    "D1": 1.077,
+    "D2": -0.359,
+    "D3": 0.015,
+    "O3": 0.008
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "K3-w080",
+   "ranking": [
+    "D4",
+    "D2",
+    "D3"
+   ],
+   "z": {
+    "D1": 0.024,
+    "D2": 0.56,
+    "D3": 0.534,
+    "D4": 1.877,
+    "O3": -0.129
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "K3-w120",
+   "ranking": [
+    "D3",
+    "D4",
+    "O3"
+   ],
+   "z": {
+    "D1": 0.605,
+    "D2": 0.382,
+    "D3": 2.619,
+    "D4": 2.416,
+    "O3": 1.169
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "K3-w160",
+   "ranking": [
+    "D3",
+    "D1",
+    "D2"
+   ],
+   "z": {
+    "D1": 1.306,
+    "D2": 1.051,
+    "D3": 1.66,
+    "O3": 0.773
+   }
+  },
+  {
+   "confidence": 0.0,
+   "family": "ABSTAIN",
+   "id": "K3-w200",
+   "ranking": [
+    "O3",
+    "D2",
+    "D1"
+   ],
+   "z": {
+    "D1": 0.324,
+    "D2": 0.486,
+    "D3": 0.229,
+    "O3": 1.518
+   }
+  }
+ ],
+ "schema": "p33-answers-v1",
+ "solver": "p33-dev-solver-v2"
+}

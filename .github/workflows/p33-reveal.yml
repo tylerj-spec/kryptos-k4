@@ -1,0 +1,55 @@
+name: P33 reveal-order check and public evaluation
+
+# Runs when a builder reveals an acceptance seed (audit/p33/acceptance/<label>/SEED_REVEAL.txt) on main, and on any
+# pull request that touches an acceptance directory. The checker verifies from git history that the build, the
+# frozen answers and the reveal were committed in that order and that no frozen file moved; only then does it open
+# the sealed truth and score the answers (audit/p33/reveal_check.py, DESIGN 9.4 Option L).
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "audit/p33/acceptance/**"
+      - ".github/workflows/p33-reveal.yml"
+  pull_request:
+    paths:
+      - "audit/p33/acceptance/**"
+      - "audit/p33/reveal_check.py"
+      - ".github/workflows/p33-reveal.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  reveal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Reveal-order checker tests (temporary git repositories; synthetic)
+        run: python3 -I audit/p33/test_reveal.py
+      - name: Check and score every revealed acceptance set
+        run: |
+          set -e
+          mkdir -p p33_eval
+          found=0
+          for d in audit/p33/acceptance/*/; do
+            [ -f "$d/SEED_REVEAL.txt" ] || { echo "not revealed yet: $d"; continue; }
+            found=1
+            label=$(basename "$d")
+            echo "=== $label ==="
+            python3 -I audit/p33/reveal_check.py "$d" --out "p33_eval/$label.json"
+          done
+          [ "$found" = 1 ] || echo "no revealed acceptance set"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p33-evaluations
+          path: p33_eval/
+          if-no-files-found: ignore
