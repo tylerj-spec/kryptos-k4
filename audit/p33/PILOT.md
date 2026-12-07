@@ -75,16 +75,115 @@ with a non-word key, and a correct D1 answer would have been scored as confident
 value; development sets 3 and 4 contained no step 13 and rebuild byte for byte.
 
 ## 5. Solver v2 and the classifier (development set 3, `P33_DEV_SEED_3`, menu 2)
-TBD_DEV3
+Development set 3: 230 challenges, 24 per recoverable family (D1–D4, O3), 20 each of N1, N2, O1 and O2, 30 of N3.
+Built with `builder.py --dev-seed P33_DEV_SEED_3 --menu p33-dev-menu-2` from the development pool. Features:
+`pilot/dev3/features.jsonl` (solver v2, R59's order-6 model).
+
+**Each family's own solver** (letters correct out of 97; slip rule as in the evaluator):
+
+| Family | n | Exact | ≥ 95 | Median | Exact: error / masked / plain |
+|---|---|---|---|---|---|
+| D1 | 24 | 17 | 20 | 97 | 4/7, 4/6, 9/11 |
+| D2 | 24 | 23 | 23 | 97 | 7/7, 5/5, 11/12 |
+| D3 | 24 | 20 | 20 | 97 | 5/5, 5/8, 10/11 |
+| D4 | 24 | 16 | 18 | 97 | 3/9, 5/7, 8/8 |
+| O3 | 24 | **17** | 19 | 97 | 1/5, 1/3, **15/16** |
+
+(D1 and D4 here are the plain solvers. The classifier takes the best of D1, D1W and D1O, and of D4 and D4O, so the
+evaluator's exact counts in §6 are higher.)
+
+O3 went from 1/20 exact (v1, §1) to 17/24, and 15/16 on plain English. Its misses are the error and masked
+conditions: one omission (65/97), one Germanic respelling (49/97, then abstained), one misspelling (93/97).
+
+**Classifier choices made on development set 3** (each recorded in `solver/classify33.py`; set 4 was not looked at):
+1. *Two nulls.* Calibrated on random letters only (N1/N2), the classifier gave in-menu labels to 7 of 110 negatives
+   and to every K3 window: out-of-menu transpositions and Bifid were called D2 (confidence up to 0.97), two Hill
+   ciphers and one O2 were called D1 by the word-keyed alphabet search at periods 9–12 (0.57–0.72), and K3 windows
+   were called D2 (up to 0.97). Random letters lack English letter frequencies, so a transposition beats them easily.
+   With the shuffled-English windows as a second null (a family must beat both), none of the 110 negatives and none
+   of the K3 windows receives an in-menu label, and no recoverable member loses one.
+2. *D2/D3 nesting.* D3 (turns plus a periodic key) reproduces every D2 member exactly with the key AAAA: D3 − D2 is
+   0.000 on 24/24 D2 members and at least 1.73 on true D3. Without nesting all 24 D2 members were labelled D3. With
+   it, 24/24 are D2.
+3. *O3 read by its order-6 score.* The O3 search maximises quadgrams, so its quadgram score is high on nonsense
+   (null −5.525 ± 0.197). Its order-6 score separates cleanly: exact members ≥ −0.87 per letter, random letters
+   −1.264 ± 0.016, the highest non-O3 challenge −1.203.
+4. *O3 lag-to-length guard* (lag ≤ 33/97 of the text; §8): set 3's answers are byte-identical with and without it.
+
+**Families the solver misses** (not tuned further; recorded for the acceptance reading): word-keyed D1 alphabets the
+word search does not reach; D4 with an omission or Germanic respelling; one true D4 solved exactly but outscored on z
+by D1's omission variant (the two nulls have different spreads). D4's own stratum is 19/24 confident (79%), just under
+the 80% family bar. D4 licenses no K4 run in any case (DESIGN §6).
 
 ## 6. Calibration and c*
-TBD_CAL
+`solver/CAL.json` = `classify33.py calibrate pilot/dev3/features.jsonl <set 3 truth> CAL.json
+pilot/shuffled_features.jsonl` (reproduces byte for byte). Shuffled windows: `solver/make_shuffled.py`, seed
+`P33_DEV_SEED_SHUF`, 80 development-pool windows with their letters shuffled, a quarter of them masked.
+
+| Family | Feature | Random letters (N1/N2, n=40): mean ± sd, max | Shuffled English (n=80): mean ± sd, max |
+|---|---|---|---|
+| D1 | quadgram per quadgram | −5.423 ± 0.054, −5.308 | −5.181 ± 0.081, −4.880 |
+| D2 | quadgram per quadgram | −7.758 ± 0.280, −7.183 | −5.702 ± 0.158, −5.386 |
+| D3 | quadgram per quadgram | −5.518 ± 0.073, −5.402 | −5.254 ± 0.090, −5.018 |
+| D4 | quadgram per quadgram | −5.485 ± 0.070, −5.253 | −5.276 ± 0.083, −5.060 |
+| O3 | order-6 per letter | −1.264 ± 0.016, −1.223 | −1.240 ± 0.019, −1.195 |
+
+z_min 4, margin 2, nesting tolerance 0.05, omission penalties (95th percentile of the omission variant's gain on
+challenges without an omission): D1 0.159, D4 0.072.
+
+**c\* rule.** It was fixed in the working plan before any development-set-3 answer existed, and is first committed
+here. The rule: the smallest value on a 0.05 grid above every in-menu
+confidence given to a set-3 negative, and at least 0.5. No set-3 negative received an in-menu label, so
+**c\* = 0.50**. Set 4 then tested it once (§7).
+
+At c* = 0.50, development set 3 (`pilot/dev3/evaluation.json`; Wilson 95% intervals):
+
+| Family | n | Confident top-1 | top-1 ignoring confidence | Exact 97/97 | Exact within confident top-1 | Witness valid |
+|---|---|---|---|---|---|---|
+| D1 | 24 | 21/24 [0.69, 0.96] | 21/24 [0.69, 0.96] | 20/24 [0.64, 0.93] | 20/21 [0.77, 0.99] | 21/24 [0.69, 0.96] |
+| D2 | 24 | 24/24 [0.86, 1.00] | 24/24 [0.86, 1.00] | 23/24 [0.80, 0.99] | 23/24 [0.80, 0.99] | 24/24 [0.86, 1.00] |
+| D3 | 24 | 21/24 [0.69, 0.96] | 21/24 [0.69, 0.96] | 20/24 [0.64, 0.93] | 20/21 [0.77, 0.99] | 21/24 [0.69, 0.96] |
+| D4 | 24 | 19/24 [0.60, 0.91] | 19/24 [0.60, 0.91] | 17/24 [0.51, 0.85] | 17/19 [0.69, 0.97] | 19/24 [0.60, 0.91] |
+| N1 | 20 | 0/20 [0.00, 0.16] | 0/20 [0.00, 0.16] | - | - | 0/20 [0.00, 0.16] |
+| N2 | 20 | 0/20 [0.00, 0.16] | 0/20 [0.00, 0.16] | - | - | 0/20 [0.00, 0.16] |
+| N3 | 30 | 0/30 [0.00, 0.11] | 0/30 [0.00, 0.11] | - | - | 0/30 [0.00, 0.11] |
+| O1 | 20 | 0/20 [0.00, 0.16] | 0/20 [0.00, 0.16] | - | - | 0/20 [0.00, 0.16] |
+| O2 | 20 | 0/20 [0.00, 0.16] | 0/20 [0.00, 0.16] | - | - | 0/20 [0.00, 0.16] |
+| O3 | 24 | 23/24 [0.80, 0.99] | 23/24 [0.80, 0.99] | 17/24 [0.51, 0.85] | 17/23 [0.54, 0.87] | 23/24 [0.80, 0.99] |
+| pooled recoverable | 120 | 108/120 [0.83, 0.94] | 108/120 [0.83, 0.94] | 97/120 [0.73, 0.87] | 97/108 [0.83, 0.94] | 108/120 [0.83, 0.94] |
+
+| Condition | n | Confident top-1 | Exact within confident top-1 |
+|---|---|---|---|
+| error:misspell | 17 | 17/17 [0.82, 1.00] | 15/17 [0.66, 0.97] |
+| error:omit | 8 | 5/8 [0.31, 0.86] | 2/5 [0.12, 0.77] |
+| error:slip | 8 | 8/8 [0.68, 1.00] | 6/8 [0.41, 0.93] |
+| masked:G | 13 | 8/13 [0.36, 0.82] | 7/8 [0.53, 0.98] |
+| masked:T | 16 | 14/16 [0.64, 0.97] | 13/14 [0.69, 0.99] |
+| plain | 58 | 56/58 [0.88, 0.99] | 54/56 [0.88, 0.99] |
+
+Negatives: 0 of 110 confidently false (one-sided 95% upper bound 2.7%). Family certification on set 3: D1, D2, D3
+and O3 meet their own stratum's standard; D4 does not (19/24). Pooled standards: all met (these are development
+numbers; they certify nothing).
 
 ## 7. Validation (development set 4, `P33_DEV_SEED_4`; not used for any choice)
 TBD_DEV4
 
 ## 8. Anchors (Sanborn's K1–K3; public, not blind)
-TBD_ANCHORS
+`solver/anchors33.py` → `pilot/anchors/anchors.json` (K1 63 letters; K2 windows every 34 letters, scored up to the
+carving omission; K3 windows every 40 letters), answered with `solver/CAL.json` (`pilot/anchors/answers.json`):
+
+| Anchor | Expected | Answer | Letters |
+|---|---|---|---|
+| K1 | D1 | D1, confidence 0.997 | 63/63 |
+| K2, 9 windows | D1 | D1 in all 9, confidence 0.984–1.000 | 97/97 in 8; 89/89 (all letters before the omission) in the window that crosses it |
+| K3, 6 windows | ABSTAIN or OTHER | ABSTAIN in all 6 | — |
+
+Two earlier versions of the classifier failed here, and both failures are why the current rules exist:
+- with the random-letter null alone, K3 windows were called D2 (up to 0.97): fixed by the shuffled-English null;
+- with both nulls but no length guard, **K1 was confidently named O3** (0.79; 8/63 letters). At 63 letters, an O3
+  primer of 24–33 free letters is up to half the text, and its order-6 score is not comparable with the 97-letter
+  nulls. The guard (O3 only when lag ≤ 33/97 of the length) is taken from the lag table's identifiable region, not
+  from K1. It changes no 97-letter answer: development sets, acceptance challenges and K4 are all 97 letters.
 
 ## 9. CPU
 Development set 3, 230 challenges, 4 processes on 4 cores (seconds per challenge, all solvers together): median 67.2,
@@ -92,4 +191,20 @@ maximum 76.0, against the budget of 300. O3 is most of it (median 46.8); then D1
 D4O 0.7, D1 0.4, D2 < 0.1.
 
 ## 10. Development pool and contamination check
-TBD_POOL
+Development pool: the six R59 development and holdout books, pinned in `r59/corpus/build_corpus.py`:
+
+| Book | sha256 |
+|---|---|
+| Heart-of-Darkness_219 | `b5aad152564fa9bdd92d71434134a26fbc3146afdeabd6cc7a09e723dfb0a414` |
+| The-Adventures-of-Tom-Sawyer_74 | `b1cd5782db259c00bc1a8fbb58238f285e40828cc858c1343f74a0a75157cc91` |
+| The-Picture-of-Dorian-Gray_174 | `0c9a2cbf188ca6534c60381b764ac37bf4594b16971aea5cc8263e83b9ce9a05` |
+| The-Time-Machine_35 | `0eb70818a4c7e2e04f91be807bad37ca5c1475cd51cec2a7b620c4db2b595ce4` |
+| The-War-of-the-Worlds_36 | `0c9bea907452abd6e9a31d9152188ef5007f0e2d3e4a52d7a6a627a37616249f` |
+| Treasure-Island_120 | `0fee2fef1b2ffde22e2c962bd8bc2b75ea1ae9b02b3fe85ef08d44f4cc1bb2de` |
+
+None is in R59's training text, so the order-6 model has not seen them. The development sets, truths and shuffled
+windows rebuild from these files and the public seeds.
+
+Contamination check (`overlap_check.py`, DESIGN §9.7): development set 3 against R59's training letters shares a
+20-letter string in 25 of 230 challenges, the longest run 29 (none flagged; the flag is a run of 40). Against its own
+pool, the positive control flags 194 of 230.

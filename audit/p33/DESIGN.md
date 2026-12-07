@@ -384,3 +384,21 @@ pool):
 - the K1–K3 anchors as a separate public stratum.
 
 **CPU budget:** 300 CPU-s per challenge, all solvers together.
+
+### 9.8 Amendment 3 (Claude Code, 7 Dec 2026; additive): classifier v2 and the freeze
+All numbers are in `PILOT.md` §§5–8. These are the last changes before the freeze; `PREREGISTRATION.md` fixes
+them.
+- **D2/D3 nesting.** D3 reproduces D2 exactly with the key AAAA. When D3 beats D2 by at most 0.05 per quadgram,
+  D2 is named.
+- **O3 is read by its order-6 score per letter**, not its quadgram score. The O3 search maximises quadgrams, so that
+  score is high on nonsense.
+- **O3 lag-to-length guard.** O3 is considered only when lag ≤ 33/97 of the text length. It changes no answer at 97
+  letters. Without it, K1 (63 letters) was confidently named O3.
+- **Calibration** on development set 3 with both nulls (`solver/CAL.json`).
+- **c\* = 0.50**, by the rule in PILOT.md §6. Development set 4 validated it once (PILOT.md §7).
+- **Rehearsal** before the real build: a throwaway seed through the whole Option L flow, revealed at once
+  (`PREREGISTRATION.md` §8).
+- **Reveal checker** also refuses:
+  - a build whose counts differ from `FROZEN.json`;
+  - a development-seed build;
+  - answers made from a different `challenges.json`.

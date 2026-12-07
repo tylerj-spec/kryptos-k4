@@ -50,15 +50,18 @@ at the standards Tyler set on 6 Dec (§6)?
 - **Classifier:** `solver/classify33.py` with the frozen calibration `solver/CAL.json` (§5).
 - **Language data:** `k4kit/data/quad_log10.f32`, `k4kit/data/word_model_orth.tsv` and R59's order-6 model
   (training text from `r59/corpus/build_corpus.py`). No document-search component: a window cannot be looked up.
-- **CPU budget:** 300 CPU-s per challenge, all solvers together (development: TBD_CPU). A run whose largest
+- **CPU budget:** 300 CPU-s per challenge, all solvers together (development set 3: median 67, maximum 76). A run whose largest
   per-challenge time exceeds the budget is reported as over budget; its answers stand.
 
 ## 5. Calibration and c* (development data only)
 - `solver/CAL.json` = `classify33.py calibrate` on development set 3 (`P33_DEV_SEED_3`, 230 challenges) with the
-  80 shuffled-English windows of `make_shuffled.py` (`P33_DEV_SEED_SHUF`) as the second null.
-- **c\* = TBD_CSTAR.** Rule, fixed before it was applied: the smallest value on a 0.05 grid that is above every
+  80 shuffled-English windows of `make_shuffled.py` (`P33_DEV_SEED_SHUF`) as the second null. It reproduces byte for
+  byte from the committed features (`pilot/dev3/features.jsonl`, `pilot/shuffled_features.jsonl`).
+- Rules in the classifier (DESIGN §9.8): a family must beat both nulls by z ≥ 4; D1/D4 and D2/D3 nesting; O3 read
+  by its order-6 score; O3 considered only when its lag is at most 33/97 of the text.
+- **c\* = 0.50.** Rule, fixed before any development-set-3 answer existed: the smallest value on a 0.05 grid that is above every
   in-menu confidence given to a development-set-3 negative, and at least 0.5. It was then checked once on development
-  set 4 (`P33_DEV_SEED_4`), which played no part in calibration (PILOT.md §TBD).
+  set 4 (`P33_DEV_SEED_4`), which played no part in calibration (PILOT.md §7).
 
 ## 6. Metrics and standards (DESIGN §4 with §9.7's confident top-1; `FROZEN.json`)
 A top-1 identification counts only when the named family is right **and** its confidence is at least c*.
@@ -110,8 +113,10 @@ is committed; never feed the acceptance ciphertexts to anything but the frozen s
   acceptance build. A new solver version would then need a new freeze; no sealed set has been spent.
 
 ## 9. Anchors (public; reported separately; not blind)
-Sanborn's K1, 97-letter windows of carved K2 and of K3 (`solver/anchors33.py`), answered by the frozen classifier:
-TBD_ANCHORS. A solver that mislabels Sanborn's own K2 windows does not proceed to P35, whatever its synthetic score.
+Sanborn's K1, 97-letter windows of carved K2 and of K3 (`solver/anchors33.py`), answered by the frozen classifier
+(PILOT.md §8): K1 D1, 63/63 letters; all 9 K2 windows D1 with every letter recovered (up to the carving omission in
+the window that crosses it); all 6 K3 windows ABSTAIN. These were seen before the freeze and shaped two rules (the
+shuffled-English null and the O3 length guard), so they are reported as recognition checks, not as evidence. A solver that mislabels Sanborn's own K2 windows does not proceed to P35, whatever its synthetic score.
 
 ## 10. Stop conditions
 - `reveal_check.py` fails: nothing is scored; the failure is reported as it stands.
@@ -120,3 +125,10 @@ TBD_ANCHORS. A solver that mislabels Sanborn's own K2 windows does not proceed t
 - A listed file differs from `PROTOCOL.sha256` when `run_frozen.py` starts: it refuses; nothing is run.
 - Any sign that the seed, the truth or the acceptance pool reached this session before C: the set is void and
   reported as such.
+
+## 11. Files frozen by `PROTOCOL.sha256`
+This file; `FROZEN.json`; `BUILDER_STEPS.md`; `sealing.py`, `builder.py`, `fetch_pool.py`, `evaluate.py`,
+`reveal_check.py`, `overlap_check.py`; `solver/lm33.py`, `solver/solve33.py`, `solver/pilot33.py`,
+`solver/classify33.py`, `solver/run_frozen.py`, `solver/CAL.json`; and the files they read: `audit/p32/grammar.py`,
+`r118/masks118.py`, `k4kit/data/word_model_orth.tsv`, `k4kit/data/quad_log10.f32`, `r59/blind/LM_SHA256` (which pins
+R59's order-6 model); and `.github/workflows/p33-reveal.yml`. Check: `sha256sum -c audit/p33/PROTOCOL.sha256`.
