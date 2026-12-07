@@ -338,8 +338,11 @@ def score_one(rec, ans, c_star):
     conf = float(ans.get("confidence", 0.0)) if ans else 0.0
     ranking = (ans.get("ranking") or [lab]) if ans else ["ABSTAIN"]
     pt = (ans.get("plaintext") or "") if ans else ""
+    # An identification counts only when it is made with confidence >= c* (DESIGN 9.7): otherwise c* could be set
+    # above every answer and the confident-false standard on negatives would be empty. top1_any ignores confidence.
     out = {"id": rec["id"], "family": fam, "condition": rec["condition"], "label": lab, "confidence": conf,
-           "confident": conf >= c_star, "top1": lab == fam, "top3": fam in ranking[:3]}
+           "confident": conf >= c_star, "top1": lab == fam and conf >= c_star, "top1_any": lab == fam,
+           "top3": fam in ranking[:3]}
     if fam in RECOVERABLE:
         letters = agree(pt, rec["plaintext"])
         role = "plaintext"
@@ -368,7 +371,8 @@ def score_one(rec, ans, c_star):
 def summarize(rows, sel):
     r = [x for x in rows if sel(x)]
     n = len(r)
-    d = {"n": n, "top1": rate(sum(x["top1"] for x in r), n), "top3": rate(sum(x["top3"] for x in r), n),
+    d = {"n": n, "top1": rate(sum(x["top1"] for x in r), n), "top1_any": rate(sum(x["top1_any"] for x in r), n),
+         "top3": rate(sum(x["top3"] for x in r), n),
          "abstain": rate(sum(x["abstain"] for x in r), n), "confident_wrong": rate(sum(x["confident_wrong"] for x in r), n),
          "witness_valid": rate(sum(x["witness_valid"] for x in r), n)}
     if r and "letters" in r[0]:

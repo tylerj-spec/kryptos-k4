@@ -205,6 +205,12 @@ def main():
         same = all(a["ciphertext"] == b["ciphertext"] for a, b, r in zip(c1["challenges"], c4["challenges"], t4["truths"])
                    if r["family"] != "O3")
         check("menu 2 changes only the O3 challenges of a build (same seed)", same and c4["menu"] == "p33-dev-menu-2")
+        pool4 = B.Pool(docs)
+        words4 = B.keyword_list()
+        st2 = [B.build_one(S.DRBG(S.dev_seed("P33_DEV_SEED_TEST"), f"prog/{i}"), "N3", pool4, words4, B.MENU_V2)
+               for i in range(600)]
+        steps = [r["params"]["step"] for r in st2 if r["params"].get("n3_type") == "progressive"]
+        check(f"menu 2: N3 progressive never uses step 13 ({len(steps)} drawn)", steps and 13 not in steps)
         a4 = E.builder_audit(t4)
         res = E.evaluate(t4, oracle_answers(t4), 0.9, TH)
         pr = res["pooled_recoverable"]
@@ -212,6 +218,12 @@ def main():
               f"{a4['reencrypted_exactly']}/{a4['records']}",
               pr["n"] == pr["exact"]["k"] == 200 and res["negatives"]["n"] == 200
               and res["negatives"]["confidently_false"] == 0 and res["pooled_standards"]["all_met"] and not a4["failures"])
+        low = oracle_answers(t4)
+        for a_ in low["answers"]:
+            a_["confidence"] = 0.5 if a_["family"] not in ("OTHER", "ABSTAIN") else 0.0
+        r_low = E.evaluate(t4, low, 0.9, TH)["pooled_recoverable"]
+        check("a correct label below c* is not an identification (top1 0, top1_any 200)",
+              r_low["top1"]["k"] == 0 and r_low["top1_any"]["k"] == 200)
         res = E.evaluate(t4, greedy, 0.9, TH)
         o3 = {"answers": [{"id": r["id"], "family": "O3", "confidence": 1.0} for r in t4["truths"] if r["family"] in ("O1", "O2")]}
         res2 = E.evaluate(t4, o3, 0.9, TH)

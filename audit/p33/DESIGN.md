@@ -306,6 +306,11 @@ Status is unchanged: **not frozen**. §4's thresholds are unchanged. The numbers
   - O1 on K4 was already run blind in R59 (NO SIGNAL), and O2 on named corpora in R135.
 - The recoverable families are now D1, D2, D3, D4 and O3. The negatives are N1, N2, N3, O1 and O2. The evaluator reads
   the strata from the build's menu id (`evaluate.STRATA`), and a test checks that they agree with the builder's.
+- **N3's progressive key never uses step 13 in menu 2.**
+  - With step 13 the key repeats every 2m letters, so the result is a periodic Vigenère (D1) with a non-word key,
+    not an out-of-menu cipher. A correct D1 answer to it would have been scored as confidently false.
+  - The builder redraws only that value, so all other draws are unchanged. Development sets 3 and 4 contain no step 13
+    and rebuild byte for byte.
 
 **Solver v2 for O3** (`solver/solve33.py`):
 - With class `j mod L`, every quadgram touches 4 consecutive classes. So the quadgram objective (plaintext plus primer)
@@ -316,6 +321,24 @@ Status is unchanged: **not frozen**. §4's thresholds are unchanged. The numbers
 
   The order-6 model is pinned by `r59/blind/LM_SHA256` and checked before every run.
 - The v1 hill-climb found the truth in 5 of 80 lag-table cases. The DP alone and the full v2 numbers are in PILOT.md.
+
+**Scoring rule tightened: an identification must be confident.**
+- §4's top-1 rate now counts a correct label only when its confidence is at least c*. `top1_any`, which ignores
+  confidence, is still reported.
+- Without this, c* could be set above every answer. The "at most 1 confidently false negative" standard would then be
+  empty, and confidence would mean nothing on K4.
+- This is stricter. The thresholds (80%, 50%, at most 1) are unchanged.
+- "Exact within top-1" is now measured within the confident correct identifications.
+
+**Classifier nulls and nesting** (`solver/classify33.py`):
+- Each family's score is read as a z value against two kinds of nonsense:
+  - random letters (development N1/N2);
+  - shuffled English: development-pool windows with their letters shuffled (`solver/make_shuffled.py`).
+- The smaller of the two z values is used. Shuffled English is the null that matters for transpositions:
+  out-of-menu N3 columnar, and windows of K3's turned sheet. On those, every family scores above random letters (pilot
+  anchors).
+- A routed keyword (D4) can reproduce a periodic keyword (D1) exactly. When D4 beats D1 by at most 0.05 per quadgram,
+  D4 is set aside and the simpler D1 is named.
 
 **Scoring rule for key slips (made explicit; already in the evaluator).**
 - A slip replaces one key letter.

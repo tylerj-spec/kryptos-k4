@@ -66,7 +66,9 @@ MENU_V1 = {
 # Menu 2 (DESIGN 9.7, pilot findings): O3 only at lags 24-33 (48-72 are not identifiable at 97 letters);
 # O1/O2 are built exactly as in menu 1 but scored as confusers (no solver recovers them exactly at 97 letters:
 # R59 holdout 0/20 exact; O2 has no solver), so the right answer on them is OTHER or ABSTAIN.
-MENU_V2 = dict(MENU_V1, id="p33-dev-menu-2", o3_lags=tuple(range(24, 34)),
+# N3's progressive key with step 13 repeats every 2m letters: it is a periodic Vigenere (D1) with a non-word key,
+# not an out-of-menu cipher, so menu 2 redraws that step (other draws are unchanged).
+MENU_V2 = dict(MENU_V1, id="p33-dev-menu-2", o3_lags=tuple(range(24, 34)), progressive_exclude=(13,),
                strata={"recoverable": ("D1", "D2", "D3", "D4", "O3"), "negative": ("N1", "N2", "N3", "O1", "O2")})
 MENUS = {m["id"]: m for m in (MENU_V1, MENU_V2)}
 MENU_VERSION = MENU_V2["id"]
@@ -356,6 +358,8 @@ def build_one(rng, fam, pool, words, menu=MENU):
         else:
             word = pick_word(rng, words, *MENU["keyword_len"])
             step = rng.randint(1, 25)
+            while step in MENU.get("progressive_exclude", ()):     # menu 2: step 13 gives a periodic key (D1)
+                step = rng.randint(1, 25)
             ct = progressive(pt, word, step)
             params.update({"keyword": word, "step": step})
         rec.update({"params": params, "plaintext": pt, "ciphertext": ct})
