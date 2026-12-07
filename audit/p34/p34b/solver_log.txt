@@ -1,0 +1,5 @@
+solver p33-solver-v2; 1400 challenges; menu p33-dev-menu-2
+labels: {'ABSTAIN': 1057, 'D1': 46, 'D2': 49, 'D3': 35, 'D4': 41, 'O3': 172}
+confident (>= c* 0.5): {'D1': 45, 'D2': 49, 'D3': 35, 'D4': 41, 'O3': 172}
+CPU s per challenge: max 87.7, median 72.0 (budget 300)
+answers.json sha256 8b3b5764212575caa6a51336982cf38e862b377618f0ae02b5f2bbd1d6de08b4
