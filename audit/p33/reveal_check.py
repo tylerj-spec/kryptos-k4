@@ -12,7 +12,9 @@ This script checks, from git history alone, that the order held and that nothing
   4. every file listed in PROTOCOL.sha256 still matches it, and neither PROTOCOL.sha256 nor any listed file changed
      after the freeze commit F, which is a strict ancestor of A;
   5. answers.json names the sha256 of PROTOCOL.sha256 that was frozen;
-  6. the revealed seed matches the commitment published in challenges.json (A).
+  6. the revealed seed matches the commitment published in challenges.json (A);
+  7. the build is a sealed build of the frozen menu with the frozen counts, and the answers were made from this
+     challenges.json (when answers.json records its sha256, as run_frozen.py does).
 Only then is the sealed truth opened and scored with the frozen c* and thresholds in FROZEN.json.
 
   python3 -I audit/p33/reveal_check.py audit/p33/acceptance/<label> [--out evaluation.json] [--no-history]
@@ -137,6 +139,12 @@ def main(argv=None):
     challenges = json.loads((d / "challenges.json").read_text())
     if challenges.get("menu") != frozen["menu"]:
         fail(msgs, f"build menu {challenges.get('menu')} is not the frozen menu {frozen['menu']}")
+    if challenges.get("seed_kind") != "sealed":
+        fail(msgs, f"build seed kind is {challenges.get('seed_kind')!r}, not 'sealed'")
+    if "counts" in frozen and challenges.get("counts") != frozen["counts"]:
+        fail(msgs, f"build counts {challenges.get('counts')} are not the frozen counts {frozen['counts']}")
+    if "challenges_sha256" in answers and answers["challenges_sha256"] != sha256_file(d / "challenges.json"):
+        fail(msgs, "answers.json was made from a different challenges.json")
     seed = S.seed_from_hex((d / "SEED_REVEAL.txt").read_text())
     if S.seed_commitment(seed) != challenges["seed_commitment"]:
         fail(msgs, "revealed seed does not match the published commitment")

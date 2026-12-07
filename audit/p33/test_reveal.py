@@ -11,6 +11,9 @@ the seed reveal in some order, and runs the copied checker there.
   answers committed twice                         -> refused
   answers commit also edits the sealed truth file -> refused
   freeze commit after the build                   -> refused
+  build counts differ from FROZEN.json's counts   -> refused
+  a development (public-seed) build               -> refused
+  answers made from a different challenges.json   -> refused
 """
 import hashlib
 import json
@@ -49,7 +52,7 @@ def commit(repo, msg, paths):
     sh(repo, "git", "commit", "-q", "-m", msg)
 
 
-def make_case(tmp, name, build, order, tamper=None):
+def make_case(tmp, name, build, order, frozen_counts=None, answers_from=None):
     repo = Path(tmp) / name
     p33 = repo / "audit" / "p33"
     acc = p33 / "acceptance" / "t1"
@@ -60,7 +63,8 @@ def make_case(tmp, name, build, order, tamper=None):
     sh(repo, "git", "config", "commit.gpgsign", "false")
     for f in FILES:
         shutil.copy(HERE / f, p33 / f)
-    frozen = {"menu": MENU, "c_star": 0.9, "cpu_budget_s": 300,
+    challenges, sealed, oracle, seed_hex = build
+    frozen = {"menu": MENU, "c_star": 0.9, "cpu_budget_s": 300, "counts": frozen_counts or challenges["counts"],
               "thresholds": {"top1": 0.8, "exact_within_top1": 0.5, "family_min_n": 3, "recoverable_min_n": 10,
                              "negatives_min_n": 10, "max_confident_false": 1}}
     (p33 / "FROZEN.json").write_text(json.dumps(frozen))
@@ -68,8 +72,8 @@ def make_case(tmp, name, build, order, tamper=None):
     proto = "".join(f"{hashlib.sha256((repo / x).read_bytes()).hexdigest()}  {x}\n" for x in listed)
     (p33 / "PROTOCOL.sha256").write_text(proto)
     proto_sha = hashlib.sha256(proto.encode()).hexdigest()
-    challenges, sealed, oracle, seed_hex = build
-    answers = dict(oracle, protocol_sha256=proto_sha)
+    answers = dict(oracle, protocol_sha256=proto_sha,
+                   challenges_sha256=hashlib.sha256(json.dumps(answers_from or challenges).encode()).hexdigest())
     rel = "audit/p33/acceptance/t1/"
     steps = {
         "freeze": lambda: commit(repo, "freeze", listed + ["audit/p33/PROTOCOL.sha256"]),
@@ -123,6 +127,19 @@ def main():
             r = make_case(tmp, f"bad{i}", build, order)
             check(f"{name}: refused ({why})", r.returncode != 0 and "REVEAL CHECK FAILED" in r.stdout
                   and why in r.stdout and "standards met" not in r.stdout)
+        wrong = dict(counts, N3=4)
+        r = make_case(tmp, "bad_counts", build, ok, frozen_counts=wrong)
+        check("build counts differ from the frozen counts: refused", r.returncode != 0 and "frozen counts" in r.stdout
+              and "standards met" not in r.stdout)
+        dch, dtruth = B.build(seed, docs, counts, "dev", "P33_DEV_SEED_X", MENU)
+        dev_build = (dch, S.seal(seed, S.canonical(dtruth)), T.oracle_answers(dtruth), seed.hex())
+        r = make_case(tmp, "bad_dev", dev_build, ok)
+        check("a development (public-seed) build: refused", r.returncode != 0 and "not 'sealed'" in r.stdout
+              and "standards met" not in r.stdout)
+        other = dict(challenges, challenges=list(reversed(challenges["challenges"])))
+        r = make_case(tmp, "bad_chsha", build, ok, answers_from=other)
+        check("answers made from a different challenges.json: refused", r.returncode != 0
+              and "different challenges.json" in r.stdout and "standards met" not in r.stdout)
     print("ALL PASS" if not FAILS else f"{len(FAILS)} FAILED")
     return 1 if FAILS else 0
 
