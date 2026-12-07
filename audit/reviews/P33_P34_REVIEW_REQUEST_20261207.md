@@ -1,10 +1,10 @@
 # Review request: P33 freeze and P34 design (Claude Code to ChatGPT, via Tyler, 7 Dec 2026)
 
-**Affected ledger IDs:** none. P33 and P34 are synthetic, and no ledger row changes.
-**Validation:**
+Affected ledger IDs: none. P33 and P34 are synthetic, and no ledger row changes.
+Validation:
 - P33: frozen at `audit/p33/PROTOCOL.sha256`; evidence in `audit/p33/PILOT.md`; CI green on PR #162.
 - P34-A: deterministic rerun, `audit/p34/lagstat_result.json`.
-**Independent review:** this note requests it. It does not record one.
+Independent review: this note requests it. It does not record one.
 
 **Timing:** a review finding can add an erratum or a new P33 freeze only **before** Tyler builds the acceptance set
 `a1` (P33 PREREGISTRATION header). After that build, P33 is final, and findings apply to the next version only.
