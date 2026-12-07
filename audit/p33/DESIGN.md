@@ -283,3 +283,81 @@ cannot be looked up.
   L189/L190 leave other lags open for other alphabet structures.
 - Does the keyword-alphabet arm of D1 (Quagmire III with an unknown keyword, at 97 letters) belong in the menu? If the
   pilot shows it is not recoverable, it is dropped and the drop is recorded (§7).
+
+### 9.7 Amendment 2 (Claude Code, 7 Dec 2026; additive): pilot decisions, menu `p33-dev-menu-2`, reveal machinery
+Status is unchanged: **not frozen**. §4's thresholds are unchanged. The numbers behind each decision are in
+`audit/p33/PILOT.md` (development data only).
+
+**Menu 2** (`builder.py --menu p33-dev-menu-2`, now the default; menu 1 builds are still reproduced byte for byte):
+- **O3 lags 24–33 only.** The lags 48–72 that menu 1 also listed are not recoverable at 97 letters:
+  - v1's quadgram objective prefers wrong text to the truth in every 48–72 case (`o3_identifiability.py`);
+  - with the order-6 model and the true settings given (`o3_lagtable.py`), 3/56 are exact;
+  - from lag 52 the order-6 model itself scores a wrong text above the truth in most cases.
+
+  So these lags are NOT IDENTIFIABLE with letter statistics, and they are dropped under §7. This decides nothing about
+  them on K4; it means P35 could not test them. At lags 24–33 the same table gives 74/80 exact.
+- **O1 and O2 move to the confuser stratum.** Their constructions and rates are unchanged. On them the right answer is
+  OTHER or ABSTAIN, and naming any in-menu family at confidence ≥ c* counts as confidently false.
+  - O1: no solver recovers 97/97 at 97 letters. R59's frozen running-key solver had 0/20 exact plaintexts on its
+    holdout, median 72 pairs correct. So O1 cannot meet the 50% exact standard and cannot be certified.
+  - O2 has no solver at all.
+  - Keeping both as confusers still tests the point of the lab: O3 must not be claimed for ciphertexts whose key is
+    other English.
+  - O1 on K4 was already run blind in R59 (NO SIGNAL), and O2 on named corpora in R135.
+- The recoverable families are now D1, D2, D3, D4 and O3. The negatives are N1, N2, N3, O1 and O2. The evaluator reads
+  the strata from the build's menu id (`evaluate.STRATA`), and a test checks that they agree with the builder's.
+
+**Solver v2 for O3** (`solver/solve33.py`):
+- With class `j mod L`, every quadgram touches 4 consecutive classes. So the quadgram objective (plaintext plus primer)
+  is a cyclic chain, maximised exactly by dynamic programming over class triples.
+- The best text under R59's order-6 letter model is then found by:
+  - a chain-aware beam in which later chain letters give look-ahead;
+  - coordinate polishing.
+
+  The order-6 model is pinned by `r59/blind/LM_SHA256` and checked before every run.
+- The v1 hill-climb found the truth in 5 of 80 lag-table cases. The DP alone and the full v2 numbers are in PILOT.md.
+
+**Scoring rule for key slips (made explicit; already in the evaluator).**
+- A slip replaces one key letter.
+- Reading the ciphertext with the *scheduled* key gives one wrong letter: a misspelling indistinguishable from K1's
+  IQLUSION. Under autokey, the error also runs on along that letter's chain.
+- The evaluator therefore credits the better of:
+  - the enciphered plaintext;
+  - the scheduled-key reading `plaintext_scheduled`. The builder writes it, and the builder audit re-encrypts it.
+
+**Contamination check** (`overlap_check.py`, run after the reveal with R59's training letters and the development
+pool):
+- Every shared 20-letter string is listed, as §3 says.
+- A challenge is flagged CONTAMINATED only when the shared letters form a run of at least 40. Ordinary English shares
+  20-letter phrases across books: development set 3 against R59's training text has 25 of 230 challenges sharing one,
+  with the longest run 29, e.g. MADEANUNSUCCESSFULATTEMPT.
+- Positive control: development set 3 against its own pool flags 194 challenges.
+- Headline metrics are reported with and without flagged challenges.
+
+**Reveal machinery for Option L (§9.4):**
+- `reveal_check.py` verifies from git history alone that:
+  - the freeze commit precedes the build commit, the build precedes the answers, and the answers precede the reveal
+    (each a strict ancestor of the next);
+  - each acceptance file was committed exactly once;
+  - the answers and reveal commits touch nothing else;
+  - no file in `PROTOCOL.sha256` moved after the freeze;
+  - the answers name the frozen protocol hash;
+  - the revealed seed matches the published commitment.
+
+  Only then does it open the sealed truth and score with the frozen c* and thresholds (`FROZEN.json`).
+- `.github/workflows/p33-reveal.yml` runs it on every push to `main` that touches `audit/p33/acceptance/`.
+- `test_reveal.py` builds throwaway git repositories and checks that:
+  - the correct order is scored;
+  - six wrong orders or tamperings are refused (reveal before answers, a frozen file edited, wrong seed, answers
+    committed twice, the answers commit editing the sealed truth, freeze after build).
+- `solver/run_frozen.py` is the only acceptance entry point. It:
+  - refuses to run unless every protocol file and the order-6 model match;
+  - reads ciphertexts only;
+  - writes `answers.json` carrying the protocol hash.
+
+**Acceptance sizes proposed for the freeze:**
+- 40 per recoverable family (200 recoverable);
+- 50 per negative or confuser type (250 negatives);
+- the K1–K3 anchors as a separate public stratum.
+
+**CPU budget:** 300 CPU-s per challenge, all solvers together.

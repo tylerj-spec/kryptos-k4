@@ -57,9 +57,10 @@ def synthetic_pool(tmp, n_docs=6, words_per_doc=4000):
 
 def oracle_answers(truth):
     ans = []
+    rec_fams = E.strata(truth["menu"])[0]
     for r in truth["truths"]:
         f = r["family"]
-        if f in E.RECOVERABLE:
+        if f in rec_fams:
             claim = E.truth_claim(r)
             if "plaintext_full" in r:
                 claim["plaintext_full"] = r["plaintext_full"]
@@ -79,9 +80,10 @@ def main():
         pool = synthetic_pool(tmp)
         docs = B.load_pool(pool)
         counts = {f: 40 for f in B.FAMILIES}
-        c1, t1 = B.build(S.dev_seed("P33_DEV_SEED_TEST"), docs, counts, "dev", "P33_DEV_SEED_TEST")
-        c2, t2 = B.build(S.dev_seed("P33_DEV_SEED_TEST"), docs, counts, "dev", "P33_DEV_SEED_TEST")
-        c3, _ = B.build(S.dev_seed("P33_DEV_SEED_OTHER"), docs, counts, "dev", "P33_DEV_SEED_OTHER")
+        m1 = "p33-dev-menu-1"          # the checks below were written for menu 1; menu 2 is checked after them
+        c1, t1 = B.build(S.dev_seed("P33_DEV_SEED_TEST"), docs, counts, "dev", "P33_DEV_SEED_TEST", m1)
+        c2, t2 = B.build(S.dev_seed("P33_DEV_SEED_TEST"), docs, counts, "dev", "P33_DEV_SEED_TEST", m1)
+        c3, _ = B.build(S.dev_seed("P33_DEV_SEED_OTHER"), docs, counts, "dev", "P33_DEV_SEED_OTHER", m1)
         check("same development seed -> identical challenges and truth", S.canonical(c1) == S.canonical(c2)
               and S.canonical(t1) == S.canonical(t2))
         check("different seed -> different ciphertexts", [x["ciphertext"] for x in c1["challenges"]]
@@ -192,6 +194,29 @@ def main():
                                    "claim": dict(E.truth_claim(o1), mode="BEAU")}]}
         row = next(x for x in E.evaluate(t1, wrongclaim, 0.9, TH)["rows"] if x["id"] == o1["id"])
         check("a claim that does not re-encrypt is not a valid witness", not row["witness_valid"])
+
+        # menu 2 (DESIGN 9.7): O3 lags 24-33 only; O1/O2 built as before but scored as confusers
+        c4, t4 = B.build(S.dev_seed("P33_DEV_SEED_TEST"), docs, counts, "dev", "P33_DEV_SEED_TEST", "p33-dev-menu-2")
+        check("menu 2: builder and evaluator strata agree",
+              E.STRATA["p33-dev-menu-2"] == (B.MENU_V2["strata"]["recoverable"], B.MENU_V2["strata"]["negative"])
+              and E.STRATA["p33-dev-menu-1"] == (B.MENU_V1["strata"]["recoverable"], B.MENU_V1["strata"]["negative"]))
+        lags = {r["params"]["lag"] for r in t4["truths"] if r["family"] == "O3"}
+        check(f"menu 2: every O3 lag in 24-33 ({min(lags)}-{max(lags)})", lags and min(lags) >= 24 and max(lags) <= 33)
+        same = all(a["ciphertext"] == b["ciphertext"] for a, b, r in zip(c1["challenges"], c4["challenges"], t4["truths"])
+                   if r["family"] != "O3")
+        check("menu 2 changes only the O3 challenges of a build (same seed)", same and c4["menu"] == "p33-dev-menu-2")
+        a4 = E.builder_audit(t4)
+        res = E.evaluate(t4, oracle_answers(t4), 0.9, TH)
+        pr = res["pooled_recoverable"]
+        check(f"menu 2 oracle: {pr['exact']['k']}/{pr['n']} exact, O1/O2 abstained, standards met, builder audit "
+              f"{a4['reencrypted_exactly']}/{a4['records']}",
+              pr["n"] == pr["exact"]["k"] == 200 and res["negatives"]["n"] == 200
+              and res["negatives"]["confidently_false"] == 0 and res["pooled_standards"]["all_met"] and not a4["failures"])
+        res = E.evaluate(t4, greedy, 0.9, TH)
+        o3 = {"answers": [{"id": r["id"], "family": "O3", "confidence": 1.0} for r in t4["truths"] if r["family"] in ("O1", "O2")]}
+        res2 = E.evaluate(t4, o3, 0.9, TH)
+        check("menu 2: D1-everywhere counts all 200 confusers; O3 on a running key is confidently false",
+              res["negatives"]["confidently_false"] == 200 and res2["negatives"]["confidently_false"] == 80)
 
         # independence and mutation
         src = (HERE / "evaluate.py").read_text()
