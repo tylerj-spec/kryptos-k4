@@ -357,3 +357,52 @@ class Workflow:
             if isinstance(st, Tableau) and not st.schedule.position_keyed:
                 return False
         return True
+
+
+# ---------------------------------------------------------------- additions for P33 (7 Dec 2026, additive)
+def irregular_turn_perm(n, width, clockwise=True):
+    """INF (O5 generalised): one quarter turn of a sheet whose last row is short (left aligned).
+
+    Rows of `width`; the last row holds n - (rows-1)*width letters. A clockwise turn reads each column from the
+    bottom row up, skipping empty cells; anticlockwise reads columns right to left, top row down. On a complete
+    sheet this equals sheet_turn_perm. out[j] = in[perm[j]].
+    """
+    rows = -(-n // width)
+    perm = []
+    for i in range(width):
+        col = i if clockwise else width - 1 - i
+        js = range(rows - 1, -1, -1) if clockwise else range(rows)
+        for j in js:
+            p = j * width + col
+            if p < n:
+                perm.append(p)
+    return perm
+
+
+class IrregularSheetTurns(Stage):
+    """INF (O5 on a 97-letter text, which has no complete rectangle): K3's write-turn-rewrite-turn with a short
+    last row instead of filler letters. Length preserving."""
+    tag = "INF"
+
+    def __init__(self, widths, clockwise=True):
+        self.widths = tuple(widths)
+        self.clockwise = clockwise
+
+    def forward(self, s, trail):
+        for w in self.widths:
+            perm = irregular_turn_perm(len(s), w, self.clockwise)
+            s = "".join(s[p] for p in perm)
+        trail.append({"stage": "irregular_sheet_turns", "widths": self.widths, "cw": self.clockwise})
+        return s
+
+    def inverse(self, s, rec):
+        for w in reversed(self.widths):
+            perm = irregular_turn_perm(len(s), w, self.clockwise)
+            out = [None] * len(s)
+            for j, p in enumerate(perm):
+                out[p] = s[j]
+            s = "".join(out)
+        return s
+
+    def params(self):
+        return len(self.widths) + 1

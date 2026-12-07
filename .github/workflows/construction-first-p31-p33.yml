@@ -35,3 +35,10 @@ jobs:
       - name: P32 grammar tests (synthetic only)
         if: ${{ hashFiles('audit/p32/test_p32.py') != '' }}
         run: python3 -I audit/p32/test_p32.py
+      - name: P33 builder, evaluator and sealing tests (synthetic pool, no network)
+        if: ${{ hashFiles('audit/p33/test_p33.py') != '' }}
+        run: python3 -I audit/p33/test_p33.py
+      - name: P33 evaluator is independent of the grammar and the builder
+        if: ${{ hashFiles('audit/p33/evaluate.py') != '' }}
+        run: |
+          ! grep -nE "^\s*(import|from)\s+(grammar|builder)\b|sys\.path.*p32" audit/p33/evaluate.py

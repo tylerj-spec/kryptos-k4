@@ -128,10 +128,32 @@ def random_round_trips(n_cases=3000):
     check(f"{n_cases} random workflows round-trip exactly (incl. slips, padding, omissions, autokey)", ok)
 
 
+def irregular_turns():
+    """P33 addition: the short-last-row sheet turn is a permutation for every length and width, equals the
+    complete-sheet turn when the sheet is complete, reproduces K3, and round-trips on 97 letters."""
+    ok = all(sorted(g.irregular_turn_perm(n, w, cw)) == list(range(n))
+             for n in range(1, 131) for w in range(1, n + 1) for cw in (True, False))
+    check("irregular quarter turn is a permutation for n <= 130, every width, both directions", ok)
+    ok = all(g.irregular_turn_perm(n, w, cw) == g.sheet_turn_perm(n, w, cw)
+             for n in range(1, 131) for w in range(1, n + 1) if n % w == 0 for cw in (True, False))
+    check("irregular quarter turn = complete-sheet turn on every complete sheet (n <= 130)", ok)
+    ct, _ = g.Workflow("K3i", [g.IrregularSheetTurns((42, 14))]).encrypt(K3P)
+    check("IrregularSheetTurns((42, 14)) reproduces carved K3 (complete sheet case)", ct == K3C)
+    rng = random.Random(3203)
+    ok = True
+    for _ in range(2000):
+        pt = "".join(rng.choice(g.AZ) for _ in range(97))
+        wf = g.Workflow("i", [g.IrregularSheetTurns((rng.randrange(2, 49), rng.randrange(2, 49)), rng.random() < 0.5)])
+        ct, trail = wf.encrypt(pt)
+        ok &= wf.decrypt(ct, trail) == pt and sorted(ct) == sorted(pt)
+    check("2,000 random two-turn irregular sheets on 97 letters round-trip", ok)
+
+
 def main():
     anchors()
     exhaustive_toys()
     random_round_trips()
+    irregular_turns()
     print("ALL PASS" if not FAILS else f"{len(FAILS)} FAILED")
     return 1 if FAILS else 0
 
