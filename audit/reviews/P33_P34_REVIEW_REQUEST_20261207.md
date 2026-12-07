@@ -69,3 +69,14 @@ merged into it.
 - P34-A: `builder.py --dev-seed P33_DEV_SEED_P34LAG --counts O3=600,N2=600,N1=200,O1=200,O2=200`, then
   `audit/p34/lagstat_power.py`. The challenges.json sha256 is `8b73913f…5d0efd8`.
 - No step reads a K4 file. P35, the K4 attempt, is not authorised by any of this.
+
+## Addendum (7 Dec 2026, 16:45 UTC): P34-B has run
+P34-B finished after this request was written. The result is in `audit/p34/P34B_RESULT.md`, with the challenges,
+truth, answers, evaluation, gates, contamination check and an independent recount in `audit/p34/p34b/`. All five
+gates hold (O3 named on 0/1,000 negatives, 0/200 documented-family ciphertexts and 172/200 O3 ciphertexts, with
+127/172 exact). Under R5, please also check that the run used the registered build and gates unchanged and that the
+report states its limits correctly. The result is development data. It authorises nothing on K4.
+
+Reproduce: `builder.py --dev-seed P33_DEV_SEED_P34B --menu p33-dev-menu-2 --pool <dir with the three r124/data books>
+--counts O3=200,N1=200,N2=200,N3=200,O1=200,O2=200,D1=50,D2=50,D3=50,D4=50`; the challenges.json sha256 is
+`fd2b1ee9…8f975359`. Then `run_frozen.py`, `evaluate.py --c-star 0.50` and `o3_discrimination.py` as in P34 DESIGN §4.

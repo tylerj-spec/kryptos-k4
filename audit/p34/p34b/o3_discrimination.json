@@ -1,0 +1,176 @@
+{
+ "G": {
+  "G1_o3_false_on_negatives": {
+   "cp95_upper": 0.00299,
+   "k": 0,
+   "n": 1000,
+   "ok": true
+  },
+  "G2_o3_false_on_english_key": {
+   "cp95_upper": 0.00746,
+   "k": 0,
+   "n": 400,
+   "ok": true
+  },
+  "G3_o3_false_on_documented": {
+   "cp95_upper": 0.01487,
+   "k": 0,
+   "n": 200,
+   "ok": true
+  },
+  "G4_o3_confident_top1": {
+   "k": 172,
+   "n": 200,
+   "ok": true,
+   "rate": 0.86
+  },
+  "G5_o3_exact_within_top1": {
+   "k": 127,
+   "n": 172,
+   "ok": true,
+   "rate": 0.7383720930232558
+  },
+  "sizes_ok": true
+ },
+ "GO": true,
+ "answers_solver": "p33-solver-v2",
+ "any_family_confidently_false": {
+  "N1": {
+   "k": 0,
+   "n": 200
+  },
+  "N2": {
+   "k": 0,
+   "n": 200
+  },
+  "N3": {
+   "k": 0,
+   "n": 200
+  },
+  "O1": {
+   "k": 0,
+   "n": 200
+  },
+  "O2": {
+   "k": 0,
+   "n": 200
+  }
+ },
+ "c_star": 0.5,
+ "counts": {
+  "D1": 50,
+  "D2": 50,
+  "D3": 50,
+  "D4": 50,
+  "N1": 200,
+  "N2": 200,
+  "N3": 200,
+  "O1": 200,
+  "O2": 200,
+  "O3": 200
+ },
+ "menu": "p33-dev-menu-2",
+ "o3_named_confidently": {
+  "D1": {
+   "cp95_upper": 0.05816,
+   "ids": [],
+   "k": 0,
+   "n": 50
+  },
+  "D2": {
+   "cp95_upper": 0.05816,
+   "ids": [],
+   "k": 0,
+   "n": 50
+  },
+  "D3": {
+   "cp95_upper": 0.05816,
+   "ids": [],
+   "k": 0,
+   "n": 50
+  },
+  "D4": {
+   "cp95_upper": 0.05816,
+   "ids": [],
+   "k": 0,
+   "n": 50
+  },
+  "N1": {
+   "cp95_upper": 0.01487,
+   "ids": [],
+   "k": 0,
+   "n": 200
+  },
+  "N2": {
+   "cp95_upper": 0.01487,
+   "ids": [],
+   "k": 0,
+   "n": 200
+  },
+  "N3": {
+   "cp95_upper": 0.01487,
+   "ids": [],
+   "k": 0,
+   "n": 200
+  },
+  "O1": {
+   "cp95_upper": 0.01487,
+   "ids": [],
+   "k": 0,
+   "n": 200
+  },
+  "O2": {
+   "cp95_upper": 0.01487,
+   "ids": [],
+   "k": 0,
+   "n": 200
+  }
+ },
+ "per_book": {
+  "The-Red-Badge-of-Courage_73.73": {
+   "o3_confident_top1": 56,
+   "o3_n": 65,
+   "o3_named_on_other": 0,
+   "other_n": 323
+  },
+  "The-Scarlet-Letter_33.33": {
+   "o3_confident_top1": 58,
+   "o3_n": 64,
+   "o3_named_on_other": 0,
+   "other_n": 312
+  },
+  "The-Wonderful-Wizard-of-Oz_55.55": {
+   "o3_confident_top1": 58,
+   "o3_n": 71,
+   "o3_named_on_other": 0,
+   "other_n": 365
+  },
+  "none": {
+   "o3_confident_top1": 0,
+   "o3_n": 0,
+   "o3_named_on_other": 0,
+   "other_n": 200
+  }
+ },
+ "registered": {
+  "G1_max": 2,
+  "G2_max": 1,
+  "G3_max": 1,
+  "G4_min": 0.8,
+  "G5_min": 0.5,
+  "min_n": {
+   "D1": 50,
+   "D2": 50,
+   "D3": 50,
+   "D4": 50,
+   "N1": 200,
+   "N2": 200,
+   "N3": 200,
+   "O1": 200,
+   "O2": 200,
+   "O3": 200
+  }
+ },
+ "schema": "p34-o3-discrimination-v1",
+ "seed_commitment": "34f35efb28dd05429c7503c8d66dd82abaee1b7bc02d4dc26c7ff6f17394d716"
+}
