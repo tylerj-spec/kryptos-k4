@@ -1,0 +1,37 @@
+name: Construction-first P31-P33 (K1-K3 witnesses, workflow grammar, lab design)
+
+on:
+  pull_request:
+    paths:
+      - "audit/p31/**"
+      - "audit/p32/**"
+      - "audit/p33/**"
+      - ".github/workflows/construction-first-p31-p33.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "audit/p31/**"
+      - "audit/p32/**"
+      - "audit/p33/**"
+      - ".github/workflows/construction-first-p31-p33.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: P31 executable witnesses (K1-K3 only)
+        run: python3 -I audit/p31/verify_p31.py
+      - name: P31 source register is well formed
+        run: python3 -I -c "import json; d=json.load(open('audit/p31/SOURCES.json')); assert d['schema']=='p31-sources-v1'; ids=[s['id'] for s in d['sources']]; assert len(ids)==len(set(ids)); print(len(ids),'sources')"
+      - name: P32 grammar tests (synthetic only)
+        if: ${{ hashFiles('audit/p32/test_p32.py') != '' }}
+        run: python3 -I audit/p32/test_p32.py
