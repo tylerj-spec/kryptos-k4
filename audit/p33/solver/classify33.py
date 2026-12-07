@@ -12,9 +12,15 @@ Calibration uses development data only:
   confidence       Phi((z_best - z_min) / 2) * margin factor, where the margin factor drops toward 0 when a second
                    family is within `margin` z units (two families explaining one ciphertext equally well is not a
                    confident identification).
-  nesting          a routed keyword (D4) can reproduce a periodic one (D1) exactly; when D4's score exceeds D1's by
-                   at most NEST_EPS per quadgram, D4 adds nothing and is set aside, so the simpler family is named
-                   (pilot: on true D1 about half the D4 scores are within 0.04 of D1; true D4 beats D1 by >= 0.5).
+  nesting          a routed keyword (D4) can reproduce a periodic one (D1) exactly, and turns plus a periodic key (D3)
+                   reproduce bare turns (D2) with the key AAAA; when the more general family's score exceeds the
+                   simpler one's by at most NEST_EPS per quadgram, it adds nothing and is set aside, so the simpler
+                   family is named (pilot, development set 3: D3 - D2 is 0.000 on all 24 true D2 and >= 1.7 on true
+                   D3; on true D1 about half the D4 scores are within 0.04 of D1, true D4 beats D1 by >= 0.5).
+  feature          each family is read by its candidate's quadgram score per quadgram, except O3, which is read by its
+                   order-6 score per letter (`lm6`): the autokey solver maximises quadgrams itself, so its quadgram
+                   score is high on nonsense too (development set 3: O3 members' order-6 median -0.81 per letter,
+                   random-letter null -1.264 +- 0.016).
 
   python3 -I audit/p33/solver/classify33.py calibrate FEATURES.jsonl TRUTH.json OUT_CAL.json [SHUFFLED_FEATURES.jsonl]
   python3 -I audit/p33/solver/classify33.py answer FEATURES.jsonl CAL.json OUT_ANSWERS.json [O1.jsonl ...]
@@ -29,7 +35,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lm33 as L  # noqa: E402
 
 FAMS = ("D1", "D2", "D3", "D4", "O3", "O1")
-NESTED = (("D1", "D4"),)            # (simpler family, family that can reproduce it)
+NESTED = (("D1", "D4"), ("D2", "D3"))   # (simpler family, family that can reproduce it)
+FEATURE = {"O3": "lm6"}                 # family -> candidate field read by the classifier (default "score")
 NEST_EPS = 0.05
 SIMPLER = {"D2": 0, "D1": 1, "D3": 2, "D4": 3, "O3": 4, "O1": 5}
 
@@ -63,6 +70,12 @@ def family_cands(row, omit_penalty=None):
     return c
 
 
+def feature(f, cand, feat=None):
+    """The number the classifier reads for family f's candidate, or None if the candidate lacks it."""
+    v = cand.get((feat or FEATURE).get(f, "score"))
+    return None if v is None else float(v)
+
+
 def null_stats(values):
     out = {}
     for f, v in values.items():
@@ -90,13 +103,16 @@ def calibrate(features, truth, z_min=4.0, margin=2.0, q=0.95, shuffled=()):
     for row in features:
         if fam_of[row["id"]] in ("N1", "N2"):
             for f, cand in family_cands(row, pen).items():
-                nulls[f].append(cand["score"])
+                if feature(f, cand) is not None:
+                    nulls[f].append(feature(f, cand))
     shuf = {f: [] for f in FAMS}
     for row in shuffled:
         for f, cand in family_cands(row, pen).items():
-            shuf[f].append(cand["score"])
-    return {"schema": "p33-cal-v2", "null": null_stats(nulls), "null_shuffled": null_stats(shuf), "z_min": z_min,
-            "margin": margin, "omit_penalty": pen}
+            if feature(f, cand) is not None:
+                shuf[f].append(feature(f, cand))
+    return {"schema": "p33-cal-v3", "null": null_stats(nulls), "null_shuffled": null_stats(shuf), "z_min": z_min,
+            "margin": margin, "omit_penalty": pen, "feature": dict(FEATURE), "nested": [list(x) for x in NESTED],
+            "nest_eps": NEST_EPS}
 
 
 def phi(x):
@@ -105,13 +121,16 @@ def phi(x):
 
 def answer_one(row, cal):
     cands = family_cands(row, cal.get("omit_penalty"))
-    for simple, general in NESTED:
-        if simple in cands and general in cands and cands[general]["score"] - cands[simple]["score"] <= NEST_EPS:
+    for simple, general in cal.get("nested", NESTED):
+        if simple in cands and general in cands and \
+                cands[general]["score"] - cands[simple]["score"] <= cal.get("nest_eps", NEST_EPS):
             del cands[general]
     zs = {}
     for f, cand in cands.items():
-        z = [(cand["score"] - st["mean"]) / st["sd"] for st in (cal["null"].get(f), cal.get("null_shuffled", {}).get(f))
-             if st]
+        v = feature(f, cand, cal.get("feature", {}))
+        if v is None:
+            continue
+        z = [(v - st["mean"]) / st["sd"] for st in (cal["null"].get(f), cal.get("null_shuffled", {}).get(f)) if st]
         if z:
             zs[f] = min(z)
     if not zs:

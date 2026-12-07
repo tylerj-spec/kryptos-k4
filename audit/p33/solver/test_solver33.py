@@ -10,6 +10,7 @@
   3. D1 periodic and D2 two-turn solvers recover a window exactly.
   4. The chain-aware beam under a model returns hypotheses in descending score order with scores that equal the
      recomputed model score.
+  5. Classifier rules: D2/D3 and D1/D4 nesting, O3 read by its order-6 score, a family must beat both nulls.
 Needs numpy and k4kit/data/quad_log10.f32 (both in CI). R59's 1.3 GB model is not needed.
 """
 import itertools
@@ -112,8 +113,41 @@ def main():
     ct, _ = wf.encrypt(pt)
     r = V.solve_D2(L.to_int(ct))
     check(f"D2 two turns (9, 13, clockwise): exact ({r['claim']})", r["plaintext"] == pt)
+
+    # 5. classifier rules (synthetic feature rows)
+    classifier_checks()
     print("ALL PASS" if not FAILS else f"{len(FAILS)} FAILED")
     return 1 if FAILS else 0
+
+
+def classifier_checks():
+    import classify33 as C
+    null = {f: {"mean": -5.5, "sd": 0.05, "n": 40, "max": -5.4} for f in ("D1", "D2", "D3", "D4")}
+    null["O3"] = {"mean": -1.26, "sd": 0.02, "n": 40, "max": -1.22}
+    cal = {"null": null, "null_shuffled": {}, "z_min": 4.0, "margin": 2.0, "omit_penalty": {},
+           "feature": dict(C.FEATURE), "nested": [list(x) for x in C.NESTED], "nest_eps": C.NEST_EPS}
+
+    def row(**sc):
+        cands = {f: {"family": f, "score": sc.get(f, -5.5), "plaintext": "A" * 97, "claim": {"family": f}}
+                 for f in ("D1", "D2", "D3", "D4", "O3", "D1W", "D1O", "D4O")}
+        cands["O3"]["lm6"] = sc.get("lm6", -1.26)
+        return {"id": "T", "cands": cands}
+
+    a = C.answer_one(row(D2=-4.3, D3=-4.3), cal)
+    check("nesting: turns + key AAAA (D3 equal to D2) names the simpler D2", a["family"] == "D2")
+    a = C.answer_one(row(D2=-5.9, D3=-4.3), cal)
+    check("nesting: D3 well above D2 names D3", a["family"] == "D3")
+    a = C.answer_one(row(D1=-4.3, D4=-4.27), cal)
+    check("nesting: D4 within 0.05 of D1 names D1", a["family"] == "D1")
+    a = C.answer_one(row(O3=-4.0, lm6=-1.25), cal)
+    check("O3 is read by its order-6 score: a high quadgram score alone is not an O3 claim", a["family"] == "ABSTAIN")
+    a = C.answer_one(row(O3=-5.5, lm6=-0.85), cal)
+    check("O3 is read by its order-6 score: an English-like order-6 text is named O3",
+          a["family"] == "O3" and a["confidence"] > 0.99)
+    cal2 = dict(cal, null_shuffled={"D2": {"mean": -4.6, "sd": 0.1, "n": 40, "max": -4.4}})
+    a = C.answer_one(row(D2=-4.5), cal2)
+    check("two nulls: a D2 score far above random letters but within shuffled English abstains",
+          a["family"] == "ABSTAIN" and C.answer_one(row(D2=-4.5), cal)["family"] == "D2")
 
 
 if __name__ == "__main__":
