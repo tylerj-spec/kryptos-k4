@@ -5,7 +5,7 @@ Affected ledger IDs: none. This review is about **synthetic development and futu
 Validation:
 - Reviewed the merged P31 evidence atlas, P32 grammar, P33 design/preregistration/frozen solver and its classifier, P33 rehearsal report, P34 design/statistic and gates, and the signed strict blindness rule in `r53/BLIND_RULES.md`. Read the actual code `audit/p33/solver/run_frozen.py`, `pilot33.py`, `classify33.py`, `builder.py`, `audit/p34/lagstat_power.py`, `audit/p34/o3_discrimination.py`.
 - Independently derived the P34-A VIG/VARB/BEAU autokey rank equations and algebraically verified them on a synthetic 97-symbol array with an independent 29-letter primer: 39/39 pure feedback positions per mode satisfy the full equation, and all 68 positions satisfy the equation **only when the primer is substituted for the unavailable prior plaintext**. No K4 ciphertext or published K4 letters/positions were read for this synthetic equation test.
-- No full replay of P33's 450-case rehearsal or P34-B's 1,400-case stochastic run is claimed. The independent P33 `a1` acceptance set has not been verified here. The P34-B process state is not externally visible from GitHub; no completion or result is assumed.
+- No independent full solver replay of P33's 450-case rehearsal or P34-B's 1,400-case stochastic run is claimed. The P33 `a1` acceptance set has not been verified here. **After this review was first drafted**, merged PR #165 and `audit/p34/P34B_RESULT.md` showed that P34-B finished at 16:30 UTC on 7 December 2026 and passed all five registered development gates. The result is incorporated below; the report's independent *recount* is not an independent implementation of the underlying decoder.
 - This review is a **pre-acceptance intervention**; its findings can be incorporated by additive erratum and/or an entirely new frozen solver version, *before* a future acceptance build. The original P33 freeze remains immutable and is still a meaningful synthetic benchmark.
 
 Independent review: PARTIAL (ChatGPT, different model than the Claude Code experiment builder; independent specification/source/logic review, not an end-to-end quantitative replay). The findings below are advisory for scientific certification; neither P33 nor P34 is promoted to independently verified.
@@ -60,6 +60,15 @@ The equations in P34's code and description are algebraically correct under the 
 - The classifier can distinguish “O3 under its registration” from the *tested* alternatives. It cannot claim unique method identification over arbitrary hand constructions or other autokeys.
 
 **R5 disposition:** complete P34-B unchanged; use its GO as conditional development capability only, not as standalone K4 authorization.
+
+
+### Verified merged P34-B report — numbers and limits
+
+At the review point, PR #165 was already merged. The complete `audit/p34/P34B_RESULT.md` reports 1,400 saved synthetic cases and: **G1 0/1000, G2 0/400, G3 0/200, G4 172/200 (86%), G5 127/172 (73.8%)**. A separately coded **arithmetic recount of saved answers/truth** and a fresh input rebuild agreed. 119/172 are the literal true plaintext; 8 more match the preregistered alternative scheduled spelling of a key slip, so the registered 127/172 count must not be described as 127 literal plaintexts. Either count clears the 50% recovery gate.
+
+Weakness is concentrated in **masked:G (12/26 O3 labeled; 3/26 exact)** and **carving omissions (10/21 O3 labeled; 0/21 exact)**. These should be reported prominently to Tyler, since real K1–K3 include irregularities, and the method detector may abstain on a genuine masked/omitted K4 message. The 0/1,000 negative rate and 0/400 English-key count are meaningful for the *specified confusers* but do not estimate error rates for untested near-O3 variants or historical handwork. Three books generated many dependent samples, so single-case binomial confidence bounds cannot be interpreted as three-book generalization guarantees.
+
+**P34-B registered conclusion: GO on development samples; no K4 run licensed.** The P31/P32 and crib-independence blockers persist unchanged even if P33 independent acceptance later passes.
 
 ## R6 — External negative challenge
 
