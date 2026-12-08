@@ -1,5 +1,13 @@
 # Rolling work queue
 
+## P33/P34 independent pre-acceptance review — 7 December 2026
+
+**Scope:** Review in `audit/reviews/P33_P34_CHATGPT_PREACCEPTANCE_REVIEW_20261207.md` (different model, PARTIAL). P34-B is **GO on synthetic development** (172/200 O3 identified, 127/172 exact by registered alternative-spelling criterion; 0/1,000 tested negatives misnamed O3). Continue no new P34-B tuning, and retain its frozen record.
+
+**P35 K4 run BLOCKED** despite a P34-B GO: P31 and P32 did not establish a source-backed K4 construction, O3 is tagged RIVAL, and P33's original model-space design cites earlier crib-assisted ledger OPEN/FEAS lag selections. A new blind K4 method/key generator cannot inherit crib-derived search narrowing under `r53/BLIND_RULES.md`. Submit a separate historical/non-crib justification and a full independent scientific audit before any K4 search.
+
+**`a1` build:** the original frozen P33 seed-reveal benchmark is valuable *as synthetic acceptance only*; its result by itself will not authorize P35. Keep a new seed in an environment Claude Code cannot access, commit sealed challenges before answers, and reveal only after frozen answers are merged. Do not change the existing 21-file freeze or acceptance thresholds. Independently designed near-O3 negative challenge is still needed (out of original `a1` gates). Review P34-A's 97−L statistic: only 97−2L pairs have the registered English feedback prediction after the free primer ends; do not overinterpret the prior no-power result.
+
 ## 6 December construction-first priority (strategy review, not completed experiments)
 
 **25-meter target:** A historically justified, reversible *construction candidate* with a discriminating ciphertext-only prediction and a blind synthetic method-identification test. See `audit/reviews/CONSTRUCTION_FIRST_STRATEGY_REVIEW_20261206.md`. This addresses the documented absence of positive K4 construction evidence despite R130–R135 exact exclusions.
