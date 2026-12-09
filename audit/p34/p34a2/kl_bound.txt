@@ -1,0 +1,14 @@
+AZ: P(D=0) 0.0663 vs 1/26 0.0385; KL(Q||U) 0.0149 nats per pair
+   lag 5: feedback pairs 87, expected LLR 1.29 nats (all-pairs dilution: 92 pairs)
+   lag 12: feedback pairs 73, expected LLR 1.09 nats (all-pairs dilution: 85 pairs)
+   lag 24: feedback pairs 49, expected LLR 0.73 nats (all-pairs dilution: 73 pairs)
+   lag 28: feedback pairs 41, expected LLR 0.61 nats (all-pairs dilution: 69 pairs)
+   lag 33: feedback pairs 31, expected LLR 0.46 nats (all-pairs dilution: 64 pairs)
+   lag 40: feedback pairs 17, expected LLR 0.25 nats (all-pairs dilution: 57 pairs)
+KA: P(D=0) 0.0663 vs 1/26 0.0385; KL(Q||U) 0.0158 nats per pair
+   lag 5: feedback pairs 87, expected LLR 1.37 nats (all-pairs dilution: 92 pairs)
+   lag 12: feedback pairs 73, expected LLR 1.15 nats (all-pairs dilution: 85 pairs)
+   lag 24: feedback pairs 49, expected LLR 0.77 nats (all-pairs dilution: 73 pairs)
+   lag 28: feedback pairs 41, expected LLR 0.65 nats (all-pairs dilution: 69 pairs)
+   lag 33: feedback pairs 31, expected LLR 0.49 nats (all-pairs dilution: 64 pairs)
+   lag 40: feedback pairs 17, expected LLR 0.27 nats (all-pairs dilution: 57 pairs)
