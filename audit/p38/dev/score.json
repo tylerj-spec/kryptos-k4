@@ -1,0 +1,142 @@
+{
+ "answers_sha256": "e7ff560d2b14d64cb9f95740fe90e1adef04d910c538d071fec22bffe2931d74",
+ "answers_solver": "p33-solver-v2",
+ "any_false": {
+  "cp95_upper": 0.01961,
+  "k": 1,
+  "n": 240
+ },
+ "c_star": 0.5,
+ "challenges_sha256": "dd9a123c1cbcf46a272728d1e29ed654c5ed4923fc995a5f66115dd2b2c9e49c",
+ "challenges_sha256_in_answers": "dd9a123c1cbcf46a272728d1e29ed654c5ed4923fc995a5f66115dd2b2c9e49c",
+ "equivalence_min_letters": 95,
+ "equivalent_readings": {
+  "cp95_upper": 0.0124,
+  "k": 0,
+  "n": 240
+ },
+ "equivalent_rows": [],
+ "false_rows": [
+  {
+   "confidence": 0.9783,
+   "construction": "R07_ptak_shift",
+   "equivalent": false,
+   "false": true,
+   "id": "R0073",
+   "label": "O3",
+   "letters": 52,
+   "named": true,
+   "ranking": [
+    "O3",
+    "D3",
+    "D1"
+   ],
+   "witness": true
+  }
+ ],
+ "labels": {
+  "ABSTAIN": 239,
+  "O3": 1
+ },
+ "n": 240,
+ "o3_false": {
+  "cp95_upper": 0.01961,
+  "k": 1,
+  "n": 240
+ },
+ "per_construction": {
+  "R01_ctak_in": {
+   "any_false": 0,
+   "equivalent": 0,
+   "labels": {
+    "ABSTAIN": 24
+   },
+   "n": 24,
+   "o3_false": 0
+  },
+  "R02_ctak_out": {
+   "any_false": 0,
+   "equivalent": 0,
+   "labels": {
+    "ABSTAIN": 24
+   },
+   "n": 24,
+   "o3_false": 0
+  },
+  "R03_ptak_short": {
+   "any_false": 0,
+   "equivalent": 0,
+   "labels": {
+    "ABSTAIN": 24
+   },
+   "n": 24,
+   "o3_false": 0
+  },
+  "R04_ptak_long": {
+   "any_false": 0,
+   "equivalent": 0,
+   "labels": {
+    "ABSTAIN": 24
+   },
+   "n": 24,
+   "o3_false": 0
+  },
+  "R05_ptak_word": {
+   "any_false": 0,
+   "equivalent": 0,
+   "labels": {
+    "ABSTAIN": 24
+   },
+   "n": 24,
+   "o3_false": 0
+  },
+  "R06_ptak_mixed": {
+   "any_false": 0,
+   "equivalent": 0,
+   "labels": {
+    "ABSTAIN": 24
+   },
+   "n": 24,
+   "o3_false": 0
+  },
+  "R07_ptak_shift": {
+   "any_false": 1,
+   "equivalent": 0,
+   "labels": {
+    "ABSTAIN": 23,
+    "O3": 1
+   },
+   "n": 24,
+   "o3_false": 1
+  },
+  "R08_ptak_prog": {
+   "any_false": 0,
+   "equivalent": 0,
+   "labels": {
+    "ABSTAIN": 24
+   },
+   "n": 24,
+   "o3_false": 0
+  },
+  "R09_ptak_twolag": {
+   "any_false": 0,
+   "equivalent": 0,
+   "labels": {
+    "ABSTAIN": 24
+   },
+   "n": 24,
+   "o3_false": 0
+  },
+  "R10_ptak_porta": {
+   "any_false": 0,
+   "equivalent": 0,
+   "labels": {
+    "ABSTAIN": 24
+   },
+   "n": 24,
+   "o3_false": 0
+  }
+ },
+ "schema": "p36-score-v1",
+ "truth_sha256": "2f2f5d12fa1aed9c49d6096058f5bcae912154f3db42e75773b056a66dfd6899"
+}

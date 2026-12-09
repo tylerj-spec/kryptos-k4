@@ -1,0 +1,4432 @@
+{
+ "constructions": {
+  "R01_ctak_in": 24,
+  "R02_ctak_out": 24,
+  "R03_ptak_short": 24,
+  "R04_ptak_long": 24,
+  "R05_ptak_word": 24,
+  "R06_ptak_mixed": 24,
+  "R07_ptak_shift": 24,
+  "R08_ptak_prog": 24,
+  "R09_ptak_twolag": 24,
+  "R10_ptak_porta": 24
+ },
+ "menu": "p33-dev-menu-2",
+ "n": 240,
+ "p36": "near-O3 rivals",
+ "pool_documents": 3,
+ "pool_manifest": [
+  {
+   "id": "The-Red-Badge-of-Courage_73.73",
+   "letters": 201874,
+   "sha256": "d7606ed450c02aee8bc6cba5596e99e2b2a316eef2acfa819ec6965a1aaad578"
+  },
+  {
+   "id": "The-Scarlet-Letter_33.33",
+   "letters": 383659,
+   "sha256": "91a67e4cf44e3d58a7aaaa821c9ff3f40a43af4ed7d7ab11b8f26f22319f977e"
+  },
+  {
+   "id": "The-Wonderful-Wizard-of-Oz_55.55",
+   "letters": 158634,
+   "sha256": "297d82815b90700dadc0bc5d7251a3083cf5626f6594ada28df10d20757e4009"
+  }
+ ],
+ "schema": "p36-truth-v1",
+ "seed_commitment": "7e27923eefba607a72e2f3ea7db19c8b4f69bc980756e61781aeff26941573c6",
+ "seed_kind": "dev",
+ "truths": [
+  {
+   "ciphertext": "BXETFUBNQATTASFWMBWFCGHMNMPJATQQLAGWEEISIJTJIWPLXKAQABFTQMMLDGHBJEELMJDVYLQPRKURRNFUQLZQDRIAEQJDY",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0001",
+   "params": {
+    "alphabet": "KA",
+    "lag": 26,
+    "mode": "VIG",
+    "primer": "RETINITISVIFIRENELBBABYHOA",
+    "shift": 8
+   },
+   "plaintext": "AGAINSTTHEIMMORTALITYOFTHEHUMANSOULTHEINSTILMENTTHEREOFINTOHERMINDWOULDPROBABLYHAVECAUSEDTHISAGED",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 318463
+   }
+  },
+  {
+   "ciphertext": "VODKBNNABOHTFIIHJOUEHYFSIMOHMNGYQJRHWIJGEVRLFMJIYOIDNGTEYIOMBUMDAGSRXHIZHLLDQOROIMFURJMIXLDBIPOIV",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0002",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 33,
+    "lag2": 40,
+    "mode": "BEAU",
+    "primer": "COUNTRIESWARYWEHARMEDMRSVATATROPINTASPRI"
+   },
+   "plaintext": "HARDSEVERITYTOWARDSAWOMANOFTHEIRSECTWHICHWILLLASTLONGERITISTOBEFEAREDTHANANYRECORDOFHISBETTERDEED",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 13905
+   }
+  },
+  {
+   "ciphertext": "LVFYLIIRRRBGDYRUSMZKDJNQWPOBYUVWNNSWJAPIBAKOFMUFGWYCGQVEDNHBYYQEMECAKGXWBKJNKZSQQVYZZCXHGZSLGFKMS",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0003",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "CARPAL",
+    "lag": 32,
+    "mode": "BEAU",
+    "primer": "CIRRHOSISSINEWPRIVATEHEAPEDVIAAL"
+   },
+   "plaintext": "WOULDBEGOODDAYAFTERDAYSHELOOKEDFEARFULLYINTOTHECHILDSEXPANDINGNATUREEVERDREADINGTODETECTSOMEDARKA",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 131988
+   }
+  },
+  {
+   "ciphertext": "KZPVTTSWWKSWFSTTJFXASPXPCDWSLLBSMYPGWLHLSKYNTNZCPXJITADPAHJTKWZRDSNUWRAICFZKYZRGPBLNRRXBTOXSPVRGW",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0004",
+   "params": {
+    "alphabet": "KA",
+    "lag": 18,
+    "mode": "VARB",
+    "primer": "AIBESTIALEBBLOSEHE"
+   },
+   "plaintext": "AHEADBUTHEHOPEDITWOULDBETHELOVELYLADYFORHESAIDTOHIMSELFIFITISTHEHEADIAMSUREISHALLNOTBEGIVENAHEART",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 80013
+   }
+  },
+  {
+   "ciphertext": "GIEKGALEZXAAKGAPTBYBJYWMZZAVRRUHSWHUMBNDKDWZAFRNBZCYEMGWOQOMXKBXUCMADZZJFRIESJTSIHBTJPPRXBLMRMZMY",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0005",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 19,
+    "mode": "BEAU",
+    "primer": "OVERGROWNFLAXJABBER"
+   },
+   "plaintext": "INAHARDSOILANDAMIDTHECLOSESTRUGGLEFORSUBSISTENCETHENATIVEENGLISHTASTEFORORNAMENTALGARDENINGCABBAG",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 157520
+   }
+  },
+  {
+   "ciphertext": "MZRPLIFMZAEUOIZNIIAAFJZUTKLVWSUGQZFRRDZAORRDBQOXODQZZJLJHDLKBRNXRWJRYRRZFRRAFZTNGCAKIRVJHERRZUFHD",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0006",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "RUSSE",
+    "lag": 32,
+    "mode": "VARB",
+    "primer": "VASILIVIANDSDROOPPERSONENNUTSREA"
+   },
+   "plaintext": "HESESWERETHEYINDEEDAHEMAHEMMYSAKESHESESATTHHEADATHREGMENTHESESTHEYWERESESTHLIEUTENANTMYSAKESSESTH",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 179402
+   }
+  },
+  {
+   "ciphertext": "XPXEYCUXNYUVCSGQODWUHNDIAUTFDGBMAZABRPOCUJZOCLULUNELBCFFPILVDCXCSDPCSOFLBZMYKVCUJFIMRIMMGNUBLHZIV",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0007",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "CURLY",
+    "lag": 27,
+    "mode": "BEAU",
+    "primer": "GRMANTIQUITYWHICHREFERRINGL"
+   },
+   "plaintext": "IGOWITHTHESEWORDSTHEWITCHFELLDOWNINABROWNMELTEDSHAPELESSMASSANDBEGANTOSPREADOVERTHECLEANBOARDSOFT",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 98478
+   }
+  },
+  {
+   "ciphertext": "OAPENOMVLWEFAAACZJZYIEHMUZFFVUBVTIIHGTPFXIRQHOTNCEYUHPZUDTXPPEEMPDTCBSYOPSJETBYYWEZLIRFQMSUPIHJJV",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0008",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 27,
+    "mode": "VARB",
+    "primer": "NEEDLESQULANTERNSPOPWOMOTED",
+    "shift": 7
+   },
+   "plaintext": "BETHYSELFHESTERPRYNNESTANDINGUPASTATUEOFIGNOMINYBEFORETHEPEOPLENAYFROMTHEMOMENTWHENWECAMEDOWNTHEO",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 110793
+   }
+  },
+  {
+   "ciphertext": "IJRLIUPLTTBNWLYVGPCESQDEPFYWQRGPWVZAWGPOAWIRTMUQOGNAOCUCHVEWBJZNTFDMLYGAUTDFQSDPNAEJSVZQYFFNMVLXJ",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0009",
+   "params": {
+    "lag": 31,
+    "primer": "MISRULEMINISTERBABYHOAXSIMULATE",
+    "tableau": "porta"
+   },
+   "plaintext": "ONITSCARCASEANDITCOULDONLYBEDIVIDEDWITHANAXEANDHANDSAWBUTITISTIMETOQUITTHISSKETCHONWHICHHOWEVERIS",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 30223
+   }
+  },
+  {
+   "ciphertext": "PIAWAMAQAKSPQAHWJNUVPDRSNEPEPEOGLWKPKOIGWNUMADBZZHLIPORLBNREJDMBQIWUZJXULOOTQDIUSZMUKGGEXDILXDHZW",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0010",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 31,
+    "mode": "VARB",
+    "primer": "LVOVNAEXTENSORIIIFUSEENTRPEACEE",
+    "step": 12
+   },
+   "plaintext": "ADORNMENTOFHERPERSONTHELETTERISGAILYEMBROIDEREDANDSHOWSRIGHTBRAVELYONYOURBOSOMALLTHISWHILEHESTERH",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 248311
+   }
+  },
+  {
+   "ciphertext": "AAETGYWDTNJKOOWTSUNJZRUTXZNLOISYQWGQEOMLADEDOJROUUCRZPCPVAIVBONQDNMNXISGMRZLQDHMIJKVXCDROIIOKWCYC",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0011",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 31,
+    "mode": "BEAU",
+    "primer": "TOMMYCHIMUNICIPALOEWHEALENGLECA"
+   },
+   "plaintext": "TOITSELFTHEYOUTHTURNINGSHOTAQUICKINQUIRINGGLANCEATHISFRIENDTHELATTERRETURNEDTOHIMTHESAMEMANNEROFL",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 153995
+   }
+  },
+  {
+   "ciphertext": "QZQZOJKHJXLYRBQRAXIUPRORGOJAGVXCUGQQFKKPRSULTCEMHBQSVHTKPIVGKAAUHTGZLVNYKHPVVKXVVROKCDZQFBPQWCAKK",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0012",
+   "params": {
+    "alphabet": "KA",
+    "lag": 39,
+    "mode": "BEAU",
+    "primer": "SHAGCONSULTSINFAMIESCONFIDEERGOTBROTHER"
+   },
+   "plaintext": "FIGHTINMONGTHEMSELVESTHEYOUTHLAUGHEDYERCHANGEDAGOODBITYEHAINTATALLLIKEYEHWASIREMEMBERWHENYOUANTHA",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 126927
+   }
+  },
+  {
+   "ciphertext": "DOLSLAFMHYTRWQDHZYUSJCAELMOFMIQZOZQOEKCOKLTCXKSRPKOGPRGCZAHMGYDFIIRPCNIYARNSDZJAAZABNNHQDEAASKODN",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0013",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 26,
+    "mode": "BEAU",
+    "primer": "SICKFEINFRAFOURTHLIMBEREDT",
+    "shift": 3
+   },
+   "plaintext": "PURSUEDBYTHOSEOMINOUSCRASHESINHISFLIGHTTHESOUNDOFTHESEFOLLOWINGFOOTSTEPSGAVEHIMHISONEMEAGERRELIEF",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 62291
+   }
+  },
+  {
+   "ciphertext": "LJCSYWHREGMHKTTOHBCTZKTJDEEWHXQTMBDAUWQHFMQVMHLFQKZAGAVNMYVADFQKOUEOTNJXHJWGIOCVVBYGKRZQQALKAMLFQ",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0014",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 3,
+    "mode": "VARB",
+    "primer": "DEC"
+   },
+   "plaintext": "ONEGLANCETOLDHEROFTHEDANGERCLOSEATHANDQUICKDOROTHYSHESCREAMEDRUNFORTHECELLARTOTOJUMPEDOUTOFDOROTH",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 4183
+   }
+  },
+  {
+   "ciphertext": "PWSFTPRWYFXAAZSTJJCPIFXSOMNIVHLJAINSDIEWNDWUCXCERPYZMHWJOFPLNSDDTIWDBZMAJHIDVIAAUTNBYCLSOUXFSRLOZ",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0015",
+   "params": {
+    "alphabet": "PA=KA,CA=KN=AZ",
+    "lag": 25,
+    "mode": "VIG",
+    "primer": "CHRONICMURMURSRIAIXSEATED"
+   },
+   "plaintext": "GIRLSAIDTHESCARECROWTOTHESOLDIERWISHESTOCROSSTHEDESERTHOWCANSHEDOSOICANNOTTELLANSWEREDTHESOLDIERF",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 133424
+   }
+  },
+  {
+   "ciphertext": "NWHXYHQUWNWCZVZXNZZUBZJRZLTAOXYPUCHHNZZYFNTXSARPHEILDOKNHAOYDDPOUYZOAXBPAJPFWNLNYIXZXDDZYDTQSZIKW",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0016",
+   "params": {
+    "alphabet": "PA=KA,CA=KN=AZ",
+    "lag": 31,
+    "mode": "BEAU",
+    "primer": "FLAMELBVASENDJACKSONFEQUERIEDCR"
+   },
+   "plaintext": "MINISTERTOBETHROWNINTOAPOSITIONWHERESOMUCHEVILWASTOBEFOREBODEDANDNOTHINGAUSPICIOUSTOBEHOPEDHERONL",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 245535
+   }
+  },
+  {
+   "ciphertext": "TRPFJSTHYRXLWSHYUUBRKYKADCBEAMEHPUQNSUHDPQTEGKZCVAKGFRQMSIYVPOPFXZWCOTGCUYZHNETOSKTTBCHNNCMZWRSFX",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0017",
+   "params": {
+    "alphabet": "KA",
+    "lag": 25,
+    "lag2": 34,
+    "mode": "BEAU",
+    "primer": "ENDOWFEATSDUELSCHOICESTMERITESMACK"
+   },
+   "plaintext": "AMANASANYOFTHEMANDABETTERMANTHANSOMEOFTHEMBRAINSARETHEONLYTHINGSWORTHHAVINGINTHISWORLDNOMATTERWHE",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 26070
+   }
+  },
+  {
+   "ciphertext": "TKKZDSKKQUYKVUNQJCTBMEBBTXLVBPCQBKOQUGTLWHCKDDJHRHNWQKWYHMXBRYJHQYGHUZXSLMRLMRFAJDZXZPETTLJZLIGZI",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0018",
+   "params": {
+    "alphabet": "KA",
+    "lag": 30,
+    "mode": "BEAU",
+    "primer": "MISSEDICESBOBTAILMMMALLWAISING",
+    "step": 10
+   },
+   "plaintext": "HISARTICLESOFCHURCHDISCIPLINEDOOMEDBYHISOWNCHOICETHEREFOREASMRDIMMESDALESOEVIDENTLYWASTOEATHISUNS",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 184801
+   }
+  },
+  {
+   "ciphertext": "XTDNWBSUFOXXRQUGLIMJRNMJXAGOPEWWOLBNGIXMWFNYEWCMBQEHXBNSNQKDIBRWEESXGRXVRGCEXHPODEQJVAGOOYALDQWFE",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0019",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "RULING",
+    "lag": 31,
+    "mode": "VARB",
+    "primer": "DERMOIDLETHANKFULANIMALSGRITOPB"
+   },
+   "plaintext": "ANDSHELIVEDINAHANDSOMEPALACEBUILTFROMGREATBLOCKSOFRUBYEVERYONELOVEDHERBUTHERGREATESTSORROWWASTHAT",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 108475
+   }
+  },
+  {
+   "ciphertext": "EKILDFCTYUTQVRYNVSLEHNSTFATXWRXKKLWGGAXYZQMIZNAEIUOUFMEDRTVKMNTPVAIXWTEUYDDKUYLJVLEZFQPOPFGDZKAHW",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0020",
+   "params": {
+    "alphabet": "KA",
+    "lag": 11,
+    "mode": "VARB",
+    "primer": "PILGRIMESVA"
+   },
+   "plaintext": "HISTERRIBLEBEASTWASNOTHINGBUTALOTOFSKINSSEWNTOGETHERWITHSLATSTOKEEPTHEIRSIDESOUTASFORTHEBALLOFFIR",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 117357
+   }
+  },
+  {
+   "ciphertext": "BNNKWTYDWAUFUODSQZZPMKYWNSOKUKFRNGINTKZUTABUHTZYSHPXPLLLHQRFDLOBKBVVNZHFGKJJGISILUHOZSJZZRQTNSVQU",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0021",
+   "params": {
+    "alphabet": "KA",
+    "lag": 32,
+    "mode": "BEAU",
+    "primer": "FATTENEDBERKSHIRECOBDESFELESSENE"
+   },
+   "plaintext": "THETHICKETSHECOULDSOMETIMESSEEADISTANTPINKGLARETHEVOICESOFTHECANNONWERECLAMORINGININTERMINABLECHO",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 102962
+   }
+  },
+  {
+   "ciphertext": "JBVOPUOLCWWSRMJSETOHSLVGLLEYSXMYNBNNIWADFHFLFUNRFRCUURIOBYKTCWATBNBEZWMATAGBIKSMOUMAJNUWZZYGBXIYH",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0022",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "DERISION",
+    "lag": 27,
+    "mode": "VIG",
+    "primer": "PORTOPEGSTAIRCASEMEARLUCKLE"
+   },
+   "plaintext": "WITHHISSOILEDANDDISORDEREDDRESSHISREDANDINFLAMEDFEATURESSURMOUNTEDBYTHEDINGYRAGWITHITSSPOTOFBLOOD",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 155179
+   }
+  },
+  {
+   "ciphertext": "KIETGEAWIEWTRPYLGYBHBHJPVTRAHIBBSWFTZXGJQFDSFOXXAHTCVGCZDFFBFIMXZFNYAESNFNCIHNSVNLIZUIPZFMGSTCRXQ",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0023",
+   "params": {
+    "alphabet": "PA=AZ,CA=KN=KA",
+    "lag": 26,
+    "mode": "VIG",
+    "primer": "ZENELECTRONERREPUDIATEFEMG"
+   },
+   "plaintext": "BESTWAYTOGETACROSSTHEDESERTWILLBETHROUGHTHEAIRNOWITISQUITEBEYONDMYPOWERSTOMAKEACYCLONEBUTIVEBEENT",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 127191
+   }
+  },
+  {
+   "ciphertext": "EQNMLAKSTADGZLLKQMQTMZFDYFECNFHQNNNMZDNYLEINKSPRYJOLKBPLDXPKSTNDJUNGPVXBUDMHIYAPHUFFSBGJXZFWWVZMN",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0024",
+   "params": {
+    "alphabet": "PA=AZ,CA=KN=KA",
+    "lag": 29,
+    "mode": "VARB",
+    "primer": "INDIGOTEGRREELEDDESCENDTIMIDI"
+   },
+   "plaintext": "ANDHEMERRILYKICKEDANDSWOREATITHEHELDALITTLECARNIVALOFJOYONHORSEBACKCHAPTERTHEYOUTHCRINGEDASIFDISC",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 66536
+   }
+  },
+  {
+   "ciphertext": "DIUTJOYLUCURJUNKXYDUZRBLEFVXIVTQANQIEPANTREKTLCTDNFPKWETAEBPMGWYAZKAPXGYIRNNMGWZXVUUTGZDVOTGNSWEJ",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0025",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 26,
+    "mode": "VIG",
+    "primer": "NOMAFOLDINGAQUARIUMCLEANES",
+    "shift": 2
+   },
+   "plaintext": "QUITEANIMPORTANTPERSONBYANDBYANOLDCROWFLEWNEARMEANDAFTERLOOKINGATMECAREFULLYHEPERCHEDUPONMYSHOULD",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 25578
+   }
+  },
+  {
+   "ciphertext": "YURFSNSHGOYLVTQGMTIPQAHKLLTRTADLWVWLESHRULMHFIZAARVOKDYVGMKLCGDVWCWRJAGZMXNQBODVHRGRRNHIKCZSKAONO",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0026",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 5,
+    "mode": "VARB",
+    "primer": "CRUCI"
+   },
+   "plaintext": "ALLHANDSNOLONGERAGOTHANYESTEREVEAMAGISTRATEAWISEANDGODLYMANWASDISCOURSINGOFYOURAFFAIRSMISTRESSHES",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 247708
+   }
+  },
+  {
+   "ciphertext": "WKIWUCQSIAZTZJBBHDFROGXQUGMLLMXJWMDGENHYSNFXUCDINSSDJSTXTXAGTMHRJIILCOZJFHZIFCMDECCPEHFEBZUJMYWUB",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0027",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "DESPONDENT",
+    "lag": 26,
+    "mode": "VIG",
+    "primer": "KNAVESSHIPPERSATTACHINGMEO"
+   },
+   "plaintext": "AFTERALLDOWNTHESTREAMTHERAFTFLOATEDANDTHEPOORSCARECROWWASLEFTFARBEHINDTHENTHELIONSAIDSOMETHINGMUS",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 50876
+   }
+  },
+  {
+   "ciphertext": "LRPUOSACYCUJMFMSJDWWMFVTWENZGMBUKSIWCNILKVUEKPXKYYHKOOXOFPRCKAWEYOUTBKFVXJSJTGKEACBUGSLZLRXTUOVIA",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0028",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 47,
+    "mode": "VIG",
+    "primer": "SDZAKHARYCHGEMEARDOTTROTBALLOTINGDROPLETSOUTFIT"
+   },
+   "plaintext": "TOQUELALAANDITISSAIDTOHAVECOSTTHEPRINCESSHALFHERKINGDOMOFCOURSEMYGRANDFATHERANDALLTHEOTHERMONKEYS",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 110309
+   }
+  },
+  {
+   "ciphertext": "BEJBZWTRLHMGEJPVWRHESIHBBLSJJEYBGQTCRJPXQLXNFNUUJZHBNIMSBJYMJLLMAIFIJGEONEIRUSOLPBZJBIDQTTNIYSKDC",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0029",
+   "params": {
+    "alphabet": "KA",
+    "lag": 24,
+    "mode": "BEAU",
+    "primer": "NARRATORSANXIETIESEYEBRO",
+    "shift": 12
+   },
+   "plaintext": "EVENBARKINRETURNHOWLONGWILLITBETHECHILDASKEDOFTHETINWOODMANBEFOREWEAREOUTOFTHEFORESTICANNOTTELLWA",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 36246
+   }
+  },
+  {
+   "ciphertext": "RARSHZZZOBHKQKMSKEPRGPEPVZRSCPTLLBOKKBTFHTRGRRNRSTSZSBUPEATUYKGJMPDFWPHUHYTVSJXHXEGPZGSPMBWQYHQHV",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0030",
+   "params": {
+    "alphabet": "KA",
+    "lag": 32,
+    "mode": "VARB",
+    "primer": "BADOFFENDERSDECLINEGYPSYRESULTIN"
+   },
+   "plaintext": "CHEEKEDMINISTERWITHHISLOWDARKANDMISSHAPENFIGUREASICKNESSASOREPLACEIFWEMAYSOCALLITINYOURSPIRITHATH",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 200857
+   }
+  },
+  {
+   "ciphertext": "RWDFFJDQZOVUAFOASHPBYEJXYVSGXPCNHVSKKFZLOMMWFCMOKPGKWHEYVQYRVCLQAHBBFCPEWKEATQDHYOBPKOCCIACXEGYTG",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0031",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 28,
+    "mode": "BEAU",
+    "primer": "SADWINGEMSRUSTPLANTERSULMFAT",
+    "shift": 15
+   },
+   "plaintext": "BEARDEDONEWASOBLIGEDTOLOOKINTENTLYATSOMETREESTHEYOUTHSTENDERFLESHWASDEEPLYSTUNGBYTHESEREMARKSFROM",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 173172
+   }
+  },
+  {
+   "ciphertext": "KTDTPBVLAMFXRADKLGSDQSTVZEXTQEBINQRMIFMHRVXKUWEDQSXDFXBTWXGXPEOPRQVLQALDNDCKEPOBTBSTLLHIBRANMTNGB",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0032",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 14,
+    "mode": "VARB",
+    "primer": "CHALLENGECALCA"
+   },
+   "plaintext": "MADEAFIREOFITANDOZHELDTHEBOTTOMOFTHEBALLOONOVERTHEFIRESOTHATTHEHOTAIRTHATAROSEFROMITWOULDBECAUGHT",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 129097
+   }
+  },
+  {
+   "ciphertext": "UDPFAMGHWVTIBYCORILRRSGKAKDWEPMXDUXUQHPRLOZGQCZLSIVNHWMQFCPUDLPABELYVDZRJWLJOSGGGKGOAUZUVTAKRFQGA",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0033",
+   "params": {
+    "alphabet": "KA",
+    "lag": 23,
+    "mode": "VARB",
+    "primer": "GERMANICHOAMCIRSOIDTROW"
+   },
+   "plaintext": "BUTTHEYWEREALLDESTROYEDBYTHEVOICESOFEXHAUSTIONANDPAINFROMHISBODYHISAILMENTSCLAMORINGFORCEDHIMTOSE",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 112467
+   }
+  },
+  {
+   "ciphertext": "DGTXVGGPXTZNMJHRXLAJZXMLGKXHAXXYDPOIWBOPFOBOKFZVTKRNJKRYPMHIKCWZIGBCIAMPENXVIZXVLGJXGYTAEBZARPGJC",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0034",
+   "params": {
+    "alphabet": "PA=KA,CA=KN=AZ",
+    "lag": 32,
+    "mode": "VIG",
+    "primer": "AVOUEVAEMBODIEDDISAVOWFORGOTTENS"
+   },
+   "plaintext": "PEOPLESEEMEDTOTHINKHERAWITCHANDSHEKNEWVERYWELLSHEWASONLYANORDINARYLITTLEGIRLWHOHADCOMEBYTHECHANCE",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 17959
+   }
+  },
+  {
+   "ciphertext": "PEBFZTTBPDQRSXNHESJAOMPYPGQNHMDDALMRDXCJCNVHXIMGKTUIUHENBTOMFBCDBQBRLFBFEVWUBAIHBRVSWTYUKQMPESYIV",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0035",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 25,
+    "mode": "VIG",
+    "primer": "DERBRATTYKILLENCLOSEHENRI",
+    "shift": 16
+   },
+   "plaintext": "MAKEITAIRTIGHTAFTERWHICHHEANNOUNCEDTHATTHEBALLOONWASREADYBUTWEMUSTHAVEABASKETTORIDEINHESAIDSOHESE",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 128587
+   }
+  },
+  {
+   "ciphertext": "HOWUGQXXEERTXOLDJFISUJXFWLDMYHIDLBSEFURMHDKZCQTCJVTNZCGDZLNNKZEDNGUOMBSJKTQZEOHHBATKBYEOAERUHXSHD",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0036",
+   "params": {
+    "alphabet": "KA",
+    "lag": 29,
+    "mode": "VIG",
+    "primer": "ABBEYGOHITKINDERRESIDEFOHWIEG",
+    "shift": 14
+   },
+   "plaintext": "AWIDEANDVARIOUSCIRCLEOFACQUAINTANCETHESPELLOFLIFEWENTFORTHFROMHEREVERCREATIVESPIRITANDCOMMUNICATE",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 140452
+   }
+  },
+  {
+   "ciphertext": "CPQPQWYZWMEFKZFMAAJYWZOXRDGQYZAAEIVNPHYYLADGNFREZZEZMCVTWBAXWGFVTZCYFQFINNOYCLYDXEYBKMUUVYDILTVRR",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0037",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 30,
+    "mode": "BEAU",
+    "primer": "CHATTERHOURIODIDEPUGACHEVZUEBL",
+    "step": 21
+   },
+   "plaintext": "ASKEDITISINDEEDREPLIEDTHEWOODMANWHOWASGREATLYPLEASEDBUTISITAKINDHEARTOHVERYANSWEREDOZHEPUTTHEHEAR",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 124447
+   }
+  },
+  {
+   "ciphertext": "QSFEGHEKUHHFKQLYBKQUNZIHBWISBQGKXVPINYFGVPFPEWKSSSAMTFOPXZXDWYOYYEIWTUIIUCNVSCSREJEXTIUSPAEPRMOBZ",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0038",
+   "params": {
+    "lag": 32,
+    "primer": "TUBCAPACIOUSSTABBINGVSNEYSLEIGHS",
+    "tableau": "porta"
+   },
+   "plaintext": "HISSTORYDOROTHYLOOKEDDOWNANDSAWTHEGREENSHININGWALLSOFTHEEMERALDCITYBEFORETHEMSHEWONDEREDATTHERAPI",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 111119
+   }
+  },
+  {
+   "ciphertext": "GPPZAVMXSIBWLUYQAULHOEXIXHHLZHWWKCNATSFMZHSFTEBSXTPOGSTOMTYFXXJUWBPDZTZOAATSFNGGUZBITDXMSJZTEOBCE",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0039",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 19,
+    "mode": "VARB",
+    "primer": "MELODYCRUMBLINGPROT"
+   },
+   "plaintext": "STANDTOOMUCHTHEFRIENDTWISTEDHISHEADANDMADEACALMREPLYIFTHEYKEEPONACHASINUSTHEYLLDRIVEUSALLINTEHTHR",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 141793
+   }
+  },
+  {
+   "ciphertext": "BYMTLSQLKXPRMCKEJYVXBAPACVNNZLVOUSWRKCIGNLQLFZIKNUWWEALBTBEROGXCURUCTRYTURNUQECMZXKATCEXPCBTFPXEQ",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0040",
+   "params": {
+    "alphabet": "KA",
+    "lag": 29,
+    "mode": "BEAU",
+    "primer": "ISNICHESNEZSAMENESSPRECEDENTL",
+    "shift": 21
+   },
+   "plaintext": "ATREMBLINGVOICEBUTDONTSTRIKEMEPLEASEDONTANDILLDOANYTHINGYOUWANTMETOOURFRIENDSLOOKEDATHIMINSURPRIS",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 115463
+   }
+  },
+  {
+   "ciphertext": "TGQSDPBJVCBVEAULAKSFSWPSRXELVMIEFRRBXBJKAROXLEFNAYVTRBRWLLEBZVTGVQSKOZMPDRXYRFNZFJNHXSNRZXXYFGVBD",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0041",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 45,
+    "mode": "VIG",
+    "primer": "TOESSEASHOREKINDNESSPEASANTDIGITRELATINGWEIGH"
+   },
+   "plaintext": "ASMALLBROOKRUSHINGANDSPARKLINGALONGBETWEENGREENBANKSANDMURMURINGINAVOICEVERYGRATEFULTOALITTLEGIRL",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 7000
+   }
+  },
+  {
+   "ciphertext": "GRNJFRCTVISVCAZLRFSOLVPYAFSWNBHWLJZCAVUUBXFQPBGBLVNAEAZXJNGWYRBIWDSQQUPZZITPEZLFPRJWENTUBCNDQPRWW",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0042",
+   "params": {
+    "lag": 31,
+    "primer": "ZATLOTHMFTCRITICIZECELAWADLYSAN",
+    "tableau": "porta"
+   },
+   "plaintext": "SEEOZISAGREATWIZARDANDCANTAKEONANYFORMHEWISHESSOTHATSOMESAYHELOOKSLIKEABIRDANDSOMESAYHELOOKSLIKEA",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 65428
+   }
+  },
+  {
+   "ciphertext": "XXEYAAATMQKVOVPITNNFHLMMLRXKAKGUYRAKBTBWSSWGNOXMXXIIMUEULMXYFXDIVHMWVQSXPERYGLHXEYXIBQWBJHTQDXDPC",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0043",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 28,
+    "lag2": 38,
+    "mode": "VARB",
+    "primer": "SHARINGVIDEWIMPLOREDMESSENGERDINGAMESO"
+   },
+   "plaintext": "PEEPINGOUTORWHETHERITPEEPEDORNOHERMOTHERSOIMAGINEDITFROMTHEUNSEARCHABLEABYSSOFHERBLACKEYESCHILDWH",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 144987
+   }
+  },
+  {
+   "ciphertext": "QKRTZZSKFVHWCMOSIUZVOFBLRWRUINWAGBKSAPZTKWMWFTITPHRXTXSJKNQOSDNDLAKZXHHDVGZUANONUCUHJNOAPFBUIWYBZ",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0044",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 5,
+    "mode": "BEAU",
+    "primer": "ISCOD"
+   },
+   "plaintext": "SILVERSHOESWITHPOINTEDTOESOHDEAROHDEARCRIEDDOROTHYCLASPINGHERHANDSTOGETHERINDISMAYTHEHOUSEMUSTHAV",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 9083
+   }
+  },
+  {
+   "ciphertext": "ERPQXZYHWVIEYMBVTMSAZKKGTXRFPKLCSMWULTYULLSQLGQUFCFVBBIFGTAOYJMWEDFXXBBYWJMJMBOAVFBLOLKJNEHHRIAQT",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0045",
+   "params": {
+    "alphabet": "KA",
+    "lag": 30,
+    "lag2": 39,
+    "mode": "BEAU",
+    "primer": "MEMONPASTILLESGRUDGEDSTRIKINGTODEEDSRED"
+   },
+   "plaintext": "ADIEUTOMANYSCHOOLMATESTHEYHADTHRONGEDABOUTHIMWITHWONDERANDADMIRATIONHEHADFELTTHEGULFNOWBETWEENTHE",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 8498
+   }
+  },
+  {
+   "ciphertext": "SPLKEKTNGRUQTLXKIFWPXPFOGRPAZVRNTWSTGOPWAVPGGCYWSZYMOPVEAYTPLGEHPQYSXAWXXQCNFLEOTVMSGOTGZJKHKQCGX",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0046",
+   "params": {
+    "lag": 28,
+    "primer": "FEATURESBUGANNALSTRINGSTAVOL",
+    "tableau": "porta"
+   },
+   "plaintext": "DAYTOSEETHEDARKPROBLEMOFTHISLIFEMADEPLAINAKNOWLEDGEOFMENSHEARTSWILLBENEEDFULTOTHECOMPLETESTSOLUTI",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 193576
+   }
+  },
+  {
+   "ciphertext": "VJLJUAHMCVLMNTRZURAECCRPNCXZRYKRFKYEFOQZBXBZGDSNIAOGOWRWHCUAXTFSJRGHCPGTKPQNNSIQEMQFRPUQNOVSBDRPN",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0047",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 25,
+    "mode": "BEAU",
+    "primer": "RATWELLEDPETRARCHFAVOURIN",
+    "shift": 17
+   },
+   "plaintext": "WRINKLESBUTHEHADNOARMSATALLANDSEEINGTHISTHESCARECROWDIDNOTFEARTHATSOHELPLESSACREATURECOULDPREVENT",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 150019
+   }
+  },
+  {
+   "ciphertext": "DQIRMKHPCKZVYEIDEYGLCZEYYDLLPBLLAOFMWHTNIQJBHYPOAEKHVGVHMGBJPRDUEIRCCQPZWQUILRMSYRJJPQXVTWWXFDSSY",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0048",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 31,
+    "mode": "VARB",
+    "primer": "TYJURYGEMMINEDLEAKLESSEVALUATET",
+    "step": 12
+   },
+   "plaintext": "WORLDINTOWHICHTHEIRPURITYOFLIFEHADALMOSTINTRODUCEDTHESEHOLYPERSONAGESWITHTHEIRGARMENTSOFMORTALITY",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 208567
+   }
+  },
+  {
+   "ciphertext": "KKKTCDECNBVIYSYLBKZMPPCHKMAWLVSYEYCFPXFEOOOGREYUIFUBUIFCJOBXPSYKFDZLJKPVUEDDFTMVIUVJBKIAMRGDIMEIS",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0049",
+   "params": {
+    "alphabet": "KA",
+    "lag": 24,
+    "mode": "VARB",
+    "primer": "WASNMONUMENTSCESSIONSEXP"
+   },
+   "plaintext": "WASWRITTENINBIGWHITECHALKMARKSLETDOROTHYGOTOTHECITYOFEMERALDSTHELITTLEOLDWOMANTOOKTHESLATEFROMHER",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 12777
+   }
+  },
+  {
+   "ciphertext": "JRIIQUQJIZRQOCJPSKUHECROXUXWEEQDQUZRTQSUILDVKJKCZIPDGIMCMEJDBYJSBIPAQTPLAENJDFHGACHKPAWGHUQLTNOIU",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0050",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 13,
+    "mode": "VARB",
+    "primer": "WAGEDNONSUNBE"
+   },
+   "plaintext": "FROMTHEWATERSHADEDBLACKSOMEWHITEBUBBLEEYESLOOKEDATTHEMENASTHEYCLIMBEDTHEHILLONTHEFARTHERSIDEARTIL",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 32201
+   }
+  },
+  {
+   "ciphertext": "TJXKJKNKPLZFYKQWUQMHZSDUIIQSKBZRZEBHNLLFHMGRZARBDVIEOGKKKKSJOAFDRCUVKMDSRDRAMXQBQWKBXMUVHWCGLVUJB",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0051",
+   "params": {
+    "alphabet": "KA",
+    "lag": 36,
+    "mode": "BEAU",
+    "primer": "BUTTRADIANTAPRONSUPABLYJUNGLEMOISTMO"
+   },
+   "plaintext": "TOSTEALITYOURREVERENCEMUSTNEEDSHANDLEHIMWITHOUTGLOVESHENCEFORWARDREMARKEDTHEOLDSEXTONGRIMLYSMILIN",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 232851
+   }
+  },
+  {
+   "ciphertext": "HOCOJNDYPPYBTJGWEOIJQARCKWQEQCZNYHUZKOFKBCKJPYYDWYBQEMNLGWEVWHMPEDNBIAAALWGQWIHVINRGPWNHDPSDYGQRA",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0052",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 32,
+    "mode": "VARB",
+    "primer": "MARATHONPOWOVENLANDLORDERICENCIR",
+    "step": 23
+   },
+   "plaintext": "TOTOCURLEDUPONTHEBLUERUGBESIDEHERSHEATEAHEARTYBREAKFASTANDWATCHEDAWEEMUNCHKINBABYWHOPLAYEDWITHTOT",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 18244
+   }
+  },
+  {
+   "ciphertext": "POFPGRIJVLZBUXTKZPURIFRHDPURKXJLQBHXXXOXHRQBHBDDFVCVCERDHSCIARHKBFPCRGDHJTJEJJGXCLCJGDGLLQOSZRVTP",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0053",
+   "params": {
+    "alphabet": "KA",
+    "lag": 25,
+    "mode": "BEAU",
+    "primer": "ANNALSNUFFLESBECKBRAVOEXI",
+    "step": 12
+   },
+   "plaintext": "THATTOTOJUMPEDACROSSANDDOROTHYWALKEDAROUNDASFORTHESCARECROWHAVINGNOBRAINSHEWALKEDSTRAIGHTAHEADAND",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 22383
+   }
+  },
+  {
+   "ciphertext": "IIGDVIHEXWPWLUFIZJHXYJCETLAVYEAIRYVSREGLHHRIBONMOJMFYGJTIIETGAYETYIHIETDXDQVSSXZQGWPZVHPSVZFXGUEE",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0054",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 6,
+    "mode": "VIG",
+    "primer": "FECOUR"
+   },
+   "plaintext": "DEEPBREATHOFHUMBLEADMIRATIONHEHADLOOKEDATTHEYOUTHFORENCOURAGEMENTSEVERALTIMESHERECEIVEDNONEBUTGRA",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 79183
+   }
+  },
+  {
+   "ciphertext": "NHCMOFHHRNPLUDWMOLFGJPOKRRYSXEJHIMURRZTJKLWLFAASJPSTMEPNLWTCTUMKDAOBAUIHSMWCEPIUSJFBGSGHPCYKHIUNL",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0055",
+   "params": {
+    "lag": 25,
+    "primer": "VOODDCOMESFEINDPORTALCURS",
+    "tableau": "porta"
+   },
+   "plaintext": "DOWNATONCEANDWITHTOTOBESIDEHERSOONFELLINTOASOUNDSLEEPTHESCARECROWWHOWASNEVERTIREDSTOODUPINANOTHER",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 27723
+   }
+  },
+  {
+   "ciphertext": "RFOSEKTZAXHUMRJYCIMHJUEQNXLFALIRLFTXXDHTYRTLDKVIMVWLDWHZCMMHCMKLDFCTRPJOMBOMIYTQQOSOTOTMICWXMEECG",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0056",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "VERSO",
+    "lag": 30,
+    "mode": "BEAU",
+    "primer": "SCABBARDBIVOUACSGENIALITYEGVIE"
+   },
+   "plaintext": "EYESANDFELLFASTASLEEPTHECOUNCILWITHTHEMUNCHKINSSHEWASAWAKENEDBYASHOCKSOSUDDENANDSEVERETHATIFDOROT",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 6167
+   }
+  },
+  {
+   "ciphertext": "PMQAVQAROIBJPPEOZUBMFYLGMMKELLXCOFUPMGDDFYXWFHQQTVBGWATPISOUVQOSJHHTCVFBBPNWJEMJVIRGZHCQXVUMHATFN",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0057",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "MARAT",
+    "lag": 25,
+    "mode": "VIG",
+    "primer": "LOITERINGCAROLINASNUCLEUS"
+   },
+   "plaintext": "THEYLOOKEDTHATWAYANDTHENEXTMOMENTALLOFTHEMWEREFILLEDWITHWONDERFORTHEYSAWSTANDINGINJUSTTHESPOTTHES",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 115160
+   }
+  },
+  {
+   "ciphertext": "ZQFBGVXZSHTITVQHUEKAWNSJDEAYBKIGZVVYLJBTQOYJWOSBXEJIETCOWTMMPCCGTMAWZEVDNELWAKDTQGVUJKQGXSMFRTXZZ",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0058",
+   "params": {
+    "lag": 25,
+    "primer": "YETMATVEVNASERAJEVONESTLI",
+    "tableau": "porta"
+   },
+   "plaintext": "ABOUTMAKINGREADYFORTHEJOURNEYTOTHECITYOFEMERALDSDOROTHYHADONLYONEOTHERDRESSBUTTHATHAPPENEDTOBECLE",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 14821
+   }
+  },
+  {
+   "ciphertext": "LFNFSQSIYTQXPXZGKWLIXZDBRZBEVHMYNKSFAUMAVVMCDULUYIUTYXSHOJLPCBVVLIXYWEBVKSIRLYHCHIGPBGWIGJWZFTZZN",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0059",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 26,
+    "mode": "VARB",
+    "primer": "HORRIBLECROUPDESERTERSBANS",
+    "step": 10
+   },
+   "plaintext": "STEWARDMAKEREADYONEMOREBERTHTHANYOUBARGAINEDFORNOFEAROFSCURVYORSHIPFEVERTHISVOYAGEWHATWITHTHESHIP",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 341743
+   }
+  },
+  {
+   "ciphertext": "DRSEZHFSMIFVUWMNHXPVOXCMUEBDQDBNPXKJKYXZTUBXRMSNFXYFHGQQUELAQZENWMJVBCARGNZTFGLHRAUGLOUPRILTKYRHV",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0060",
+   "params": {
+    "alphabet": "KA",
+    "lag": 34,
+    "mode": "BEAU",
+    "primer": "HILLPIANOSWEARSTICKASCHESTNUTPGWEC"
+   },
+   "plaintext": "THESTRUGGLEIFTHEREWEREONENEEDNOTBEDESCRIBEDLETITSUFFICETHATTHECLERGYMANRESOLVEDTOFLEEANDNOTALONEI",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 293354
+   }
+  },
+  {
+   "ciphertext": "VJTIIUQZKRIUAWSZHLPTZKTUJTQIUECAWXAKPARXBAMCRBJZZWPTSNXEDMKYTTTTCVMRHMJJVNUFWCMMVFJVGDEWTHTDLGUBW",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0061",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "TURTLE",
+    "lag": 25,
+    "mode": "VARB",
+    "primer": "AYEOPERABLECUBHOWDISINFEC"
+   },
+   "plaintext": "THELEAVESANDBRANCHESHEFASTENEDITTOGETHERWITHWOODENPEGSANDMADETHEFOURWHEELSOUTOFSHORTPIECESOFABIGT",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 60070
+   }
+  },
+  {
+   "ciphertext": "PGVHBLZKMECVPTMSJUNYKKAVELIGVDXXMEXSYPRRGEGNHLYBRMFRSPVUWCCENRQOOKXMWFPJRDPIGKRKZRWRNYNEYTWKFVGSO",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0062",
+   "params": {
+    "alphabet": "KA",
+    "lag": 32,
+    "lag2": 38,
+    "mode": "VIG",
+    "primer": "EXPUNGEITTZMINDEDLYGAGDICEDRILLSEAGERD"
+   },
+   "plaintext": "MINNITHEHADTHEBUSTLINGWAYSOFANAMATEURNURSEHEFUSSEDAROUNDTHEFIREANDSTIRREDTHESTICKSTOBRILLIANTEXER",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 118204
+   }
+  },
+  {
+   "ciphertext": "XNWJMNGWWQZGLZVRTJYDXSEZFLMFCQDQYHSJKCJFDKNQAGVKVTQMEVRECRHFTRPXEIHEZMZDKDNTVHIXXCXRETBVAHSORCTRX",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0063",
+   "params": {
+    "lag": 25,
+    "primer": "STILLSBELLIARDIXWRANGLEST",
+    "tableau": "porta"
+   },
+   "plaintext": "BEFORETHELITTLEGIRLWHATDOYOUWISHIWANTYOUTOFLYWITHMETOKANSASSAIDDOROTHYBUTTHEMONKEYKINGSHOOKHISHEA",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 132572
+   }
+  },
+  {
+   "ciphertext": "CEOKRDQGFVFIPVRDZBFZESEZEVZTZXAIVWDDFRSYZQAAKOCMDJZUDMZYTETFIBLGCETXDPMLWXXIESWMXXFQSYHMXVFJOINAH",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0064",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 32,
+    "mode": "VIG",
+    "primer": "PARRODSTREMBLINGGORILLAMAYGASTEI",
+    "step": 25
+   },
+   "plaintext": "NEXTDAYNORTHENEXTNORTHENEXTTHEWAITINGWASTIRESOMEANDWEARINGANDATLASTTHEYGREWVEXEDTHATOZSHOULDTREAT",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 112808
+   }
+  },
+  {
+   "ciphertext": "CXZRKIBNAPKCLCZLXYZKYYEDJKJCQZBUTYAAYJENNLHXBWFEVPXTRELSIVAJIAIFGIISGSQGWVQPPXIAIORTPNZHRGFWUVSPT",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0065",
+   "params": {
+    "alphabet": "KA",
+    "lag": 31,
+    "lag2": 33,
+    "mode": "VARB",
+    "primer": "SUNDAYCFODORITJUSTOHOYFREEHOLDSDE"
+   },
+   "plaintext": "INMEALLOFGODSGIFTSTHATWERETHECHOICESTHAVEBECOMETHEMINISTERSOFSPIRITUALTORMENTHESTERIAMMOSTMISERAB",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 278896
+   }
+  },
+  {
+   "ciphertext": "UCSTTFNZJPAINUAODROARKDQUBRVISPLAGVHDVNQXMQCWDWSQXFWYNDKGSNTRBPIYJKBPJITGQRCXFIJJROIZVEFEWBYZEDNZ",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0066",
+   "params": {
+    "lag": 30,
+    "primer": "OWEANOSTURDYPANTINGWITHTHIERSC",
+    "tableau": "porta"
+   },
+   "plaintext": "ANDGAZEDTHOUGHTFULLYATTHESCARECROWITSHEADWASASMALLSACKSTUFFEDWITHSTRAWWITHEYESNOSEANDMOUTHPAINTED",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 19214
+   }
+  },
+  {
+   "ciphertext": "HLAFMCUTTWPDAHUPGKWJGYYKJSQUNWACHFIUITEQOSSATTLRDQTKNENURQCTZKDENDNTIHXMEUBKFRONEJOPXDZZBKAGEXZGT",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0067",
+   "params": {
+    "alphabet": "KA",
+    "lag": 21,
+    "mode": "VIG",
+    "primer": "FFFEASTINGNOSCLIENTSC"
+   },
+   "plaintext": "YOUREPLIEDDOROTHYANDTHENTHEKINDSTORKFLEWINTOTHEAIRANDWASSOONOUTOFSIGHTTHEYWALKEDALONGLISTENINGTOT",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 53747
+   }
+  },
+  {
+   "ciphertext": "FRAOSKKMLZGJSIAOKIJMCJZLKHBVNBSSFRWMKYGWRFWWNOKRYHGQMTLPZXDWRSKXLKEQGSQNWJMBLFEQKRHJPHAQKWQOMLDTN",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0068",
+   "params": {
+    "alphabet": "KA",
+    "lag": 12,
+    "mode": "VARB",
+    "primer": "NEWCOMERSIMA"
+   },
+   "plaintext": "OFTHEMENWHOWERENEARESTTHEINITIALMORSELSFORTHEDRAGONSWOULDBETHENTHOSEWHOWEREFOLLOWINGHIMSOHEDISPLA",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 62430
+   }
+  },
+  {
+   "ciphertext": "DCYAMSJQLYEXFAHSKBDQDWNRKPHTLFSXALIPWLNGHRHCEGDUISDOIDNGLIGWYXZHLEWGJAYKKOWSELGQGUENIOWUWVFSKQAAX",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0069",
+   "params": {
+    "alphabet": "KA",
+    "lag": 25,
+    "mode": "VIG",
+    "primer": "SURVEYORSMADRIDMISSINGOFB",
+    "shift": 21
+   },
+   "plaintext": "THREATENEDTHEMTHEYTOLDHIMTOBEDAMNEDTHESHOULDEROFONEOFTHETRAMPINGBEARERSKNOCKEDHEAVILYAGAINSTTHESP",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 77095
+   }
+  },
+  {
+   "ciphertext": "TTLJKKORJQFPOXQKBFELONRTYXDVVYHVFADPXGAARCZCVPNECMVRNNKMEQWGOBBOGWAKCDSUBEMNYRHDKJYJKLVLCIZVLHPBN",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0070",
+   "params": {
+    "alphabet": "KA",
+    "lag": 28,
+    "mode": "VARB",
+    "primer": "TAKINGSCHEMESJUGSSQTHESELORE"
+   },
+   "plaintext": "BELONGEDTOTHEHIGHMOUNTAINPEAKSOFFAITHANDSANCTITYHEWOULDHAVECLIMBEDHADNOTTHETENDENCYBEENTHWARTEDBY",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 209306
+   }
+  },
+  {
+   "ciphertext": "LEXMQEOTVIVPYXYIXAALSKRBFSNMTSATWDDKAYVRTAPEVAFUYKWCQDSDMRKIGEZLXHFVVJIDHMKNEFYGWQAECSOUOCHAILTAE",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0071",
+   "params": {
+    "alphabet": "KA",
+    "lag": 26,
+    "mode": "BEAU",
+    "primer": "TYPHOIDGREATLYSPOKANEUNDZE",
+    "shift": 11
+   },
+   "plaintext": "GLOVETOCOVERITTHANKYOUMYGOODFRIENDSAIDTHEMINISTERGRAVELYBUTSTARTLEDATHEARTFORSOCONFUSEDWASHISREME",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 232630
+   }
+  },
+  {
+   "ciphertext": "CSOOEYGMPGUPLJYSKRAMAMCZXFZKHZEZYWABZQMOPOZLSKRGZLHZSZKPMCBXSXFFFEHUMLNUSRDVBXXNIJYQNSMFJFUFKKKTG",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0072",
+   "params": {
+    "alphabet": "KA",
+    "lag": 23,
+    "mode": "VARB",
+    "primer": "CRUSTYNOTICEDINAHPANINS"
+   },
+   "plaintext": "MAKEITSWAYTHROUGHTHEVEILOFDIMOBSTRUCTIONANDGLIMMERPLEASANTLYUPONOURFACESATRAITOFNATIVEELEGANCESEL",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 35346
+   }
+  },
+  {
+   "ciphertext": "KXGGOKPMQSFJYSGEBWWVWKOJJTNOYLGPPMYTWBQEVDZDJPDKTKICSYVKQFBUOYBUWTHZJZOFWBEJEWIYHTBKAWDKSNZTNIMRY",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0073",
+   "params": {
+    "alphabet": "KA",
+    "lag": 33,
+    "mode": "VIG",
+    "primer": "MASTOIDADVANCEDSINCELINEINGRESSAM",
+    "shift": 4
+   },
+   "plaintext": "BLACKENEDDOWNUPONTHESEFORESTLEAVESANDTOHAVERISENUPALLMADEANEWANDWITHNEWPOWERSTOGLORIFYHIMTHATHATH",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 294549
+   }
+  },
+  {
+   "ciphertext": "YXDWJZUAAJRNTIYINTIZOAEZRRWAKRNTYGGJXFUYCMEBUCTMXFAZYKTVSMONWPIINMLOYWVRBRHNBTYTDECUTMVFJDVSGXGDR",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0074",
+   "params": {
+    "alphabet": "KA",
+    "lag": 29,
+    "lag2": 34,
+    "mode": "BEAU",
+    "primer": "ADHEREDENEMYEMPTYINGFELTSGRMNOARCH"
+   },
+   "plaintext": "OFTHEFITFULCAPRICETHATSOOFTENTHWARTEDHERINTHECHILDSMANIFESTATIONSITAPPALLEDHERNEVERTHELESSTODISCE",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 139918
+   }
+  },
+  {
+   "ciphertext": "GTLUVMHUIAPSKPSTKNGWHSFWMFNLARLXTDCLIXLVCHHHTKRRWPFQDUWPOZMDBZTZXWFGJFRAVBTMRTGVTMPTFAHVPYWJVICZL",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0075",
+   "params": {
+    "alphabet": "PA=KA,CA=KN=AZ",
+    "lag": 26,
+    "mode": "VIG",
+    "primer": "ARTROITSAFLOWERINGASSAULTA"
+   },
+   "plaintext": "SYMPATHYBUTTHEREWASTIMEENOUGHYETFORLITTLEPEARLCOMEMYCHILDSAIDHESTERLOOKINGABOUTHERFROMTHESPOTWHER",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 270073
+   }
+  },
+  {
+   "ciphertext": "SILJCZANVGYBRSTIGZWCQYXSETPZJKLSTWBNPQJCDIKYUSFLEHXTANYTCXSJOWLIANWWXISFRFWLAAHYDTCWLBSDTEKTSXTOT",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0076",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "HACKING",
+    "lag": 25,
+    "mode": "VIG",
+    "primer": "SKITTISHESTATESMONRUBBISH"
+   },
+   "plaintext": "HADSEVENLONGYEARSUNDERTHETORTUREOFTHESCARLETLETTERINFLICTEDSOMUCHOFMISERYANDWROUGHTOUTNOREPENTANC",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 258956
+   }
+  },
+  {
+   "ciphertext": "OPSDQDHUOMQTSEZOCPUEVJGAZIOVMHENAJIJOLZGUVJTJIFUDVPYUUJEKQEIZUIVAVJKLNVQEEMZJLBXHFCVPXEEEOAGTHWCE",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0077",
+   "params": {
+    "alphabet": "KA",
+    "lag": 14,
+    "mode": "VIG",
+    "primer": "WRYVOTEDTICKET"
+   },
+   "plaintext": "BYTHISPERPETUALPOISONOFTHEDIRESTREVENGEYEAINDEEDHEDIDNOTERRTHEREWASAFIENDATHISELBOWAMORTALMANWITH",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 252479
+   }
+  },
+  {
+   "ciphertext": "DIVMENAGXWTVMIUZBXUERXGSHWTAZBKEXAUIBDIGKXNPSLTPSEOLBSYQXXPAHRIOCWCZBFBMQFYWEBSXWYJWMAENROKQSPAIM",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0078",
+   "params": {
+    "alphabet": "PA=AZ,CA=KN=KA",
+    "lag": 30,
+    "mode": "VARB",
+    "primer": "WEAKNESSCAPTAINSENCIRCLEDSTEPP"
+   },
+   "plaintext": "HADSEENTHEHAZEOFTREACHERYDISCLOSINGABODYOFSOLDIERSOFTHEENEMYTHEYWERESONEARTHATHECOULDSEETHEIRFEAT",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 169320
+   }
+  },
+  {
+   "ciphertext": "JYGUOWZPQXORFIPWDRMBIIMRKJOCUKINNZCBNGVJZKMQTRYMKWQIMUZDDNCPRXNUBAJSNFUGLECIRPPNGXOLMHSFVFVQAUDDQ",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0079",
+   "params": {
+    "alphabet": "PA=AZ,CA=KN=KA",
+    "lag": 30,
+    "mode": "VARB",
+    "primer": "POLESLICENCEAMOURAREVIEAMPUTAT"
+   },
+   "plaintext": "THEGLOOMFROMTHISLITTLEDISTANCETHEMANYFIRESWITHTHEBLACKFORMSOFMENPASSINGTOANDFROBEFORETHECRIMSONRA",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 24290
+   }
+  },
+  {
+   "ciphertext": "ONTPAEOKTYWZNUOMTVCFHFVKYMSBGMTNCVTLAGLJFPYXOIWSKZOXOWZANQTOKXSEDLLOWJPLLIQCIOQSOMBRFHBEREGZHRYDC",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0080",
+   "params": {
+    "alphabet": "KA",
+    "lag": 29,
+    "mode": "VIG",
+    "primer": "BONDMANNULLIFYMAPMURDERINGEAS"
+   },
+   "plaintext": "WHENITFACESDANGERTHETRUECOURAGEISINFACINGDANGERWHENYOUAREAFRAIDANDTHATKINDOFCOURAGEYOUHAVEINPLENT",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 121127
+   }
+  },
+  {
+   "ciphertext": "JVXDMLMJTPFASJJQSYXYKVMQFQLJRXEOYTQJOVICVBTXFMWPWPPFNCJAHCMNFFKALVUEEPTRHNZFXNYVWLKGCHDOYLHUYHWVF",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0081",
+   "params": {
+    "alphabet": "KA",
+    "lag": 27,
+    "mode": "VIG",
+    "primer": "COASTSFORMATIONCOLLECTEDRIO",
+    "step": 22
+   },
+   "plaintext": "ALLTHESEPEOPLEWEREALLMADEOFCHINAEVENTOTHEIRCLOTHESANDWERESOSMALLTHATTHETALLESTOFTHEMWASNOHIGHERTH",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 141322
+   }
+  },
+  {
+   "ciphertext": "XCTXCZOBPUWXWWQJTRSNPDBBUXDTQHPMOCAPAIGMVEDGALARHKXOQQOUIBUMGELIQOETZMKSWHROZADEAOHFENQBGBMWZRPCY",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0082",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 30,
+    "lag2": 37,
+    "mode": "BEAU",
+    "primer": "XVBOGCABCLAPPEDPULLHEROICPITSLITSTELA"
+   },
+   "plaintext": "ATIREDMANRESTINGBUTUPONHISFACETHEREWASANASTONISHEDANDSORROWFULLOOKASIFHETHOUGHTSOMEFRIENDHADDONEH",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 53461
+   }
+  },
+  {
+   "ciphertext": "CFJVENWQPYYTTSSUBFXZCZLQWHMZBPZWBDSFWVYVMASNIBDKMPISBPRMMMQAPMAZEMNTETNXWBTQPSKBTVHOILMUSHPFCTMKR",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0083",
+   "params": {
+    "alphabet": "KA",
+    "lag": 33,
+    "mode": "VIG",
+    "primer": "FORMATSPEWREIGNSTINTMIXINGANTIDOT",
+    "shift": 8
+   },
+   "plaintext": "WAITTILLMORNINGITWOULDNOTRESTHIMTOLIEDOWNANDHECOULDNOTCLOSEHISEYESSOHEREMAINEDALLNIGHTSTARINGATAL",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 73419
+   }
+  },
+  {
+   "ciphertext": "IBPBXJTHXOXJJPSFWVIMGJRVHMUTAGFOVVZURQASUGZEAMLDYRWEQSWOLBVSNIIMNBQMSCMPJJUDNPGWZRDZOUKVZNPFCQOEA",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0084",
+   "params": {
+    "alphabet": "KA",
+    "lag": 45,
+    "mode": "VIG",
+    "primer": "INDUCTIONDASEDIDDEEDSARMCHAIRRATEJUSTIFIEDMOR"
+   },
+   "plaintext": "KINGIFICOULDONLYGETBACKTOTHISFORESTIWOULDPASSMYLIFEVERYHAPPILYTHEREMYTHIRDCOMMANDTOTHEWINGEDMONKE",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 155658
+   }
+  },
+  {
+   "ciphertext": "OYWSVDUTCOLBTBLJIKWSSVOWBQNANKPKDSLXOEMLCZSBKRMTKAQOHCEALDTXQVRPUWFBTTFWPIQDCDSFYWTQKKLXZEDABNMNH",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0085",
+   "params": {
+    "alphabet": "KA",
+    "lag": 10,
+    "mode": "BEAU",
+    "primer": "NLPMREMEDI"
+   },
+   "plaintext": "HISFORWARDWAYTHEBATTLEWASLIKETHEGRINDINGOFANIMMENSEANDTERRIBLEMACHINETOHIMITSCOMPLEXITIESANDPOWER",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 74905
+   }
+  },
+  {
+   "ciphertext": "EHTGVBOUUSFVETCIRXGTEDRTGHONWBGGXPGJUHBVRVWBFTYORBRMWEEOGVNGVNCXJYLTSTFHGEADTRRTMNOXSLKLSTWOFKTEW",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0086",
+   "params": {
+    "lag": 27,
+    "primer": "CONSONANTCIRCLEMONOLOGUEWAX",
+    "tableau": "porta"
+   },
+   "plaintext": "SOAPBUBBLEWASBROKENBYTHERUDECONTACTOFSOMEACTUALCIRCUMSTANCETHEWISEREFFORTWOULDHAVEBEENTODIFFUSETH",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 59305
+   }
+  },
+  {
+   "ciphertext": "WXWBRBBCVFWWTFWASMLHWIMQEDZEQLWPTENGYTYEFJTBYSSACDUTPYMJZIGCYSHMESCRPYNCQMBFMHSPAULXYLFZONUTYWQQG",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0087",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 31,
+    "mode": "BEAU",
+    "primer": "PEARLBENDSCOMMENCESLEASESGREYOP"
+   },
+   "plaintext": "THEQUADLINGSTHINKSHEISGOODSAIDTHESOLDIERANDSHEISKINDTOEVERYONEIHAVEHEARDTHATGLINDAISABEAUTIFULWOM",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 133851
+   }
+  },
+  {
+   "ciphertext": "DOZSRUUFWWMVUVSITHLKQKVIJVFJQUYTAPQZUUOCPPEVXRZIOIVWIUWETHKAYXEIWQEPOQQOMMTFRYPAZDBAAEAAVXKNLYZOV",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0088",
+   "params": {
+    "lag": 28,
+    "primer": "FORMSCADETTIMIDLYANTHRAXBRAV",
+    "tableau": "porta"
+   },
+   "plaintext": "SHEMIGHTHAVEBEENHURTASITWASTHEJARMADEHERCATCHHERBREATHANDWONDERWHATHADHAPPENEDANDTOTOPUTHISCOLDLI",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 6293
+   }
+  },
+  {
+   "ciphertext": "ANMPGJABSKAUCMOFPVDDKJMOSDUOUUUYFMCDXTDOSWIWHVKVKHQHAOLVKMZAOBYPKHQSDEGWKZLFAKQZQBXVTUIBJHIKXIFTP",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0089",
+   "params": {
+    "alphabet": "KA",
+    "lag": 32,
+    "lag2": 41,
+    "mode": "VIG",
+    "primer": "POALBUSTONEDMATSKITTISHLOOKMALALEAPSNMSLU"
+   },
+   "plaintext": "THEFOURTRAVELERSPASSEDTHROUGHTHERESTOFTHEFORESTINSAFETYANDWHENTHEYCAMEOUTFROMITSGLOOMSAWBEFORETHE",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 149316
+   }
+  },
+  {
+   "ciphertext": "OLBIORZDJDTMLDHVYOGWEWKERXHDASDQMUFBOPJCTCGOQJYMLMJMEDOSIGYXJWIWWUKIRNNNYEOIQZYNQUJPJCGUNNZTGCCAD",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0090",
+   "params": {
+    "alphabet": "KA",
+    "lag": 32,
+    "mode": "BEAU",
+    "primer": "COINCIDERAINYHERALLEVIATEPARCEPO",
+    "shift": 19
+   },
+   "plaintext": "THATTHEREWERETWOOFTHEMANDONLYONEOFHIMTHEKALIDAHSAGAINRUSHEDFORWARDANDTHELIONCROSSEDOVERTHETREEAND",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 46913
+   }
+  },
+  {
+   "ciphertext": "YXVQVPJQCVUIRHQVYIIUIADFKDFUNMGVZQKUFAKMEMXLFBGHFJYTWNRYCVLXLQXUIXBUWUIWJTQQXXQVGGFTIMMZMOJTXDYSM",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0091",
+   "params": {
+    "alphabet": "KA",
+    "lag": 23,
+    "mode": "VIG",
+    "primer": "URINEZYGOMATICNEVERHORS"
+   },
+   "plaintext": "AWARETHATTHEFORESTHADSTOPPEDITSMUSICASIFATLASTBECOMINGCAPABLEOFHEARINGTHEFOREIGNSOUNDSTHETREESHUS",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 73164
+   }
+  },
+  {
+   "ciphertext": "KWKVYZCQFUCORHQXGKLNRPUFYVIDARBCGGOKEEBUYUFEMRNFCKBQNZXMCVPLAMMBPERISFNPJYVLZMWFRNZVVIXRFISNROJVA",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0092",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "VIOLINS",
+    "lag": 26,
+    "mode": "VARB",
+    "primer": "RAARCHOOPEDCHONDROMAILLINO"
+   },
+   "plaintext": "COURAGETOSPEAKWASPRETTYGOODFIGHTWANTITHETIMIDLYSAIDTHEYOUTHDEEPINTHOUGHTGLANCEDUPATTHEBLOODYANDGR",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 78506
+   }
+  },
+  {
+   "ciphertext": "GMEBWGBSANCSOTAHAHVRJPJJTYWACLEQPUHOPUGAQFYAPZZYUIBLHSHFPGTZRBRJZGJQPNPTEYNBAHRBSNBIKLAHHUNKDJJRN",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0093",
+   "params": {
+    "alphabet": "PA=KA,CA=KN=AZ",
+    "lag": 27,
+    "mode": "BEAU",
+    "primer": "KATHERINECONFESSBOMBSENLARG"
+   },
+   "plaintext": "THISBEAUTIFULEMERALDCITYANDNOWHEISGONEHEHASLEFTTHEWISESCARECROWTORULEOVERUSSTILLFORMANYDAYSTHEYGR",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 130391
+   }
+  },
+  {
+   "ciphertext": "SSTFVQUWQZJJZDIYZIDZJKMCEJKLRCUVNWWXLRMIKEQNMYMBTSDBISJXGOAPOBCGWRHPYVLOXDHARRLGKKCUHVVYQTWRELAVR",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0094",
+   "params": {
+    "alphabet": "KA",
+    "lag": 25,
+    "mode": "VIG",
+    "primer": "TRCOUCHENDOWINGODERESULTA",
+    "step": 19
+   },
+   "plaintext": "YOUAREAFRIENDLYWITCHDOROTHYDIDNOTKNOWWHATTOSAYTOTHISFORALLTHEPEOPLESEEMEDTOTHINKHERAWITCHANDSHEKN",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 17898
+   }
+  },
+  {
+   "ciphertext": "LNTREVRJEBPJZHBWZNTSSGBUMFQJBQNRSBKLZWRXDJENMUSCYEIWLATHPNIYSJBLKOYBMVNJLXEWURBEPNKGRUIMOWTHMSEWZ",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0095",
+   "params": {
+    "lag": 30,
+    "primer": "WARNEDIVVYWAYWARDLADEBATESNURR",
+    "tableau": "porta"
+   },
+   "plaintext": "WALLTHATONEWASOBLIGEDTOLOOKTWICEATTOMAKESURETHATITWASSMOKETHEYOUTHFORGETTINGHISNEATPLANOFGETTINGK",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 40904
+   }
+  },
+  {
+   "ciphertext": "TCCRCBPCJFWKKMYUEBUQCWYKPISOETWGCVGVWVHDFMSEZGTHNDSTPXJSAFOMXBZFALQDHTIGITNINXNPHRAQTVAPSZUPUWRAV",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0096",
+   "params": {
+    "alphabet": "KA",
+    "lag": 35,
+    "mode": "VARB",
+    "primer": "CYUPSETTINGPOPLITEALWAGRAMVOLALLONS"
+   },
+   "plaintext": "GETTINAGOODPOUNDINYESTIRDAYDYEHTHINKSOINQUIREDTHEFRIENDITHOUGHTWEHANDLEDEMPRETTYROUGHYESTIRDAYNOT",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 125304
+   }
+  },
+  {
+   "ciphertext": "KNCGVYTFPDUXKUWYTJYPUZMPRPPUHMJBKBYYYKRCWXTIMUODNQKJOFQEOVIMJTTWAJSVPEPAJCPFJSDZJXAWRCKGCCSSWDAMB",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0097",
+   "params": {
+    "alphabet": "KA",
+    "lag": 30,
+    "mode": "BEAU",
+    "primer": "OOGRADUATESBAHABMOHADMOISTURES",
+    "step": 5
+   },
+   "plaintext": "OFTHEBLURREDANDSHIFTINGFORMSWHICHUPONTHEFIELDBEFORETHEREGIMENTHADBEENGROWINGLARGERANDLARGERLIKEPU",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 52353
+   }
+  },
+  {
+   "ciphertext": "KKVKRRHHUMJIVPGQGELNGRJLZWBGMCQKGBSATEEUOCJBVSYTFTOEQIJATDLYTSUARSFUCNSVMWDZFGUQFTRUCNVQWQVUGACRZ",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0098",
+   "params": {
+    "alphabet": "KA",
+    "lag": 31,
+    "mode": "VARB",
+    "primer": "THIRDSGRCOLLECTEDQUITTINGTWOFOL",
+    "step": 4
+   },
+   "plaintext": "THEREARITWASAFLOWOFBLOODFROMTHETORNBODYOFTHEBRIGADETOTHERIGHTANDTOTHELEFTWERETHEDARKLINESOFOTHERT",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 55688
+   }
+  },
+  {
+   "ciphertext": "DEYSLOBBWYIJOVHYTAEISEFTAHKEKGWLGFRSBDDZTJRZVDMHIOJIJGGYKWCCWDHTCVBQGBENRQCHFOWIPPCZNYDDGYWVHPCMF",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0099",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 30,
+    "mode": "VIG",
+    "primer": "LAUGHLINDRELABORATEPLANTEDPATI"
+   },
+   "plaintext": "SEEMEDTOTHEYOUTHTHATHESAWEVERYTHINGEACHBLADEOFTHEGREENGRASSWASBOLDANDCLEARHETHOUGHTTHATHEWASAWARE",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 156473
+   }
+  },
+  {
+   "ciphertext": "UAVJNNCDUGNDUMMYTVZZTPUFOKPESLTRIYPWLZUODACBVGYPGLITSPBDMOMIMBFCVYESLTCIZOAQDWAVTSITYSNWSLDWABWAS",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0100",
+   "params": {
+    "alphabet": "KA",
+    "lag": 26,
+    "mode": "VIG",
+    "primer": "SHOOKSOVSCOPEDALEASUNDERUV",
+    "step": 7
+   },
+   "plaintext": "INLENGTHITHADBEENINTENDEDTHERECOULDBENODOUBTASANORNAMENTALARTICLEOFDRESSBUTHOWITWASTOBEWORNORWHAT",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 49624
+   }
+  },
+  {
+   "ciphertext": "UMRONUXCJHLWUQKFSAMQRGJWAKXEXLZMBHJZEJUEWSSALRVZKMTWHEZCPYRUVBWAORAKFIXHFOTRICGBHBHLOCPUXRXZAEBJH",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0101",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 10,
+    "mode": "BEAU",
+    "primer": "NAYSENEGAL"
+   },
+   "plaintext": "TOHERTHEREISNOHOPEFORMESHESAIDSADLYFOROZWILLNOTSENDMEHOMEUNTILIHAVEKILLEDTHEWICKEDWITCHOFTHEWESTA",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 78052
+   }
+  },
+  {
+   "ciphertext": "FHKRNFYNUSNKLAXRTQYIPKKPFGSQKUVXHPPPDHFZSVOLAZZGOKWQMRGPERQSDKKIVFZTYCYUARTGGYYQCAMGFGOHQAKJNYPNI",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0102",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "PAINTED",
+    "lag": 26,
+    "mode": "BEAU",
+    "primer": "BOYISHABEYANCECRUSADESCAST"
+   },
+   "plaintext": "YEHGOINTHEYOUTHPOINTEDVAGUELYOVERTHEREHEREPLIEDWELLNOWLOOKAHERENOWSAIDTHETATTEREDMANRAMBLINGONINI",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 91719
+   }
+  },
+  {
+   "ciphertext": "SCEAVTHROSYAWOYNIIWZFVRARPNRIZKHLPYLLYZENTAIKGTFMIQCPADZWQGNNKHGKCEQQONMSUISZLSBCHETMKLGXQUHBPJIQ",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0103",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 47,
+    "mode": "BEAU",
+    "primer": "LATERALISTWINSABOVERJOYEDPARALYZEDDESCRIBEDKEYM"
+   },
+   "plaintext": "TYPEWHEREBYIRECOGNISETHEMANASMOSTOFTHESEOLDCUSTOMHOUSEOFFICERSHADGOODTRAITSANDASMYPOSITIONINREFER",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 23493
+   }
+  },
+  {
+   "ciphertext": "HAIAMZXFXDSROWFNNDZFJSEBTKJTQZXUGDKSIHAKTYXTXLOJTAMSQHLHCIYLULIGTYFAOOAMVBECNLNMDGSMYAMHGMNRCULWH",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0104",
+   "params": {
+    "alphabet": "PA=KA,CA=KN=AZ",
+    "lag": 32,
+    "mode": "VARB",
+    "primer": "AIDESMEDICINALOCTLIMITSKINSWOMAN"
+   },
+   "plaintext": "ABETTERBOOKTHANISHALLEVERWRITEWASTHERELEAFAFTERLEAFPRESENTINGITSELFTOMEJUSTASITWASWRITTENOUTBYTHE",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 59788
+   }
+  },
+  {
+   "ciphertext": "FHTSAMOLKSBSXQPOXJBIWOWNWHNTONSKKUSSKOXBAAPWIETVIVCGVPXSORDQKBWSKMJMKOPEGSGHPLRCPOBPZQXYEOZJVAOGW",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0105",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 26,
+    "mode": "BEAU",
+    "primer": "NULLIFIESGODFATHERTEDSNREA"
+   },
+   "plaintext": "INSTITUTIONLIKETHISWHEREITSOFFICERSAREAPPOINTEDTOSUBSERVETHEIROWNPROFITANDCONVENIENCEANDSELDOMWIT",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 38240
+   }
+  },
+  {
+   "ciphertext": "DKFIKFYMIJGWKLADJQYHAAUTDQUNNBHIUKXRXTFNKENXREHWJHTIUQZVJPZACQDWWNLWCSGLJEJGTRRGJSKVRIEETMMOWLYPV",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0106",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "WITNESS",
+    "lag": 32,
+    "mode": "VARB",
+    "primer": "INFLOWVILLIERSLUTBALSABERMONOTON"
+   },
+   "plaintext": "FORMSFROMTHECRUELWEIGHTANDHARDNESSOFTHEREALITYBETHATASITMIGHTTHESCAFFOLDOFTHEPILLORYWASAPOINTOFVI",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 88152
+   }
+  },
+  {
+   "ciphertext": "RSFTTEKXFMZHNOQYXFBMPTKDZFVERHMLQBZMDPRPGYRLDSYGXUVQDWNYGLOTHSMYKBHYWIWUFRVXAOZSKDDNSPDQDRJTJUMFC",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0107",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 16,
+    "mode": "BEAU",
+    "primer": "SQFEELSPLANKSCHR"
+   },
+   "plaintext": "BYALLHISGOODFORTUNEHELAUGHEDWHENHECAMETOTHETOPOFTHEWATERANDSWAMINTOSHOREBUTWHENGAYELETTECAMERUNNI",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 109686
+   }
+  },
+  {
+   "ciphertext": "HRYLGRZBGKNFIUQWOBKRAGVUYDVLPAXTRACDOHBYGULDVDLDTLNLHCBMAYPKTVAICEYAEBNFAORSIOAYGTFYTRGVBWFNZLCTX",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0108",
+   "params": {
+    "alphabet": "KA",
+    "lag": 26,
+    "lag2": 32,
+    "mode": "BEAU",
+    "primer": "ASSUMETINSAWNKEACVENERABLEGODLYC"
+   },
+   "plaintext": "NOTTODOASSHETOLDTHEMTHEGIRLHADTOWORKHARDDURINGTHEDAYANDOFTENTHEWITCHTHREATENEDTOBEATHERWITHTHESAM",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 95425
+   }
+  },
+  {
+   "ciphertext": "ZIIGQXFMDFMYYILMBQPAZCLFEXGOWFRHDOUFLSRDAFDYXMVLZMAXVBHTKHVQUXRVHRGPUPWUPDOZLNYVUKIQIFNGEOJZDWRKU",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0109",
+   "params": {
+    "lag": 25,
+    "primer": "ONTASSELEDPIOUSDISPARAGEA",
+    "tableau": "porta"
+   },
+   "plaintext": "FORTHBURSTTHESUNSHINEPOURINGAVERYFLOODINTOTHEOBSCUREFORESTGLADDENINGEACHGREENLEAFTRANSMUTINGTHEYE",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 296170
+   }
+  },
+  {
+   "ciphertext": "XQSSXRGTCBOZSHJOEKEQCDDNRDTSDIRYSAPPSWIPAJNRNDLJCYOMOEMPTTTXYWSQMTKKSLGVGMVGSNXMJSZRJWIVROUNXNKWT",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0110",
+   "params": {
+    "alphabet": "KA",
+    "lag": 22,
+    "mode": "VARB",
+    "primer": "PLAINSLEVERSSMITTENBUT"
+   },
+   "plaintext": "REGULATIONSOFSOCIETYTHETHOUGHTSUFFICESTHEMWITHOUTINVESTINGITSELFINTHEFLESHANDBLOODOFACTIONSOITSEE",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 242410
+   }
+  },
+  {
+   "ciphertext": "PAHNNHWWXJRGXEVWJLDOBITDRXCZLPJLBDPWDAXXDJXRDVVFXLLZQYGXSZYWVJIXFWSFJWZHBCVSUADPBMRLQSZHFPCVUOZCW",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0111",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 6,
+    "mode": "VARB",
+    "primer": "REGRET"
+   },
+   "plaintext": "GENERALWEWENTASFARASWECOULDHESAIDCALMLYASFARASYOUCOULDDIDYOUBGAWDSNORTEDTHEOTHERWELLTHATWASNTVERY",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 175906
+   }
+  },
+  {
+   "ciphertext": "PQHUWDNLLGXELUNEIMCHCVPPCPJKDXHMNAHZCCLPAEAPHFRODJQFWOKRAPTQILSDGKVAGWGBWPICLLHXMCDMYJINSCFRKPJTM",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0112",
+   "params": {
+    "alphabet": "PA=AZ,CA=KN=KA",
+    "lag": 27,
+    "mode": "BEAU",
+    "primer": "ALMAFUNBIRCHQUOITSWOOTSLOAN"
+   },
+   "plaintext": "EXEMPLARYOLDDAMEPOORWIDOWEDLONELYANDWITHAHEARTASFULLOFREMINISCENCESABOUTHERDEADHUSBANDANDCHILDREN",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 317592
+   }
+  },
+  {
+   "ciphertext": "ZBMZVYFWLYMPIKIOMMFUXMRSCAFEKTTWQNSQCCCGMNKXHDFELWKURIUYICXLISFAPEFMKXZPMBECWEOZYMJDEBWURAQUPCIZN",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0113",
+   "params": {
+    "alphabet": "KA",
+    "lag": 31,
+    "lag2": 37,
+    "mode": "VIG",
+    "primer": "MYTHOLOGYCOSTAEXCLAIMEDLOPUKHINSDOUBT"
+   },
+   "plaintext": "ASHELEADINGWENTACROSSALITTLEFIELDHEFOUNDHIMSELFINAREGIONOFSHELLSTHEYHURTLEDOVERHISHEADWITHLONGWIL",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 62599
+   }
+  },
+  {
+   "ciphertext": "CRAOBCRWUFFCSECKCDGCDHBZGWYCEHPWDTIPZLZIVHZMZTSIWORJRKOUCNCJZQRSXRTEKWWZWTDXYLKXTCPTTFBISRCRZPBTQ",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0114",
+   "params": {
+    "lag": 25,
+    "primer": "OILSAFFLICTEDFLOWEREDPROD",
+    "tableau": "porta"
+   },
+   "plaintext": "WASFORCEDTORETURNSORROWFULLYTOHISFRIENDSANDTELLTHEMOFTHETERRIBLEBEASTHEHADSEENTHEYALLWONDEREDGREA",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 81369
+   }
+  },
+  {
+   "ciphertext": "OMADJXDXBYVIVIVGBESPTJTRTESTHFRJKUYMUWEZASDWZKHSFMENAAUXTDIHQPUMWCUDZWFBGMAZJUXHZRNNUAIKEKFXOAKVR",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0115",
+   "params": {
+    "alphabet": "KA",
+    "lag": 42,
+    "mode": "VARB",
+    "primer": "TIERHAWINCEIMMUTABLEENDVAJOHNARRAIGNEDBESO"
+   },
+   "plaintext": "CAMETOAGREATHALLINWHICHWEREMANYLADIESANDGENTLEMENOFTHECOURTALLDRESSEDINRICHCOSTUMESTHESEPEOPLEHAD",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 74230
+   }
+  },
+  {
+   "ciphertext": "EQDLDVTRKBPGTDIXIYAPCLCEKDVHUDNTEOAPJKKTPIOLUGBWFGASTCOPZEKOQNNAUDJYLKLSYLFMEYUBUAOGYTAVTBUQDIYEH",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0116",
+   "params": {
+    "alphabet": "KA",
+    "lag": 6,
+    "mode": "BEAU",
+    "primer": "QUIHUS"
+   },
+   "plaintext": "CROWEDANDCACKLEDHEWASASLANGPHRASECHAPTERTHECOLUMNTHATHADBUTTEDSTOUTLYATTHEOBSTACLESINTHEROADWAYWA",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 102536
+   }
+  },
+  {
+   "ciphertext": "XQIHFYJGMQJTLHEKQNMWFXWWOZUVILVJZLDYJNBMGCUTCNSFVCTZHZDMQPWZIIMZJQUONANQRGGEBSCCLJCLIUKPMXYZEVHJG",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0117",
+   "params": {
+    "alphabet": "KA",
+    "lag": 29,
+    "lag2": 38,
+    "mode": "VIG",
+    "primer": "DOCKRUSSOGREEDWINEGLASSBRUTESDURSTSHEX"
+   },
+   "plaintext": "HISHEADAGAINSTHERBOSOMLITTLECARINGTHOUGHHISCHEEKRESTEDONTHESCARLETLETTERHEWOULDHAVERELEASEDHIMSEL",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 284260
+   }
+  },
+  {
+   "ciphertext": "LCJZVSFOQPZILMWRLDTUMPCCTIVVRVZVBCTRZYDPNCQIDSCDYPCNHMGPZMSZDKSTQPYVFPOMOGECTTFXEPJFRUNECXJKSGBCA",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0118",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 26,
+    "mode": "VIG",
+    "primer": "JOYLESSLYBOAFFDYEDABFLEXIO",
+    "step": 14
+   },
+   "plaintext": "COLORANDSOLIGHTTHATTHEYFLUTTEREDIFTHESLIGHTESTBREATHOFAIRREACHEDTHEMWHENTHESCARECROWHADBOWEDASPRE",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 78600
+   }
+  },
+  {
+   "ciphertext": "ZQOVXSVWQNSTQTMHRBLVMZZKUKZMAZIDFEDUWARWIOVCXTHMGSRYWVMNUVMHZEVAIVXNHNUXSQYFJMWCTODASEFRZPETVCDXG",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0119",
+   "params": {
+    "alphabet": "KA",
+    "lag": 25,
+    "mode": "VIG",
+    "primer": "UNDERMINEORIENTALSFRENZIE"
+   },
+   "plaintext": "TRUEWHATCHOICEHADYOUASKEDROGERCHILLINGWORTHMYFINGERPOINTEDATTHISMANWOULDHAVEHURLEDHIMFROMHISPULPI",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 250946
+   }
+  },
+  {
+   "ciphertext": "LOBGXGZRYFVASTQVPVTBTEXFRZEKMLJQRPELHFCYHLZHVCPZDMNSZYCRISHQOCYIESSNQQDSJYGFMKYYIUXHHTFANEMKNGQQW",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0120",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 19,
+    "mode": "VIG",
+    "primer": "SAINTPRESERVECMCIRC"
+   },
+   "plaintext": "TOTTERINGBEFORETHERIFLEBARRELHECALLEDOUTWHYHELLOWILSONYOUYOUHERETHERIFLEWASLOWEREDTOAPOSITIONOFCA",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 112940
+   }
+  },
+  {
+   "ciphertext": "JUWTXLAKQRRXRUFUXSCSRFILRNZQNISTQHZIIQEVZWSGSEYZGBSXXDOXUQJWLYYTIJBFWAWNAFQUHSWOSSAVCQUQBWUTSUFXM",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0121",
+   "params": {
+    "lag": 29,
+    "primer": "VALREGATTAHUNTSELVEDGESFAVORS",
+    "tableau": "porta"
+   },
+   "plaintext": "THELIONTHEBALLOFFIREBURNEDFIERCELYFORATIMEANDTHEVOICESAIDBRINGMEPROOFTHATTHEWICKEDWITCHISDEADANDT",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 82635
+   }
+  },
+  {
+   "ciphertext": "HUMXBVASYKUENNQEYVABLKOPULBZCRVWCYOZUETFPFJOVBIDYZDANXDESAMIVMYIOCXPLSTQQMBSZCAGXBOVZQRSYAVRUOXYE",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0122",
+   "params": {
+    "alphabet": "PA=AZ,CA=KN=KA",
+    "lag": 31,
+    "mode": "VIG",
+    "primer": "CARLTONDIETWHEREINPUBFALLTIDOGA"
+   },
+   "plaintext": "FORHEROWNPROFITANDENJOYMENTPEOPLEBROUGHTALLTHEIRSORROWSANDPERPLEXITIESANDBESOUGHTHERCOUNSELASONEW",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 381801
+   }
+  },
+  {
+   "ciphertext": "WAMSOUKPAKYQQIYZYVAMVVVYCKJMSCLWTXZYEDLGHXXLJVKHOICKIRZZPLFKIEDJTGZAYGUCPEBLTZUHNHHDFTQSJCOQOHUWF",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0123",
+   "params": {
+    "alphabet": "KA",
+    "lag": 27,
+    "mode": "BEAU",
+    "primer": "QUAINTOVERLYINGMAKESAGACITY"
+   },
+   "plaintext": "WHICHCONTRIBUTENOTTHELEASTFORCIBLYTOIMPARTRESEMBLANCEINASKETCHMUSTHAVEVANISHEDORBEENOBSCUREDBEFOR",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 34913
+   }
+  },
+  {
+   "ciphertext": "DZATPVNBKWMQDEYLBIKPUWBIEGYLLSUSXRJAZUJUAZZGVTWNLMILEAAQAJQYVEHOXAWJUQGGYQAJFTXWYETUXWLAADRNWBWWM",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0124",
+   "params": {
+    "alphabet": "PA=AZ,CA=KN=KA",
+    "lag": 32,
+    "mode": "BEAU",
+    "primer": "PGFTHANDLEDFLINGINGVYRESIGNINGUN"
+   },
+   "plaintext": "TOFALLACROSSHERWHENTHEDREARYCHANGEWASWROUGHTSHEEXTENDEDHERHANDTOPEARLDOSTTHOUKNOWTHYMOTHERNOWCHIL",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 308029
+   }
+  },
+  {
+   "ciphertext": "USHYQPTSTIIJJWOIGPLPPBIPZCJVABNDWYMQFOAUQMWINIJWISDNSBVCCBXCQUVXBFQHSNECBHZKFIXRVIQDUADTJPCDUETRR",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0125",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 25,
+    "mode": "VIG",
+    "primer": "BELLYAPEEXERCISEDWELDBROO",
+    "shift": 5
+   },
+   "plaintext": "TOWNSPEOPLESHOWEDTHEMARBLEQUIETUDEWHICHTHEYWEREACCUSTOMEDTOBEHOLDTHEREITWASLIKEAMASKORRATHERLIKET",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 329074
+   }
+  },
+  {
+   "ciphertext": "VVWGHSZUHPMKVLKIGUNDRJRSPYVSMRGPJGODYCSGKCTFRFMFBBZNDWVKOMVJLCOYBMVFBVTOTZISEFGIKGTOJGNHCZKVBWQLP",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0126",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 22,
+    "mode": "BEAU",
+    "primer": "AVERAGECUSTOMERMENUDET"
+   },
+   "plaintext": "FAILTOFINDHERTHEYTHANKEDHIMANDBADEHIMGOODBYEANDTURNEDTOWARDTHEWESTWALKINGOVERFIELDSOFSOFTGRASSDOT",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 85099
+   }
+  },
+  {
+   "ciphertext": "WNLAGBOHDZAHLCULHNBPLWFEIGTQSXDJEIHBIHWZELUGKNGGNEQCXRWAKNVHERPGBMLAQAEABSUTTAYLLWDWLTDWXNRWJEJTP",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0127",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 6,
+    "mode": "VARB",
+    "primer": "EASING"
+   },
+   "plaintext": "ANDITHOUGHTOZWASABALLOFFIREEXCLAIMEDTHELIONNOYOUAREALLWRONGSAIDTHELITTLEMANMEEKLYIHAVEBEENMAKINGB",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 115694
+   }
+  },
+  {
+   "ciphertext": "YKWJOUXQFDOJHQEDWGDOHGKPYHDPTEEORNZQPZCJKLPWGJWRMXDFLUUIEBYCHEILXSBQRHDHHNLHZNOAVYDFNSUSJPMIQCCLT",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0128",
+   "params": {
+    "alphabet": "KA",
+    "lag": 28,
+    "mode": "VARB",
+    "primer": "FETESHAWORTHREBUILTSIHIPPOLY"
+   },
+   "plaintext": "HERRECOLLECTIONOFTHEPRISONROSEBUSHWHICHSHEHADPASSEDINCOMINGHITHEROLDROGERCHILLINGWORTHWITHASMILEO",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 164879
+   }
+  },
+  {
+   "ciphertext": "ILKUBYXJKGMQVZUBTYWTVTBBFOGEICAXQWJEGFVKBTQLKJEPCYWCUVKYSTHEQQBINWGOMYDDXLAWUMJWDKFJEMCNFVYKUHTZM",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0129",
+   "params": {
+    "alphabet": "KA",
+    "lag": 37,
+    "mode": "VIG",
+    "primer": "BATHINGYEAAMENITIESTERTIARYSPONGESUND"
+   },
+   "plaintext": "ADVANCEHISEYESSTILLKEPTNOTEOFTHECLUMPOFTREESFROMALLPLACESNEARITTHECLANNISHYELLOFTHEENEMYCOULDBEHE",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 155831
+   }
+  },
+  {
+   "ciphertext": "AUMWDNRFKJBAQGWHZLFUXNGCDXLFDKUUABOOICFAQWSDTBRGYWCEWNBJIKAWTXPZRVSCQIPERFNZBHDWPEJNAIKOUNWGSPATB",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0130",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 43,
+    "mode": "VARB",
+    "primer": "BEREVANQUISHOFILTICKLEMMRUPIAHOMICIDALFLOWE"
+   },
+   "plaintext": "BYDAYNEVERTHELESSTHEIRSOURANDRIGIDWRINKLESWERERELAXINGINTOSOMETHINGWHICHINTHEDUECOURSEOFYEARSMIGH",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 238523
+   }
+  },
+  {
+   "ciphertext": "STWUWQXIOSXGFXCODMBCQSIQTBFMQSPQIJTPHZIARPAPOMNTVJLAQXONKUKSBFNRJWUAVJYPNLZQWSJEAPKHXVXNMHZTGLVPR",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0131",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 45,
+    "mode": "VARB",
+    "primer": "BOYTHOUGHMUNCHEDLIMBSBABYHOODMOVABLEAFFORDEDA"
+   },
+   "plaintext": "THUNDEROVERTHEGROUNDITIRRITATEDLIKETHENOISESOFUNIMPRESSEDBOYSTHEMENIMAGINEDTHATITWOULDPREVENTTHEI",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 182263
+   }
+  },
+  {
+   "ciphertext": "LBUGLWWPWJMAPJEYJFNQFSFVDFLJIZMQARKUCKIFFEDZBYNMAZMPMTBQZGQLMGIEUOLPOUMOIZKFECOAIEUUZBUOIZTSQPGOA",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0132",
+   "params": {
+    "alphabet": "KA",
+    "lag": 42,
+    "mode": "VARB",
+    "primer": "KAINKMARQUETTESOANALYZEDUNYAKOVPASTEURMARK"
+   },
+   "plaintext": "LIDSLITTLEPEARLAWOKEHOWSOONWITHWHATSTRANGERAPIDITYINDEEDDIDPEARLARRIVEATANAGETHATWASCAPABLEOFSOCI",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 137818
+   }
+  },
+  {
+   "ciphertext": "SKOFKYNIYHBFCRVVNCBCJAJSDGGJBDPXZQRDKNKXOXGBVGYPAKIJVTZEYVDIQAPNRSBHNMJVRDADFWJMIVTMXKPUBIGQSHQQY",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0133",
+   "params": {
+    "alphabet": "KA",
+    "lag": 29,
+    "mode": "VARB",
+    "primer": "PARMATUMBLINGDOBUYROUTESETSUI",
+    "step": 1
+   },
+   "plaintext": "CASTASHADOWOVERTHECHEERFULNEWNESSOFTHEHOUSEWILTTHOUGOWITHUSTONIGHTTHEREWILLBEAMERRYCOMPANYINTHEFO",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 171843
+   }
+  },
+  {
+   "ciphertext": "ZINQFSZNYXMQJXRJVLMOWHEZLCCIXYBNWWNYPGVZSNCXKLLWDONVSJVEFCIQKMPWYZMDKCGSUXDEKRCULEUMLCJFUFXKMTDXJ",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0134",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 45,
+    "mode": "VIG",
+    "primer": "SAVORYINSTITUTEGRIEVEDTURNOVERXVSIMPLECREAKED"
+   },
+   "plaintext": "HISCOURAGEEXPENDEDITSELFUPONTHESEOBJECTIONSTHEDEBATESDRAINEDHIMOFHISFIREHEWASNOTCASTDOWNBYTHISDEF",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 96964
+   }
+  },
+  {
+   "ciphertext": "AZRUCLVYQTYODJSIHZCDCBUHLBALSWAQDVUVAKCOEQLMYTJXDPQBSEWVPSAHPUWEISBSVZBCPTUBQKMSXTXBOWAZUGKXJIJVV",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0135",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 6,
+    "mode": "VARB",
+    "primer": "TINYAG"
+   },
+   "plaintext": "THESCROFULAFROMTHETROUBLESOFTHEIRANCESTORSPERHAPSTHISTOOWASADISEASEANDBUTTHEREFLEXOFTHEWILDENERGY",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 269737
+   }
+  },
+  {
+   "ciphertext": "HEUAZWFLHQBWNOGAQWDWAJTQFSTDXBCGGOKDTGYCPXTJDEOTXMIQLEJMDYGRZVTMGZYQLJDMPYIMIOTEHXCUCKPLFTSSEOCKV",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0136",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 25,
+    "mode": "VARB",
+    "primer": "FATTESTTALKSASNERIEAHRACO",
+    "shift": 3
+   },
+   "plaintext": "MENTDOYEHBLONGTEHEHWHATSTHATTHTHNYORKWHYWHATCORPSISTHATINOHITISWHYITHOUGHTTHEYWASNTENGAGEDTDAYTHE",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 109682
+   }
+  },
+  {
+   "ciphertext": "UIITTKNZVCQZQQNZXWSOVRDQIUDHFHULQVEQMJZBALDPHZQDENJKOTDTSPZQZWZJIWLIIWZCJMOVQAGOJZTUZVBNACDYLYBTA",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0137",
+   "params": {
+    "alphabet": "PA=KA,CA=KN=AZ",
+    "lag": 29,
+    "mode": "BEAU",
+    "primer": "ALTECYREINUNBRUSHEDCAINETVOLT"
+   },
+   "plaintext": "SPEECHTOGETHERANDBEHOLDHERETHEUNHAPPYWOMANHESTERPRYNNEHERMOTHERSAYESTTHOUSOCRIEDTHEGOVERNORNAYWEM",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 161851
+   }
+  },
+  {
+   "ciphertext": "BLPIEMMFKCMVLYUKPMOKZIWCJLNVMJDUVLIXQSWKECYKYYMHHQPJPWJDKRYVTYCDBNNIMHORBCSYAJDKMWNHBSELNDTOOHMYB",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0138",
+   "params": {
+    "alphabet": "PA=KA,CA=KN=AZ",
+    "lag": 28,
+    "mode": "VARB",
+    "primer": "NAMARSYARDSTROLLEYSEMPLESEXU"
+   },
+   "plaintext": "HERBUTDOROTHYFOUNDSHEWASRIDINGQUITEEASILYAFTERTHEFIRSTFEWWHIRLSAROUNDANDONEOTHERTIMEWHENTHEHOUSET",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 5081
+   }
+  },
+  {
+   "ciphertext": "CIQNNQHLWGNSVNPJXMPCEAELOLFWKQINLFDMQLJEDHMBBEHZVPPWBROPMOTCWYIBVHYTUTUVZQCWWPAWEYLXIBKBUBGFATRXF",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0139",
+   "params": {
+    "alphabet": "KA",
+    "lag": 31,
+    "mode": "VIG",
+    "primer": "WHIRLINGMBIMAGECHANTDYAPPEARING",
+    "step": 23
+   },
+   "plaintext": "FROMYOUTOOTHISMADEDOROTHYSOVERYANGRYTHATSHEPICKEDUPTHEBUCKETOFWATERTHATSTOODNEARANDDASHEDITOVERTH",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 97795
+   }
+  },
+  {
+   "ciphertext": "ZGAYCMACTFPZHSYUFFJFPJOZDRBAKNRLJZKFMUGYPQMEDQYFYRHTPRUWGBBDHIYZSJFLLMGSCKKKKKPIZWOUVNVYZTNMVPTCM",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0140",
+   "params": {
+    "alphabet": "KA",
+    "lag": 39,
+    "mode": "VARB",
+    "primer": "ARTISTTREATINGBENSULTRYDRAGBLEEDINGINFL"
+   },
+   "plaintext": "SHELIVEDINAHANDSOMEPALACEBUILTFROMGREATBLOCKSOFRUBYEVERYONELOVEDHERBUTHERGREATESTSORROWWASTHATSHE",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 108478
+   }
+  },
+  {
+   "ciphertext": "MQFCEPDIUJBBROHXEKRHAHUSBRGPLYFAZTCQFOJADXLKAAKXCGGAAENTRSLTZGRNSAAGRRLLIOXHBUZEUGHVBBFZDPKKEAWFF",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0141",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "ADAMS",
+    "lag": 31,
+    "mode": "BEAU",
+    "primer": "VALSESNAUNFITGROVEARTRAITINTERV"
+   },
+   "plaintext": "THEYALLPASSEDTHROUGHTHEFORESTUNTILTHEYCAMETOTHEROADTHATWASPAVEDWITHYELLOWBRICKTHETINWOODMANHADASK",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 31210
+   }
+  },
+  {
+   "ciphertext": "KZKOTMBIKMKLDIKIINZPTGDCFOBUEIZMIIMFMVCAKBWSSFWWJUCGRYPTGPNBMHEHRETFDYTDMHVJAWYZJXLGCIWLMABJUZMGG",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0142",
+   "params": {
+    "alphabet": "KA",
+    "lag": 42,
+    "mode": "VIG",
+    "primer": "VEIGNATKAOFFICIERBAHEXTORTEDMETIERASHESRET"
+   },
+   "plaintext": "THEMEETINGHOUSETHEMINISTERWENTUPTHESTEPSITWASANOBSCURENIGHTINEARLYMAYANUNVARIEDPALLOFCLOUDMUFFLED",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 216212
+   }
+  },
+  {
+   "ciphertext": "FHLZNFOYBTYXIYIOTDYOOIRNYUALPYMSOHIUZPYAULBXYRWYLIHCTSWGIWFHAYIBPAHHQZNTEZVCQCOYPLCTGCMRNLPOUAGOW",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0143",
+   "params": {
+    "lag": 28,
+    "primer": "COHENSGRACIEUXTENURECLIPPING",
+    "tableau": "porta"
+   },
+   "plaintext": "TOOKHOLDOFHISARMANDMANAGEDTOGETALONGFAIRLYWELLIFYOUSEEANYHOUSEORANYPLACEWHEREWECANPASSTHENIGHTSHE",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 27308
+   }
+  },
+  {
+   "ciphertext": "QVFILSTKLICZTXPSHAZUQWYKIAUQDMISWTHMRPXWXIDLCBZEZUSBLYUDXNDPQAPKNNLKWNSIQXEROLGJCDVEVZDKBFTTETGEZ",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0144",
+   "params": {
+    "alphabet": "KA",
+    "lag": 24,
+    "mode": "VIG",
+    "primer": "WISEPUGETRODERILONESHRUG"
+   },
+   "plaintext": "WASTHELIGHTINWHICHHISVAGUECONFESSIONWOULDBEVIEWEDHEHADSTRIVENTOPUTACHEATUPONHIMSELFBYMAKINGTHEAVO",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 212581
+   }
+  },
+  {
+   "ciphertext": "TWODOQWVCSMBPHXZHXEKWVIODCWQFEGQSQSWJJMCRUAJLBQFUZFZQPGVXVSBLWBQBXHTBXRBGLBQQYLQCNLYWXLVFZNMNHUVD",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0145",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 31,
+    "mode": "BEAU",
+    "primer": "INCISIONCAPITALLYAMWIZARDNAIMIT",
+    "shift": 5
+   },
+   "plaintext": "PROFESSSAIDHETOMRDIMMESDALESHENEEDSNOOLDWOMANSBROOMSTICKTOFLYWITHALASTRANGECHILDREMARKEDOLDROGERC",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 170952
+   }
+  },
+  {
+   "ciphertext": "VICRJFYNJXVFEWVKBFRCMXEONECABBRLVPANOJLGYKRAUOYDDKXUXXDUKPHBLESGFBWIAPFHBDIBIYWUJMHADEXHXFFISDBCP",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0146",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "WILLOUGHBY",
+    "lag": 24,
+    "mode": "VIG",
+    "primer": "ISAOZPGILLNESSESSUAVETHR"
+   },
+   "plaintext": "THINKSOMETHINGDREADFULHASHAPPENEDTOMEANDTHATWILLMAKEHERPUTONMOURNINGANDUNLESSTHECROPSAREBETTERTHI",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 153970
+   }
+  },
+  {
+   "ciphertext": "GMLVHISFUFZQEDZNCHWPYWEWZXKLEJUEHXZTLASPKOLAAKCOHSYWIQXCGNGNIXETCAVQKHHAZLQLOXDGDBGAAXSPQVVFUQPAI",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0147",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 35,
+    "mode": "VIG",
+    "primer": "GUSHERSJUDICIALINDIANSLITTREASURERV"
+   },
+   "plaintext": "ASTODRAWACROWDOFPEOPLETOGETHERANDGETTHEMTOPAYTOSEETHECIRCUSHEEXPLAINEDOHSHESAIDIKNOWWELLONEDAYIWE",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 118228
+   }
+  },
+  {
+   "ciphertext": "TXYRZWNIUVNVEPAXABPZXHFRTRNZAAEAWQNUBYLWCCVIPDXDEGWWOWNWPMIZYASAKFJZHHCZALAQGOGEREEVXEWTJDLSLLFIQ",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0148",
+   "params": {
+    "alphabet": "PA=AZ,CA=KN=KA",
+    "lag": 30,
+    "mode": "BEAU",
+    "primer": "WONOUTRAGINGTHERESALLYBRUTESIN"
+   },
+   "plaintext": "THREWHISSTARTLEDEYESTOWARDSHIMTHERETHEPHYSICIANSATHISKINDWATCHFULSYMPATHISINGBUTNEVERINTRUSIVEFRI",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 191489
+   }
+  },
+  {
+   "ciphertext": "PJDXINFWEXIMQHHHQVZUQVOSNFASCCFKPIKSQLPFMVGYNNUBRSQBMQIPYNEIMPOCPWVUCTBKGRCVTEJDIRYYUBWEJXIWTXHSE",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0149",
+   "params": {
+    "alphabet": "KA",
+    "lag": 26,
+    "mode": "VIG",
+    "primer": "NESATISFYDETOURBALDLYAMMIT",
+    "shift": 12
+   },
+   "plaintext": "DOTLETSECHTHINGSGOITMIGHTBEINSIDEMOSTLYANTHEMPLAYSTHUNDERWHEREISITLOCATEDBUTHECONTINUEDHISHARANGU",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 90327
+   }
+  },
+  {
+   "ciphertext": "AMBHIOXQOBYDVISYSEDVXPPUGTZWXSAQYTAWCRCZFTVLETHFYWUKNEGKPPVHMEMYYLSIYKBEYOQTMLHYBTKFWOXQEINPVXFRY",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0150",
+   "params": {
+    "alphabet": "PA=AZ,CA=KN=KA",
+    "lag": 28,
+    "mode": "VARB",
+    "primer": "EVENINGSNUFFLESFAUCESINCLINI"
+   },
+   "plaintext": "SOTHEYLAYDOWNAMONGTHESWEETSMELLINGYELLOWFLOWERSANDSLEPTSOUNDLYUNTILMORNINGALLBUTTHESCARECROWANDTH",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 104476
+   }
+  },
+  {
+   "ciphertext": "NFCDGZWGIQEMOETFQUDRVUOSFMILEHLJSZUOGIEWWBPPOZGOKPJJYWIYWNOMWIMFZUGWOERCTETJHWYDYRNPFGIQFVIAFNFXP",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0151",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 30,
+    "mode": "VARB",
+    "primer": "BALLOTINGWABASHINCENSEACCONTEM"
+   },
+   "plaintext": "OFNOUSETOMENOWANDWHENYOUHAVEITYOUCANCOMMANDTHEWINGEDMONKEYSTHREETIMESANDITHINKISHALLNEEDTHEIRSERV",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 154334
+   }
+  },
+  {
+   "ciphertext": "GUFATLTFBUBQHQDWHFMUNLRYRAWSSVTPXUOQZTEOOJAPBJRNKSUJDRMWWRNXCAAEYZVEBBYGZXPJRNKNFTBIWZDPNMTYKHMSI",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0152",
+   "params": {
+    "lag": 31,
+    "primer": "HASTENEDBIGGERGRADUATEJAMMEDMAJ",
+    "tableau": "porta"
+   },
+   "plaintext": "WHOWERETODRAWITBUTWHENALLTHEMICEHADBEENHARNESSEDTHEYWEREABLETOPULLITQUITEEASILYEVENTHESCARECROWAN",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 60985
+   }
+  },
+  {
+   "ciphertext": "DTPETKZIMJQESJQOXUJURDAFPWAMBFVPFNUQFWBMEBOBTIWRIVLLLHBNVJROUONQLDQKRQAWOGSBJLXZYAVKQFGVSSPEMSMSN",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0153",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 14,
+    "mode": "BEAU",
+    "primer": "WATCHESPECKHAN"
+   },
+   "plaintext": "THEYOUTHSTUDIEDTHEFACESOFHISCOMPANIONSEVERONTHEWATCHTODETECTKINDREDEMOTIONSHESUFFEREDDISAPPOINTME",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 22353
+   }
+  },
+  {
+   "ciphertext": "RBDGWEPJWXMWBCHZZKQAEIFUOGINRHBGRCKLJGEJJFHUXZSMQILDXDUKCRPTKOPMOHWMSSVZDADKVOFKMSRLIKPCTHLVZAOUF",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0154",
+   "params": {
+    "lag": 24,
+    "primer": "CAMPSTZASEPTICBIRTHLOMEL",
+    "tableau": "porta"
+   },
+   "plaintext": "DOWNANDWAITASQUIETASYOUCANTHENPRETTYSOONYOULLFINDOUTIWASRIGHTHISCOMRADEGRUNTEDSTUBBORNLYFORAMOMEN",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 13165
+   }
+  },
+  {
+   "ciphertext": "NBWIBZRZJTQWNLGVFRRBKJVLUFBFBPAQPRIKYDDRMQQCINROXXNZJTIOPRDDBULUQGHCTEVFEIUDUPZKZFHOXQOYWUWVUOVNW",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0155",
+   "params": {
+    "alphabet": "KA",
+    "lag": 27,
+    "mode": "VIG",
+    "primer": "BINTAUGHTPITIABLEFURLOUGHWI",
+    "step": 10
+   },
+   "plaintext": "ENTERTHEFRONTDOORISACERTAINROOMOROFFICEABOUTFIFTEENFEETSQUAREANDOFALOFTYHEIGHTWITHTWOOFITSARCHEDW",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 10168
+   }
+  },
+  {
+   "ciphertext": "ZWHWCWFWPWTAIHIRBTNJLNYQXDTXIQOEJETLLGKXLLJYPHNYGKJHPRYKELJHVPKEEXXVZCILRHIZCJWZKPRIZQXHTXGZLNSCI",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0156",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "INHERITED",
+    "lag": 25,
+    "mode": "VARB",
+    "primer": "TREATREACTIVEPEGBOHEMIANS"
+   },
+   "plaintext": "RITELIKEINTHESEMOVEMENTSOFTHEDOOMEDSOLDIERANDTHEREWASARESEMBLANCEINHIMTOADEVOTEEOFAMADRELIGIONBLO",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 85437
+   }
+  },
+  {
+   "ciphertext": "NTMFLABFAOTLSIDDJZGUZASTKIWCYWAEDNPBGDARYZSFMDPJTITMYAYREEDMBZOTSRFUSEUYZIZMLKISMZKKFHVYQPGELMMAI",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0157",
+   "params": {
+    "alphabet": "KA",
+    "lag": 26,
+    "mode": "VIG",
+    "primer": "GRANDSWORKEDXXBREADTHPUNYF",
+    "step": 25
+   },
+   "plaintext": "SPENAREASONABLYCOMPLETEEXPLANATIONOFTHEWHOLEAFFAIRTHEREWERESEVERALFOOLSCAPSHEETSCONTAININGMANYPAR",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 50755
+   }
+  },
+  {
+   "ciphertext": "OEEVLHKBTWILHDGZGKWNNWPVYVRKPSACCSFSKXVKHXJPVOZNSLKHVGMTWIVMLUTEFXLBRSWKEVGULWRXSKSCEUKLENWCMRMHE",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0158",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 47,
+    "mode": "VIG",
+    "primer": "CATCHESUTHEADLONGSENATORSVERBALLYSCEPTERATHEROM"
+   },
+   "plaintext": "MELTEDSHAPELESSMASSANDBEGANTOSPREADOVERTHECLEANBOARDSOFTHEKITCHENFLOORSEEINGTHATSHEHADREALLYMELTE",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 98519
+   }
+  },
+  {
+   "ciphertext": "QTCYIVFXBSAPOVGBRYVORYBOYQOVNZZYAPVOXIWRSFNCDGBALKNKKKJYDNTBYJFMDWBBFDNCZZJJIFGJWDMRPJXBJRQYCVULH",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0159",
+   "params": {
+    "alphabet": "KA",
+    "lag": 19,
+    "mode": "BEAU",
+    "primer": "KEMPTBRANDFANATICAL"
+   },
+   "plaintext": "SACRIFICETOTHELABOURSANDDUTIESOFTHEPASTORALRELATIONTHEGOVERNORINADVANCEOFHISVISITORSASCENDEDONEOR",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 160494
+   }
+  },
+  {
+   "ciphertext": "ILHULOBYTQTHLCKGYODWPNMKFYZDMYXMALXLFDALEEZYQORFYXSEBUNXTULRUXGMDDSKWXFXRVMPMSEJKWTNETVCIXSDRHXSI",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0160",
+   "params": {
+    "alphabet": "PA=KA,CA=KN=AZ",
+    "lag": 24,
+    "mode": "BEAU",
+    "primer": "PERISHLEANBCPROVESSOARRE"
+   },
+   "plaintext": "ANDHANDSAWBUTITISTIMETOQUITTHISSKETCHONWHICHHOWEVERISHOULDBEGLADTODWELLATCONSIDERABLYMORELENGTHBE",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 30267
+   }
+  },
+  {
+   "ciphertext": "DWNAZGAXTWFNRDJXQWOKCUAJEFCIGDZTBTAMMZQGPCKDTWSRDQWIYRPHVVMWFVKKIPPZLMPIEWPRXSQDGIHGWVYZSHBUICJSR",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0161",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 26,
+    "lag2": 29,
+    "mode": "VARB",
+    "primer": "FRUITLESSCOUNCILORPITUITARYKM"
+   },
+   "plaintext": "INHISREPLYTHEFRIENDSVOICEWASSTERNACOURSENOTHESAIDNOMANDARESAYWEDONTFIGHTLIKETHDEVILNOMANWILLEVERD",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 136021
+   }
+  },
+  {
+   "ciphertext": "USYMDITUBAIZCWFIEJQDSJYGOCUNHEYLSTVTNMJRTGVZWCBWBDFNFEIVPGTDSPLMDPRFEPABSEZEJDQFUSFNNRPUPJGKIKQQB",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0162",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 24,
+    "lag2": 27,
+    "mode": "VIG",
+    "primer": "TYGODPANTIPSYEDINFOMENTSUPR"
+   },
+   "plaintext": "BUSYATTHISTHESCARECROWFOUNDONTHERIVERBANKATREEFULLOFFINEFRUITTHISPLEASEDDOROTHYWHOHADEATENNOTHING",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 48531
+   }
+  },
+  {
+   "ciphertext": "PZRSBGABMPUZCCWYZKKQUGBRFLEUKKBZHVPOUSFOBPABLCLFAPSDDZMPPJPMDKDCZRKDBIOUTTPOJAPYPFQTWGEQPWHJLQXUE",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0163",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 34,
+    "mode": "BEAU",
+    "primer": "INGSTYTIMINGGOALSBETAKENNELMENEDUC"
+   },
+   "plaintext": "TOPASSTHATTHEMENTRUDGEDWITHSUDDENHEAVINESSASIFTHEYBOREUPONTHEIRBENDEDSHOULDERSTHECOFFINOFTHEIRHON",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 173411
+   }
+  },
+  {
+   "ciphertext": "NDJAXIHFNWONFAWFADMQMAMNBGAUKCWVBZUKVKAMTSOYWEDSLYAUCJTTYWDIZHHTWNTPGZNWLZPSRSCZFYLWSHAGAPAFNGJCR",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0164",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 27,
+    "mode": "BEAU",
+    "primer": "SUNSETFLEASANNOYEDPERSONSRE"
+   },
+   "plaintext": "FRESHLYGREENINSTEADOFSCARLETTHECHILDBENTHERCHINUPONHERBREASTANDCONTEMPLATEDTHISDEVICEWITHSTRANGEI",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 260890
+   }
+  },
+  {
+   "ciphertext": "NXXJLJYXTQBCAIGEEPPRLKXFSRJKOQFFSUSHTVQUTGFRHIQSGKMXMCFKWIOLEMHTQHZFWYJSDBICAMJNVXYYMOYSOFBJITLCE",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0165",
+   "params": {
+    "alphabet": "PA=KA,CA=KN=AZ",
+    "lag": 32,
+    "mode": "VIG",
+    "primer": "GERMAINNORTHWESTDEALERSBEGINHOBA"
+   },
+   "plaintext": "ANSWEREDOZBUTTHEREISANOTHERWAYTOMAKEITFLOATWHICHISTOFILLITWITHHOTAIRHOTAIRISNTASGOODASGASFORIFTHE",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 127591
+   }
+  },
+  {
+   "ciphertext": "ONWGOENBPVRPYXSQCRGKVMUGVKBWPEEMQLCKPLELMAKGXPIYZNIUDBQUXFLAGPASXUHCULLFQZUEJFBLBTOZJDHOGTCECJHTC",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0166",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 25,
+    "mode": "BEAU",
+    "primer": "PRETTIESTYEDREADINGCHALKM"
+   },
+   "plaintext": "BEINFERREDNOTHINGWASMOREREMARKABLETHANTHECHANGEWHICHTOOKPLACEALMOSTIMMEDIATELYAFTERMRDIMMESDALESD",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 376733
+   }
+  },
+  {
+   "ciphertext": "DVOSNGUVYVLNJLULYSNZHNSLWFJUFBAAAAVHZVMEGORYGFEOOLSTNNGNYRFSXSVOJLWXLPXDGYZQCSLHPQHUZMKGNHCLVTTPF",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0167",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 33,
+    "mode": "VIG",
+    "primer": "DILATESRUSHKINGSROWHANDHEREUNTOSP",
+    "step": 17
+   },
+   "plaintext": "ANDSUCCEEDEDBYOTHERSHAPESOFASIMILARWILDENERGYITWASLIKENOTHINGSOMUCHASTHEPHANTASMAGORICPLAYOFTHENO",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 141305
+   }
+  },
+  {
+   "ciphertext": "UTEAZGDCTJXBBWYXWZLOXBKEUTATOXNLELVMBDXWVATAZUZEMILJBBASHAXXLZAQZKZKOEJKOLNXYPAKYLJPRYKMVGIKHICIP",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0168",
+   "params": {
+    "alphabet": "KA",
+    "lag": 42,
+    "mode": "VIG",
+    "primer": "HERPESSOJOURNSOLLBIJOUEMINENTLYENDOROUGHER"
+   },
+   "plaintext": "ANDTHATTHEPAILWASLYINGINSEVERALSMALLPIECESWHILETHEPOORMILKMAIDHADANICKINHERLEFTELBOWTHERECRIEDTHE",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 142340
+   }
+  },
+  {
+   "ciphertext": "ZGHTEPMRFXRSMBCIVEFZVJDQLAGLKLSYIMADALXJOWKJAIGYBQAPBZGOUJDTKVXOITNQSVGNBQJAVPZAQGYGBRJUZBKHIXKEF",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0169",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 31,
+    "mode": "VIG",
+    "primer": "LTDBALANCEDRIFLEDLURIDHISTORIES",
+    "shift": 17
+   },
+   "plaintext": "ONESEEMEDTOBEWRESTLINGWITHSUCHATERRIFICPERSONALPROBLEMHEWASAMENTALOUTCASTHEWENTSLOWLYTOHISTENTAND",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 27739
+   }
+  },
+  {
+   "ciphertext": "ZLZNBWMNWKPRFGKDRODIFMONHKVBPJMFGMBJNIQQLGLFXSZEWPXNMFDKMJVTBDYKIQBCXTWCBJKUQKEUWOMOLJRIZWZXSYUVI",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0170",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 9,
+    "mode": "VIG",
+    "primer": "GERVAISAT"
+   },
+   "plaintext": "THISBOUNDLESSFORESTTOHIDETHYHEARTFROMTHEGAZEOFROGERCHILLINGWORTHYESHESTERBUTONLYUNDERTHEFALLENLEA",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 288100
+   }
+  },
+  {
+   "ciphertext": "FOKFZBRVTMXTAASBHWXSOZHGUMDHVFTKHHYQXKQNNREPMNOUFRIZDUBJHRHJKAADMOSVJMWDIVIPMTWCKUYKNDQRSSWCIIKHM",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0171",
+   "params": {
+    "alphabet": "KA",
+    "lag": 28,
+    "mode": "BEAU",
+    "primer": "REEDSLOGSALBUMINARCADEMRSRIC",
+    "step": 10
+   },
+   "plaintext": "ISEXACTLYINTHECENTEROFTHECOUNTRYANDISRULEDBYOZTHEGREATWIZARDITOLDYOUOFISHEAGOODMANINQUIREDTHEGIRL",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 13057
+   }
+  },
+  {
+   "ciphertext": "OSCNWBDBXMZXNYYXCCZCPDCMRAQNQAXSVXOYRFGFAGMCNSFIOPAIECUPLKYJPGTRKMWAQIISNBMMGZUAXPKMUMSPJFCOJYTPK",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0172",
+   "params": {
+    "alphabet": "PA=KA,CA=KN=AZ",
+    "lag": 27,
+    "mode": "VARB",
+    "primer": "REJOININSHOOTHORNERFIERYNOV"
+   },
+   "plaintext": "OVERTHEHINGESOFHISJAWANDTHERETHEYRUSTEDWHENDOROTHYPRESENTLYASKEDHIMAQUESTIONTHETINWOODMANCOULDNOT",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 40772
+   }
+  },
+  {
+   "ciphertext": "WKZLHHJCWQCWOJFQSMLXAVWUUOFCFKUPOGZRHXWEUSNTTAAXXZNZXTZXTGYLFVTIOMWACOORTOMCSFGOVECZATDVCBXEXVGPQ",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0173",
+   "params": {
+    "lag": 32,
+    "primer": "MIRONOVHEHELMIDSCREENINGESTEDIFH",
+    "tableau": "porta"
+   },
+   "plaintext": "DOESNOTSHAREINTHEUNITEDEFFORTOFMANKINDANEFFECTWHICHIBELIEVETOBEOBSERVABLEMOREORLESSINEVERYINDIVID",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 61082
+   }
+  },
+  {
+   "ciphertext": "XOQGURZVOVTILTIWIHEVMCHFPXGOWHDDDDWTKCSDXWOVIETDPTFRHLNITPSDZGVXFUYXZOAWZBNWVXLIXLWNAUFEVODKYXJOI",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0174",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "DECEIT",
+    "lag": 29,
+    "mode": "VARB",
+    "primer": "HAMWOMANLYDYBLOCKADECRISISSPO"
+   },
+   "plaintext": "BUTTHATHESTERPRYNNEWOULDSPEAKOUTTHEGUILTYNAMEORELSETHATTHEGUILTYONEHIMSELFINWHATEVERHIGHORLOWLYPL",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 102420
+   }
+  },
+  {
+   "ciphertext": "MHYQUPMGAWPTJQRQRHSYNQEKNPRPXGXIXPTTEXYGYEVCZNWQLVRADSMCPXFROZKGLQXQMAIRCEUWWQXFKKPQTQYPSJVQHGBAF",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0175",
+   "params": {
+    "alphabet": "KA",
+    "lag": 12,
+    "mode": "BEAU",
+    "primer": "VIGORDEWEYAC"
+   },
+   "plaintext": "TREESANDTOTOHADLONGBEENOUTCHASINGBIRDSAROUNDHIMANDSQUIRRELSSHESATUPANDLOOKEDAROUNDHERSCARECROWSTI",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 27926
+   }
+  },
+  {
+   "ciphertext": "UBQQRIIZIUALMBFISRZTDBFEEFFWPGNHLLUMIWYJNSUGOESSEMJRNAUYHWRVLLQNKBWYYYPYZEZARXJJRFWHJDIOAIQCQFZJV",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0176",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 13,
+    "mode": "VIG",
+    "primer": "BUSIEDIMPUNIT"
+   },
+   "plaintext": "THYINFANTANDTHESCARLETLETTERHOWISITHESTERDOTHTHYSENTENCEBINDTHEETOWEARTHETOKENINTHYSLEEPARTTHOUNO",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 114627
+   }
+  },
+  {
+   "ciphertext": "RTVIQPTNIXMPWRTWVKTXRXUBYXUGGJLYOCEBZEQLSTKINUSNJEQTRYAXYENMDHZAXVORNWKNFSQSHEUAXRWIHOPTMIRJNIGEQ",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0177",
+   "params": {
+    "lag": 33,
+    "primer": "VERTDRESSEDSEARCHTEOVERJOYEDSKEIN",
+    "tableau": "porta"
+   },
+   "plaintext": "HEARCHEERINGHELIFTEDHIMSELFUPONHISTOESANDLOOKEDINTHEDIRECTIONOFTHEFIGHTAYELLOWFOGLAYWALLOWINGONTH",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 66723
+   }
+  },
+  {
+   "ciphertext": "HVDSZVIZHGZJKQXPVWJYTBOQNLCMFKOQEDTLMWWEFGHRPENZLVDIREGOYCUXCCORGFPKBJLKYLVODEXFXJVSBNSVNAANHXBOB",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0178",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 45,
+    "mode": "BEAU",
+    "primer": "ABRAMOVNAENDDELICACYMUSHROOMSGOLIGATEDWRITHIN"
+   },
+   "plaintext": "TGOINTNOTYOUTOOTHETATTEREDMANWAVEDHISHANDNARYDIEHESAIDALLIWANTISSOMEPEASOUPANAGOODBEDSOMEPEASOUPH",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 88312
+   }
+  },
+  {
+   "ciphertext": "KMWAAMKEYQPQUBYISCRNTCWFAOPFQYEKFODETNYMZJAZWQKXYGJOEZFESWKXVGXXKLEXAAEYVSEMINMDTIJLSQEBRZGAIMPFV",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0179",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 35,
+    "mode": "VARB",
+    "primer": "MOWNOHOAVOIDOMELEYBALTIMORECOMEDYFE"
+   },
+   "plaintext": "WASNOTYETEXTINCTWASNEVEROFTHEKINDTHATFLASHESANDFLICKERSINABLAZEBUTRATHERADEEPREDGLOWASOFIRONINAFU",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 33424
+   }
+  },
+  {
+   "ciphertext": "IULOIAVXAMPFSSMRLGAVMQIKVCCYJZUVVORYWQPOIIUYOGVPAJLXVAHATQQYZAGJIACNVDWABEMGBVULHUANKLKCSUVZQWXIN",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0180",
+   "params": {
+    "alphabet": "KA",
+    "lag": 26,
+    "lag2": 34,
+    "mode": "VIG",
+    "primer": "EASTTRAMPEDPUZZLEDSEEDSUPPOLISHMAK"
+   },
+   "plaintext": "THERESISTANCEANDSPREADCONSTERNATIONANDAMAZEMENTFORMILESTHEFLYINGREGIMENTWASGOINGTOHAVEACATAPULTIA",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 190392
+   }
+  },
+  {
+   "ciphertext": "ZDXXATKSQHRPHXSWXMTNXVNWNSDSJVKVWIBQNRKNOJTVYCQMUMEKCNZKBKYVUXAJFSTPBIGIMXTKICZSATBAUOHDAQIRIQSRN",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0181",
+   "params": {
+    "alphabet": "KA",
+    "lag": 33,
+    "mode": "BEAU",
+    "primer": "PIECEMEALPOLEPEACEABLYWETBALLARAT"
+   },
+   "plaintext": "TOGETHERWITHWOODENPINSTHEYWEREREADYTOSTARTDOROTHYSATDOWNINTHEMIDDLEOFTHERAFTANDHELDTOTOINHERARMSW",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 49413
+   }
+  },
+  {
+   "ciphertext": "IEQFKPXFLSLJTPKHYUVFXCARCHTFWHLIGYQRWJGGHPADDBZLDHRXAHFFMHUOJWHSMIIXFVQQHAFWGVRVHBGHDDAOQIIWNPJOB",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0182",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "FORMALITY",
+    "lag": 27,
+    "mode": "BEAU",
+    "primer": "CMADVERSEVICOSSLUTFNBELIEFP"
+   },
+   "plaintext": "ANDDISASTROUSRANGEANDROAREDASWIFTVOLLEYTHEGROUPINGRAYWASSPLITANDBROKENBYTHISFIREBUTITSRIDDLEDBODY",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 191955
+   }
+  },
+  {
+   "ciphertext": "YWYBZPDNYEGWZBNFKSLYTWCQGHMVBPBDAVGYPBACSVWWJEYBZXGGYZWCBVGKICLCRMYNUAKHUBWDOBEGKDUSZUOGGPCBMMHAW",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0183",
+   "params": {
+    "alphabet": "KA",
+    "lag": 27,
+    "lag2": 28,
+    "mode": "VIG",
+    "primer": "UNDNIDUSHASTINGSOVALESAYSTAI"
+   },
+   "plaintext": "ATMIDNIGHTANDISSUDDENLYMADEAWARETHEREWASAREVELATIONHETOOTHREWDOWNHISGUNANDFLEDTHEREWASNOSHAMEINHI",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 60854
+   }
+  },
+  {
+   "ciphertext": "INOYDCKZAFMBBRHIJRQMABBQHORMBMQPFORSDRVRNSIIQASPBGRWNZCJKYBOYTUNNAHZMCXRSTJRSNFNJPMYWKPLXKBSSKBZI",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0184",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 23,
+    "mode": "BEAU",
+    "primer": "QUOTHDESIREDBILLSLIFTIF"
+   },
+   "plaintext": "IHAVEBUTIMSCAREDJUSTTHESAMESAIDTHELIONISHALLREALLYBEVERYUNHAPPYUNLESSYOUGIVEMETHESORTOFCOURAGETHA",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 121232
+   }
+  },
+  {
+   "ciphertext": "RFXEWQTHBFSSTWTLLYQZFMNQIWOFIMMENBFZQBEMUFJJEBEKCBWQNGHOVYELAMSXHGIGHJBPIIOGQLOFPHDEFYTFGUGTXMMYD",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0185",
+   "params": {
+    "alphabet": "KA",
+    "lag": 37,
+    "mode": "VIG",
+    "primer": "BALANCEDNAGZENJOSEPHEMBLEMFOFACETIOUS"
+   },
+   "plaintext": "NOATTENTIONANTHFELLERKEPTONAPECKINATHISELBOWANSAYINSAYWHERESTHROADTTHRIVERJACKWASALOOKINAHEADALLT",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 110895
+   }
+  },
+  {
+   "ciphertext": "KANALFVOVIECJRLWINXHLPDBLPYYZEPJAZBSAEIRWFPXLUWXCAPXWAVFFVNLGMGUOJNELOTLKSCRMOGCUSJRCLGUECLGHEQGA",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0186",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 29,
+    "mode": "BEAU",
+    "primer": "VALUATIONCRUCIFYSPILLGLORIFYS"
+   },
+   "plaintext": "LAYUPONASUNSTRUCKCLEARINGTHATGLEAMEDORANGECOLORAFLAGFLUTTEREDOTHERREGIMENTSFLOUNDEREDUPTHEBANKTHE",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 32668
+   }
+  },
+  {
+   "ciphertext": "DWNBILJZDHARPRFZPGOWZDXSTBUTVKFWMTMJOGNEPZTCFGXYHNHQKLQKBDRWQNUWKIXEMWIXUCEQPCDQYGWCETSTWKWPWTNBN",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0187",
+   "params": {
+    "alphabet": "PA=AZ,CA=KN=KA",
+    "lag": 27,
+    "mode": "BEAU",
+    "primer": "POSTPONEDRANDOLPHSFOLLYSURF"
+   },
+   "plaintext": "TINWOODMANASHEFELTHISHEARTRATTLINGAROUNDINHISBREASTHEKNEWHOWTOGIVEMEBRAINSANDVERYGOODBRAINSTOOSAI",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 136854
+   }
+  },
+  {
+   "ciphertext": "ITDOSFMGEAEHAOXYKZDZGXTOYJPKVFDOMXJCOTOXMLFETYJYBHXCALDTOJEOYRVOZJSNLYJRGXQFKOXVKALDRUIUANHCHOPHY",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0188",
+   "params": {
+    "alphabet": "KA",
+    "lag": 26,
+    "mode": "BEAU",
+    "primer": "PEGBLOWSQMINEDEATPITSCESST",
+    "step": 24
+   },
+   "plaintext": "HAPPENONCETOTOGOTTOONEARTHEOPENTRAPDOORANDFELLINANDATFIRSTTHELITTLEGIRLTHOUGHTSHEHADLOSTHIMBUTSOO",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 5358
+   }
+  },
+  {
+   "ciphertext": "USXLWSRIINEMUOAPOWTCLNDVQYAMPOSQWEVLIDLSCQHCTQTIWFLSKADKWYUHAMOZOWKCGMAQQATWWRWKXSVVLKSEQOOVLLQUY",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0189",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 30,
+    "lag2": 38,
+    "mode": "BEAU",
+    "primer": "AGORAGLANESOEGOUGEEXPEDITEOXSOFTLYMATH"
+   },
+   "plaintext": "GORGEOUSFROCKSOFSILVERANDGOLDANDPURPLEANDSHEPHERDSDRESSEDINKNEEBREECHESWITHPINKANDYELLOWANDBLUEST",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 141017
+   }
+  },
+  {
+   "ciphertext": "YJXOGGYCFMKMXSDIKCXDYQUZXKYOGCVNTFUJSIBCVZPYJSQJEJACQCEPTTHKDLAEIKXCAZCOWFJKMVWABKCWVFESLWEGVZZBU",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0190",
+   "params": {
+    "alphabet": "KA",
+    "lag": 29,
+    "mode": "BEAU",
+    "primer": "STOCKMANMARATHONAFFLUXYOKOHAM",
+    "step": 9
+   },
+   "plaintext": "THATGOODSIRISBUTAPHANTASYOFYOURSREPLIEDTHEMINISTERTHERECANBEIFIFORBODEARIGHTNOPOWERSHORTOFTHEDIVI",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 192985
+   }
+  },
+  {
+   "ciphertext": "HQFBYLNUEPXPUELMCWHBZNQDNJVEWKZXZDTVPKDLYCXCMNCOUIETEPRHDZDAEYBNHOGMPYVQJSWVTNFTJMLPZKXOCXODSODSE",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0191",
+   "params": {
+    "alphabet": "KA",
+    "lag": 26,
+    "mode": "VIG",
+    "primer": "FILTHOBTAINSDISLOCATETHAME"
+   },
+   "plaintext": "YOUTHFELTHOWEVERTHATHISPROBLEMWASINNOWISELIFTEDFROMHIMTHEREWASONTHECONTRARYANIRRITATINGPROLONGATI",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 16374
+   }
+  },
+  {
+   "ciphertext": "JBNGDCIOHCSJRXPKVBOKNLLEXSTAWHMBPDAKRGCMUPDPLHHXEOAFQEZGFWTRKEWPAWMXAKCYDQEANRYKTFWLJKYXFSAYSIDPS",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0192",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 24,
+    "lag2": 25,
+    "mode": "BEAU",
+    "primer": "CIRCLESSKYACTEDPOISONDEEP"
+   },
+   "plaintext": "THEWICKEDWITCHOFTHEEASTASISAIDANSWEREDTHELITTLEWOMANSHEHASHELDALLTHEMUNCHKINSINBONDAGEFORMANYYEAR",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 9285
+   }
+  },
+  {
+   "ciphertext": "OJWEMKHZNHNWPACXGVULNXLDFYLTGLUYGKGBKBXSTTJRIZVVPFPUCETXQNSLMQBGBDSMMYTUKAGBTJFMHETBNVGPGJLGPTWEJ",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0193",
+   "params": {
+    "alphabet": "KA",
+    "lag": 46,
+    "mode": "VIG",
+    "primer": "WOESLIDEBOMBERTOFINERLAZILYPPDYMANCRANIUMMOMEN"
+   },
+   "plaintext": "BEFORETHECRIMSONRAYSMADEWEIRDANDSATANICEFFECTSHELAYDOWNINTHEGRASSTHEBLADESPRESSEDTENDERLYAGAINSTH",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 24369
+   }
+  },
+  {
+   "ciphertext": "PAMZBUFGKZDKQZAUWRXDTXSQMQYFZVHCNDKYHXEEAONSALRDZUBJHGPJFTWZZVNJQCNQLSMUJFHNHVOQQSWHLZCOUJGPFRBYM",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0194",
+   "params": {
+    "alphabet": "KA",
+    "lag": 32,
+    "lag2": 38,
+    "mode": "VARB",
+    "primer": "ATROPINSTIRREDNEEDNUNDIDWMGUNCONFERSNE"
+   },
+   "plaintext": "DENTEDONTHEROCKSBELOWBUTIFIAMONYOURBACKITWILLNOTMATTERSOMUCHFORTHEFALLWOULDNOTHURTMEATALLIAMTERRI",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 44047
+   }
+  },
+  {
+   "ciphertext": "WAWKUNCKLFECODKZSCHBKGLGCHZFTJUUVNNIAEIWZBDSSJEUUCZABJYBKSRZVDMTCTCPODOLQQDVVUBWWRFVMMOAFRBUJRFXC",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0195",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 43,
+    "mode": "BEAU",
+    "primer": "PHARYNXINTRUSTEDFELTYLENGTHSTWINCREATEBANGE"
+   },
+   "plaintext": "THEHEAVYCONSEQUENCESOFTHEMINANOTHERSTATEOFBEINGATALLEVENTSITHEPRESENTWRITERASTHEIRREPRESENTATIVEH",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 14415
+   }
+  },
+  {
+   "ciphertext": "WBDRZEUBFLWULQSEQIVOQFKTWWFYMIRWRSFBASRHJOBTHBLFKLCMXJZLYWZDGXEOYQZLSMGKACLCPZHNQCBRXRVYZCVCTSDRE",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0196",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 43,
+    "mode": "VARB",
+    "primer": "EMACIATEDCHOICEWISHDYNIALINGODRONINGAXNEVER"
+   },
+   "plaintext": "ANDTHENFINDITSWAYACROSSTHESEALIKEASHAPELESSPIECEOFDRIFTWOODTOSSEDASHOREWITHTHEINITIALSOFANAMEUPON",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 379022
+   }
+  },
+  {
+   "ciphertext": "BOCRAGYJRANRVENSYYHIITPALCWZTAENJEHSIYDTPHKDMTBHCRNNXXQEXTOWMZOBOQYYPXVNVJNZORNYMWMTPJUTVXSIMAQRK",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0197",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 27,
+    "lag2": 36,
+    "mode": "VARB",
+    "primer": "MARBANKJOYUNWORTHYAWLOPRECESSRANCHRI"
+   },
+   "plaintext": "NOTSATISFYHERSELFWHETHERPEARLREALLYATTACHEDANYMEANINGTOTHESYMBOLSHEFELTAMORBIDDESIRETOASCERTAINTH",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 261643
+   }
+  },
+  {
+   "ciphertext": "CXEXLWIJZRXPENEMPXLVXLTCDCOXUYBEFLEXJMLIINNMINQLGEHCJWYMJJEPRMEEECMIHOUUIFVXXMLWEJDFFFVDXYMCTAKEV",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0198",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 29,
+    "mode": "BEAU",
+    "primer": "VEILEDMARRIAGESITALIANTENNSAB"
+   },
+   "plaintext": "THEOTHERSALLCROWEDANDCACKLEDHEWASASLANGPHRASECHAPTERTHECOLUMNTHATHADBUTTEDSTOUTLYATTHEOBSTACLESIN",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 102524
+   }
+  },
+  {
+   "ciphertext": "LIFYVXFCAXOTBKQUUXOEPSHORFLYXUGTAMPEIOVMSWECOMEYBWQHMBFWEMFQVJDTGPONLBALOIUUNCANWUZACRPLGZMHZAFZZ",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0199",
+   "params": {
+    "alphabet": "PA=AZ,CA=KN=KA",
+    "lag": 27,
+    "mode": "VIG",
+    "primer": "DEFAMEQUEENKINSMANHADISTANC"
+   },
+   "plaintext": "HEAVENSOWNMETHODOFRETRIBUTIONORTOMYOWNLOSSBETRAYHIMTOTHEGRIPEOFHUMANLAWNEITHERDOTHOUIMAGINETHATIS",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 113102
+   }
+  },
+  {
+   "ciphertext": "NNQTWDXKPQEBXRGVBFSDRHUGMCGITGINVXVTPWFOKMPECIRDHUNVOEKSXVIERDVJFIEZQBNPEXUFMAFANLXOEEGEQNOYSLXTH",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0200",
+   "params": {
+    "lag": 25,
+    "primer": "LUKESUPPERTVOILALIKELIERK",
+    "tableau": "porta"
+   },
+   "plaintext": "IDLEANDRAINYDAYITWASMYFORTUNETOMAKEADISCOVERYOFSOMELITTLEINTERESTPOKINGANDBURROWINGINTOTHEHEAPEDU",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 45952
+   }
+  },
+  {
+   "ciphertext": "GXRQSYJENJKNUDJRSRKMORBXXBMJQCFROXMXEBUFEJBJFYVMNUFXLRTSYZNKQYBZUFBRPQNRBMGUFMOLXVXJFIFNARNAQZZNQ",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0201",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "CALLENDER",
+    "lag": 27,
+    "mode": "VIG",
+    "primer": "AUNOOSESILLINESSBLUNDERSAXI"
+   },
+   "plaintext": "FELLERGITHITPLUMINTHHEADWHENMYREGMENTWASASTANDINATEASEONCTANEVERYBODYYELLEDTOIMHURTJOHNAREYEHHURT",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 90453
+   }
+  },
+  {
+   "ciphertext": "BLJQBBZQAYCWOKVHEILYTWMDAJLHNKOSAYESDHKYGDPOUAWHOFDVYFYOKWOYDZDGFAWFMOTIPFTAHOPOTDLZTLMLTZHDIWCXP",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0202",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "TRILLION",
+    "lag": 31,
+    "mode": "VARB",
+    "primer": "SEMINARVOLITIONTWYMONMOUTHBEGGA"
+   },
+   "plaintext": "THOUGHTHEREWASTHATSINGULAREXPRESSIONWHICHSHEHADSOOFTENREMARKEDINHERBLACKEYESSHECOULDNOTSATISFYHER",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 261559
+   }
+  },
+  {
+   "ciphertext": "FYBBCEXKGKWZXXPHQXTEDQUIVEGMCCSZLVVEJNAFTDSQRGLIAQEOWRQVEPUQXYFIPBPJGESCNVSPDQHDJYXUTHZCIBHVVMILS",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0203",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "SKEPTICISM",
+    "lag": 31,
+    "mode": "VIG",
+    "primer": "PETRUSHKAZULLMRSNOWBANKSINVOKER"
+   },
+   "plaintext": "AWINGEDSTEEDANDHECAREERINGONITMORNINGCAMEANDPEEPEDBLUSHINGTHROUGHTHECURTAINSANDATLASTSUNRISETHREW",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 328046
+   }
+  },
+  {
+   "ciphertext": "ZNRWZDTFUCOUYVROGEGPZJMAOGXXBISTUZXOVJAMNAXMZKVEEOQUZQAANFUQLZMSATZOTCFNYTSTHSNAFKXOPEQWLBNZAFVGY",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0204",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 24,
+    "mode": "VARB",
+    "primer": "CROSSBACKEDGARRENOBLESSE"
+   },
+   "plaintext": "BEFORETHEGRAYMISTSHADBEENTOTALLYOBLITERATEDBYTHESUNRAYSTHEREGIMENTWASMARCHINGINASPREADCOLUMNTHATW",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 134544
+   }
+  },
+  {
+   "ciphertext": "JITPWZMKBTZHSHXNOIRDOPDZNEQYCHXSCXGQESIQXSEISJKSFUFDPVIWETFTKRBHASLZJEXUNLFQFVVWDTVERIKVVZKGOHSLW",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0205",
+   "params": {
+    "alphabet": "PA=KA,CA=KN=AZ",
+    "lag": 29,
+    "mode": "VIG",
+    "primer": "CHOKESIGNINGNOTICEDSLIMSETBUF"
+   },
+   "plaintext": "AROOMATTHEFRONTOFTHEPALACEITWASTHESWEETESTLITTLEROOMINTHEWORLDWITHASOFTCOMFORTABLEBEDTHATHADSHEET",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 72524
+   }
+  },
+  {
+   "ciphertext": "KNGRETRAMROZAPADFVAKFOIUXEVHJIJUBGWRNJEOPJWNGTELILZWMJFJERVHHOPRZWATNNEYTDQJXNOLURANXPRAHZBNBOGIG",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0206",
+   "params": {
+    "alphabet": "KA",
+    "lag": 30,
+    "mode": "VARB",
+    "primer": "SHODMEDYNSHEETWRINKLEDINSPIREF",
+    "shift": 15
+   },
+   "plaintext": "SAMEPIECEANDMATERIALWITHTHEIRRELIGIONHEREITISTRUEWERENONEOFTHEAPPLIANCESWHICHPOPULARMERRIMENTWOUL",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 336012
+   }
+  },
+  {
+   "ciphertext": "LAJEIYJLVEXPOSIJXMLQMPFYDOWMTUVMUYYQLMLICLVZSGLQCTRAJFWWKEYEIUNBONWJXOVATKRKPEVAEOYGJWVJBUITAHCNE",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0207",
+   "params": {
+    "alphabet": "KA",
+    "lag": 36,
+    "mode": "BEAU",
+    "primer": "WMLATERALLYANEURYSMOPARQUETEDMANSFIE"
+   },
+   "plaintext": "SERVICEJUSTTHOSETHREETIMESANSWEREDGLINDASMILINGDOROTHYTHENGAVEHERTHEGOLDENCAPANDTHEWITCHSAIDTOTHE",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 154427
+   }
+  },
+  {
+   "ciphertext": "GLUGAKUWXJXXEESDERUAKNUSHHLRYUOYFMYGYHXCVCASYZAUIWRLCGWHZPZQQPKMJSGMSGKYYINFNMBEBOTSWEAQEJWIBEQFJ",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0208",
+   "params": {
+    "alphabet": "KA",
+    "lag": 21,
+    "mode": "VIG",
+    "primer": "ZYGOMAINDOENIKOLSKIRE"
+   },
+   "plaintext": "HIBBINSTHEGOVERNORSSISTERALSOWITHALAMPWHICHEVENTHUSFAROFFREVEALEDTHEEXPRESSIONOFHERSOURANDDISCONT",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 219178
+   }
+  },
+  {
+   "ciphertext": "OWKFZFLQGJJSVCNNYVEJGTUGWORHKMUYSNKIKNQARIDKZLEAKTUSTZIIAAZIFVTYTIWPSTGYUMQCSFARSXEBCEWMGPQYITCZX",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0209",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 7,
+    "mode": "VARB",
+    "primer": "APTDONE"
+   },
+   "plaintext": "OLDINSPECTORANDTHEWEIGHERSANDGAUGERSWHOSESLUMBERSWEREDISTURBEDBYTHEUNMERCIFULLYLENGTHENEDTRAMPOFM",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 53979
+   }
+  },
+  {
+   "ciphertext": "TDGAWDPIDGUISDOYNRPLHIAIYYHYXLHYHWGDEBHYQFJGQBCDYNWUZLCHPXNXSHETWEOJCIFBCUMNUMTALBSKSAFADOVVMDEGQ",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0210",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 29,
+    "mode": "VIG",
+    "primer": "EDITORIALKUCOLLECTOROPMINNORT"
+   },
+   "plaintext": "PAYHIMHISWAGESDULYBUTTOALLTHESESHADOWYBEINGSSOLONGOURNEARACQUAINTANCESASWELLROGERCHILLINGWORTHASH",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 377435
+   }
+  },
+  {
+   "ciphertext": "QNTPXTLWRMZITQOFEIWRRGQVCYMQBVOGMOYPWSOUOESRAVRJWEXMPMMLULUXMNHEICGNQEVRGUWPRKAGTRAOSYLIYTRKENTZI",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0211",
+   "params": {
+    "lag": 33,
+    "primer": "DARINGREBUILTRUBENFANTSJEWCALCULU",
+    "tableau": "porta"
+   },
+   "plaintext": "CALLEDTHEWINKIESTOHELPHERANDTHEYWALKEDALLTHATDAYANDPARTOFTHENEXTUNTILTHEYCAMETOTHETALLTREEINTHEBR",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 101604
+   }
+  },
+  {
+   "ciphertext": "XXULQEPFIWOGRZACNJCLUAJXVDZCZRLFFWCQUBKKPKHGBTRWPPOQDMTRVKEBBCOFFNUXGAMNPEEHCJJUESILVPJYXOBEMMYFW",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0212",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "CROTCHETY",
+    "lag": 29,
+    "mode": "BEAU",
+    "primer": "ROADSFIERCELYKITSPRIORMORTEMA"
+   },
+   "plaintext": "THISRESULTTHELETTERWASTHESYMBOLOFHERCALLINGSUCHHELPFULNESSWASFOUNDINHERSOMUCHPOWERTODOANDPOWERTOS",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 237150
+   }
+  },
+  {
+   "ciphertext": "OSYIFHTZEROKHBIBFDLUXDPFTHZSVRQEQXGPIHYIWCZTYSNMAIMGOWPCECBPEIYBGRYXBOLMXTPGCYSPTDUBSAVRHDTFAZJDU",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0213",
+   "params": {
+    "alphabet": "KA",
+    "lag": 24,
+    "lag2": 31,
+    "mode": "VARB",
+    "primer": "YETJERKINGSACTSCARIESTTMEMBERSB"
+   },
+   "plaintext": "ALSOWITHTHEAWFULNESSTHATISALWAYSIMPARTEDTOFAMILIAROBJECTSBYANUNACCUSTOMEDLIGHTTHEWOODENHOUSESWITH",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 226416
+   }
+  },
+  {
+   "ciphertext": "ARQJUEAMIQYQVKCINAMNJRVBEWEERPCRLRTIMWBDDTMMSTARNWMCVSVBDRKSENBHGZPDOCIDSGQHUFNXFYTDYBGAKPVLUACNU",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0214",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 28,
+    "mode": "VARB",
+    "primer": "BASEMENTSWAYSOMMESOPINIONSBA",
+    "step": 12
+   },
+   "plaintext": "BRINGINFAMYONYOURSACREDPROFESSIONHATEMPTERMETHINKSTHOUARTTOOLATEANSWEREDTHEMINISTERENCOUNTERINGHI",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 367330
+   }
+  },
+  {
+   "ciphertext": "HRWKUMHKTTAOUEQTYKVBNBTOOPGNGNCAVJKNZWJILGAWIKORAPOTCJNPDPADDOQAMCERAQOOBNZJIPOPFAEYLJDLFVBDDLZRO",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0215",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "STERLETS",
+    "lag": 28,
+    "mode": "VIG",
+    "primer": "BROKERDESIROUSROWHAMILTONCAS"
+   },
+   "plaintext": "ASASPIRITMESSENGERNOLESSTHANANEARTHLYCHILDMIGHTITNOTBEHERERRANDTOSOOTHEAWAYTHESORROWTHATLAYCOLDIN",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 264515
+   }
+  },
+  {
+   "ciphertext": "UXPAKATUDDBJEJXEAALSWGGZWERPTABDUYVDOESIWIRCTXPQPVNKVZTZQTPPSXUXLALYEPIGELJCFWYOTUPKVSAAGWCWUHTOG",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0216",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 21,
+    "mode": "VARB",
+    "primer": "GILLIESODESSATRIESPAL"
+   },
+   "plaintext": "AFALSELIGHTBECOMESASHADOWORINDEEDCEASESTOEXISTTHEONLYTRUTHTHATCONTINUEDTOGIVEMRDIMMESDALEAREALEXI",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 215264
+   }
+  },
+  {
+   "ciphertext": "NWXLYVBRVWCKOKIOVZNKRVGUOPGPLLYUYZOJSFDAQCHYNRIJCJTVJELAONNTKDFFKRGYPLAIVYRMCHICBIAQEOEJHKLYCXVNW",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0217",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 25,
+    "mode": "VIG",
+    "primer": "TEXANSNECROTICPOULTRYOCCA"
+   },
+   "plaintext": "USALLDONTFORGITABOUTTHESOCKSANDTHESHIRTSCHILDANDIVEPUTACUPOFBLACKBERRYJAMWITHYERBUNDLEBECAUSEIKNO",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 7954
+   }
+  },
+  {
+   "ciphertext": "AOFDZQGMHLTPDFOBGEGTKKICJEGWUUOUVJNJBROKKHKWRDFSSEVUYVYZGVVFLLJKFCQLUKVSWTQPJHBJKINLEZMGXAAFMTZAG",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0218",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 11,
+    "mode": "VIG",
+    "primer": "PARTRDAMOSM"
+   },
+   "plaintext": "LOOKINGATTHEPRETTYGARDENSANDWOODSFARBELOWTHEMDOROTHYFOUNDHERSELFRIDINGEASILYBETWEENTWOOFTHEBIGGES",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 107479
+   }
+  },
+  {
+   "ciphertext": "XFOBGFYSDXBOWDNKCMZCTTTCEGPSOEIWOVOARLICGCBVVEPOOAFCOALRVVKOJDNGNAXOAPEFWGUGOWFIPLUUZFVAJMHWEZESX",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0219",
+   "params": {
+    "alphabet": "KA",
+    "lag": 31,
+    "lag2": 38,
+    "mode": "VARB",
+    "primer": "LIKELYCUREZHERKOVPOMPCACKLECHILDBEDFOG"
+   },
+   "plaintext": "IRONTHERECANBENOOUTRAGEMETHINKSAGAINSTOURCOMMONNATUREWHATEVERBETHEDELINQUENCIESOFTHEINDIVIDUALNOO",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 84438
+   }
+  },
+  {
+   "ciphertext": "HKQCVDZFPKKMIKDMZPZAHHBVVEUERHFMYTRGXWVSOHBTJJXABXYIJRGPRLDHYBMOQXKKUFTCIGUFDVWRNGAFEZPDMPOQTVYIV",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0220",
+   "params": {
+    "alphabet": "KA",
+    "lag": 46,
+    "mode": "BEAU",
+    "primer": "LACKBETTAHEXPERTOLDJUICEAUDIENCESCORCHEDCONFLU"
+   },
+   "plaintext": "PAILFROMTHESHELFSHECARRIEDITDOWNTOTHELITTLEBROOKANDFILLEDITWITHCLEARSPARKLINGWATERTOTORANOVERTOTH",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 14456
+   }
+  },
+  {
+   "ciphertext": "YHTLNCLDPMPMMKOZAUQBUFOLXEYZLJJYBYWRYZRZAWCJDPJGYTPKTIIGKUMHUDYTOAYYAVEHQFHBLEKUENRPSZJXEJTWPBFQA",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0221",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 43,
+    "mode": "BEAU",
+    "primer": "GALPROPGITTZFROSTBUSYBODYMRSPASSTRETCHESHAU"
+   },
+   "plaintext": "ITSEEMEDTHENTHATTHEREWASBITTERJUSTICEINTHESPEECHESOFTHEGAUNTANDBRONZEDVETERANSHEVEILEDAGLANCEOFDI",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 174065
+   }
+  },
+  {
+   "ciphertext": "RXRENLVTKUHTMHKBTJRKXBZJBSSXXQDNHALBLLUNYUDVGNPHSCGITEEGWTKWHCEQZJRWLFZLIURVAAKHDGDFRULPBJAXXOOJX",
+   "condition": "plain",
+   "construction": "R01_ctak_in",
+   "id": "R0222",
+   "params": {
+    "alphabet": "KA",
+    "lag": 24,
+    "mode": "VARB",
+    "primer": "TRADESMANALLOWANCEDEUXTU"
+   },
+   "plaintext": "OZBUTWHENYOUWEARGREENSPECTACLESWHYOFCOURSEEVERYTHINGYOUSEELOOKSGREENTOYOUTHEEMERALDCITYWASBUILTAG",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 119154
+   }
+  },
+  {
+   "ciphertext": "SHGLEOWTAJUBOZLAAAAAAAAAIVQMZQWQZTJKCOKUWBQGNXDZPAAXUQCBBGWGCYNDAOJEEGFJKKWKARXYMILAWWSXQQEQAJDNH",
+   "condition": "plain",
+   "construction": "R03_ptak_short",
+   "id": "R0223",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 16,
+    "mode": "VARB",
+    "primer": "BAYINGGROWINGSHE"
+   },
+   "plaintext": "THETRUCKOFCOURSETHETRUCKWASATHOUSANDTIMESBIGGERTHANANYOFTHEMICEWHOWERETODRAWITBUTWHENALLTHEMICEHA",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 60922
+   }
+  },
+  {
+   "ciphertext": "KONGGCNGNBTWZIWJKELFSNTJCYRGIBOSQINZICHZNGLGUYKVQCGHUECQOTDFJLRYUKNJJOUEMPWCYKNBRIYPOUNZIYWFXKPCN",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0224",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 19,
+    "mode": "VIG",
+    "primer": "MATTANNOUNCESULLENL"
+   },
+   "plaintext": "YOUNGPASTORSHOLYGRAVEANDALLTHISTIMEPERCHANCEWHENPOORMRDIMMESDALEWASTHINKINGOFHISGRAVEHEQUESTIONED",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 210492
+   }
+  },
+  {
+   "ciphertext": "YITSNBYSUWKEDABYQXTTQMWLUBRSFHDLHBBRJIXPQEZTLFTLQFXYKFSYRAKDIIZLSJZLPJAYBTMLUHSPBPDJGDSSUNLRBYXLM",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0225",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 20,
+    "mode": "VIG",
+    "primer": "RECOUNTEDSDAWAYGWIEF"
+   },
+   "plaintext": "HERETOFOREHEHADSUPPOSEDTHATALLTHEBATTLEWASDIRECTLYUNDERHISNOSEASHEGAZEDAROUNDHIMTHEYOUTHFELTAFLAS",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 56526
+   }
+  },
+  {
+   "ciphertext": "WPVJWMOGYHRKMCENDUGUNIWNLCXRLFNGCAXWGENTHVUJNGWWNHIWHOTNNQLYOAOSJOZACXPZKBVFLXHRMHDHABERUNWBCMZXX",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0226",
+   "params": {
+    "lag": 31,
+    "primer": "SLAINESPOFFICIALLOOKSMICHIGANRA",
+    "tableau": "porta"
+   },
+   "plaintext": "AKINDOFNEWCONTRIVANCEOFMOTHERNATUREINTHESHAPEOFMANWHOMAGEANDINFIRMITYHADNOBUSINESSTOTOUCHHISVOICE",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 26048
+   }
+  },
+  {
+   "ciphertext": "JDLMZUMTQWHYACLYDDMZUHTIMIRFPTDILCHRSBKYYWXXRCNDGKWFKCHNGWEBGOPLESRMSXNHHENGAETWXFVPRMDDBHEALXORV",
+   "condition": "plain",
+   "construction": "R06_ptak_mixed",
+   "id": "R0227",
+   "params": {
+    "alphabet": "PA=AZ,CA=KN=KA",
+    "lag": 25,
+    "mode": "BEAU",
+    "primer": "FLOPPYMAKERSBACCHUSGOMACA"
+   },
+   "plaintext": "WHOLEHADGONEBYSHELOOKEDUPINTOHESTERSFACEMOTHERSAIDSHEWASTHATTHESAMEMINISTERTHATKISSEDMEBYTHEBROOK",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 349343
+   }
+  },
+  {
+   "ciphertext": "VGNQLBBMQNPXWABPQUNATJWDBKGYYZBYEGZJEDWYYZHQZZQCCNZCOXHIYTPWSWUSDYLPDWTAMSHAJPBMPHFCXDBXKEYBUKQPC",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0228",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 27,
+    "lag2": 36,
+    "mode": "BEAU",
+    "primer": "WOGUEIFPETLEANEDHIGHROADSSTERNUMAUTU"
+   },
+   "plaintext": "BITETHEDOGWHENDOROTHYFEARINGTOTOWOULDBEKILLEDANDHEEDLESSOFDANGERRUSHEDFORWARDANDSLAPPEDTHELIONUPO",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 37185
+   }
+  },
+  {
+   "ciphertext": "SOYLWLMBIMNKLJBOYUZVCUFXIAVJBYHQRGMFXFEONYZPUZMAJSPHTEEJFXCWJQVPYRLPGUHDHRYRCABZJVQAJTVHVPGYSKHAE",
+   "condition": "plain",
+   "construction": "R08_ptak_prog",
+   "id": "R0229",
+   "params": {
+    "alphabet": "KA",
+    "lag": 33,
+    "mode": "BEAU",
+    "primer": "EXGITCARTESTOREFOSKYSCRAPEDRECIPI",
+    "step": 10
+   },
+   "plaintext": "ONEXAMININGTHEPAPERSWHICHTHEPARCHMENTCOMMISSIONSERVEDTOENVELOPIFOUNDMORETRACESOFMRPUESMENTALPARTA",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 47535
+   }
+  },
+  {
+   "ciphertext": "NAUDBTYUMUPOUZUTLKTPKJZTAHNLBOMYLJMXNXTFTLEWVKJIYLOPWTHICXNFDKULGABHEUYGGKAFHAHKKWVNACLHITAOGKWVJ",
+   "condition": "plain",
+   "construction": "R05_ptak_word",
+   "id": "R0230",
+   "params": {
+    "alphabet": "WORD",
+    "alphabet_word": "REFERRING",
+    "lag": 30,
+    "mode": "VIG",
+    "primer": "WARCURRENTSITDERIDEBALTERRORNA"
+   },
+   "plaintext": "CRUELTYTHEYKEPTTHISDAYASAHOLIDAYTHENANDEVERAFTERANDSPENTTHETIMEINFEASTINGANDDANCINGIFOURFRIENDSTH",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 99378
+   }
+  },
+  {
+   "ciphertext": "HDNKDQDJYTHMDLULXJFFMGDYYZGRQKEUSYTFSRUOKMHHGGCKQIABRTBDJPKKITBGCYDPEEWWZLDGRRVOVHDOAZYBPVVWVAMHA",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0231",
+   "params": {
+    "alphabet": "KA",
+    "lag": 36,
+    "mode": "BEAU",
+    "primer": "TINELHOUSEMAIDAMPBOWINGCODHABEUSFLOW"
+   },
+   "plaintext": "JOKEAQUOTATIONFROMNEWSPAPERSHEDESIREDTOSAYALLQUIETONTHERAPPAHANNOCKBUTTHEGUNSREFUSEDTOPERMITEVENA",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 133719
+   }
+  },
+  {
+   "ciphertext": "AEQWPWCQGVGOTCVGHQOIDSHUWSRVXVUGHJFCWIDWZRPZYYJERSAFCNJRHBLFLCMJFFRYHXRMKJLNSBTDWZBUSXYLZCCIKIMFS",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0232",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 30,
+    "mode": "VIG",
+    "primer": "TENDISPOSINGGIRDOCCASIONSRANKS",
+    "shift": 2
+   },
+   "plaintext": "HADTHENCONTINUEDTOMILKTHEBRINDLECOWWHENHEHADSTOODINTHEDOORWAYWITHHISSOLDIERSCLOTHESONHISBACKANDWI",
+   "source": {
+    "doc": "The-Red-Badge-of-Courage_73.73",
+    "form": "U",
+    "start": 6211
+   }
+  },
+  {
+   "ciphertext": "RABASTSDUTTYGFWMXPPMDIPXIZKVFDULENWOCLDCSLUDCRTBTQSDJPNQQSSQLYDMAJBXQRSJOZWMMWIPCRXMUYVYKRVELGTKL",
+   "condition": "plain",
+   "construction": "R09_ptak_twolag",
+   "id": "R0233",
+   "params": {
+    "alphabet": "KA",
+    "lag": 28,
+    "lag2": 31,
+    "mode": "VIG",
+    "primer": "SHAVINGSSELLERLEAFLETEMOTIONALA"
+   },
+   "plaintext": "UNRELENTINGEYESALLFASTENEDUPONHERANDCONCENTRATEDATHERBOSOMITWASALMOSTINTOLERABLETOBEBORNEOFANIMPU",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 86580
+   }
+  },
+  {
+   "ciphertext": "ITRNEYHMEQBYTNYLCIKUEIVZBTKHISMQNWPTSNDLDNRWDJFVYDWFEXZKMHAAVRWKEAABFVTKYUBTPHCAVTXZHPXFNYAUVQSJZ",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0234",
+   "params": {
+    "lag": 33,
+    "primer": "DEXTEROUSHIDEURGENTBOXCRUCIALFOSS",
+    "tableau": "porta"
+   },
+   "plaintext": "WEGETDOWNASKEDDOROTHYTHEYFOUNDTHELADDERSOHEAVYTHEYCOULDNOTPULLITUPSOTHESCARECROWFELLOFFTHEWALLAND",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 141602
+   }
+  },
+  {
+   "ciphertext": "ZOJLIBZSIEOCOLMQLMHOOGYLBMHPYRSCNEUWHXMWLKCFJMOWTIBLGTZKRPSILGDTTIOJPGUTNGWXTRKFHEKWXLWBAANYRBUEP",
+   "condition": "plain",
+   "construction": "R10_ptak_porta",
+   "id": "R0235",
+   "params": {
+    "lag": 30,
+    "primer": "SUNGSLACKENIMPOSTMYODAWBARNSTN",
+    "tableau": "porta"
+   },
+   "plaintext": "DEPORTMENTITISTHUSTHATAYOUNGCLERGYMANISAPTTOSPEAKYOUTHFULMENNOTHAVINGTAKENADEEPROOTGIVEUPTHEIRHOL",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 179738
+   }
+  },
+  {
+   "ciphertext": "OPLVPQGZTEGVWZHRJHGXBNDLCHPCIOADYGVFXIVGYHCRAAGMEJWFRXPMKJUEFNKHLCOFCUQIIVBSFFYKGJZYTXGQFCCAQDAJR",
+   "condition": "plain",
+   "construction": "R02_ctak_out",
+   "id": "R0236",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 22,
+    "mode": "VARB",
+    "primer": "MYSTERYSTAFFRDAXCROWSR"
+   },
+   "plaintext": "ANDOTHERMELANCHOLYUTTERANCESONTHEBREEZENEEDEDLITTLETRANSFORMATIONTOFIGUREASPURITANELDERSTHEUGLIES",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 140925
+   }
+  },
+  {
+   "ciphertext": "RPXIIWJSFNKBQBTCLFENTKTCPHMEFLDHUFJBNZMZIEEILQYKDZPZBQSSTRKUKJEFZFJJLBIFGMWVKNXVBWJVSJQTZLPEVIUHY",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0237",
+   "params": {
+    "alphabet": "KA",
+    "lag": 45,
+    "mode": "VIG",
+    "primer": "TIGHTLYUPHOLDINGSETSWEEPMDACREOUHIRISHBADMETI"
+   },
+   "plaintext": "WHERESHECOULDNEVERAGAINSETEYESONAWINGEDMONKEYWHICHWEWEREGLADTODOFORWEWEREALLAFRAIDOFHERTHISWASALL",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 110784
+   }
+  },
+  {
+   "ciphertext": "PTLANKHWKDLWGCHIBNVRTSOAGGNZQEOUPYRGILBBPNBHAMYJCEBLONQHDUGMZBLOVFZMMQPLOIRPSRYEGRZZIKNTBRYIAKEMM",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0238",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 26,
+    "mode": "VARB",
+    "primer": "NOTEEXHAUSTVULVADAYCOMPANY",
+    "shift": 25
+   },
+   "plaintext": "CHEERHOWEVERANCIENTTHEDATEOFTHEACTUALBANQUETSEEMEDTOBRINGTHESAVOUROFPIGORTURKEYUNDERONESVERYNOSTR",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 29096
+   }
+  },
+  {
+   "ciphertext": "OOGXHXBBZNPUEFQGSCIVDPMIWCKNEMEYWSXZDTETVDVACUHBZFMIZUVHFYIRQUMQRHYEETTXFLKADXFWWOIRSHIAACETQKHXU",
+   "condition": "plain",
+   "construction": "R07_ptak_shift",
+   "id": "R0239",
+   "params": {
+    "alphabet": "AZ",
+    "lag": 26,
+    "mode": "VIG",
+    "primer": "DATRETAILINGRAIDOPGRAVIDFO",
+    "shift": 13
+   },
+   "plaintext": "LONGDEBTOFCONFIDENCEDUEFROMMETOHIMWHOSEBANEANDRUINIHAVEBEENSHALLATLENGTHBEPAIDSOFARASCONCERNSTHEO",
+   "source": {
+    "doc": "The-Scarlet-Letter_33.33",
+    "form": "U",
+    "start": 254306
+   }
+  },
+  {
+   "ciphertext": "AHVUFODYVPHKTFCPVRWKDQQNVVWSMDQHUPZKWBSPQMZEYOXTAQGWVUAHQNMGVJVWZKJKLPNCWFUKKXWWKSGNWLVZDGAMZPUVY",
+   "condition": "plain",
+   "construction": "R04_ptak_long",
+   "id": "R0240",
+   "params": {
+    "alphabet": "KA",
+    "lag": 39,
+    "mode": "BEAU",
+    "primer": "ENZYMEOUSHININGLYSEEARENASCENARIOATTEND"
+   },
+   "plaintext": "TOPASSUNDERNEATHSOHEWALKEDFORWARDTOTHETREEBUTJUSTASHECAMEUNDERTHEFIRSTBRANCHESTHEYBENTDOWNANDTWIN",
+   "source": {
+    "doc": "The-Wonderful-Wizard-of-Oz_55.55",
+    "form": "U",
+    "start": 137733
+   }
+  }
+ ]
+}

@@ -1,0 +1,6489 @@
+{
+ "schema": "p37-lagscope-v1",
+ "seed": "P37_DEV_SEED_LAGSCOPE",
+ "reps": 16,
+ "summary": [
+  {
+   "lag": 1,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 2,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 3,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 4,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 5,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 6,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 7,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 8,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 9,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 10,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 11,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 12,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 13,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 14,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 15,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 16,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 17,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 18,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 19,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 20,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 21,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 22,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 23,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 24,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 25,
+   "n": 16,
+   "exact": 15,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 26,
+   "n": 16,
+   "exact": 16,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 27,
+   "n": 16,
+   "exact": 12,
+   "above": 1,
+   "median_letters": 97
+  },
+  {
+   "lag": 28,
+   "n": 16,
+   "exact": 15,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 29,
+   "n": 16,
+   "exact": 15,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 30,
+   "n": 16,
+   "exact": 15,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 31,
+   "n": 16,
+   "exact": 13,
+   "above": 1,
+   "median_letters": 97
+  },
+  {
+   "lag": 32,
+   "n": 16,
+   "exact": 12,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 33,
+   "n": 16,
+   "exact": 13,
+   "above": 0,
+   "median_letters": 97
+  },
+  {
+   "lag": 34,
+   "n": 16,
+   "exact": 13,
+   "above": 1,
+   "median_letters": 97
+  },
+  {
+   "lag": 35,
+   "n": 16,
+   "exact": 8,
+   "above": 3,
+   "median_letters": 97
+  },
+  {
+   "lag": 36,
+   "n": 16,
+   "exact": 7,
+   "above": 4,
+   "median_letters": 95
+  },
+  {
+   "lag": 37,
+   "n": 16,
+   "exact": 9,
+   "above": 3,
+   "median_letters": 97
+  },
+  {
+   "lag": 38,
+   "n": 16,
+   "exact": 10,
+   "above": 1,
+   "median_letters": 97
+  },
+  {
+   "lag": 39,
+   "n": 16,
+   "exact": 8,
+   "above": 2,
+   "median_letters": 97
+  },
+  {
+   "lag": 40,
+   "n": 16,
+   "exact": 9,
+   "above": 2,
+   "median_letters": 97
+  },
+  {
+   "lag": 41,
+   "n": 16,
+   "exact": 5,
+   "above": 4,
+   "median_letters": 93
+  },
+  {
+   "lag": 42,
+   "n": 16,
+   "exact": 8,
+   "above": 3,
+   "median_letters": 97
+  },
+  {
+   "lag": 43,
+   "n": 16,
+   "exact": 9,
+   "above": 4,
+   "median_letters": 97
+  },
+  {
+   "lag": 44,
+   "n": 16,
+   "exact": 8,
+   "above": 2,
+   "median_letters": 97
+  },
+  {
+   "lag": 45,
+   "n": 16,
+   "exact": 7,
+   "above": 3,
+   "median_letters": 94
+  },
+  {
+   "lag": 46,
+   "n": 16,
+   "exact": 5,
+   "above": 5,
+   "median_letters": 89
+  },
+  {
+   "lag": 47,
+   "n": 16,
+   "exact": 8,
+   "above": 4,
+   "median_letters": 97
+  },
+  {
+   "lag": 48,
+   "n": 16,
+   "exact": 2,
+   "above": 6,
+   "median_letters": 78
+  }
+ ],
+ "rows": [
+  {
+   "lag": 1,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 1,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 1,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 1,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 1,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 1,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 1,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 1,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 1,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 1,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 1,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 1,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 1,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 1,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 1,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 1,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 2,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 2,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 2,
+   "rep": 2,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 2,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 2,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 2,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 2,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 2,
+   "rep": 7,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 2,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 2,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 2,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 2,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 2,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 2,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 2,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 2,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 3,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 3,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 3,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 3,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 3,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 3,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 3,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 3,
+   "rep": 7,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 3,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 3,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 3,
+   "rep": 10,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 3,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 3,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 3,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 3,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 3,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 4,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 4,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 4,
+   "rep": 2,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 4,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 4,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 4,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 4,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 4,
+   "rep": 7,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 4,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 4,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 4,
+   "rep": 10,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 4,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 4,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 4,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 4,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 4,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 5,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 5,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 5,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 5,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 5,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 5,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 5,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 5,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 5,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 5,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 5,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 5,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 5,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 5,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 5,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 5,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 6,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 6,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 6,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 6,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 6,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 6,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 6,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 6,
+   "rep": 7,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 6,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 6,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 6,
+   "rep": 10,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 6,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 6,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 6,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 6,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 6,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 7,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 7,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 7,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 7,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 7,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 7,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 7,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 7,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 7,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 7,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 7,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 7,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 7,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 7,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 7,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 7,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 8,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 8,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 8,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 8,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 8,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 8,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 8,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 8,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 8,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 8,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 8,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 8,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 8,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 8,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 8,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 8,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 9,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 9,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 9,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 9,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 9,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 9,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 9,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 9,
+   "rep": 7,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 9,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 9,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 9,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 9,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 9,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 9,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 9,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 9,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 10,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 10,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 10,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 10,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 10,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 10,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 10,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 10,
+   "rep": 7,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 10,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 10,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 10,
+   "rep": 10,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 10,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 10,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 10,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 10,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 10,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 11,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 11,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 11,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 11,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 11,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 11,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 11,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 11,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 11,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 11,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 11,
+   "rep": 10,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 11,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 11,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 11,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 11,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 11,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 12,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 12,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 12,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 12,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 12,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 12,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 12,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 12,
+   "rep": 7,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 12,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 12,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 12,
+   "rep": 10,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 12,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 12,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 12,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 12,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 12,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 13,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 13,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 13,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 13,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 13,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 13,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 13,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 13,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 13,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 13,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 13,
+   "rep": 10,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 13,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 13,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 13,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 13,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 13,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 14,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 14,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 14,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 14,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 14,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 14,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 14,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 14,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 14,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 14,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 14,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 14,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 14,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 14,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 14,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 14,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 15,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 15,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 15,
+   "rep": 2,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 15,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 15,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 15,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 15,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 15,
+   "rep": 7,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 15,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 15,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 15,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 15,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 15,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 15,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 15,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 15,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 16,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 16,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 16,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 16,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 16,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 16,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 16,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 16,
+   "rep": 7,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 16,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 16,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 16,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 16,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 16,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 16,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 16,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 16,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 17,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 17,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 17,
+   "rep": 2,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 17,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 17,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 17,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 17,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 17,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 17,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 17,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 17,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 17,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 17,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 17,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 17,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 17,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 18,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 18,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 18,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 18,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 18,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 18,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 18,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 18,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 18,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 18,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 18,
+   "rep": 10,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 18,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 18,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 18,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 18,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 18,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 19,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 19,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 19,
+   "rep": 2,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 19,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 19,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 19,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 19,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 19,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 19,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 19,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 19,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 19,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 19,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 19,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 19,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 19,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 20,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 20,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 20,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 20,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 20,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 20,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 20,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 20,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 20,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 20,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 20,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 20,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 20,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 20,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 20,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 20,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 21,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 21,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 21,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 21,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 21,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 21,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 21,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 21,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 21,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 21,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 21,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 21,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 21,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 21,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 21,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 21,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 22,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 22,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 22,
+   "rep": 2,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 22,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 22,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 22,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 22,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 22,
+   "rep": 7,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 22,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 22,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 22,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 22,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 22,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 22,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 22,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 22,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 23,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 23,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 23,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 23,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 23,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 23,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 23,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 23,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 23,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 23,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 23,
+   "rep": 10,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 23,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 23,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 23,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 23,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 23,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 24,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 24,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 24,
+   "rep": 2,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 24,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 24,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 24,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 24,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 24,
+   "rep": 7,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 24,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 24,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 24,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 24,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 24,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 24,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 24,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 24,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 25,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 25,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 25,
+   "rep": 2,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 25,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 25,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 25,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 25,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 25,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 25,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 25,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 25,
+   "rep": 10,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 90,
+   "above": false
+  },
+  {
+   "lag": 25,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 25,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 25,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 25,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 25,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 26,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 26,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 26,
+   "rep": 2,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 26,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 26,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 26,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 26,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 26,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 26,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 26,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 26,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 26,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 26,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 26,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 26,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 26,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 27,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 27,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 27,
+   "rep": 2,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 27,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 27,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 27,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 82,
+   "above": false
+  },
+  {
+   "lag": 27,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 27,
+   "rep": 7,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 84,
+   "above": false
+  },
+  {
+   "lag": 27,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 27,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 27,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 94,
+   "above": true
+  },
+  {
+   "lag": 27,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 27,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 27,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 81,
+   "above": false
+  },
+  {
+   "lag": 27,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 27,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 28,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 28,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 28,
+   "rep": 2,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 28,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 28,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 28,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 28,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 28,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 28,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 28,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 28,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 28,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 28,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 28,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 28,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 28,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 85,
+   "above": false
+  },
+  {
+   "lag": 29,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 29,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 29,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 29,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 29,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 29,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 29,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 29,
+   "rep": 7,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 29,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 29,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 29,
+   "rep": 10,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 29,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 29,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 29,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 89,
+   "above": false
+  },
+  {
+   "lag": 29,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 29,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 30,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 30,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 30,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 30,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 30,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 30,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 30,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 30,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 30,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 30,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 30,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 91,
+   "above": false
+  },
+  {
+   "lag": 30,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 30,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 30,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 30,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 30,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 31,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 31,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 31,
+   "rep": 2,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 31,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 93,
+   "above": true
+  },
+  {
+   "lag": 31,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 31,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 82,
+   "above": false
+  },
+  {
+   "lag": 31,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 31,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 31,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 31,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 31,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 86,
+   "above": false
+  },
+  {
+   "lag": 31,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 31,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 31,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 31,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 31,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 32,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 87,
+   "above": false
+  },
+  {
+   "lag": 32,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 32,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 32,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 32,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 32,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 82,
+   "above": false
+  },
+  {
+   "lag": 32,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 87,
+   "above": false
+  },
+  {
+   "lag": 32,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 32,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 32,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 32,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 88,
+   "above": false
+  },
+  {
+   "lag": 32,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 32,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 32,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 32,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 32,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 33,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 33,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 33,
+   "rep": 2,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 33,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 33,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 33,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 90,
+   "above": false
+  },
+  {
+   "lag": 33,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 91,
+   "above": false
+  },
+  {
+   "lag": 33,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 33,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 33,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 33,
+   "rep": 10,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 33,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 33,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 76,
+   "above": false
+  },
+  {
+   "lag": 33,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 33,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 33,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 34,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 34,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 34,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 34,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 92,
+   "above": false
+  },
+  {
+   "lag": 34,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 34,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 34,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 34,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 90,
+   "above": true
+  },
+  {
+   "lag": 34,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 34,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 34,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 34,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 34,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 81,
+   "above": false
+  },
+  {
+   "lag": 34,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 34,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 34,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 35,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 35,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 35,
+   "rep": 2,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 91,
+   "above": false
+  },
+  {
+   "lag": 35,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 83,
+   "above": false
+  },
+  {
+   "lag": 35,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 35,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 90,
+   "above": true
+  },
+  {
+   "lag": 35,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 93,
+   "above": true
+  },
+  {
+   "lag": 35,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 35,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 89,
+   "above": true
+  },
+  {
+   "lag": 35,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 82,
+   "above": false
+  },
+  {
+   "lag": 35,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 91,
+   "above": false
+  },
+  {
+   "lag": 35,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 35,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 56,
+   "above": false
+  },
+  {
+   "lag": 35,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 35,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 35,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 36,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 75,
+   "above": true
+  },
+  {
+   "lag": 36,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 76,
+   "above": false
+  },
+  {
+   "lag": 36,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 93,
+   "above": true
+  },
+  {
+   "lag": 36,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 36,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 36,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 85,
+   "above": false
+  },
+  {
+   "lag": 36,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 77,
+   "above": false
+  },
+  {
+   "lag": 36,
+   "rep": 7,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 81,
+   "above": false
+  },
+  {
+   "lag": 36,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 72,
+   "above": true
+  },
+  {
+   "lag": 36,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 36,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 36,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 36,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 88,
+   "above": false
+  },
+  {
+   "lag": 36,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 95,
+   "above": true
+  },
+  {
+   "lag": 36,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 36,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 37,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 88,
+   "above": false
+  },
+  {
+   "lag": 37,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 68,
+   "above": false
+  },
+  {
+   "lag": 37,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 37,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 37,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 85,
+   "above": true
+  },
+  {
+   "lag": 37,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 37,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 95,
+   "above": true
+  },
+  {
+   "lag": 37,
+   "rep": 7,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 37,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 37,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 37,
+   "rep": 10,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 89,
+   "above": false
+  },
+  {
+   "lag": 37,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 87,
+   "above": false
+  },
+  {
+   "lag": 37,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 37,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 83,
+   "above": true
+  },
+  {
+   "lag": 37,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 37,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 38,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 38,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 79,
+   "above": false
+  },
+  {
+   "lag": 38,
+   "rep": 2,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 85,
+   "above": false
+  },
+  {
+   "lag": 38,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 90,
+   "above": false
+  },
+  {
+   "lag": 38,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 38,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 86,
+   "above": false
+  },
+  {
+   "lag": 38,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 38,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 38,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 38,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 87,
+   "above": true
+  },
+  {
+   "lag": 38,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 38,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 38,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 38,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 38,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 92,
+   "above": false
+  },
+  {
+   "lag": 38,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 39,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 89,
+   "above": false
+  },
+  {
+   "lag": 39,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 39,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 91,
+   "above": false
+  },
+  {
+   "lag": 39,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 39,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 74,
+   "above": false
+  },
+  {
+   "lag": 39,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 39,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 85,
+   "above": false
+  },
+  {
+   "lag": 39,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 39,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 79,
+   "above": false
+  },
+  {
+   "lag": 39,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 39,
+   "rep": 10,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 39,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 39,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 39,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 87,
+   "above": true
+  },
+  {
+   "lag": 39,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 95,
+   "above": true
+  },
+  {
+   "lag": 39,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 80,
+   "above": false
+  },
+  {
+   "lag": 40,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 71,
+   "above": false
+  },
+  {
+   "lag": 40,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 40,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 40,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 91,
+   "above": false
+  },
+  {
+   "lag": 40,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 40,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 40,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 85,
+   "above": false
+  },
+  {
+   "lag": 40,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 85,
+   "above": false
+  },
+  {
+   "lag": 40,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 40,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 40,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 40,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 40,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 87,
+   "above": true
+  },
+  {
+   "lag": 40,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 81,
+   "above": true
+  },
+  {
+   "lag": 40,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 40,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 87,
+   "above": false
+  },
+  {
+   "lag": 41,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 66,
+   "above": false
+  },
+  {
+   "lag": 41,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 43,
+   "above": false
+  },
+  {
+   "lag": 41,
+   "rep": 2,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 82,
+   "above": false
+  },
+  {
+   "lag": 41,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 77,
+   "above": false
+  },
+  {
+   "lag": 41,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 41,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 89,
+   "above": true
+  },
+  {
+   "lag": 41,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 93,
+   "above": true
+  },
+  {
+   "lag": 41,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 41,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 85,
+   "above": true
+  },
+  {
+   "lag": 41,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 93,
+   "above": true
+  },
+  {
+   "lag": 41,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 93,
+   "above": false
+  },
+  {
+   "lag": 41,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 79,
+   "above": false
+  },
+  {
+   "lag": 41,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 41,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 41,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 41,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 59,
+   "above": false
+  },
+  {
+   "lag": 42,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 93,
+   "above": true
+  },
+  {
+   "lag": 42,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 42,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 42,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 42,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 89,
+   "above": false
+  },
+  {
+   "lag": 42,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 42,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 91,
+   "above": false
+  },
+  {
+   "lag": 42,
+   "rep": 7,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 42,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 93,
+   "above": true
+  },
+  {
+   "lag": 42,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 42,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 42,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 91,
+   "above": false
+  },
+  {
+   "lag": 42,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 42,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 87,
+   "above": false
+  },
+  {
+   "lag": 42,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 91,
+   "above": false
+  },
+  {
+   "lag": 42,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 95,
+   "above": true
+  },
+  {
+   "lag": 43,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 43,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 84,
+   "above": false
+  },
+  {
+   "lag": 43,
+   "rep": 2,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 43,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 95,
+   "above": true
+  },
+  {
+   "lag": 43,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 85,
+   "above": true
+  },
+  {
+   "lag": 43,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 43,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 43,
+   "rep": 7,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 43,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 79,
+   "above": false
+  },
+  {
+   "lag": 43,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 43,
+   "rep": 10,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 43,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 78,
+   "above": false
+  },
+  {
+   "lag": 43,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 91,
+   "above": true
+  },
+  {
+   "lag": 43,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 82,
+   "above": true
+  },
+  {
+   "lag": 43,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 43,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 44,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 44,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 44,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 92,
+   "above": false
+  },
+  {
+   "lag": 44,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 44,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 44,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 87,
+   "above": false
+  },
+  {
+   "lag": 44,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 77,
+   "above": false
+  },
+  {
+   "lag": 44,
+   "rep": 7,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 44,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 88,
+   "above": true
+  },
+  {
+   "lag": 44,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 93,
+   "above": false
+  },
+  {
+   "lag": 44,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 44,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 44,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 92,
+   "above": false
+  },
+  {
+   "lag": 44,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 95,
+   "above": true
+  },
+  {
+   "lag": 44,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 44,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 89,
+   "above": false
+  },
+  {
+   "lag": 45,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 89,
+   "above": false
+  },
+  {
+   "lag": 45,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 86,
+   "above": false
+  },
+  {
+   "lag": 45,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 45,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 45,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 76,
+   "above": false
+  },
+  {
+   "lag": 45,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 94,
+   "above": true
+  },
+  {
+   "lag": 45,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 45,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 69,
+   "above": false
+  },
+  {
+   "lag": 45,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 63,
+   "above": false
+  },
+  {
+   "lag": 45,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 45,
+   "rep": 10,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 89,
+   "above": false
+  },
+  {
+   "lag": 45,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 91,
+   "above": true
+  },
+  {
+   "lag": 45,
+   "rep": 12,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 45,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 45,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 91,
+   "above": true
+  },
+  {
+   "lag": 45,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 46,
+   "rep": 0,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 46,
+   "rep": 1,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 85,
+   "above": true
+  },
+  {
+   "lag": 46,
+   "rep": 2,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 85,
+   "above": false
+  },
+  {
+   "lag": 46,
+   "rep": 3,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 46,
+   "rep": 4,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 46,
+   "rep": 5,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 46,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 81,
+   "above": false
+  },
+  {
+   "lag": 46,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 66,
+   "above": false
+  },
+  {
+   "lag": 46,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 95,
+   "above": true
+  },
+  {
+   "lag": 46,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 46,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 73,
+   "above": true
+  },
+  {
+   "lag": 46,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 89,
+   "above": true
+  },
+  {
+   "lag": 46,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 83,
+   "above": true
+  },
+  {
+   "lag": 46,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 91,
+   "above": false
+  },
+  {
+   "lag": 46,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 88,
+   "above": false
+  },
+  {
+   "lag": 46,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 88,
+   "above": false
+  },
+  {
+   "lag": 47,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 91,
+   "above": true
+  },
+  {
+   "lag": 47,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 47,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 47,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 84,
+   "above": false
+  },
+  {
+   "lag": 47,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 83,
+   "above": true
+  },
+  {
+   "lag": 47,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 65,
+   "above": true
+  },
+  {
+   "lag": 47,
+   "rep": 6,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 47,
+   "rep": 7,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 47,
+   "rep": 8,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 47,
+   "rep": 9,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 85,
+   "above": false
+  },
+  {
+   "lag": 47,
+   "rep": 10,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 47,
+   "rep": 11,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 82,
+   "above": false
+  },
+  {
+   "lag": 47,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 47,
+   "rep": 13,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 74,
+   "above": false
+  },
+  {
+   "lag": 47,
+   "rep": 14,
+   "alphabet": "AZ",
+   "mode": "BEAU",
+   "letters": 56,
+   "above": true
+  },
+  {
+   "lag": 47,
+   "rep": 15,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 48,
+   "rep": 0,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 85,
+   "above": false
+  },
+  {
+   "lag": 48,
+   "rep": 1,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 74,
+   "above": true
+  },
+  {
+   "lag": 48,
+   "rep": 2,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 48,
+   "rep": 3,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 81,
+   "above": false
+  },
+  {
+   "lag": 48,
+   "rep": 4,
+   "alphabet": "AZ",
+   "mode": "VARB",
+   "letters": 70,
+   "above": true
+  },
+  {
+   "lag": 48,
+   "rep": 5,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 84,
+   "above": false
+  },
+  {
+   "lag": 48,
+   "rep": 6,
+   "alphabet": "KA",
+   "mode": "VIG",
+   "letters": 73,
+   "above": true
+  },
+  {
+   "lag": 48,
+   "rep": 7,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 48,
+   "above": true
+  },
+  {
+   "lag": 48,
+   "rep": 8,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 79,
+   "above": false
+  },
+  {
+   "lag": 48,
+   "rep": 9,
+   "alphabet": "AZ",
+   "mode": "VIG",
+   "letters": 84,
+   "above": false
+  },
+  {
+   "lag": 48,
+   "rep": 10,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 97,
+   "above": false
+  },
+  {
+   "lag": 48,
+   "rep": 11,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 73,
+   "above": false
+  },
+  {
+   "lag": 48,
+   "rep": 12,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 78,
+   "above": false
+  },
+  {
+   "lag": 48,
+   "rep": 13,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 72,
+   "above": false
+  },
+  {
+   "lag": 48,
+   "rep": 14,
+   "alphabet": "KA",
+   "mode": "BEAU",
+   "letters": 73,
+   "above": true
+  },
+  {
+   "lag": 48,
+   "rep": 15,
+   "alphabet": "KA",
+   "mode": "VARB",
+   "letters": 45,
+   "above": true
+  }
+ ]
+}

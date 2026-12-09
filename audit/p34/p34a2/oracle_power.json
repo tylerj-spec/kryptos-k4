@@ -1,0 +1,17 @@
+{
+ "24": {
+  "detect_at_null95": 0.37,
+  "median_llr_o3": 0.8281018520236453,
+  "median_llr_null": -0.7652237720469924
+ },
+ "28": {
+  "detect_at_null95": 0.27,
+  "median_llr_o3": 0.5438687951165432,
+  "median_llr_null": -0.5027137222567561
+ },
+ "33": {
+  "detect_at_null95": 0.35,
+  "median_llr_o3": 0.457868404526359,
+  "median_llr_null": -0.538408503585222
+ }
+}
