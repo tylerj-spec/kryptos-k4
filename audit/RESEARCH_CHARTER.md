@@ -521,6 +521,36 @@ undefined claim that all hand-plausible constructions have been excluded.
   - R95's lost primary outputs and its unused same-model verifier are no longer required.
   - Next is the §6.3 conditional-recovery work order, separately specified. No K4 run is authorized.
   - See `audit/reviews/R95_CLOSEOUT.md`.
+- [x] **D-8. Standing K4-run authorization (9 December 2026, additive).**
+  - Tyler: "You are always authorized a k4 run if we have a valid experiment set up that meets the overall intent
+    of the plan to solve k4".
+  - **Effect:** Tyler's sign-off is no longer a separate gate. Claude Code starts a K4 run without asking once the
+    experiment is valid. This replaces "Tyler's authorisation" wherever a queue item or review lists it as a
+    condition. It replaces nothing else.
+  - **Valid means all of the following hold before any K4 computation:**
+    1. **G0:** a written scope review, and the round labelled BLIND or CRIB_ASSISTED. If any part of the search scope
+       was chosen with crib-assisted results in view, that is disclosed and the round is labelled **exploratory**
+       (7 Dec review, P35 ground 2).
+    2. **G1:** preregistration and QA manifest merged on `main` before K4. They fix the decision rules, compute
+       limits and the single post-freeze comparison with the published letters.
+    3. **G2:** the solver has recovered fresh, sealed synthetic ciphertexts that it did not build, at its registered
+       bar, with nulls. For the P33 solver this is the `a1` acceptance set.
+    4. **G3:**
+       - only the 97-letter ciphertext enters candidate generation;
+       - complete 97-letter outputs, keys and forward-encryption witnesses are pushed before any known-letter check;
+       - crib-assisted rounds emit counts only.
+    5. **Independent review:** a different model or a person has reviewed the preregistration (7 Dec review,
+       decision item 5), unless Tyler waives this for a named round.
+  - **Unchanged:**
+    - A possible K4 plaintext stops the work and goes to Tyler.
+    - Nothing goes to Paradigm or any external checker without his explicit go (D-4).
+    - The solution bar (D-3), G0–G4, `r53/BLIND_RULES.md` and §12's contamination rules all still apply.
+    - Any solve claim still needs the G4 independent reproduction.
+  - **Status (9 Dec):** no K4 experiment meets this bar yet. The nearest is an exploratory O3 run of the frozen P33
+    solver. It needs:
+    - `a1` to certify O3;
+    - then a P35-exploratory preregistration with the whole-text standard of `audit/p38/RESULT_DEV.md` §3;
+    - then that preregistration's independent review.
 
 
 ---
