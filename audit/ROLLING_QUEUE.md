@@ -8,6 +8,8 @@
 
 **`a1` build:** the original frozen P33 seed-reveal benchmark is valuable *as synthetic acceptance only*; its result by itself will not authorize P35. Keep a new seed in an environment Claude Code cannot access, commit sealed challenges before answers, and reveal only after frozen answers are merged. Do not change the existing 21-file freeze or acceptance thresholds. Independently designed near-O3 negative challenge is still needed (out of original `a1` gates). Review P34-A's 97−L statistic: only 97−2L pairs have the registered English feedback prediction after the free primer ends; do not overinterpret the prior no-power result.
 
+**Standing K4-run authorization (Tyler, 9 Dec; `audit/RESEARCH_CHARTER.md` §13 D-8):** a K4 run no longer waits for Tyler's sign-off once the experiment is valid (G0–G3 met, independent review of the preregistration, exploratory label where scope was crib-conditioned). Nothing else is relaxed. Next eligible: an exploratory O3 run of the frozen P33 solver after `a1` certifies O3.
+
 **9 Dec follow-up (Claude Code; synthetic only, no K4 input):**
 - **R4 (P34-A):** additive erratum `audit/p34/ERRATUM_P34A_20261209.md`. The corrected statistic uses only the 97−2L feedback pairs. A KL bound and a simulation agree: even with lag, mode and alphabet known, O3 is detected in only 27–37% of cases at the null's 95th percentile. The no-power conclusion stands on the corrected statistic.
 - **R6 (near-O3 negatives):**
