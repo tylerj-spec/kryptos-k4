@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""P36 scorer: confident false labels of the frozen P33 solver on out-of-menu (near-O3) ciphertexts.
+"""P38 (registered as P36) scorer: confident false labels of the frozen P33 solver on out-of-menu (near-O3) ciphertexts.
 
-Rules (fixed in audit/p36/PREREGISTRATION.md before any P36 answers exist):
+Rules (fixed in audit/p38/PREREGISTRATION.md before any P36 answers exist):
 - "named" = an in-menu family label (D1, D2, D3, D4, O3) at confidence >= c* (0.50, from the answers file).
 - An in-menu label is an EQUIVALENT READING, not a false label, only if the solver's plaintext agrees with the true
   plaintext in at least 95 of 97 letters. A forward-encryption witness is reported but is NOT evidence: any O3 claim
   re-encrypts its own decryption exactly, whatever the true construction.
 - Every other named challenge is a CONFIDENT FALSE LABEL. The primary count is confident false O3 labels.
 
-Usage: python3 -I audit/p36/score_near.py --challenges C.json --truth T.json --answers A.json --out OUT.json
+Usage: python3 -I audit/p38/score_near.py --challenges C.json --truth T.json --answers A.json --out OUT.json
        [--truth-sha256 FILE]   (external sets: the committed hash the truth file must match)
 """
 import argparse

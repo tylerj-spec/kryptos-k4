@@ -61,9 +61,9 @@ measurement (§4).
 
 ## 5. Proposed steps 2–4 (not started)
 2. **Solver v3** covering the step-1 scope (AZ/KA, three modes). New calibration on development data only. Measure
-   its false-O3 cost on P34-B-style negatives and the P36 rivals, since more lags mean more chances to fit noise.
+   its false-O3 cost on P34-B-style negatives and the P38 rivals, since more lags mean more chances to fit noise.
 3. **New freeze and sealed acceptance set `a2`.** Tyler builds it on a computer Claude Code cannot access. P33's
-   standards apply, plus the P36-ext near-rival set.
+   standards apply, plus the P38-ext near-rival set.
 4. **P35-exploratory**, only with Tyler's authorisation: one blind run of the frozen v3 on K4 ciphertext. Evidence
    standard fixed in advance:
    - a complete 97-letter key witness and readable English;

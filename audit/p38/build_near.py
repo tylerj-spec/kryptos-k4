@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""P36-dev: near-O3 rival constructions for the frozen P33 solver (Claude Code, development only).
+"""P38-dev (registered as P36-dev): near-O3 rival constructions for the frozen P33 solver (Claude Code, development only).
 
 Every construction here is outside the frozen O3 family (plaintext autokey, lag 24-33, one alphabet AZ or KA used as
 PA = CA = KN, modes VIG/VARB/BEAU), but each differs from it in only one respect. The output challenges.json has the
 schema and menu the frozen solver accepts; truth.json holds the plaintext and parameters. No K4 data is read.
 
-Usage: python3 -I audit/p36/build_near.py --pool DIR --out DIR [--dev-seed P36_DEV_NEAR_O3] [--per 24]
+Usage: python3 -I audit/p38/build_near.py --pool DIR --out DIR [--dev-seed P36_DEV_NEAR_O3] [--per 24]
 """
 import argparse
 import hashlib

@@ -1,8 +1,12 @@
-# P36: does the frozen O3 label stay specific on near-O3 rival constructions? (Claude Code, 9 Dec 2026)
+# P38: does the frozen O3 label stay specific on near-O3 rival constructions? (Claude Code, 9 Dec 2026)
 
-**Registered before any P36 ciphertext is built or answered.** Synthetic only. No K4 data, published K4 letters or
+**Renamed.** Registered as "P36" in commit `57604e87`, before any build or answer. P36 already names the strategy
+review's independent-fallback package (`ROLLING_QUEUE.md`), so this package is P38 and its directory `audit/p38/`.
+Only the label and paths changed. The rules, scripts' logic and the seed name `P36_DEV_NEAR_O3` are as registered.
+
+**Registered before any P38 ciphertext is built or answered.** Synthetic only. No K4 data, published K4 letters or
 positions are read or used. The frozen P33 solver (`p33-solver-v2`, c* 0.50, the 21 files in
-`audit/p33/PROTOCOL.sha256`) is used unchanged; nothing in P36 can change it, its thresholds or P33/P34 results.
+`audit/p33/PROTOCOL.sha256`) is used unchanged; nothing in P38 can change it, its thresholds or P33/P34 results.
 
 Affected ledger IDs: none (synthetic; no K4 input)
 Validation: scorer self-test on a dry build under a separate seed name (`P36_DEV_NEAR_O3_DRY`, 30 challenges, fabricated
@@ -11,14 +15,14 @@ Independent review: pending
 
 ## 1. Why
 The ChatGPT pre-acceptance review (`audit/reviews/P33_P34_CHATGPT_PREACCEPTANCE_REVIEW_20261207.md`, R5/R6) notes that
-P34-B's negatives omit the closest rivals of O3, so its 0/1,000 false O3 labels say nothing about near variants. P36
+P34-B's negatives omit the closest rivals of O3, so its 0/1,000 false O3 labels say nothing about near variants. P38
 measures that directly, in two arms:
-- **P36-dev** (this registration, Claude Code builds): ten fixed rival constructions. Development data; Claude Code
+- **P38-dev** (this registration, Claude Code builds): ten fixed rival constructions. Development data; Claude Code
   knows the constructions, so it is **not** the independent test.
-- **P36-ext** (§5): 50–100 ciphertexts whose constructions an independent builder (ChatGPT or Tyler) chooses and keeps
+- **P38-ext** (§5): 50–100 ciphertexts whose constructions an independent builder (ChatGPT or Tyler) chooses and keeps
   sealed until the frozen answers are merged. This is the review's R6 test and the one that counts.
 
-## 2. P36-dev constructions
+## 2. P38-dev constructions
 Frozen O3 is plaintext autokey with lag 24–33, a primer as long as the lag, one alphabet (AZ or KRYPTOS) used for plain,
 cipher and key, and mode VIG, VARB or BEAU. Each rival changes one thing. Mode and AZ/KA are drawn uniformly as in O3;
 primers are English phrases as in O3 (`builder.phrase`).
@@ -36,11 +40,11 @@ primers are English phrases as in O3 (`builder.phrase`).
 | R09 | key = p[i−L1] + p[i−L2], L1 ∈ 24–33, L2 = L1 + 1…10 | two-lag feedback |
 | R10 | plaintext autokey, lag 24–33, Porta tableau | tableau |
 
-- **Build:** `python3 -I audit/p36/build_near.py --pool <dir with the three r124/data books> --out OUT` (seed name
+- **Build:** `python3 -I audit/p38/build_near.py --pool <dir with the three r124/data books> --out OUT` (seed name
   `P36_DEV_NEAR_O3`, 24 per construction, 240 challenges, plain English 97-letter windows). The build is
   deterministic from the seed name and pool, and asserts that every ciphertext decrypts back to its plaintext.
 - **Text:** the three R124 books used by P34-B (byte-identical to `r124/data/`). The solver was never trained or tuned
-  on them. Reusing them keeps P36-dev comparable with P34-B; it is a reason P36-dev is development data.
+  on them. Reusing them keeps P38-dev comparable with P34-B; it is a reason P38-dev is development data.
 - **Run:** `run_frozen.py OUT/challenges.json RUN --lm6 lm6.bin --procs 4`, then
   `score_near.py --challenges … --truth … --answers … --out …`. About 70 minutes on 4 cores.
 
@@ -63,12 +67,12 @@ Either way: the frozen solver, c* and every P33/P34 threshold stay unchanged; th
 full; results inform only future designs. A construction that produces many *equivalent* readings is reported as
 evidence that it overlaps O3 (not a failure).
 
-## 5. P36-ext: the independent near-O3 set (review R6)
+## 5. P38-ext: the independent near-O3 set (review R6)
 **Builder:** ChatGPT or Tyler, not Claude Code. The builder chooses 50–100 out-of-menu constructions, prioritising
 neighbouring autokey variants, and English plaintexts from texts of their choice (not Kryptos text). The builder does
 not tell Claude Code the constructions until the answers are merged.
 
-1. The builder commits `audit/p36/external/<label>/challenges.json`:
+1. The builder commits `audit/p38/external/<label>/challenges.json`:
    `{"schema": "p33-challenges-v1", "menu": "p33-dev-menu-2", "n": <count>, "challenges": [{"id": "X001", "ciphertext": "<97 letters A-Z>"}, …]}`
    (the frozen solver refuses any other `menu` value), and `truth_sha256.txt` holding the sha256 of a truth file kept
    private.
@@ -76,13 +80,13 @@ not tell Claude Code the constructions until the answers are merged.
    merged to `main` before step 3.
 3. The builder commits the truth file:
    `{"schema": "p36-ext-truth-v1", "truths": [{"id": "X001", "construction": "<free text>", "plaintext": "<97 letters or null>"}, …]}`.
-4. Claude Code runs `score_near.py … --truth-sha256 audit/p36/external/<label>/truth_sha256.txt`, which refuses a truth
+4. Claude Code runs `score_near.py … --truth-sha256 audit/p38/external/<label>/truth_sha256.txt`, which refuses a truth
    file that does not match the committed hash. The §3 rules apply unchanged.
 
 The builder may include constructions that turn out to be equivalent to O3; the §3 rule scores those fairly. The result
 is reported beside P33's `a1` result, not merged into it.
 
-## 6. What P36 cannot show
+## 6. What P38 cannot show
 It does not show that K4 is O3, and it cannot lift the review's P35 blockers (no source-backed construction; a lag range
 with crib-assisted provenance). It measures one property of the frozen label: whether it stays specific when the
 ciphertext comes from a nearby mechanism.
