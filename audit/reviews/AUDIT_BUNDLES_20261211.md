@@ -10,6 +10,9 @@
 PARTIAL in the status table. Claude Code prepared this index. It reviews nothing and promotes nothing (G4).
 
 Affected ledger IDs: none (coordination)
+Validation: every cited path checked to exist at 83e5a7be; every figure quoted against its record (REHEARSAL.md,
+P34B_RESULT.md, the 7 Dec pre-acceptance review, L188, `classify33.py`); CLI arguments checked against each script's
+argparse; §3.4 toy ciphertexts produced by the frozen `audit/p32/grammar.py`, AZ/VIG also by hand. No K4 input.
 Independent review: requested; none yet for bundles 1–3 beyond the PARTIAL items named
 
 ## 0. What counts
