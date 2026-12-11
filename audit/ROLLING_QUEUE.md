@@ -4,6 +4,16 @@
 
 **Current authoritative work order:** `audit/reviews/CLAUDE_CONSTRUCTION_FIRST_HANDOFF_20261209.md`. This is a procedural coordination note, not a new experimental registration or permission to bypass the frozen P33/P34 protocol. The next executable items are independent `a1` readiness, P38-ext independent-builder handoff, source-backed construction cards and scientific audit bundles. Once an independent builder commits sealed challenges, Claude runs only the frozen solver and freezes answers before truth reveal. The D-8 standing authority covers an eventual **valid** K4 run, not premature contact with K4.
 
+**11 Dec execution status (Claude Code; no K4 input):**
+
+| Handoff item | Status | Record | Waiting on |
+|---|---|---|---|
+| A: `a1` readiness | **Blocked on an independent builder.** Freeze is 21/21 OK on `main` 6a2c5b7d. Rehearsal reveal CI passed. Step B command and runtime (about 2.2 h) recorded | `audit/p33/A1_READINESS.md` | Tyler or a separate ChatGPT workspace runs `audit/p33/BUILDER_STEPS.md` and commits `a1` |
+| B: P38-ext | **Blocked on an independent builder.** Builder steps written. Per-label detail report committed before any ext answers exist | `audit/p38/EXT_BUILDER_STEPS.md`, `audit/p38/report_false.py` | Same as A |
+| C: audit bundles | **Prepared, NOT VERIFIED.** Four bundles: batch B; the S123 chain; P33–P38 with a toy example and reproduction commands; R99/L188 | `audit/reviews/AUDIT_BUNDLES_20261211.md` | A different model or a person |
+| D: source cards | **Batch 1: NO SOURCE-BACKED CONSTRUCTION.** PBS NOVA 2007 transcript verified; it is episode 3411, and P31's 3410 is the wrong episode. Cards P39-A (Cyrillic Projector procedure) and P39-B (NYT 2010 coding charts) are PENDING SOURCE | `audit/p39/SOURCE_CHECK_20261211.md` | Tyler adding hosts under environment settings → Network access (the service rejected Claude Code's request): www.nytimes.com, static01.nyt.com, www.wired.com, www.latimes.com, www.elonka.com, www.science.org |
+| E: P35-exploratory | **Not eligible** (handoff §1 E) | — | `a1` certifies O3, P38-ext risk is evaluated, the preregistration is reviewed, and the whole-text standard is in place |
+
 
 ## P33/P34 independent pre-acceptance review — 7 December 2026
 
