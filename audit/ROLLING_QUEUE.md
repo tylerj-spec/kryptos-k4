@@ -1,5 +1,10 @@
 # Rolling work queue
 
+## 9 Dec Claude execution handoff
+
+**Current authoritative work order:** `audit/reviews/CLAUDE_CONSTRUCTION_FIRST_HANDOFF_20261209.md`. This is a procedural coordination note, not a new experimental registration or permission to bypass the frozen P33/P34 protocol. The next executable items are independent `a1` readiness, P38-ext independent-builder handoff, source-backed construction cards and scientific audit bundles. Once an independent builder commits sealed challenges, Claude runs only the frozen solver and freezes answers before truth reveal. The D-8 standing authority covers an eventual **valid** K4 run, not premature contact with K4.
+
+
 ## P33/P34 independent pre-acceptance review — 7 December 2026
 
 **Scope:** Review in `audit/reviews/P33_P34_CHATGPT_PREACCEPTANCE_REVIEW_20261207.md` (different model, PARTIAL). P34-B is **GO on synthetic development** (172/200 O3 identified, 127/172 exact by registered alternative-spelling criterion; 0/1,000 tested negatives misnamed O3). Continue no new P34-B tuning, and retain its frozen record.
