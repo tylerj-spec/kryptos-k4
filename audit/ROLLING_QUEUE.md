@@ -1,5 +1,9 @@
 # Rolling work queue
 
+## 16 Dec independent ChatGPT execution update (no K4 input)
+
+P33 a1 build is merged (#172; 450/450 builder audit, 40 independently selected books); P38 x2 build is merged (#171; 50 challenges). The initial Ubuntu 26.04 solver execution stopped at the required model hash check; an older Ubuntu 22.04 environment reproduced the exact R59 binary digest. Frozen x2 and a1 execution jobs have been launched: [x2 run](https://github.com/tylerj-spec/kryptos-k4/actions/runs/49953652268), [a1 run](https://github.com/tylerj-spec/kryptos-k4/actions/runs/49953811553). Check their actual status and do not duplicate while active. Answers/log must merge before separate independent truth/seed reveal. The owner does not need to create a1 manually. No K4 test authorized by these launches; unchanged preregistered gates and independent P35 review still required. P39-A historical source recovered: CP uses distinct normal and mixed alphabet roles, independently reproduced 36/36 witness; no new distinct mathematical construction yet. See `audit/reviews/CHATGPT_CONSTRUCTION_EXECUTION_20261216.md` for custody, execution provenance and the source card. This update supersedes the earlier pending-builder/source status below, not the frozen protocols.
+
 ## 9 Dec Claude execution handoff
 
 **Current authoritative work order:** `audit/reviews/CLAUDE_CONSTRUCTION_FIRST_HANDOFF_20261209.md`. This is a procedural coordination note, not a new experimental registration or permission to bypass the frozen P33/P34 protocol. The next executable items are independent `a1` readiness, P38-ext independent-builder handoff, source-backed construction cards and scientific audit bundles. Once an independent builder commits sealed challenges, Claude runs only the frozen solver and freezes answers before truth reveal. The D-8 standing authority covers an eventual **valid** K4 run, not premature contact with K4.
