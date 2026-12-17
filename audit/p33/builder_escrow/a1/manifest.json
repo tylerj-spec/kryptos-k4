@@ -1,0 +1,15 @@
+{
+  "base": "68bae531fd2700a7c1788f4934cd48263b62fe14",
+  "builder_audit": "450/450 from exit-success frozen evaluate.py",
+  "count": 450,
+  "pool_documents": 40,
+  "public_key_sha256": "95ed525e08bd43fe644384c19f4948f29d4966ff41010aec2a44fc4a19299044",
+  "seed_commitment": "74e3fbcaca3624f4724c9ab721bf0a030d807ed984b79768be3a6611420295a8",
+  "sha256": {
+    "challenges.json": "9dcba81f735c24464bd99cfb6bad51bef43a67ceefed3ec321032803402b84be",
+    "pool.sealed": "a6c7454dbe016e30d3e2be8d3128d248720c1c52193d04a2e877bc33d1757f92",
+    "public.pem": "95ed525e08bd43fe644384c19f4948f29d4966ff41010aec2a44fc4a19299044",
+    "seed.rsa": "85852dde74f35f1e08ac3cef74d7926b86f6c19375bfd072ea3446832c70d3f8",
+    "truth.sealed": "1aeda094e4e6215c5d28d092db04a646bdab45beb74413a4ae15113dc7753b1f"
+  }
+}
