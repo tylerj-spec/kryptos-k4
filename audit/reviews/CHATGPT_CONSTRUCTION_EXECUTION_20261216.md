@@ -1,5 +1,8 @@
 # 16 Dec 2026 — independent construction-first execution and P39-A source card
 
+Affected ledger IDs: none (execution coordination and historical source evidence, no K4 result).
+Validation: original a1 build audit 450/450; PR #172 three checks passed; exact model digest confirmed in both hosted solve jobs; independent CP 36-symbol forward/inverse witness. Acceptance verdicts pending.
+
 ## P33 and P38 independent acceptance — in progress, no K4 input
 
 P33 Step A is now merged as PR #172 (merge 4224dcce2b3a48ae6aa0fd09f325532a7dab55ef). Independently built 450 valid distinct 97-letter challenges from 40 fresh books, all registered counts unchanged. Original builder audit passed 450/450. Source workflow 2fff238d0c8d0a1f2caaf6d8713f67cae3d1986b, run 49952838995. Exact two-file build commit b4a371e71b61efd97597709c7e6c8dfd3c0de7a3. Seed commitment and encrypted corpus/seed escrow are recorded on separate branch chatgpt/p33-a1-encrypted-escrow-20261216; private key retained in the owner's private ChatGPT Library, outside GitHub. The first 50 independent P38 x2 challenges remain on main via PR #171; their private truth is also escrowed separately. No plaintext disclosed.
