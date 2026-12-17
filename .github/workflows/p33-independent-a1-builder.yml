@@ -1,0 +1,174 @@
+name: P33 independent a1 builder (one-shot)
+
+# This branch-only workflow transports the frozen Option L build to an
+# ephemeral GitHub-hosted machine. No Claude solver runs in either job.
+on:
+  push:
+    branches:
+      - chatgpt/p33-a1-builder-20261216
+    paths:
+      - ".github/workflows/p33-independent-a1-builder.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: p33-independent-a1-builder-20261216
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: "68bae531fd2700a7c1788f4934cd48263b62fe14"
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verify pinned protocol and ordinary public Gutenberg connectivity
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "68bae531fd2700a7c1788f4934cd48263b62fe14"
+          sha256sum -c audit/p33/PROTOCOL.sha256
+          test ! -e audit/p33/acceptance/a1
+          curl -fsSL --max-time 30 https://www.gutenberg.org/cache/epub/1342/pg1342.txt -o /dev/null
+      - name: Generate private seed, original frozen fresh-book pool and sealed build
+        run: |
+          set -euo pipefail
+          umask 077
+          p="$RUNNER_TEMP/p33-private"
+          mkdir -p "$p/pool" "$RUNNER_TEMP/p33-public" "$RUNNER_TEMP/p33-escrow"
+          python3 -c 'import secrets; print(secrets.token_hex(32))' > "$p/seed.txt"
+          python3 -I audit/p33/fetch_pool.py --seed-file "$p/seed.txt" --out "$p/pool"
+          test "$(find "$p/pool" -maxdepth 1 -type f -name '*.txt' | wc -l)" -eq 40
+          python3 -I audit/p33/builder.py --seed-file "$p/seed.txt" --pool "$p/pool" --out "$RUNNER_TEMP/p33-public" --counts D1=40,D2=40,D3=40,D4=40,O3=40,N1=50,N2=50,N3=50,O1=50,O2=50
+          python3 -I audit/p33/evaluate.py --challenges "$RUNNER_TEMP/p33-public/challenges.json" --sealed "$RUNNER_TEMP/p33-public/truth.sealed" --seed-file "$p/seed.txt"
+          test "$(find "$RUNNER_TEMP/p33-public" -maxdepth 1 -type f | wc -l)" -eq 2
+      - name: Seal exact seed and original pool to the independent custodian
+        run: |
+          set -euo pipefail
+          umask 077
+          p="$RUNNER_TEMP/p33-private"
+          e="$RUNNER_TEMP/p33-escrow"
+          cat > "$p/public.pem" <<'PUBLIC_KEY'
+          -----BEGIN PUBLIC KEY-----
+          MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEA1cgeKux21lRH5h/L+wc/
+          zkG+8SiB8Toennc2+5SImLWs+jq5hgfcLokc280qzx6v8R3rJwEU2H2D11aIKMB0
+          qoSsFnxcmzqsG5BQetErAyFFZbip15oQvVVymnGSB8Cs1WZfQ+2OY5F1Za6GPGEG
+          N47bZLevdTbBeY0prsUzJX0udaysLGqoDY7w5BcnS6ZgJhgO7Y6H/jcP2D/XcEX8
+          6SLAIVwCy5Auw4zH/X8ZTWXE+RFCTucHju/gktcwMg69UtIrAbfEc4PT5wbNuZZe
+          I1v5JJ9AXCpUQ6EVGLtALSTBnyUWMhZfeX9DpaXsYoZLqaKZZ29h7hsq8e5kWYP0
+          yIgUAeibVFHXAp0f/zpJ/d/zo9zZhfvUaiTu9hUr0fsI22fy43EYiqDAvvTVj75f
+          cnzrXrPtQQqBaymnJ5pHxnr/SCX6CO+/cokXFUjRDwLRVA14eLrWVoyU4Bd5J3fK
+          0Yn+UIX8wCOsjhPEFzXjfv1bdlCYtJuh4JlZfO6zktJrAgMBAAE=
+          -----END PUBLIC KEY-----
+          PUBLIC_KEY
+          printf '%s  %s\n' '95ed525e08bd43fe644384c19f4948f29d4966ff41010aec2a44fc4a19299044' "$p/public.pem" | sha256sum -c -
+          openssl pkeyutl -encrypt -pubin -inkey "$p/public.pem" -pkeyopt rsa_padding_mode:oaep -pkeyopt rsa_oaep_md:sha256 -pkeyopt rsa_mgf1_md:sha256 -in "$p/seed.txt" -out "$e/seed.rsa"
+          test "$(wc -c < "$e/seed.rsa")" -eq 384
+          cp "$p/public.pem" "$e/public.pem"
+          python3 -I - "$p" "$e" "$RUNNER_TEMP/p33-public" <<'PY'
+          import hashlib, io, json, pathlib, sys, zipfile
+          sys.path.insert(0, str(pathlib.Path("audit/p33").resolve()))
+          import sealing as S
+          p, e, public = map(pathlib.Path, sys.argv[1:])
+          seed = S.seed_from_hex((p/"seed.txt").read_text())
+          challenge = json.loads((public/"challenges.json").read_text())
+          frozen = json.loads(pathlib.Path("audit/p33/FROZEN.json").read_text())
+          assert challenge["seed_commitment"] == S.seed_commitment(seed)
+          assert challenge["seed_kind"] == "sealed" and challenge["counts"] == frozen["counts"]
+          assert challenge["menu"] == frozen["menu"] and challenge["pool_documents"] == 40
+          assert challenge["n"] == len(challenge["challenges"]) == 450
+          assert len({c["id"] for c in challenge["challenges"]}) == 450
+          assert all(len(c["ciphertext"]) == 97 and c["ciphertext"].isascii() and c["ciphertext"].isalpha() and c["ciphertext"].isupper() for c in challenge["challenges"])
+          z = io.BytesIO()
+          books = sorted((p/"pool").glob("*.txt"))
+          assert len(books) == 40
+          with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as archive:
+              for b in books:
+                  archive.write(b, b.name)
+          packed = z.getvalue()
+          pool_key = S.derive(seed, "independent-builder-escrow-pool-v1")
+          sealed_pool = S.seal(pool_key, packed)
+          assert S.unseal(pool_key, sealed_pool) == packed
+          (e/"pool.sealed").write_bytes(sealed_pool)
+          manifest = {"base": "68bae531fd2700a7c1788f4934cd48263b62fe14", "public_key_sha256": "95ed525e08bd43fe644384c19f4948f29d4966ff41010aec2a44fc4a19299044", "seed_commitment": challenge["seed_commitment"], "count": 450, "pool_documents": 40, "builder_audit": "450/450 from exit-success frozen evaluate.py", "sha256": {f.name: hashlib.sha256(f.read_bytes()).hexdigest() for d in (e, public) for f in sorted(d.iterdir())}}
+          (e/"manifest.json").write_text(json.dumps(manifest, indent=2, sort_keys=True)+"\n")
+          print("450 sealed challenges; 40-book pool; encrypted escrow authenticated round-trip PASS")
+          PY
+          rm -rf "$p"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p33-a1-public
+          path: ${{ runner.temp }}/p33-public/
+          if-no-files-found: error
+          retention-days: 90
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p33-a1-encrypted-escrow
+          path: ${{ runner.temp }}/p33-escrow/
+          if-no-files-found: error
+          retention-days: 90
+      - name: Remove private workspace even on failure
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/p33-private"
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: "68bae531fd2700a7c1788f4934cd48263b62fe14"
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: p33-a1-public
+          path: ${{ runner.temp }}/p33-public
+      - uses: actions/download-artifact@v4
+        with:
+          name: p33-a1-encrypted-escrow
+          path: ${{ runner.temp }}/p33-escrow
+      - name: Validate public bytes and create two separate immutable commits
+        run: |
+          set -euo pipefail
+          python3 -I - "$RUNNER_TEMP/p33-public" "$RUNNER_TEMP/p33-escrow" <<'PY'
+          import hashlib, json, pathlib, sys
+          public, escrow = map(pathlib.Path, sys.argv[1:])
+          assert {p.name for p in public.iterdir()} == {"challenges.json", "truth.sealed"}
+          assert {p.name for p in escrow.iterdir()} == {"manifest.json", "public.pem", "seed.rsa", "pool.sealed"}
+          m = json.loads((escrow/"manifest.json").read_text())
+          assert m["base"] == "68bae531fd2700a7c1788f4934cd48263b62fe14" and m["count"] == 450 and m["pool_documents"] == 40
+          for p in list(public.iterdir()) + [p for p in escrow.iterdir() if p.name != "manifest.json"]:
+              assert hashlib.sha256(p.read_bytes()).hexdigest() == m["sha256"][p.name]
+          ch = json.loads((public/"challenges.json").read_text())
+          assert ch["seed_commitment"] == m["seed_commitment"]
+          assert ch["n"] == 450 and ch["pool_documents"] == 40 and ch["seed_kind"] == "sealed"
+          assert len((escrow/"seed.rsa").read_bytes()) == 384
+          print("All sealed build and encrypted escrow digests agree.")
+          PY
+          git config user.name "Kryptos independent builder"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c chatgpt/p33-a1-encrypted-escrow-20261216
+          mkdir -p audit/p33/builder_escrow/a1
+          cp "$RUNNER_TEMP/p33-escrow/"* audit/p33/builder_escrow/a1/
+          git add audit/p33/builder_escrow/a1/
+          git commit -m "P33 a1: encrypted independent-builder recovery escrow (no clear secrets)"
+          escrow_sha=$(git rev-parse HEAD)
+          git switch --detach "68bae531fd2700a7c1788f4934cd48263b62fe14"
+          git switch -c chatgpt/p33-a1-sealed-build-20261216
+          mkdir -p audit/p33/acceptance/a1
+          cp "$RUNNER_TEMP/p33-public/"* audit/p33/acceptance/a1/
+          git add audit/p33/acceptance/a1/challenges.json audit/p33/acceptance/a1/truth.sealed
+          git commit -m "P33 acceptance build a1 (sealed, independent hosted builder)"
+          test "$(git diff-tree --no-commit-id --name-only -r HEAD | wc -l)" -eq 2
+          # Publish only encrypted recovery material and the two canonical build files.
+          # No force, no push to main, and neither ref may be silently overwritten.
+          git push --atomic origin "$escrow_sha:refs/heads/chatgpt/p33-a1-encrypted-escrow-20261216" "HEAD:refs/heads/chatgpt/p33-a1-sealed-build-20261216"
