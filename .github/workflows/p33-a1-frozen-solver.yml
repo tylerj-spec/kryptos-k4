@@ -1,0 +1,141 @@
+name: P33 a1 exact model portability check and frozen solver
+
+# Deterministic executor of the registered P33 Step B.
+# It receives no independent-builder truth, seed, key or recovery escrow.
+on:
+  push:
+    branches:
+      - chatgpt/p33-a1-frozen-solver-20261216
+    paths:
+      - ".github/workflows/p33-a1-frozen-solver.yml"
+
+permissions:
+  contents: read
+concurrency:
+  group: p33-a1-frozen-solver-20261216
+  cancel-in-progress: false
+jobs:
+  solve:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 240
+    env:
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: "4224dcce2b3a48ae6aa0fd09f325532a7dab55ef"
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check frozen source and a1 build provenance
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "4224dcce2b3a48ae6aa0fd09f325532a7dab55ef"
+          sha256sum -c audit/p33/PROTOCOL.sha256
+          test ! -e audit/p33/acceptance/a1/SEED_REVEAL.txt
+          test ! -e audit/p33/acceptance/a1/answers.json
+          printf '%s  %s\n' 9dcba81f735c24464bd99cfb6bad51bef43a67ceefed3ec321032803402b84be audit/p33/acceptance/a1/challenges.json | sha256sum -c -
+          python3 -m pip install numpy==2.2.6
+          python3 -I -c 'import numpy,sys; print(sys.version); print("NumPy",numpy.__version__)'
+      - name: Rebuild and hash-check the exact registered R59 language model
+        run: |
+          set -euo pipefail
+          p="$RUNNER_TEMP/p33-lm"
+          mkdir -p "$p/raw" "$p/nltk" "$p/corpus"
+          (cd r59 && sha256sum -c PROTOCOL.sha256)
+          python3 -I r59/corpus/build_corpus.py fetch "$p/raw"
+          for name in brown webtext inaugural state_union gutenberg; do
+            curl --fail --silent --show-error --location --max-time 120 "https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/corpora/$name.zip" -o "$p/nltk/$name.zip"
+          done
+          python3 -I r59/corpus/build_corpus.py build "$p/raw" "$p/corpus" "$p/nltk"
+          # One bounded portability diagnosis, chosen before any answers exist.
+          # Exact SHA256 only; no approximate model or solver retuning is permitted.
+          g++ --version
+          ldd --version
+          sha256sum "$p/corpus/train.txt"
+          want=$(awk 'NR==1{print $1}' r59/blind/LM_SHA256)
+          matched=0
+          for flags in '-O2' '-O3' '-O3 -march=native' '-O3 -ffp-contract=off' '-O3 -march=x86-64-v3'; do
+            echo "Testing compiler flags: $flags"
+            g++ $flags -std=c++17 r59/blind/lm_build.cpp -o "$p/lm_build"
+            "$p/lm_build" "$p/corpus/train.txt" "$p/lm6.bin" 6
+            got=$(sha256sum "$p/lm6.bin" | cut -d' ' -f1)
+            echo "Model SHA256: $got"
+            if [ "$got" = "$want" ]; then matched=1; break; fi
+            rm -f "$p/lm6.bin"
+          done
+          test "$matched" -eq 1
+          printf '%s  %s\n' "$want" "$p/lm6.bin" | sha256sum -c -
+      - name: Run unchanged v2 on an explicit file allowlist and a1 ciphertexts
+        run: |
+          set -euo pipefail
+          q="$RUNNER_TEMP/p33-isolated"
+          mkdir -p "$q"
+          python3 -I - "$q" <<'PY'
+          import pathlib, shutil, sys
+          dst = pathlib.Path(sys.argv[1])
+          manifest = pathlib.Path("audit/p33/PROTOCOL.sha256")
+          names = [line.split(maxsplit=1)[1].lstrip("*").strip() for line in manifest.read_text().splitlines() if line.strip()]
+          names += [str(manifest), "audit/p33/acceptance/a1/challenges.json"]
+          for name in names:
+              src = pathlib.Path(name)
+              assert src.is_file() and not src.is_symlink()
+              target = dst/src
+              target.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copy2(src,target)
+          print("Isolated files:", len(names))
+          PY
+          cd "$q"
+          sha256sum -c audit/p33/PROTOCOL.sha256
+          python3 -I audit/p33/solver/run_frozen.py audit/p33/acceptance/a1/challenges.json "$RUNNER_TEMP/p33-a1-result" --lm6 "$RUNNER_TEMP/p33-lm/lm6.bin" --procs 4
+          mkdir "$RUNNER_TEMP/p33-a1-publish"
+          cp "$RUNNER_TEMP/p33-a1-result/answers.json" "$RUNNER_TEMP/p33-a1-result/solver_log.txt" "$RUNNER_TEMP/p33-a1-publish/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p33-a1-frozen-answers
+          path: ${{ runner.temp }}/p33-a1-publish/
+          if-no-files-found: error
+          retention-days: 90
+  publish:
+    needs: solve
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: "4224dcce2b3a48ae6aa0fd09f325532a7dab55ef"
+          fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        with:
+          name: p33-a1-frozen-answers
+          path: ${{ runner.temp }}/p33-a1-publish
+      - name: Validate answer provenance and publish only the two Step B files
+        run: |
+          set -euo pipefail
+          python3 -I - "$RUNNER_TEMP/p33-a1-publish" <<'PY'
+          import hashlib,json,pathlib,sys
+          p=pathlib.Path(sys.argv[1])
+          assert {x.name for x in p.iterdir()} == {"answers.json","solver_log.txt"}
+          c=pathlib.Path("audit/p33/acceptance/a1/challenges.json")
+          a=json.loads((p/"answers.json").read_text()); ch=json.loads(c.read_text())
+          assert a["solver"]=="p33-solver-v2"
+          assert a["challenges_sha256"]==hashlib.sha256(c.read_bytes()).hexdigest()
+          assert a["protocol_sha256"]==hashlib.sha256(pathlib.Path("audit/p33/PROTOCOL.sha256").read_bytes()).hexdigest()
+          assert sorted(x["id"] for x in a["answers"])==sorted(x["id"] for x in ch["challenges"])
+          assert len(a["answers"])==450 and a["c_star"]==0.5
+          print("450 frozen answers; protocol and input digests agree")
+          PY
+          git config user.name "Kryptos frozen solver executor"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c chatgpt/p33-a1-frozen-answers-20261216
+          cp "$RUNNER_TEMP/p33-a1-publish/"* audit/p33/acceptance/a1/
+          git add audit/p33/acceptance/a1/answers.json audit/p33/acceptance/a1/solver_log.txt
+          git commit -m "P33 a1: freeze unchanged v2 answers before independent seed reveal"
+          test "$(git diff-tree --no-commit-id --name-only -r HEAD | wc -l)" -eq 2
+          git push origin HEAD:refs/heads/chatgpt/p33-a1-frozen-answers-20261216
