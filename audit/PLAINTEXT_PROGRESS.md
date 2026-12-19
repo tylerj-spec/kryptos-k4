@@ -58,6 +58,14 @@ Every non-timing original result reproduced. The new panel met all unchanged rec
 
 The [scoped R105 disposition](reviews/R105_SCOPED_DISPOSITION_20261219.md) independently verifies the narrow conditional GO, with B, lag and signs supplied and F = A. It clears only the specific prerequisite for separately registered synthetic R106 development. It does not close broader batch B/R114/S123 review, promote dependent K4 results, or recover a new K4 letter.
 
+### 19 December R106 engineering and P35 runtime completion
+
+R106 phase 1 is complete and separately recounted (PR #186, L224). Its 10,000 proposed scores/decisions and 740 retained/final state witnesses agree, and all ten fixed cost projections pass. This is correctness and cost evidence on exposed data, **not a plaintext-recovery percentage**. Phase 2 V1 is separately registered in #187 to measure whether random starts can recover messages when both alphabets are hidden; it has not yet run at this update.
+
+P35's corrected full-model public replay and preserved-image replay both reproduced the old C0051 answer, all eight complete witnesses and the independent score rule. Core work is merged in #185. These are spent-fixture packaging checks, not additional independent acceptance cases and not target results. Final production integration, scoped different-model adoption and actual restricted readers remain required.
+
+The latest actual K4 recovery attempt and its closed status remain unchanged. No K4 plaintext was obtained in these engineering jobs.
+
 ### Earlier conditional solver evidence
 
 | R114 task | At least 90/97 correct | At least 95/97 correct | Exactly 97/97 correct |
