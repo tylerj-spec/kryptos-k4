@@ -1,0 +1,1468 @@
+{
+  "schema": "r105-independent-panel-truth-v1",
+  "plant_seed": 202612190105,
+  "texts_sha256": "83df2f7e7732264d5e1257d49683e1361db76a603705254ff4a1e267aad769b5",
+  "inputs_sha256": "7b289a1e52f54d765c596c74323a985f3b1534013b8268c55b0f7bf304347921",
+  "cases": [
+    {
+      "id": "Q000",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THEGARDENERLIFTEDEACHYOUNGPLANTFROMITSTRAYANDPRESSEDTHELOOSESOILAROUNDITSROOTSRAINARRIVEDBEFORETH",
+        "A": "DFEOQTWBAUZLHSMNCJYXGIPRVK",
+        "B": "UCLTONSDYZGWHIPVXAJFQRKBEM",
+        "L": 1,
+        "s1": 1,
+        "s2": -1,
+        "c": 6,
+        "primer": [
+          6
+        ],
+        "ciphertext": "WIKEQRZYFFCQXHGTOYHPLHAHHWYRTIKLLHAIXPEEAXKIALDWASROWIKVESXRAKEKTRHHHACXPXHSYPXAFUMRSOZGOICNYUWZI"
+      },
+      "paragraph_index": 0
+    },
+    {
+      "id": "Q001",
+      "kind": "M1",
+      "original": {
+        "plaintext": "OURNEIGHBOURBROUGHTABASKETOFRIPEPEARSTOTHEKITCHENANDASKEDWHETHERWECOULDUSETHEMWEMADEASMALLTARTAND",
+        "A": "QDFEOXZPHUSRLAWTJINYVBCGMK",
+        "B": "MQEPFJDNVHGITSKLUABZYRWXOC",
+        "L": 1,
+        "s1": 1,
+        "s2": -1,
+        "c": 0,
+        "primer": [
+          9
+        ],
+        "ciphertext": "SJENIKDISHJEGUZJKINOVBXLFTLOHDUWFWGOCJLIZRWBONTRLRJHTXLFOSYRTZRVPLZVJPLVQZTZRRULRLKEGXKLCMPOOFOJH"
+      },
+      "paragraph_index": 1
+    },
+    {
+      "id": "Q002",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THETEACHERPLACEDAPAINTEDWOODENBIRDONTHEDESKANDINVITEDTHECHILDRENTODESCRIBEITSCOLOURSEACHCHILDNOTI",
+        "A": "JEYSGMLOXBNDCQKVRFPWHAITUZ",
+        "B": "MJDAVWEXGHQRCLFNZOTIPKYUBS",
+        "L": 1,
+        "s1": 1,
+        "s2": -1,
+        "c": 7,
+        "primer": [
+          25
+        ],
+        "ciphertext": "YVFARJBNFYHKYBYOOVQGKPRONKXRUZEPJDAQPVFOUHTFYGTKCFGROIVFTNHOCCTZPORUHZRLPSDGLZDEGBSPWJBNSNHOCEVUE"
+      },
+      "paragraph_index": 2
+    },
+    {
+      "id": "Q003",
+      "kind": "M1",
+      "original": {
+        "plaintext": "AFTERTHEFERRYLEFTTHEHARBOURTHESEABECAMEROUGHERANDSEVERALPASSENGERSMOVEDINSIDEASAILORSECUREDTHELOO",
+        "A": "AKJWNOVCPYRDEFHIZUQGSBLTMX",
+        "B": "AXUKCWMFVYDGRTBQHIEJSNLPZO",
+        "L": 1,
+        "s1": 1,
+        "s2": -1,
+        "c": 23,
+        "primer": [
+          0
+        ],
+        "ciphertext": "ADFRNDBNZLNPLDTZFPBNOYFVFYHDBNWQGEBEHNGNEYOENNTXCMQIKNTJYQIPQQRHNFXCZKLXRTEJZGIKRCMUFQEFHOLYBNFMP"
+      },
+      "paragraph_index": 3
+    },
+    {
+      "id": "Q004",
+      "kind": "M1",
+      "original": {
+        "plaintext": "SHEREPAIREDTHETORNLININGOFHERWINTERCOATWITHANEEDLEBORROWEDFROMHERSISTERTHETHREADWASDARKERTHANTHEC",
+        "A": "ZBHGVDCLOTAIFRXMNQJEWSYKUP",
+        "B": "WFXUVKDGETJSRHQZPNYILOACBM",
+        "L": 1,
+        "s1": 1,
+        "s2": -1,
+        "c": 22,
+        "primer": [
+          23
+        ],
+        "ciphertext": "YUHPXXGCBXEWZHROFMHWFNFTFWRHPUHFZDPZBBOGHLZVXMAEBEVUFANEOEUCNUTHPVRDJDPYZHRZGXHNSRGDFMDYPYZVXZZHT"
+      },
+      "paragraph_index": 4
+    },
+    {
+      "id": "Q005",
+      "kind": "M1",
+      "original": {
+        "plaintext": "ANOLDPHOTOGRAPHHADSLIPPEDBEHINDTHEDRAWERANDREMAINEDTHEREFORYEARSWHENWEFOUNDITTHEFADEDIMAGESHOWEDA",
+        "A": "MFXKJIZTUDCLEGQVYBSHOPWANR",
+        "B": "WXUOBQGKTPSEDIZLVMFHYRNCJA",
+        "L": 1,
+        "s1": 1,
+        "s2": 1,
+        "c": 2,
+        "primer": [
+          7
+        ],
+        "ciphertext": "BCYKNGVLOOPZJYVZFTOQFUFPCUQKWQPFUKCSJRSIJCPSIZABQDCFUKIILCRMBEJHVMKDNSLCBTPVZVUKLWTCCVKADXGILFSCT"
+      },
+      "paragraph_index": 5
+    },
+    {
+      "id": "Q006",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THEBAKERMEASUREDFLOURINTOAWIDEBOWLWHILEHISAPPRENTICEWARMEDTHEMILKTHEYPREPAREDENOUGHDOUGHTOSUPPLYT",
+        "A": "IOTPNVEXYZQJCMKHRGBLUSFWDA",
+        "B": "QTURIBMODYLSHNPECFVGAXZJKW",
+        "L": 1,
+        "s1": 1,
+        "s2": 1,
+        "c": 4,
+        "primer": [
+          14
+        ],
+        "ciphertext": "CXWUXFKQOJYKGPQDKGKWPADLOIQTUDUJUAACGJRWGWKMLJQPLMCZOQGOJDIXWJFJSAXWVEJQNMGQDDPYWELFRWELXOQGTLQBP"
+      },
+      "paragraph_index": 6
+    },
+    {
+      "id": "Q007",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THEMOUNTAINPATHNARROWEDABOVETHESTREAMANDFORCEDUSTOWALKINSINGLEFILEWESTOPPEDATASHELTEREDBENDTOSHAR",
+        "A": "CYWBKOQGRHMDEPSVFTIZUAXLJN",
+        "B": "QIRVCKNGYTHMOSFDPAUEWLZJXB",
+        "L": 1,
+        "s1": -1,
+        "s2": -1,
+        "c": 13,
+        "primer": [
+          6
+        ],
+        "ciphertext": "DSUAXFWJIQZIKISKEHJQNBPGDKEOHSUSYFENYYEVOUQKIPYKYANPLOAZQGZGTCMKXCBBSYALSFPGIICPUCBHEEPBXRVMAWPTH"
+      },
+      "paragraph_index": 7
+    },
+    {
+      "id": "Q008",
+      "kind": "M1",
+      "original": {
+        "plaintext": "BEFORETHEGUESTSARRIVEDHECHECKEDTHATEVERYROOMHADCLEANTOWELSANDAGLASSFORWATERHISDAUGHTERARRANGEDFRE",
+        "A": "RNCSMJHXKLPZYOGQDTEIUAVWFB",
+        "B": "NYKLMJVCISXAZBDQOGHUTEWFPR",
+        "L": 1,
+        "s1": 1,
+        "s2": 1,
+        "c": 11,
+        "primer": [
+          25
+        ],
+        "ciphertext": "PKYWPLTISGUFVJJSVAMNRUCSJUSJEAUHIZFTRRLFFPAKEZWLWZPCLQENZFSCKWTIQSGZWPILFTLGXCMWNUJITLVVAVCNGURSL"
+      },
+      "paragraph_index": 8
+    },
+    {
+      "id": "Q009",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THEDRIVERNOTICEDANUNFAMILIARNOISEBENEATHTHECARANDPULLEDINTOAQUIETSIDEROADALOOSEMETALPANELWASSCRAP",
+        "A": "MUOPSTKQNHYFJIGVLRADXWBZCE",
+        "B": "MZNEWFXBTKLGHVUODQSPIJYRAC",
+        "L": 1,
+        "s1": 1,
+        "s2": 1,
+        "c": 4,
+        "primer": [
+          14
+        ],
+        "ciphertext": "PSHYUTXSIEUGYOZYOWVVRBYQBBKVEUPJBCCGGJZSSSHZIVVWFMTJLPYLCQGAEHSDTVJLYIRAOOHYTLBEETZHRCWGPOQMHXPVC"
+      },
+      "paragraph_index": 9
+    },
+    {
+      "id": "Q010",
+      "kind": "M1",
+      "original": {
+        "plaintext": "WESPENTTHEMORNINGSORTINGBOOKSTHATHADBEENDONATEDTOTHESCHOOLLIBRARYMOSTWEREINGOODCONDITIONALTHOUGHA",
+        "A": "BGSYTDNWAFEZXLIOJUHCMQKVRP",
+        "B": "MIHFWKVTUQRXAJEZSODYCPLGBN",
+        "L": 2,
+        "s1": 1,
+        "s2": -1,
+        "c": 16,
+        "primer": [
+          21,
+          5
+        ],
+        "ciphertext": "HZXKBGREWLDPCTVSFAWAKVDFRWKGFBVCHMCFUPMAXNOQEDORMSYLMNVAJEEOFMBSXAHBKPLTSVAFNWVCMFVBZSIUQGAPIZHOG"
+      },
+      "paragraph_index": 10
+    },
+    {
+      "id": "Q011",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THEMUSEUMGUIDEEXPLAINEDHOWTHECLAYPOTSHADBEENSHAPEDWITHOUTAWHEELONESMALLVESSELSTILLCARRIEDTHEIMPRE",
+        "A": "GVFICBWSENXMJYZKARTPULQHDO",
+        "B": "REOAZMJCYDHWFBINPUXSGQVKLT",
+        "L": 2,
+        "s1": -1,
+        "s2": 1,
+        "c": 11,
+        "primer": [
+          11,
+          11
+        ],
+        "ciphertext": "SIQKTNKLYMOYCJEDRRIAXJVVHOXGQZLTSYTFAJOHVEYHFKONSJBJTUZIXNKZDRLGKOBYOEJMLMFHKFINYSOPLHTGPEFQMYQMV"
+      },
+      "paragraph_index": 11
+    },
+    {
+      "id": "Q012",
+      "kind": "M1",
+      "original": {
+        "plaintext": "ASUDDENGUSTCAUGHTTHESHEETOFPAPERANDSWEPTITACROSSTHECOURTYARDTHEBOYCHASEDITPASTAROWOFEMPTYBENCHESB",
+        "A": "GMYOFXNKZBCSWHRDAIVQJUTLPE",
+        "B": "XMRPQIBONUFHYGTWEDVJACLZKS",
+        "L": 2,
+        "s1": -1,
+        "s2": 1,
+        "c": 25,
+        "primer": [
+          12,
+          6
+        ],
+        "ciphertext": "LCACIWNKFTKXITWOPENLMHHGRCDQGSEUNOXARHGRBSXHMBRDTZLRCTTKHIGXDMLPCBVTJMECOVVIYJAOYMSOPRXQCYRRTVFMW"
+      },
+      "paragraph_index": 12
+    },
+    {
+      "id": "Q013",
+      "kind": "M1",
+      "original": {
+        "plaintext": "SHECOMPAREDTHETWOFABRICSAMPLESINDAYLIGHTANDCHOSETHEPALERONEFORTHECURTAINSTHEROOMWASSMALLANDNEEDED",
+        "A": "PLFATRKGNIMYUWEJDZBCSXQOVH",
+        "B": "JEBTKAMIOUSLQWNVXFPHYGRZDC",
+        "L": 2,
+        "s1": 1,
+        "s2": -1,
+        "c": 17,
+        "primer": [
+          19,
+          1
+        ],
+        "ciphertext": "WJLLJOYSRBBIJERXSMZIHOABEINOASQADQQVVZINGGKBJGQOEBEPMPBGJYOLJYDLELVTUVRRBWREZJUKISDOIJOVHDKFVZHFF"
+      },
+      "paragraph_index": 13
+    },
+    {
+      "id": "Q014",
+      "kind": "M1",
+      "original": {
+        "plaintext": "ATTHEENDOFTHEREHEARSALTHEMUSICIANSPACKEDTHEIRINSTRUMENTSINSILENCEEVERYONEWASTIREDBUTTHEDIFFICULTP",
+        "A": "QMSCNBKHDTIAJZYFREVPOUGWLX",
+        "B": "FZCVNWKDMUILQJEXTYORGSPBHA",
+        "L": 2,
+        "s1": 1,
+        "s2": -1,
+        "c": 1,
+        "primer": [
+          5,
+          25
+        ],
+        "ciphertext": "TMAAULEOYMTRUIZOZWFOPBAIUSWCTCZUSOTILPXVRFUNFZXRKXJQBNRACVRDBMDJEXCZAHWYHGSKAUMMRXEWXAUCGMKPXQPXP"
+      },
+      "paragraph_index": 14
+    },
+    {
+      "id": "Q015",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THEFARMERLEANEDAGAINSTTHEGATEANDWATCHEDTHESHEEPGATHERNEARTHETROUGHAYOUNGDOGWAITEDBESIDEHIMUNTILAQ",
+        "A": "HEMLVDZJGQTFWRKYPAOUSNCIXB",
+        "B": "VOUKTSMLRJXZBWPFQCDHEYGIAN",
+        "L": 2,
+        "s1": 1,
+        "s2": 1,
+        "c": 5,
+        "primer": [
+          1,
+          14
+        ],
+        "ciphertext": "ZPQQIKAHEJHNOISIDWXCGXJFQWIIIMOOBOODFUXQXQNMVMGPBIGQDOHCHMDQFHLZSATEPWDMSSDJTPMKESZAKTKXKLYURIDHC"
+      },
+      "paragraph_index": 15
+    },
+    {
+      "id": "Q016",
+      "kind": "M1",
+      "original": {
+        "plaintext": "MYAUNTWROTEDETAILEDNOTESONEVERYRECIPESHETRIEDANDKEPTTHEMINABLUEFOLDERSEVERALPAGESCONTAINEDSTAINST",
+        "A": "MIJUCTROQBLPWYHDNSGAEVFXZK",
+        "B": "HLWPTARIQXEMSNUKOJYFGCVZDB",
+        "L": 2,
+        "s1": 1,
+        "s2": 1,
+        "c": 15,
+        "primer": [
+          6,
+          13
+        ],
+        "ciphertext": "RHQADZJHQHOXPXWCYEUBMEOMOVOHPOVLVBETEJZHQKCKAWGZTDBUAQUPEAXUYLFUOCMFEHKLPOWAFYYWDNNXLDCDEGHXBCDIE"
+      },
+      "paragraph_index": 16
+    },
+    {
+      "id": "Q017",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THECARPENTERSELECTEDASTRAIGHTPIECEOFTIMBERANDMARKEDTHEPLACESFORTHEJOINTSHEWORKEDSLOWLYBECAUSETHEN",
+        "A": "WBTFVRZAUDEMJYLPSGQOCHXKIN",
+        "B": "VPOGNESTHMARBWKJFIQLYDZUCX",
+        "L": 2,
+        "s1": -1,
+        "s2": -1,
+        "c": 24,
+        "primer": [
+          3,
+          16
+        ],
+        "ciphertext": "PDBMTXOMABJICMYNFBYWTXJGJDVEEKCXSNRRGURXGQTYHKHHYMQBYBKVOFTKRJFGCBIDKSCMPCGDLHMQCPJAIRMPGTZPSSLBN"
+      },
+      "paragraph_index": 17
+    },
+    {
+      "id": "Q018",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THEREWASAQUEUEOUTSIDETHESWIMMINGPOOLEVENTHOUGHTHEWEATHERWASCOOLTHECHILDRENHADBEENPROMISEDANOUTING",
+        "A": "TMLBEKOHAZUCGPFQJDNXIWSRVY",
+        "B": "LYKHQWBTZRVNXPEGCJUFISAMDO",
+        "L": 2,
+        "s1": 1,
+        "s2": 1,
+        "c": 6,
+        "primer": [
+          21,
+          10
+        ],
+        "ciphertext": "SJVVEDUMAJDOLEAIXXLFQMJVRWAKYYOXNDOECBEAVWXMDMUIVZERVSVVWNMOZMEXGVDJNGJWYSJBQJYPKMSOQBHQFUGIZXVDX"
+      },
+      "paragraph_index": 18
+    },
+    {
+      "id": "Q019",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THEVOLUNTEERCARRIEDFRESHBLANKETSINTOTHESHELTERANDFOLDEDTHEMONACLEANTABLEANOTHERWORKERWASPREPARING",
+        "A": "JTPCAVUYKHZNBXQMESLIWDGOFR",
+        "B": "ZOLVAGXDMJTCKYSIRWQNUPBFHE",
+        "L": 2,
+        "s1": 1,
+        "s2": 1,
+        "c": 20,
+        "primer": [
+          24,
+          14
+        ],
+        "ciphertext": "EFCMDWFFOPCJYFBFKJMMSMTNFPTFXPVOSBSLBZCUNOPCLUSANVKTKLTCHCQDUPMRYRPEJDRBRPPXZCLARYEJOAFGZTKPSPWAJ"
+      },
+      "paragraph_index": 19
+    },
+    {
+      "id": "Q020",
+      "kind": "M1",
+      "original": {
+        "plaintext": "HEHADEXPECTEDTHELETTERTOCONTAINABRIEFANSWERBUTFOUNDSEVERALPAGESOFCAREFULADVICEHEREADITTWICEBEFORE",
+        "A": "OENUPJCHFXISYBRWMVTGKQDAZL",
+        "B": "WNQIEJKGOTBAXMHFLSRCZDVYUP",
+        "L": 3,
+        "s1": 1,
+        "s2": -1,
+        "c": 6,
+        "primer": [
+          11,
+          24,
+          22
+        ],
+        "ciphertext": "RPIVNWRHKIZKVKXAMWYPKQKJUHORIHLKTRCZWCGTUJTEOBNISWQHJNVCXEVKWIZMMNIXNSDEDPUCLLINCWQHFNQAUZRTNMCCP"
+      },
+      "paragraph_index": 20
+    },
+    {
+      "id": "Q021",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THEACTRESSPAUSEDATTHEDOORWAYTOLISTENFORHERCUEFROMTHESTAGEBEYONDTHECURTAINSHECOULDHEARTHEAUDIENCES",
+        "A": "GINHRSQPKUBDEMTCXAYWOFLZJV",
+        "B": "MWTSYDBQGRXHZVPUJONCLFKEAI",
+        "L": 3,
+        "s1": -1,
+        "s2": 1,
+        "c": 12,
+        "primer": [
+          6,
+          6,
+          16
+        ],
+        "ciphertext": "NSYRMXIUFHOMGPOXMXRMPUFYCVUAORGIWLWUDYXYLZMUYBOYLTSVFWQOPCMBTKCNHHHBLVYUAAXTTFUDFNKBHXMYRBVTRFAZR"
+      },
+      "paragraph_index": 21
+    },
+    {
+      "id": "Q022",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THENARROWLANEPASSEDBETWEENTWOSTONEWALLSCOVEREDWITHMOSSANDTINYFERNSATITSFARENDAWOODENSIGNDIRECTEDW",
+        "A": "HCBNQOAJDTMYIGFSZPKXEWLRVU",
+        "B": "OYTREVWGMNLXDHCZQBSFIJPAKU",
+        "L": 3,
+        "s1": -1,
+        "s2": 1,
+        "c": 25,
+        "primer": [
+          12,
+          21,
+          20
+        ],
+        "ciphertext": "RJOVFPVOYOKBYCPEYXWDUKWUCBLKAFXUXCNPAKQIQQWGRXYGKIYRLIKXWPQEAAMHLEQFTPFATBFTCHGTODLYSGZXROVHLHUSH"
+      },
+      "paragraph_index": 22
+    },
+    {
+      "id": "Q023",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THELABORATORYASSISTANTLABELLEDEACHSAMPLEBEFOREPLACINGITINASEPARATETRAYASIMPLEMISTAKEATTHISSTAGECO",
+        "A": "CTLVUIFEYWHZQAXOPMDSKJNGBR",
+        "B": "TXRKIZCGUEHSNQDAYOJMPWFLBV",
+        "L": 3,
+        "s1": 1,
+        "s2": -1,
+        "c": 5,
+        "primer": [
+          22,
+          9,
+          18
+        ],
+        "ciphertext": "LMVCUFJOPOWONKVYLZQQUZPFRHPEZWHSQUSJNRPWQHIFLCCUSAUDRZHQFOMYUVLRMQMKSNMSRERRWCUOAQCSZNVRELDXVESJL"
+      },
+      "paragraph_index": 23
+    },
+    {
+      "id": "Q024",
+      "kind": "M1",
+      "original": {
+        "plaintext": "WHENTHEELECTRICITYFAILEDWELITCANDLESANDFINISHEDOURSUPPERBYTHEIRGENTLELIGHTTHECHILDRENENJOYEDTHECH",
+        "A": "IBWKACFLDYSNVTERJZGUHMOQPX",
+        "B": "CIXLTAZESUDWJNRFGVOQYPBHKM",
+        "L": 3,
+        "s1": -1,
+        "s2": 1,
+        "c": 25,
+        "primer": [
+          9,
+          15,
+          11
+        ],
+        "ciphertext": "EPHGZQBKJMSQKTERJPQSSKFVTMCICIPIBBBHXXIHDBAFGWIHYOWMGWTSBTIZYJTPWLTZBAZPJJTMKEMNHWDOBCXYVIINPQQEM"
+      },
+      "paragraph_index": 24
+    },
+    {
+      "id": "Q025",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THETAILORPINNEDTHESLEEVEINTOPLACEANDASKEDTHECUSTOMERTORAISEHISARMALITTLEMOREROOMNEARTHESHOULDERWO",
+        "A": "UGIEMBQPROCFLNJXYWKSVDHZTA",
+        "B": "YVRTDQLWPSGBUZFXJEONKACIMH",
+        "L": 3,
+        "s1": -1,
+        "s2": -1,
+        "c": 16,
+        "primer": [
+          6,
+          14,
+          20
+        ],
+        "ciphertext": "POEKABLPLIQACBPQEOHPGKGGBSXQCLPHVONOOGTFRYEOPKKPWNXHFDYNQXFOAKALNOCGNLRXFAQSHHDDKDZAXAQHMDIPUZCDD"
+      },
+      "paragraph_index": 25
+    },
+    {
+      "id": "Q026",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THELITTLEBOATHADBEENPAINTEDGREENSOMANYTIMESTHATTHEOLDLAYERSSHOWEDTHROUGHEVERYSCRATCHITSOWNERPREFE",
+        "A": "WDZJVLFRXSNQTOAKGPMICEBUHY",
+        "B": "INHAMCLTPDWYVOSRKEXQFBJGZU",
+        "L": 3,
+        "s1": -1,
+        "s2": -1,
+        "c": 25,
+        "primer": [
+          13,
+          18,
+          16
+        ],
+        "ciphertext": "NFBPPXPNXETKESGVCKAQOKJZUYSGGASPBEGHHPUJPXGBLHNROXIJATLUUMEBFAKLYOLEIMHSTCLGJBZQHQZOFQXQOLEXZGGHG"
+      },
+      "paragraph_index": 26
+    },
+    {
+      "id": "Q027",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THEYAGREEDTOMEETBESIDETHEFOUNTAINAFTERVISITINGDIFFERENTPARTSOFTHEMARKETONEWANTEDFRESHVEGETABLESWH",
+        "A": "MRDILJPXTWOHFQGUZVCBSANKYE",
+        "B": "ZSFVPYBQTWMNUELIROXGDHAKJC",
+        "L": 3,
+        "s1": -1,
+        "s2": -1,
+        "c": 10,
+        "primer": [
+          19,
+          18,
+          1
+        ],
+        "ciphertext": "NQFPPKNRKQVSTVSFXUTLWOCKURIAFXZNBDHBRKNTIRCENLYNMATKCISYGSAHCRTICFPMERSVIVOGIGRURMWPJDONDVSXJRKKZ"
+      },
+      "paragraph_index": 27
+    },
+    {
+      "id": "Q028",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THENURSEEXPLAINEDTHEEXERCISESLOWLYANDASKEDTHEPATIENTTOREPEATTHEMOVEMENTITWASMOREIMPORTANTTOPERFOR",
+        "A": "YZHBLJFANKXIOWTQSRVGDMUEPC",
+        "B": "YAKIVMEXGFHNUDTLJORCWQZPBS",
+        "L": 3,
+        "s1": -1,
+        "s2": -1,
+        "c": 7,
+        "primer": [
+          18,
+          22,
+          17
+        ],
+        "ciphertext": "VWWNFCFTCXUEJBQIKNGJZQDCBSYNEDBVSQDQDCFVIPHGJQBZBINGZDKZPCIQZBZBCRLYRKBSNELISTYLHQUHQQTGMUDQZVIBS"
+      },
+      "paragraph_index": 28
+    },
+    {
+      "id": "Q029",
+      "kind": "M1",
+      "original": {
+        "plaintext": "OURTRAINSTOPPEDOUTSIDEASMALLSTATIONWHILEANOTHERSERVICEPASSEDONTHEADJACENTTRACKTHROUGHTHEWINDOWWEW",
+        "A": "MFQBSKZGEHACDNWXVYTOIRJPLU",
+        "B": "JGWLCQFSYMHVRXZUEKPODTANBI",
+        "L": 3,
+        "s1": -1,
+        "s2": -1,
+        "c": 19,
+        "primer": [
+          23,
+          6,
+          18
+        ],
+        "ciphertext": "CSNYIZSVQSXPCPHLRUAJUSULVIKTQLVNSEZVKRSWUYPKNPFFLLIKXTWBSPGLABUKBKBUIAUAEOVKEOKIOYVKKWLWXEBOFPOPK"
+      },
+      "paragraph_index": 29
+    },
+    {
+      "id": "Q030",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THEENGINEERMADEAROUGHMODELFROMCARDBOARDTOSHOWHOWTHENEWCOVERWOULDOPENITREVEALEDAPROBLEMTHATHADBEEN",
+        "A": "DYOUMGRCPQAVTKIBNFXELZWJHS",
+        "B": "YSMQKIVUXNWTRCPGHZBEFOJLDA",
+        "L": 4,
+        "s1": -1,
+        "s2": 1,
+        "c": 20,
+        "primer": [
+          14,
+          2,
+          25,
+          4
+        ],
+        "ciphertext": "MKVTHCALZVMVQCUPDBWAMBOAAKIPTWKHHDRMHPNWMSJKYOHYKFQYCJVXMLOYQWVHFGOKXHUZLCHERCFVUBGXUBLHQRXXKZATK"
+      },
+      "paragraph_index": 30
+    },
+    {
+      "id": "Q031",
+      "kind": "M1",
+      "original": {
+        "plaintext": "SHESETASIDEANHOUREACHEVENINGTOPRACTISETHEPIANOAFTERTHEHOUSEHOLDHADGROWNQUIETPROGRESSWASSLOWBUTSHE",
+        "A": "QEBFTSNAIJLRXPOCZWKGYMDHVU",
+        "B": "RQMBOCIDETHVZUFSAJLWXKPGNY",
+        "L": 4,
+        "s1": 1,
+        "s2": -1,
+        "c": 19,
+        "primer": [
+          21,
+          13,
+          25,
+          20
+        ],
+        "ciphertext": "RHRYSRYWRVUKJXIVNGZTCWHCMRQVJYRVPXHAJCWESCGBNXLSJIGXZWCBKGGMENFWZCADRFIEOHFGDPIEJTHCYYWWZRCAETDFK"
+      },
+      "paragraph_index": 31
+    },
+    {
+      "id": "Q032",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THESHOPKEEPEROFFEREDTOWRAPTHEFRAGILECUPINSEVERALLAYERSOFPAPERWESTILLCARRIEDTHEPARCELCAREFULLYBECA",
+        "A": "VULEDHFWXNIKQCJZPAOSMTYRGB",
+        "B": "MFZUPGLOJRICNBTEWDHVQAXKYS",
+        "L": 4,
+        "s1": 1,
+        "s2": -1,
+        "c": 23,
+        "primer": [
+          4,
+          12,
+          3,
+          10
+        ],
+        "ciphertext": "SDLUOIIEAJKEDNBMUZQAEHFWVACGRBSRHFZRNTCPVEIBDFCSXDZYHSVMWAAQPBIBAMXLEPHHQRPAHKRVEOIJBFDYWOZXBAYJH"
+      },
+      "paragraph_index": 32
+    },
+    {
+      "id": "Q033",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THECHILDRENBUILTALOWWALLOFSANDAROUNDTHEIRSHALLOWPOOLANDWATCHEDITFILLWITHWATEREACHRETURNINGWAVEREP",
+        "A": "DXOLJBGQSZFNVKIMAWTYPUEHCR",
+        "B": "TZEJQBMHOVWUFXAGIDNYSKPRCL",
+        "L": 4,
+        "s1": 1,
+        "s2": -1,
+        "c": 15,
+        "primer": [
+          14,
+          20,
+          3,
+          7
+        ],
+        "ciphertext": "MDLBSMPDDRRSUHHEWQAAIEIZTVSECBRCMWWIBDTJPTIDYWSIMAGZUCXJGPXKKRBWJJQTPGQVGDGARKXDXNKVXGQUBPKDIBRKR"
+      },
+      "paragraph_index": 33
+    },
+    {
+      "id": "Q034",
+      "kind": "M1",
+      "original": {
+        "plaintext": "HISFIRSTATTEMPTTOMENDTHEGARDENGATELEFTITHANGINGATANANGLEAFTERSTUDYINGTHEHINGESHEUNDERSTOODWHYTIGH",
+        "A": "NBDTEKMHAQWVLXUFSYCRGPJOZI",
+        "B": "CNSJYBPRXWZLVUTIHOAQEGDFKM",
+        "L": 4,
+        "s1": 1,
+        "s2": -1,
+        "c": 4,
+        "primer": [
+          1,
+          9,
+          16,
+          17
+        ],
+        "ciphertext": "XXPPDKYAUTOBSDYJGIBNWNRXDWHSTDBZJXDCHJOJDWBGDDKAXVZYNHHCVMGYIBYTUBCHDHVXOCFENGLTTTMYWEBFXHLTKBQOE"
+      },
+      "paragraph_index": 34
+    },
+    {
+      "id": "Q035",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THELIBRARIANRETURNEDTHELETTERTOITSFOLDERANDBROUGHTOUTAMAPOFTHEDISTRICTTOGETHERTHETWODOCUMENTSEXPL",
+        "A": "SQUTYKMFVAEXINDCWLHBJPORZG",
+        "B": "JTKIRAMPCUBGDSZOYWVQLNHXFE",
+        "L": 4,
+        "s1": -1,
+        "s2": -1,
+        "c": 7,
+        "primer": [
+          12,
+          15,
+          18,
+          14
+        ],
+        "ciphertext": "UXCXVHJPFKTGSGNVSBLWPKSKLDLMJTCGPRRESQYZPMUWTFWOVCUMDNAHUKLNLTDVOLHUVTPEQLTQFJTXSPZQUCKUSTAKTSUUY"
+      },
+      "paragraph_index": 35
+    },
+    {
+      "id": "Q036",
+      "kind": "M1",
+      "original": {
+        "plaintext": "WECHOSETHELONGERROUTEHOMEBECAUSEITFOLLOWEDTHERIVERTHROUGHAQUIETPARKTHEEXTRADISTANCESEEMEDWORTHWHI",
+        "A": "GYJORWUSXBKTPMEAFHNCQIZDLV",
+        "B": "BFXOTZKNCLMRSGVYWHQDAEPUJI",
+        "L": 4,
+        "s1": -1,
+        "s2": -1,
+        "c": 23,
+        "primer": [
+          15,
+          15,
+          22,
+          15
+        ],
+        "ciphertext": "MFOJYXWEOXRLVLRWFAOCZOVIEUKHACXWGKBKTVTYRXLFEPHNEYHNZWKKXZUHRAQZGZXBHZITEZAQHSURMUJFHWPXSTNZYFYXH"
+      },
+      "paragraph_index": 36
+    },
+    {
+      "id": "Q037",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THEDRESSREHEARSALWASINTERRUPTEDWHENAHEAVYCURTAINCAMELOOSEFROMITSRAILNOBODYWASHURTANDTHECREWFOUNDA",
+        "A": "FNRXSVBOJCGMPUYKLIWTDQEZAH",
+        "B": "GDAFWSXKNTEVYRPIQUOZHJBMCL",
+        "L": 4,
+        "s1": -1,
+        "s2": -1,
+        "c": 0,
+        "primer": [
+          1,
+          17,
+          18,
+          2
+        ],
+        "ciphertext": "NOBNSSGABNMGGAMXYXCCZKTGKMHOSAZBNNSEANDMRJIZZZBMCWCFDJNGPZUIZTSIRVQXMJFFSSAJARJGFFYWPFFMSSYUUUKXJ"
+      },
+      "paragraph_index": 37
+    },
+    {
+      "id": "Q038",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THEPOSTALWORKERRECOGNISEDTHEADDRESSALTHOUGHTHEENVELOPEHADBECOMEBADLYSMUDGEDSHESETITAPARTFROMTHERE",
+        "A": "VQRHBNFKGZIPXSOJMUCWTLEYAD",
+        "B": "BHSRVPUMKQYGJENTWLFCZXADIO",
+        "L": 4,
+        "s1": -1,
+        "s2": -1,
+        "c": 18,
+        "primer": [
+          8,
+          0,
+          6,
+          11
+        ],
+        "ciphertext": "NDYBYSSQQJYFWRSNTVSKLWLNNNSBXOWZIUUFHGSUUWJYINCCTBHOMBZUKFCSPIBAURHLMRUADUSUMBUQXJGIEYABHFSKFEKBS"
+      },
+      "paragraph_index": 38
+    },
+    {
+      "id": "Q039",
+      "kind": "M1",
+      "original": {
+        "plaintext": "HECARRIEDTHESMALLINJUREDBIRDINTOAWARMROOMANDCALLEDALOCALRESCUESERVICETHEYTOLDHIMHOWTOKEEPITCALMUN",
+        "A": "BDEJTRCGYIOLSQHFAXZKPWNMVU",
+        "B": "YWEXUVHSOJLCIQRANDGPTKBFMZ",
+        "L": 4,
+        "s1": 1,
+        "s2": 1,
+        "c": 20,
+        "primer": [
+          14,
+          12,
+          22,
+          0
+        ],
+        "ciphertext": "ERENQWJIYXDMSKMSDYHOUOGMPOWBXZXVPCRJSTTJRAYVFYWHECKNHWYNJEBCMMGEMTAEWBDEUEGSXIQEJGMKGFDYMBYEURKZH"
+      },
+      "paragraph_index": 39
+    },
+    {
+      "id": "Q040",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THEVILLAGEHALLSMELLEDOFFRESHPAINTWHENTHECOMMITTEEARRIVEDFORITSMEETINGTHEYOPENEDTHEWINDOWSANDMOVED",
+        "A": "ZMTONXKIFRSUHLWACJGEDYBPVQ",
+        "B": "GBCTISAKMORPHWJUYVFNLXDEZQ",
+        "L": 5,
+        "s1": -1,
+        "s2": 1,
+        "c": 4,
+        "primer": [
+          21,
+          10,
+          0,
+          19,
+          4
+        ],
+        "ciphertext": "NZKXENTMRFSCAOWUGIIXPLOOJSEGUZYRJWKFIIAEKSSUYFSHHDEEYQGNSMNYDCALFIKBSXLFWNOENAWQPUOVCDLIBNLWVPXUI"
+      },
+      "paragraph_index": 40
+    },
+    {
+      "id": "Q041",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THESURVEYTEAMPLACEDABRIGHTMARKERBESIDETHEFOOTPATHANDRECORDEDITSPOSITIONTHEYWOULDRETURNAFTERTHEWIN",
+        "A": "DTESBXOHMQPLRKUJIGZWYACVFN",
+        "B": "IVWKUSPORYCNGQEHALTDMZXBFJ",
+        "L": 5,
+        "s1": 1,
+        "s2": -1,
+        "c": 10,
+        "primer": [
+          6,
+          22,
+          20,
+          22,
+          0
+        ],
+        "ciphertext": "OKXJEZICVBIRAIMKNUIMDIFVXOPHSANEDIIFFRYEXREHUTOSNUJHZSNLXFCEMJQTABJRACPZAXFUHLDAKPBQXBKOBIBADNVER"
+      },
+      "paragraph_index": 41
+    },
+    {
+      "id": "Q042",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THERESTAURANTOWNERTASTEDTHESAUCEANDASKEDFORALITTLEMORELEMONJUICEASMALLADJUSTMENTWASENOUGHTOBALANC",
+        "A": "YRIXSLMCHKGNZODPTWEAVBUFQJ",
+        "B": "MIYJWLPKZDEAQHOVRFUSTXCNGB",
+        "L": 5,
+        "s1": 1,
+        "s2": -1,
+        "c": 16,
+        "primer": [
+          21,
+          23,
+          17,
+          1,
+          11
+        ],
+        "ciphertext": "ALDYJWGFABLAHKPZNISUDOKOHTUYXCVRLZZYYPNRTBZFKXSLYJTHIJJYDYDETQENEGTYJYLGCKVHZDLYFJYNAQSCPXRVBHSOY"
+      },
+      "paragraph_index": 42
+    },
+    {
+      "id": "Q043",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THETINYSEEDLINGSLOOKEDALMOSTIDENTICALUNTILTHEIRSECONDLEAVESBEGANTOAPPEARSHEMADEANOTEBESIDEEACHTRA",
+        "A": "ESMOAPCJXQVNYIWGZTKFUHBRLD",
+        "B": "WVDZRYBLXAHNPQUCOEGJMSKFTI",
+        "L": 5,
+        "s1": 1,
+        "s2": -1,
+        "c": 17,
+        "primer": [
+          7,
+          2,
+          5,
+          23,
+          13
+        ],
+        "ciphertext": "TFYUWNXGWRYZZDBJELAMOGGPVMJRBUUVEETSRMCDWEUVWEOVKFLYCCNGOGMQQKSVPMBGNWGHQLECTCKSWOAEABCQOSEMHQXUE"
+      },
+      "paragraph_index": 43
+    },
+    {
+      "id": "Q044",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THEREPAIRMANUALCONTAINEDADIAGRAMOFTHEPUMPBUTGAVELITTLEADVICEABOUTREMOVINGITWETOOKPHOTOGRAPHSATEVE",
+        "A": "EQTHWSDYULFGVKMPORZXANJBCI",
+        "B": "ZUSNFCTVJOGEQHYRWLXAIBDMKP",
+        "L": 5,
+        "s1": -1,
+        "s2": 1,
+        "c": 18,
+        "primer": [
+          19,
+          2,
+          3,
+          5,
+          0
+        ],
+        "ciphertext": "LPNYZCUAXFHLORMYMCGVLHHYXEYKHBFNDAVOTAITTBPKBHNZEFGSOUMYJSIQFVUJWBRIGJGMBOSHHUUFONLXTRDFYCCKRGVOM"
+      },
+      "paragraph_index": 44
+    },
+    {
+      "id": "Q045",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THEVISITORSLEFTTHEIRMUDDYBOOTSOUTSIDEANDWARMEDTHEMSELVESNEARTHESTOVETHEIRHOSTBROUGHTAPOTOFTEAANDL",
+        "A": "CZEJVDIUQPLFWOGBYASTNMRKXH",
+        "B": "KVAMQUGRHBXOSZLFWEIPTDCNJY",
+        "L": 5,
+        "s1": -1,
+        "s2": -1,
+        "c": 2,
+        "primer": [
+          7,
+          18,
+          24,
+          4,
+          0
+        ],
+        "ciphertext": "LPCKTENROKISRQZEPJOZLCDEWIHXQTKHCEQXPIWEOBFZDOIRUUURPCUIGWRQEBJPZCYJEXZIQXWHMERAMDLZJSVXCKKZIJNQW"
+      },
+      "paragraph_index": 45
+    },
+    {
+      "id": "Q046",
+      "kind": "M1",
+      "original": {
+        "plaintext": "SHEWANTEDTOGIVEHERNEPHEWSOMETHINGUSEFULFORHISFIRSTHOMEANDCHOSEASTURDYPANHELAUGHEDATTHEPRACTICALGI",
+        "A": "NYJZQTUMIHFVSPBRACDLOKGEXW",
+        "B": "ZYKQWIGLNPUSFRVETMHCBDXOJA",
+        "L": 5,
+        "s1": -1,
+        "s2": -1,
+        "c": 14,
+        "primer": [
+          10,
+          11,
+          14,
+          23,
+          0
+        ],
+        "ciphertext": "JKMJUKZBOCBRPSFSDMQBHNKEILJBUCFLDQCPWFEHOEARHUMTBODFHICIKTNWKALCEXKGYXHARTNNNPNJGHRZNASBCVFCNNWRJ"
+      },
+      "paragraph_index": 46
+    },
+    {
+      "id": "Q047",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THEPATHBESIDETHELAKEWASCLOSEDWHILEWORKERSREPLACEDADAMAGEDBRIDGEATEMPORARYSIGNPOINTEDTOWARDSAROUTE",
+        "A": "KYAWUXFONEDBGZQSHJTILVMRPC",
+        "B": "TUICRYJAWSGENZQFXKVOBMLHDP",
+        "L": 5,
+        "s1": -1,
+        "s2": -1,
+        "c": 13,
+        "primer": [
+          22,
+          10,
+          5,
+          17,
+          15
+        ],
+        "ciphertext": "RBLOZCAOJLIZONWESIMQUKLQGCLFRXXYGBAXHOMZKORJLLKMYKUNWUPBUJQWBKOQIBYJRDIBQKHPWQKUOZJLIDVIJEKWQSPJI"
+      },
+      "paragraph_index": 47
+    },
+    {
+      "id": "Q048",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THEPHOTOGRAPHERWAITEDUNTILTHECLOUDSSOFTENEDTHEHARSHAFTERNOONLIGHTTHENSHEASKEDTHEGROUPTOMOVECLOSER",
+        "A": "CHPRSFYBXZQEAKTNIWLVDOGUMJ",
+        "B": "FHAREJWXKPQBVOZUYLCNTSGMDI",
+        "L": 5,
+        "s1": 1,
+        "s2": 1,
+        "c": 19,
+        "primer": [
+          22,
+          18,
+          18,
+          6,
+          6
+        ],
+        "ciphertext": "QNRKXAKILMFPUFIGXQCXEADSTJEPCPRALDMUPSHKVICSJNJIQDJWQQKMTNANZDQUGIQFPBKJYVQJDNDLFYALWRLVBZCZPPYUG"
+      },
+      "paragraph_index": 48
+    },
+    {
+      "id": "Q049",
+      "kind": "M1",
+      "original": {
+        "plaintext": "THECHARITYSALEFILLEDTHEHALLWITHTABLESOFHOUSEHOLDGOODSANDOLDTOYSBYTHEAFTERNOONMOSTOFTHEUSEFULTHING",
+        "A": "RTCUODGISKHBJVXELFNPMWAYQZ",
+        "B": "KBUYZXMLDHGOTCNEVAFPSQWRIJ",
+        "L": 5,
+        "s1": -1,
+        "s2": -1,
+        "c": 4,
+        "primer": [
+          3,
+          23,
+          23,
+          16,
+          5
+        ],
+        "ciphertext": "UCDNQLSDBRKDLNVEFIKDWZJXYCZSCLZCCTCXQZUZOPFIGWOAHVWHAUDQQMYOQYMNMJRLRVUXEVHJRGDFJDPJTNRXNYTOQXMHD"
+      },
+      "paragraph_index": 49
+    },
+    {
+      "id": "Q050",
+      "kind": "random_ciphertext",
+      "original": null,
+      "paragraph_index": null
+    },
+    {
+      "id": "Q051",
+      "kind": "random_ciphertext",
+      "original": null,
+      "paragraph_index": null
+    },
+    {
+      "id": "Q052",
+      "kind": "random_ciphertext",
+      "original": null,
+      "paragraph_index": null
+    },
+    {
+      "id": "Q053",
+      "kind": "random_ciphertext",
+      "original": null,
+      "paragraph_index": null
+    },
+    {
+      "id": "Q054",
+      "kind": "random_ciphertext",
+      "original": null,
+      "paragraph_index": null
+    },
+    {
+      "id": "Q055",
+      "kind": "random_ciphertext",
+      "original": null,
+      "paragraph_index": null
+    },
+    {
+      "id": "Q056",
+      "kind": "random_ciphertext",
+      "original": null,
+      "paragraph_index": null
+    },
+    {
+      "id": "Q057",
+      "kind": "random_ciphertext",
+      "original": null,
+      "paragraph_index": null
+    },
+    {
+      "id": "Q058",
+      "kind": "random_ciphertext",
+      "original": null,
+      "paragraph_index": null
+    },
+    {
+      "id": "Q059",
+      "kind": "random_ciphertext",
+      "original": null,
+      "paragraph_index": null
+    },
+    {
+      "id": "Q060",
+      "kind": "wrong_B",
+      "original": {
+        "plaintext": "THEAPPRENTICEPOLISHEDTHEBRASSFITTINGSWITHASOFTCLOTHBEFOREATTACHINGTHEMTOTHECABINETHISTUTORCHECKED",
+        "A": "BDOWUIPLYRMXFKHTCAGVQSEZJN",
+        "B": "TOGEVWFMCQJHKUAYXLPDBNIZSR",
+        "L": 1,
+        "s1": -1,
+        "s2": -1,
+        "c": 7,
+        "primer": [
+          21
+        ],
+        "ciphertext": "FVZBJNPGKDUKNWRSNMSZJLVZHSMNLTXUEUEXBQRUVGNJDFGJSXVDHRDIGBOEOTEAEXTVZOCXXVZNTXGEKIVAMZAAXICEZNVSJ"
+      },
+      "paragraph_index": 50
+    },
+    {
+      "id": "Q061",
+      "kind": "wrong_B",
+      "original": {
+        "plaintext": "WEBORROWEDATENTFROMFRIENDSANDTRIEDPUTTINGITUPINTHEGARDENBEFORELEAVINGTHISREVEALEDAMISSINGPEGANDSA",
+        "A": "CALUBPFEGRHMVZYJOQWTKNXSDI",
+        "B": "TWFPKBJOQNYDLVXAEUHZGCMSIR",
+        "L": 2,
+        "s1": -1,
+        "s2": 1,
+        "c": 10,
+        "primer": [
+          3,
+          7
+        ],
+        "ciphertext": "DTIWBUPWZKEAKQIRGTQGLULXZQOLVLRKLDLBMGKQWJRJIXGECMLENVLVVIQWOZUYDBLWWLQKSTTOYCAKXESLILQLWTDOESVQO"
+      },
+      "paragraph_index": 51
+    },
+    {
+      "id": "Q062",
+      "kind": "wrong_B",
+      "original": {
+        "plaintext": "THEYOUNGHORSEWASNERVOUSABOUTENTERINGTHETRAILERSOTHETRAINERGAVEITPLENTYOFTIMEQUIETMOVEMENTSANDREPE",
+        "A": "RMLDKIAPXBUOSHNYWVTCJGZQFE",
+        "B": "FMSPWIRBTKLZJXDAQYEUHNOVCG",
+        "L": 3,
+        "s1": -1,
+        "s2": -1,
+        "c": 14,
+        "primer": [
+          16,
+          25,
+          4
+        ],
+        "ciphertext": "CJIBQIZTYAUAWCOPLKSKWWZVNYCXWQWQFYMUYXHWMKYJKKFWOAWWMKYFKKIKVHPITBVUHFACBCAVJPLEJTWIDSCMNPHTGTMWA"
+      },
+      "paragraph_index": 52
+    },
+    {
+      "id": "Q063",
+      "kind": "wrong_B",
+      "original": {
+        "plaintext": "SHETOOKTHEBROKENNECKLACETOAJEWELLERWHOEXAMINEDEACHLINKUNDERAMAGNIFYINGGLASSTHEREPAIRITSELFWASSIMP",
+        "A": "NTJHILMSOKYZDPFQEVUCRBAXWG",
+        "B": "VSCUWBMYGKNQPITXRALOEDZHJF",
+        "L": 4,
+        "s1": -1,
+        "s2": -1,
+        "c": 1,
+        "primer": [
+          2,
+          0,
+          14,
+          13
+        ],
+        "ciphertext": "DHJPPRCFRUHMRCRYOCLLZXXCDHPKNDXEMIAJOUAMCIYWXKYBLPMSGXWHXCXBKXGBAALHHTLLBDDDCWVNQXUANWRALPZXXMFFY"
+      },
+      "paragraph_index": 53
+    },
+    {
+      "id": "Q064",
+      "kind": "wrong_B",
+      "original": {
+        "plaintext": "THEREPORTERARRIVEDEARLYANDHELPEDARRANGECHAIRSWHILEWAITINGFORTHEMEETINGTOBEGINCONVERSATIONSWITHTHE",
+        "A": "UFNXSVQDBWORJMAETGCHPLIKZY",
+        "B": "EFXRHOUBZGAKCVILMQJTSYPNWD",
+        "L": 5,
+        "s1": 1,
+        "s2": -1,
+        "c": 7,
+        "primer": [
+          19,
+          5,
+          17,
+          0,
+          8
+        ],
+        "ciphertext": "GWUKNKWRCBWKBXIFZRKDVVDUYRONIDLYUNWUXAKICTCRTNCBQJBXBXIEACFPYGYAKUHIPGZFTSBVDQXJMSEFTJIUONEBVWTQE"
+      },
+      "paragraph_index": 54
+    },
+    {
+      "id": "Q065",
+      "kind": "wrong_B",
+      "original": {
+        "plaintext": "THESTUDENTSPLANTEDAROWOFBEANSALONGTHESUNNYWALLANDMEASUREDTHEIRGROWTHEVERYWEEKTHEYWERESURPRISEDBYH",
+        "A": "CGNSVXQWOHZRBEJKIDMTAPUYFL",
+        "B": "RHGIVOPYCBWDKXALTNJFQZMUSE",
+        "L": 1,
+        "s1": 1,
+        "s2": -1,
+        "c": 18,
+        "primer": [
+          19
+        ],
+        "ciphertext": "KCMCCZXAYBGWMXRBKMZBLNFCPFERFBUHKNWCMCDSJXGOUJXRYFXEHDYQMQCMZXCGLNVCMBHTVGSJQMCMGGSTQCDYGCUOGMXIV"
+      },
+      "paragraph_index": 55
+    },
+    {
+      "id": "Q066",
+      "kind": "wrong_B",
+      "original": {
+        "plaintext": "THEACTORPRACTISEDTHEFINALSPEECHALONEINANEMPTYROOMUNTILTHEWORDSFELTNATURALHEWANTEDTHEAUDIENCETOHEA",
+        "A": "VWFLXPQYDNGKAUTSCOZHMRIBEJ",
+        "B": "ORTFXSMBUJYGANKPDQLCHIVZEW",
+        "L": 2,
+        "s1": 1,
+        "s2": -1,
+        "c": 19,
+        "primer": [
+          3,
+          19
+        ],
+        "ciphertext": "QAFAGIHOBCOKIWHIAJXFTQOJNVITAGKPFEWOMXJCSXONIOFPVPUHMUGJFRANYNNTHJWQEHOLROKRBRIUNJXFAUPTJMGUQAEOA"
+      },
+      "paragraph_index": 56
+    },
+    {
+      "id": "Q067",
+      "kind": "wrong_B",
+      "original": {
+        "plaintext": "THEOLDMILLHADBECOMEAWORKSHOPWHERESEVERALCRAFTSPEOPLERENTEDSMALLROOMSVISITORSCOULDWATCHTHEWORKTHRO",
+        "A": "GEDXNVIKBUSMPZQLOAHTCRFJYW",
+        "B": "HGNVCUPSOLJIRTQEBAWKDYMXFZ",
+        "L": 3,
+        "s1": -1,
+        "s2": 1,
+        "c": 21,
+        "primer": [
+          24,
+          17,
+          2
+        ],
+        "ciphertext": "UZGFFDHCOALKOUIVTIQDSPATGFRKQKPZRREACGLSMAKKXNUTEYSJRLWXYXCIPBAADDUGPHYDOEPCAHMHLUKCHDYXREXGTWFSF"
+      },
+      "paragraph_index": 57
+    },
+    {
+      "id": "Q068",
+      "kind": "wrong_B",
+      "original": {
+        "plaintext": "WEFOUNDAQUIETPLACEUNDERTHETREESTOEATOURLUNCHANDSTUDYTHEWALKINGMAPTHESTEEPESTPARTOFTHEROUTEWASBEHI",
+        "A": "GMTAOXUKSPILJNDBCHEQZYWFVR",
+        "B": "LSVXGFRIJQPDYOKZEBWMTNAUCH",
+        "L": 4,
+        "s1": -1,
+        "s2": 1,
+        "c": 13,
+        "primer": [
+          14,
+          21,
+          21,
+          8
+        ],
+        "ciphertext": "WXCGXWAKLTBCGPYVHGWXZOTCPOPEYOIPSOWOOHBGDRAIEOZAKTOLOVQYYMCHXCMTBDUCKOYOYUUXOVAOWMPCHDDCXTNEIEBHD"
+      },
+      "paragraph_index": 58
+    },
+    {
+      "id": "Q069",
+      "kind": "wrong_B",
+      "original": {
+        "plaintext": "THEMECHANICCLEANEDTHECONTACTSBEFOREDECIDINGWHETHERTHEENTIRESWITCHNEEDEDREPLACINGONCETHEDIRTWASREM",
+        "A": "RDOKLWTZMHPQCAXNJBIGSVFEYU",
+        "B": "BKNPIGXQCZRLSOWEYAJHFUTMDV",
+        "L": 5,
+        "s1": 1,
+        "s2": -1,
+        "c": 10,
+        "primer": [
+          17,
+          18,
+          25,
+          1,
+          17
+        ],
+        "ciphertext": "MKTZWYRBAGROKJGOUQHXJVLHQBRWEUFFXYYWLFNWKNAMJEKBNKHODRVRHOREZRYVVFEKVDTORHATTGEVVOIJMAJVGIQJTSRKO"
+      },
+      "paragraph_index": 59
+    },
+    {
+      "id": "Q070",
+      "kind": "wrong_L",
+      "original": {
+        "plaintext": "THENEWEMPLOYEEKEPTASMALLNOTEBOOKOFUSEFULDETAILSDURINGHERFIRSTWEEKLATERSHETURNEDTHECLEARESTNOTESIN",
+        "A": "MIYOQJKUTRBDSXLFGEVWZAPCHN",
+        "B": "ETSFNGLRKWUMAXZDJVCPOQBYHI",
+        "L": 1,
+        "s1": 1,
+        "s2": -1,
+        "c": 11,
+        "primer": [
+          20
+        ],
+        "ciphertext": "STNPFXWORFEUEMEBJYHSILNMBDJONNMZKYFJJWFCKVSHVHWURXFWSPNFVYPZRBWMEPCHOFZYNSUXTFGKTNVSZDIPLRSDJOLEW"
+      },
+      "paragraph_index": 60
+    },
+    {
+      "id": "Q071",
+      "kind": "wrong_L",
+      "original": {
+        "plaintext": "THEWOMANATTHETICKETDESKEXPLAINEDTHATTHEEARLIERPERFORMANCEHADALREADYSOLDOUTWECHOSESEATSFORTHEEVENI",
+        "A": "POYQIHXKJZSRNECALBWMUGVTFD",
+        "B": "JYNCMKPBUZVFDAILSGQTOWRXHE",
+        "L": 2,
+        "s1": 1,
+        "s2": 1,
+        "c": 1,
+        "primer": [
+          5,
+          23
+        ],
+        "ciphertext": "NNFHLDGPKVACFCQDDNKAFVWHIIXSWNQDFKACACFTCEPSMSIEDDAVWYPMJOCKKSYMYAQVMYYQOEAFBTSSLWYJFJRDVEGFTVYZQ"
+      },
+      "paragraph_index": 61
+    },
+    {
+      "id": "Q072",
+      "kind": "wrong_L",
+      "original": {
+        "plaintext": "THEARTISTMIXEDSEVERALSHADESOFGREYTOCAPTURETHECOLOUROFTHEWETPAVEMENTAFEWBRIGHTREFLECTIONSGAVETHEQU",
+        "A": "IUYRZLHKNACBGWTMJOFVXPDESQ",
+        "B": "SALNRGCYKJXQUTHPMEFWVBIZDO",
+        "L": 3,
+        "s1": 1,
+        "s2": -1,
+        "c": 22,
+        "primer": [
+          0,
+          19,
+          12
+        ],
+        "ciphertext": "HOJEWTTEIQDLRFSIWBLUREWSVTQEEXKAUYMRESSHRGJOIFYRNCVITYQABTTRKADLSYBKCGSPLJZOXTTSDIHGONMVEZEYAJIYE"
+      },
+      "paragraph_index": 62
+    },
+    {
+      "id": "Q073",
+      "kind": "wrong_L",
+      "original": {
+        "plaintext": "THECOMMUNITYGARDENHADMOREVOLUNTEERSTHANTOOLSONITSFIRSTWORKINGMORNINGPEOPLETOOKTURNSDIGGINGANDUSED",
+        "A": "YISODEBNXGCKURLTVZMAPJWFHQ",
+        "B": "VYHIWMDBFXLRUJNCAZPTSKEGQO",
+        "L": 4,
+        "s1": -1,
+        "s2": -1,
+        "c": 2,
+        "primer": [
+          14,
+          0,
+          6,
+          4
+        ],
+        "ciphertext": "OHYSLUMDPXKAUFVQNHZMTIYETSEYRMLXRFRFOETQYDBREPJRGQVVQAMUJHMPDOQFUXPDYEPOSPLMRUQJULRUNUZGSLVSZBBAS"
+      },
+      "paragraph_index": 63
+    },
+    {
+      "id": "Q074",
+      "kind": "wrong_L",
+      "original": {
+        "plaintext": "THEOLDERCHILDREADTHEINSTRUCTIONSALOUDWHILEHERBROTHERSORTEDTHEPIECESBYSHAPETHEYDISCOVEREDTHATBUILD",
+        "A": "WGBVSOCAJUXLTMYZDPFRIENQKH",
+        "B": "OTKZDEGFSXRLBMHUVAWJYIPCQN",
+        "L": 5,
+        "s1": -1,
+        "s2": -1,
+        "c": 12,
+        "primer": [
+          2,
+          17,
+          13,
+          15,
+          16
+        ],
+        "ciphertext": "VWWRERWQTKKGZMWLLRYPLOPTQXRPGHFKJFKFWEKMWTMWNNQSEYUOZIYEQWIYEOKEFPAVZKWTJZPHRFTGXLJJCULACWBEYAJYR"
+      },
+      "paragraph_index": 64
+    },
+    {
+      "id": "Q075",
+      "kind": "wrong_L",
+      "original": {
+        "plaintext": "THEHOUSEHADBEENEMPTYFORMONTHSANDNEEDEDATHOROUGHCLEANINGBEFOREANYONECOULDSTAYOPENINGTHESHUTTERSBRO",
+        "A": "CIRAFJKWYTPXZBUSDNEHQGLOMV",
+        "B": "XSFYZKQTEBROHNMAIJGWVDUCLP",
+        "L": 1,
+        "s1": -1,
+        "s2": 1,
+        "c": 24,
+        "primer": [
+          19
+        ],
+        "ciphertext": "RMPCVTCDCMOSWLPCGHPPFKWFPZQMFRRPCCLXUXOGMVWYTJXJFFNRMEVQWHKWENRTBZCISTIZPZZWBOIPMEVRMPSVYYLAMOXBY"
+      },
+      "paragraph_index": 65
+    },
+    {
+      "id": "Q076",
+      "kind": "wrong_L",
+      "original": {
+        "plaintext": "THEWILDLIFEOFFICERASKEDTHEWALKERSTOSTAYONTHEMARKEDPATHDURINGTHENESTINGSEASONASMALLCHANGEINTHEIRRO",
+        "A": "ZMFLBEDUKSPXTWNVGARIYCJQHO",
+        "B": "OSWVELFUNXCIAJTDZYPMBGHRKQ",
+        "L": 2,
+        "s1": -1,
+        "s2": 1,
+        "c": 3,
+        "primer": [
+          21,
+          24
+        ],
+        "ciphertext": "XOCTDJZVZEYFFOACYFYAAULHICTYJASMQXJFZGGGXZMCOYAAZLKPSHXBYYUFLGCJVNHMSFNTGQGKINMGSYINUJEAOBCMCNZEH"
+      },
+      "paragraph_index": 66
+    },
+    {
+      "id": "Q077",
+      "kind": "wrong_L",
+      "original": {
+        "plaintext": "THEPOTTERSETTHENEWLYFORMEDBOWLONASHELFANDCOVEREDITLOOSELYWITHDAMPCLOTHDRYINGITTOOQUICKLYCOULDCAUS",
+        "A": "ESZUBHLFMTCIXNOJRDQGKVPAYW",
+        "B": "ETGNXUKPHBJOWRZVLIQSFAMDCY",
+        "L": 3,
+        "s1": -1,
+        "s2": -1,
+        "c": 7,
+        "primer": [
+          23,
+          18,
+          13
+        ],
+        "ciphertext": "ZRRGZCGSHDPHDGCOGHZBTRSQSEASIDUAXQVJEAJZBEKADNWLKCJHJESRHHLENUTFFESDZMGHXUXLOOUHJKLHUJLYNRKIGFXRM"
+      },
+      "paragraph_index": 67
+    },
+    {
+      "id": "Q078",
+      "kind": "wrong_L",
+      "original": {
+        "plaintext": "THEFAMILYDIVIDEDTHEPHOTOGRAPHSINTOGROUPSANDWROTENAMESONSEPARATESLIPSOFPAPERTHEYAVOIDEDMARKINGTHEO",
+        "A": "SNHQVOWXFGDUPTZBRYEJACLKIM",
+        "B": "KMGIZOUQWPFVCBYSNXJHEDTARL",
+        "L": 4,
+        "s1": -1,
+        "s2": 1,
+        "c": 15,
+        "primer": [
+          5,
+          4,
+          25,
+          15
+        ],
+        "ciphertext": "JGQQWJPMJZSQWSDPKASBKCETWZWWTOVKZFZKAPCOKLXPHVCIZKISNZBQAWTLBYXOBZDSUOSDWOVTLSYWBGWLMFYOXGNWTLVRH"
+      },
+      "paragraph_index": 68
+    },
+    {
+      "id": "Q079",
+      "kind": "wrong_L",
+      "original": {
+        "plaintext": "THEDELIVERYARRIVEDINSEVERALHEAVYBOXESWHICHWEOPENEDONEATATIMEWECHECKEDEACHITEMAGAINSTTHELISTANDSAV",
+        "A": "YIXQCHMDPAKBEGFWLRZUNVTSOJ",
+        "B": "ZDBNRLKGHOMSCFVYXATIJEPUWQ",
+        "L": 5,
+        "s1": 1,
+        "s2": 1,
+        "c": 1,
+        "primer": [
+          22,
+          16,
+          9,
+          23,
+          7
+        ],
+        "ciphertext": "TEERIFGHJRASFRIPPQIPIQNVCGNDQDLAASCHWDRRANLTZFTMQKGGGPRHAVXOQOKCQJUAFQVYTOOPSYYKVDGMKGGVWJBPSOEKL"
+      },
+      "paragraph_index": 69
+    }
+  ]
+}
