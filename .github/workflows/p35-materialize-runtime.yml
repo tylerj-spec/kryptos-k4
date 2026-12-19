@@ -1,0 +1,52 @@
+name: P35 materialize preserved runtime and prove dummy controls
+
+# Fixed artifact/image only. Source changes trigger this separate hosted job;
+# later receipt commits cannot trigger another materialization or control run.
+on:
+  push:
+    branches: ['chatgpt/p35-runtime-materialize-*']
+    paths:
+      - 'audit/p35/launcher/materialize_runtime.py'
+      - '.github/workflows/p35-materialize-runtime.yml'
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: p35-preserved-runtime-materialization
+  cancel-in-progress: false
+
+env:
+  OMP_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+
+jobs:
+  materialize-and-prove-controls:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify fixed archive, load exact image, run bounded dummy controls
+        timeout-minutes: 12
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -B -I audit/p35/launcher/materialize_runtime.py \
+            --out "$RUNNER_TEMP/p35-materialized-runtime-controls" \
+            --scratch "$RUNNER_TEMP/p35-runtime-archive-private"
+      - name: Preserve small control, provenance and failure receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: p35-materialized-runtime-controls-${{ github.run_id }}-${{ github.run_attempt }}
+          include-hidden-files: true
+          if-no-files-found: error
+          path: ${{ runner.temp }}/p35-materialized-runtime-controls
+          retention-days: 90
