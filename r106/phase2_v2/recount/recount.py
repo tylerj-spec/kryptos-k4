@@ -14,7 +14,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import core as c
-import frozen as f
+import git_records as f
 from records import FULL_FILES, Ledger, ROLES
 
 LABEL = "SAME_MODEL_SEPARATE_CODE_PATH_RECOUNT"

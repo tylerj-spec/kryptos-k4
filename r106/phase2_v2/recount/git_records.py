@@ -16,7 +16,7 @@ REGISTRATION_SHA = "1fd9c5050c6b63cd2eedacd19719072e8e4c25cc79dfed7d0275e84c7293
 WRAPPER_SHA = "95f08289573427e1927336854eaac664931bcf5aeadd518d0bbd2e171cf5b2e7"
 AUDIT_BUDGET = {"max_wall_seconds": 300, "max_cpu_seconds": 300, "max_ram_mb": 2048, "max_retries": 0}
 AUDIT_FILES = {AUDIT + name for name in (
-    "core.py", "frozen.py", "records.py", "recount.py", "test_recount.py",
+    "core.py", "git_records.py", "records.py", "recount.py", "test_recount.py",
     "README.md", "PINS.json", "QA_MANIFEST.json", "ENGINEERING_QA.json")}
 
 

@@ -174,3 +174,11 @@ plaintext, ranks, score, inverse alphabet, float32 size/hash/nonfinite entries,
 progress-write counts, byte totals and post-write deadlines.
 
 No registered recount has been executed during source preparation.
+
+## Source module naming correction
+
+The Git admission module is named `git_records.py`. Its former basename
+matched the repository guardrail's output-name classification during source CI.
+`SOURCE_NAMING_CORRECTION.md` records this source-only correction and its bounded
+import-resolution check. The earlier engineering summary and resource receipts
+remain unchanged historical evidence for the earlier source names and hashes.

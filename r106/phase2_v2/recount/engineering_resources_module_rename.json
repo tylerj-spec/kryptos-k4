@@ -1,0 +1,26 @@
+{
+  "status": "COMPLETE",
+  "reason": null,
+  "exit_code": 0,
+  "wall_seconds": 0.252,
+  "max_rss_mb": 0.2,
+  "aggregate_peak_rss_mb": 0.2,
+  "per_process_peak_rss_mb": 15.7,
+  "cpu_seconds": 0.112,
+  "samples": 1,
+  "sample_interval_s": 0.25,
+  "budget": {
+    "max_wall_seconds": 60,
+    "max_ram_mb": 512,
+    "max_cpu_seconds": 60
+  },
+  "semantics": "aggregate over the job's process group: sampled resident memory and CPU time; per-process RLIMIT_AS = max_ram_mb; wall clock of the whole job",
+  "wrapper": "audit/run_bounded_agg.py",
+  "command": [
+    "python3",
+    "-B",
+    "-I",
+    "-c",
+    "from pathlib import Path\nimport hashlib\nimport json\nimport sys\nhere = Path(\"r106/phase2_v2/recount\").resolve()\nsys.path.insert(0, str(here))\nimport core, git_records, records, recount, test_recount\nmodules = (core, git_records, records, recount, test_recount)\nfor module in modules:\n    assert Path(module.__file__).resolve() == here / (module.__name__ + \".py\")\nassert recount.f is git_records and test_recount.frozen is git_records\nassert \"frozen\" not in sys.modules and not (here / \"frozen.py\").exists()\nassert not any(name in sys.modules for name in (\"kernel106\", \"reference106\", \"protocol3\", \"retention3\", \"search3\", \"evaluate3\"))\nrows = core.manifest((here / \"SOURCE.sha256\").read_bytes(), git_records.AUDIT_FILES)\nassert len(rows) == 9\nassert git_records.AUDIT + \"git_records.py\" in rows\nassert git_records.AUDIT + \"frozen.py\" not in rows\nfor name, digest in rows.items():\n    assert hashlib.sha256((git_records.ROOT / name).read_bytes()).hexdigest() == digest\nprint(json.dumps({\"status\": \"PASS\", \"scope\": \"MODULE_RESOLUTION_ONLY\", \"modules\": [module.__name__ for module in modules], \"manifest_entries\": len(rows), \"registered_artifact_reads\": 0, \"registered_solver_calls\": 0}, sort_keys=True))"
+  ]
+}
