@@ -460,7 +460,7 @@ def all_reviews(reader, plan, parameters, verified, blobs, roster):
         initial, final = reviewer_rows(first[cid], roster), reviewer_rows(last[cid], roster)
         lag = primaries[cid]["candidate"]["claim"]["lag"]
         spans = [[i, min(i + lag, 97)] for i in range(0, 97, lag)]
-        passed, contaminated = [], []
+        passed, breaches, recognized = [], [], []
         for ident in sorted(initial):
             before, after = initial[ident], final[ident]
             require(after.get("segmentation") == before.get("segmentation"), "lag review changes frozen segmentation")
@@ -471,10 +471,16 @@ def all_reviews(reader, plan, parameters, verified, blobs, roster):
             if after["verdict"] == "PASS":
                 require(before["verdict"] == "PASS" and after["unexplained_counts"] == [0] * len(spans),
                         "block PASS cannot repair an initial failure or unexplained suffix")
-            flags = before["target_recognized"] or before["access_breach"] or after["target_recognized"] or after["access_breach"]
-            contaminated.append(flags)
-            passed.append(before["verdict"] == after["verdict"] == "PASS" and not flags)
-        outcomes[cid] = {"whole_text_and_blocks_pass": all(passed), "recognition_or_access_breach": any(contaminated)}
+            # F5: an access breach (forbidden repository/tool/target/custody/clue access) invalidates the review. Merely
+            # recognising Kryptos content does not: both reader models know the published clue words from training (a
+            # disclosed prior exposure), so a correct K4 reading would almost surely be recognised. Treating recognition
+            # as a breach would make a true solution unreachable. Recognition is recorded and reported, never hidden.
+            breach = before["access_breach"] or after["access_breach"]
+            breaches.append(breach)
+            recognized.append(before["target_recognized"] or after["target_recognized"])
+            passed.append(before["verdict"] == after["verdict"] == "PASS" and not breach)
+        outcomes[cid] = {"whole_text_and_blocks_pass": all(passed), "access_breach": any(breaches),
+                         "target_recognized": any(recognized)}
     return whole, blocks, outcomes
 
 
@@ -531,7 +537,7 @@ def blind_result(verified, source_id, review_outcomes, evidence, w_report=None):
     p_score = (1 + score_tail) / 201
     primary = primaries[source_id]
     confident = primary["label"] == "O3" and primary["confidence"] >= .5
-    clean = not any(row["recognition_or_access_breach"] for row in review_outcomes.values())
+    clean = not any(row["access_breach"] for row in review_outcomes.values())
     signal = confident and p_score <= .01
     readable = review_outcomes[source_id]["whole_text_and_blocks_pass"]
     # F1: W is reported beside the reader verdicts and decides nothing. A reader PASS with a W FAIL (or the reverse)
@@ -548,6 +554,8 @@ def blind_result(verified, source_id, review_outcomes, evidence, w_report=None):
             "p_score": p_score, "label": primary["label"], "confidence": primary["confidence"],
             "classifier_and_score_signal": signal, "whole_text_and_blocks_pass": readable,
             "review_access_clean": clean, "all_97_witness_positions_verified": True,
+            "source_recognized_by_a_reader": bool(review_outcomes[source_id]["target_recognized"]),
+            "null_recognized_by_a_reader": sum(1 for cid in null_ids if review_outcomes[cid]["target_recognized"]),
             "known_letter_reference_loaded": False, "candidate_for_independent_verification": False,
             "disposition": "PENDING_SECONDARY_CLUE_CHECK" if signal and readable and clean else
                            "INVALID_REVIEW_ACCESS" if not clean else "NO_SIGNAL_WITH_THIS_SEARCH",

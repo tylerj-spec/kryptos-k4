@@ -185,7 +185,17 @@ class PostfreezeArtificialTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             F.all_reviews(reader, plan, parameters, self.verified, blobs, r)
         blocks["records"][0]["reviews"][0]["unexplained_counts"][-1] = 0
+        # F5: recognising Kryptos content is disclosed and reported but does not invalidate the review.
         blocks["records"][0]["reviews"][0]["target_recognized"] = True
+        parameters["lag_block_reviews_ref"] = reader.add("5" * 40, plan["evaluation"]["paths"]["lag_block_reviews"], blocks)
+        _, _, outcomes = F.all_reviews(reader, plan, parameters, self.verified, blobs, r)
+        self.assertTrue(outcomes["X000"]["whole_text_and_blocks_pass"])
+        self.assertTrue(outcomes["X000"]["target_recognized"])
+        report = F.blind_result(self.verified, "X000", outcomes, {})
+        self.assertTrue(report["review_access_clean"])
+        self.assertTrue(report["source_recognized_by_a_reader"])
+        # An actual access breach still invalidates.
+        blocks["records"][0]["reviews"][0]["access_breach"] = True
         parameters["lag_block_reviews_ref"] = reader.add("5" * 40, plan["evaluation"]["paths"]["lag_block_reviews"], blocks)
         _, _, outcomes = F.all_reviews(reader, plan, parameters, self.verified, blobs, r)
         self.assertFalse(outcomes["X000"]["whole_text_and_blocks_pass"])
@@ -194,7 +204,7 @@ class PostfreezeArtificialTests(unittest.TestCase):
         self.assertFalse(report["candidate_for_independent_verification"])
 
     def test_saved_score_all_nulls_and_ge_ties(self):
-        outcomes = {cid: {"whole_text_and_blocks_pass": True, "recognition_or_access_breach": False} for cid in F.IDS}
+        outcomes = {cid: {"whole_text_and_blocks_pass": True, "access_breach": False, "target_recognized": False} for cid in F.IDS}
         result = F.blind_result(self.verified, "X000", outcomes, {})
         self.assertEqual(result["p_score"], 1 / 201)
         altered = copy.deepcopy(self.verified)
@@ -236,7 +246,7 @@ class PostfreezeArtificialTests(unittest.TestCase):
         self.assertNotEqual(packet["instructions_sha256"], P.digest(P.INITIAL_INSTRUCTIONS.encode()))
 
     def test_f1_w_is_reported_and_never_decides(self):
-        outcomes = {cid: {"whole_text_and_blocks_pass": True, "recognition_or_access_breach": False} for cid in F.IDS}
+        outcomes = {cid: {"whole_text_and_blocks_pass": True, "access_breach": False, "target_recognized": False} for cid in F.IDS}
         rows = {cid: {"lag": 24, "blocks": [-1.5], "min_block": -1.5, "whole": -1.5, "pass": False} for cid in F.IDS}
         without = F.blind_result(self.verified, "X000", outcomes, {})
         with_w = F.blind_result(self.verified, "X000", outcomes, {}, {"rows": rows})
