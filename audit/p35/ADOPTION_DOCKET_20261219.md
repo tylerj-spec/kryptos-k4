@@ -1,0 +1,33 @@
+# P35 adoption docket — 19 December 2026
+
+**Review package only; no executable adoption or dispatch.** Production engineering and exact-model availability have concrete evidence. The actual different-model adoption review and fresh restricted-reader access remain unmet. D-8 already supplies the owner's authority; this docket adds no owner-approval step. No production plan, adopted readiness, EXECUTE record, placement seed or custody record has been created for this adoption.
+
+## Completed engineering and operative pins
+
+| Component | Immutable source/evidence |
+| --- | --- |
+| Admission, production and post-freeze adapters | [PR191](https://github.com/tylerj-spec/kryptos-k4/pull/191), source `c965d530de5eeff8b7474518935368a457ab4c74`, merged `437351df5dbfe93913505cf79bf08842147da230` |
+| Final production workflow | [PR193](https://github.com/tylerj-spec/kryptos-k4/pull/193), source `9c09a884251aac6fb97940568ba73626b8d351fa`; `.github/workflows/p35-production.yml` SHA-256 `c14912d3c916d988da7c01c90a635ca7e91b857c795f6407688bc83435689a96` |
+| Before-target model preparation/restoration | [PR195](https://github.com/tylerj-spec/kryptos-k4/pull/195), source `307f6c0aa3b7ca6980300209d0e698755f21cc08`, main merge `1b1e1b4ab842f2349ae7c055ff0abb9e2d114b4e` |
+
+The operative production identity is repository **1430106958**, workflow **460627468**, event `push`, job `{id: production, name: P35 production}`. Only an actual merged `audit/p35/adoption_20261219/EXECUTE.json` change triggers production. The final YAML uses cache key `p35-lm6-b1a2a3c777dafd6eadc277ee50eb988858253a7843fedfc6903700c61a92a85a-v1` and `$RUNNER_TEMP/p35-model/lm6.bin`; it requires an exact hit and contains no model-build fallback. This supersedes the older `r59-…` example in `PRODUCTION_WORKFLOW.md`; preserve that historical document and its old QA inventory.
+
+[Model pair 50522555869](https://github.com/tylerj-spec/kryptos-k4/actions/runs/50522555869), workflow 460637727, attempt 1, completed on the PR195 main merge. Producer job 155890928283 and fresh-restorer job 155891284696 succeeded. The verified model is **1,285,089,632 bytes**, SHA-256 `b1a2a3c777dafd6eadc277ee50eb988858253a7843fedfc6903700c61a92a85a`. Preserved binary artifact 17323841588 has ZIP digest `3c86ef91eb1e54be86e17e37a9ad5f748267103850861cc5e83058833fe68d40`. Producer phase digest is `677bf16ee1b09b92422a06a1f56cc32c4c520743386db4259a0406d7a71df669`; restorer phase digest is `a70816f578b5e3c7f2b0b79717b3dda9110f6b582c1b529c2943313016c11c5b`.
+
+The inspected evidence package is `audit/p35/model_readiness_evidence_20261219/`: `PUBLIC_RESULT.json` digest `48d8466416986267da6efee35073126ea8728a486f5fd873f5abfbb0666598f1`, `ORIGINAL_RECEIPT_HASHES.json` digest `fbd715d2b3289c3c03d8f23540522fde3b525e5401c480c6a22b0805a2c7ccdb`, and `STORAGE_RECEIPT.json` digest `a87a58dfbc3e0e2abb4570b023a6036f794f9e843037a44a0d05dfacd2b97795`. Eleven original JSON receipts are retained. These receipts are retained with this docket; adoption must bind their actual merged `{commit,path,sha256}` references.
+
+The preserved Linux/amd64 image remains `sha256:dd9f369d31ca23a87091d1132c951b675a747a81fd5c6096ce730cf2daa486ac`, artifact 17321690344. Existing [public replay](launcher/runtime_50516852099/RECEIPT.md) and [fresh-host transfer/fault evidence](launcher/materialization_50519021398/RECEIPT.md) establish its engineering provenance. Final runtime must bind its exact archive/storage/base digest, Python 3.11.18, NumPy 2.2.6, model digest and four workers. Model availability supplies no reader or scientific approval.
+
+## Concrete remaining adoption inputs
+
+1. **Finalize the actual round/package.** Check live coordination, main, open PRs and jobs; reserve the unused round without assuming a number here. Supply its registration, blind `k4-qa-v2` manifest, and existing gate evidence for original pooled/O3 acceptance, chronology/overlap, whole-text risk review and scoped P33/P34 review. Pin all 22 unchanged P33 solver paths, every operative adapter/workflow/budget/instruction, and the actual production plan in `p35-adopted-source-manifest-v1`. Carry forward signed `target_identity` metadata without opening the target. The old admission README's “still to implement” list is historical; the implemented contracts are authoritative.
+
+2. **Fix plan metadata before review.** `production_contract.check_plan` requires workflow identity, seven phase allocations/receipt paths, actual private-storage arrangement, commitment/escrow paths, and ten distinct evaluation paths plus the pinned score auditor and canonical-reference metadata. The proposed wall/CPU allocation is **120/480/600/60/60/180/300 seconds**, totaling 1800, with 2048 MiB, at most two workers and zero retries. Solve retains 7200 wall seconds, 21600 CPU seconds, 12288 MiB and four workers. Adopt exact values prospectively; later invocations cannot obtain fresh combined allowances.
+
+3. **Obtain the scoped independent review.** The existing Claude review retains its stated unchanged-science scope. The final production/YAML/runtime, saved-score numerical rule, custody/reader arrangements and amendments still need a different-model/person disposition, `APPROVE_SCOPED_ADOPTION`, binding the exact readiness-core hash. [PR185's request](https://github.com/tylerj-spec/kryptos-k4/pull/185#issuecomment-7872317230) carries the concrete deltas; the alternate-model choice remains unanswered. Same-model agents and passing engineering tests do not discharge this dependency.
+
+4. **Supply actual reader and storage access evidence.** Two distinct reader identities, at least one different from the builder, need fresh no-history contexts with `tools_attached: []`, provider/configuration hashes, exposure disclosure and operational delivery receipts. Ordinary `spawn_agent` inherits tools and cannot establish that restriction. No such receipts are available. Pin the real custodian and Library storage arrangement/operational evidence; a declared folder is not an already saved custody record. Actual exclusive custody save/readback occurs only after adoption.
+
+## Next permitted sequence
+
+Freeze the completed evidence and concrete package; obtain the substantive scoped review and real access records; then merge registration/source/QA/review/readiness in the required order. Only subsequently prepare once, save/read back custody, merge its commitment, and create the durable phase/sole-solver claims. Preserve output-freeze → whole-text reviews → lag reviews → later reveal → blind evaluation → clue evaluation chronology. No placeholders, invented identities or automatic PASS records fill an unmet dependency.

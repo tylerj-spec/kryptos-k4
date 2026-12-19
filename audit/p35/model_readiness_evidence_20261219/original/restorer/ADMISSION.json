@@ -1,0 +1,47 @@
+{
+  "claim_created": false,
+  "entered_utc": "2026-12-19T18:19:14.630405+00:00",
+  "host_instance_sha256": "e4002b1602504844dbd79945645c6946143f5383b1db3dbda47e9242df902395",
+  "identity": {
+    "job_id": 155891284696,
+    "job_name": "Restore exact P35 model on fresh host",
+    "jobs_metadata_sha256": "2b20c498b9333504431e74826c0ebb3b26b93cbc4bff2d9ad10b80aad4574b13",
+    "main_run_history_sha256": "0636b32411d27a28e16031524d0dde22ccd0bebb8c61aece7c20136f8eb9aaa8",
+    "producer_job_id": 155890928283,
+    "ref": "refs/heads/main",
+    "repository": "tylerj-spec/kryptos-k4",
+    "repository_id": 1430106958,
+    "run_attempt": 1,
+    "run_id": 50522555869,
+    "run_metadata_sha256": "58bc863efb2b121248fe97b34d700041a4744a81d25d8c1be1c415d174a754a0",
+    "source_commit": "1b1e1b4ab842f2349ae7c055ff0abb9e2d114b4e",
+    "workflow_id": 460637727,
+    "workflow_path": ".github/workflows/p35-model-readiness.yml"
+  },
+  "model_absent_before_action": true,
+  "platform": "linux/amd64",
+  "python": "3.11.18",
+  "role": "restorer",
+  "schema": "p35-model-job-admission-v1",
+  "scope": "TARGET_FREE_MODEL_AVAILABILITY",
+  "source": {
+    "files_sha256": {
+      ".github/workflows/p35-model-readiness.yml": "6ee8245ee7620507f9178d9730ac3856c1284797ca75866b4a4a83d157179bb4",
+      "audit/p35/launcher/build_model.sh": "71456fa99cde18ce08b5464fff683fd7608121551184e7f64f0b9ec8ad3332a4",
+      "audit/p35/launcher/requirements.txt": "e77f49a16f8d4ac0422bca1d0192d657561c16083925ae7579e533bc04145848",
+      "audit/p35/model_readiness_20261219/ARTIFICIAL_TEST_BUDGET.json": "c2dc56accc2bf082367c5e55732469e7d213332efa19584ffd3cccb0cc13f0cd",
+      "audit/p35/model_readiness_20261219/PRODUCER_BUDGET.json": "889eebf37b0830a95123c2c8f092f1e5affed0f66021b0e91e9fd0ef239009a1",
+      "audit/p35/model_readiness_20261219/RESTORER_BUDGET.json": "1c003cf3694ae7cf8f83c114d4890bddf3270df28030ac1fe2a8aa7c26e9288c",
+      "audit/p35/model_readiness_20261219/model_readiness.py": "3c0fb2fcdefe6794a4dbb06ca21e25b1934b1dddda1612739720f80d07120253",
+      "audit/p35/model_readiness_20261219/test_model_readiness.py": "6666641b6d7b1f107a6ae3944cc6d8295d5c893cb3f09a9369168659f563a751",
+      "audit/run_bounded_agg.py": "95f08289573427e1927336854eaac664931bcf5aeadd518d0bbd2e171cf5b2e7",
+      "r34/carter_az.txt": "6761a5075869325f708e1d81f8bd0efeeab5aaaad43206e1551ed53243f13ee0",
+      "r59/blind/LM_SHA256": "4ec351d6b885e2cedb72850f50eaba2f87f8507e15a733997103e672a66a2ed6",
+      "r59/blind/lm_build.cpp": "87b521d7654c07ead5b3bdbaa1da24c5ff60f10ae95b8f9aa8cf83673e2fc915",
+      "r59/corpus/build_corpus.py": "dc4ed1e16ddcdf2e8397f71f4a7706a865b25fdc4d38a62674a20817ab97b1ed"
+    },
+    "source_commit": "1b1e1b4ab842f2349ae7c055ff0abb9e2d114b4e",
+    "source_manifest_sha256": "8f685630b9f5911c0fd3cf9e8d87a1eac422761c913fffc91086fdc9139e6022"
+  },
+  "target_accessed": false
+}

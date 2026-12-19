@@ -1,0 +1,30 @@
+{
+  "archive_member": "lm6.bin",
+  "archived_member_verified": false,
+  "artifact": {
+    "artifact_id": 17323841588,
+    "artifact_name": "p35-exact-model-50522555869-attempt-1",
+    "metadata_sha256": "daff2a80b19690fc8e99b51545b910aa5a5b266c7b19e35ed686d2f9d35c04c6",
+    "run_id": 50522555869,
+    "source_commit": "1b1e1b4ab842f2349ae7c055ff0abb9e2d114b4e",
+    "zip_bytes": 1285089760,
+    "zip_sha256": "3c86ef91eb1e54be86e17e37a9ad5f748267103850861cc5e83058833fe68d40"
+  },
+  "cache": {
+    "created_at": "2026-12-19T18:18:47.174450Z",
+    "id": 12416675975,
+    "key": "p35-lm6-b1a2a3c777dafd6eadc277ee50eb988858253a7843fedfc6903700c61a92a85a-v1",
+    "ref": "refs/heads/main",
+    "size_in_bytes": 583758265,
+    "version": "41fae243622c634e44d759c6498b8a79a6fe6f014be27756eff516faf26af37b"
+  },
+  "cache_path": "$RUNNER_TEMP/p35-model/lm6.bin",
+  "model": {
+    "bytes": 1285089632,
+    "logical_path": "$RUNNER_TEMP/p35-model/lm6.bin",
+    "sha256": "b1a2a3c777dafd6eadc277ee50eb988858253a7843fedfc6903700c61a92a85a"
+  },
+  "next": "Fresh restorer must verify the actual archived member bytes",
+  "producer_receipt_sha256": "677bf16ee1b09b92422a06a1f56cc32c4c520743386db4259a0406d7a71df669",
+  "schema": "p35-model-storage-v1"
+}
