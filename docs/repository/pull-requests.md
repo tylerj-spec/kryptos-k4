@@ -1,6 +1,6 @@
 # Pull request audit
 
-[Project home](../README.md) · [Art history](history.md) · [Sources](sources.md) · [Contributions](contributions.md)
+[Project home](../../README.md) · [Art history](history.md) · [Sources](sources.md) · [Contributions](contributions.md)
 
 **19 December 2026** · [Live pull requests](https://github.com/tylerj-spec/kryptos-k4/pulls) · Reviewed against `main` at [`38349a2`](https://github.com/tylerj-spec/kryptos-k4/commit/38349a22f2323102104310236a6b588bdd556a77)
 
@@ -56,7 +56,7 @@ Review these four for administrative closure. Each targets a branch other than `
 
 ## October handoff
 
-The [28–29 October handoff](../HANDOFF.md) records the state at the time of writing. Its reference to [#8](https://github.com/tylerj-spec/kryptos-k4/pull/8) as an open draft is historical. GitHub records these merges, with dates in UTC.
+The [28–29 October handoff](../../HANDOFF.md) records the state at the time of writing. Its reference to [#8](https://github.com/tylerj-spec/kryptos-k4/pull/8) as an open draft is historical. GitHub records these merges, with dates in UTC.
 
 | Request | GitHub record |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Annotated bibliography
 
-[Project home](../README.md) · [Art history](history.md) · [Contributions](contributions.md) · [Pull requests](pull-requests.md)
+[Project home](../../README.md) · [Art history](history.md) · [Contributions](contributions.md) · [Pull requests](pull-requests.md)
 
 The first two sections support the [art history](history.md). The final section identifies the edition and digital copy in the repository’s source note. Links checked on 19 December 2026.
 
@@ -24,6 +24,6 @@ The first two sections support the [art history](history.md). The final section 
 | --- | --- |
 | [Open Library, OL13527691M](https://openlibrary.org/books/OL13527691M/The_tomb_of_Tut-ankh-Amen) | New York publisher and publication year. The catalogue gives LCCN 24026022 and OCLC 2771781. |
 | [Metropolitan Museum of Art, “Tutankhamun’s Funeral”](https://www.metmuseum.org/essays/tutankhamuns-funeral) | Names Howard Carter and Arthur Mace together. The essay cites the London edition. |
-| [Repository source note](../archive/sources/README.md) | Identifies the archived text as an extraction from a Google Books scan of the University of Virginia Library copy. Records the extraction process and the original PDF’s SHA-256 digest. |
+| [Repository source note](../../archive/sources/README.md) | Identifies the archived text as an extraction from a Google Books scan of the University of Virginia Library copy. Records the extraction process and the original PDF’s SHA-256 digest. |
 
 The source note says the PDF is absent and the OCR has not been proofread. The catalogue entries corroborate the published work. They cannot authenticate that particular scan. The recorded digest belongs to the PDF, so it should not be used as the checksum of the extracted text.

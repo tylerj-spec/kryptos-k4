@@ -1,6 +1,6 @@
 # Kryptos as public art
 
-[Project home](../README.md) · [Sources](sources.md) · [Contributions](contributions.md) · [Pull requests](pull-requests.md)
+[Project home](../../README.md) · [Sources](sources.md) · [Contributions](contributions.md) · [Pull requests](pull-requests.md)
 
 Jim Sanborn’s *Kryptos* occupies two parts of the CIA’s headquarters in Virginia. The installation begins at the entrance to the New Headquarters Building and continues in the courtyard. The curved copper screen that appears in many photographs is one part of a larger work that also includes granite, water, grasses and petrified wood. The [CIA’s account of the site](https://www.cia.gov/legacy/headquarters/kryptos-sculpture/) describes how those elements fit together.
 

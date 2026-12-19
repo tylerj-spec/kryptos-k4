@@ -15,7 +15,7 @@ is never evidence.
 
 ## Where things are
 
-[Documentation index](docs/README.md) · [Sculpture history](project-notes/history.md) · [Bibliography](project-notes/sources.md) · [Contributor record](project-notes/contributions.md) · [Pull request audit](project-notes/pull-requests.md)
+[Documentation index](docs/README.md) · [Sculpture history](docs/repository/history.md) · [Bibliography](docs/repository/sources.md) · [Contributor record](docs/repository/contributions.md) · [Pull request audit](docs/repository/pull-requests.md)
 
 For current activity, see [recent commits](https://github.com/tylerj-spec/kryptos-k4/commits/main/) and [open pull requests](https://github.com/tylerj-spec/kryptos-k4/pulls). Round numbers below identify individual records. The [October handoff](HANDOFF.md) describes the project as it stood on 28–29 October 2026.
 
@@ -23,7 +23,7 @@ For current activity, see [recent commits](https://github.com/tylerj-spec/krypto
   cryptography, cryptanalysis and steganography references, a tools index and a research log with sources. Start
   with `docs/CIPHER_TYPES_TESTED.md`.
 - **[Root ledger](LEDGER.md)** — the cumulative model register (L01–L146), including explicitly flagged archival/crib-assisted tests.
-- **[Handoffs and audit notes](project-notes/pull-requests.md#october-handoff)** — [Claude Code, R40–R42](HANDOFF.md) is an October snapshot. The [R33 handoff](r33/HANDOFF.md) and [audit notes](r33/AUDIT_NOTES.md) are in `r33/`. The [root audit notes](AUDIT_NOTES.md) are a copy of R33’s.
+- **[Handoffs and audit notes](docs/repository/pull-requests.md#october-handoff)** — [Claude Code, R40–R42](HANDOFF.md) is an October snapshot. The [R33 handoff](r33/HANDOFF.md) and [audit notes](r33/AUDIT_NOTES.md) are in `r33/`. The [root audit notes](AUDIT_NOTES.md) are a copy of R33’s.
 - **`k4kit/`:** the toolkit.
   - `CLAUDE.md`: the working rules.
   - `tools/`: oracle, solvers, validation.
