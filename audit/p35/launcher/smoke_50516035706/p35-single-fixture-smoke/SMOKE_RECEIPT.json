@@ -1,0 +1,518 @@
+{
+  "boundary": {
+    "/in/probe": "READ-ONLY: OSError",
+    "/m/probe": "READ-ONLY: OSError",
+    "/model/lm6.bin": "READ-ONLY: OSError",
+    "/probe": "READ-ONLY: OSError",
+    "/w/probe": "READ-ONLY: OSError",
+    "all_ok": true,
+    "interfaces": [
+      "lo"
+    ],
+    "mount_options": {
+      "/": [
+        "ro",
+        "relatime"
+      ],
+      "/dev": [
+        "rw",
+        "nosuid"
+      ],
+      "/dev/mqueue": [
+        "rw",
+        "nosuid",
+        "nodev",
+        "noexec",
+        "relatime"
+      ],
+      "/dev/pts": [
+        "rw",
+        "nosuid",
+        "noexec",
+        "relatime"
+      ],
+      "/dev/shm": [
+        "rw",
+        "nosuid",
+        "nodev",
+        "noexec",
+        "relatime"
+      ],
+      "/etc/hostname": [
+        "ro",
+        "relatime"
+      ],
+      "/etc/hosts": [
+        "ro",
+        "relatime"
+      ],
+      "/etc/resolv.conf": [
+        "ro",
+        "relatime"
+      ],
+      "/in": [
+        "ro",
+        "relatime"
+      ],
+      "/m": [
+        "ro",
+        "relatime"
+      ],
+      "/model/lm6.bin": [
+        "ro",
+        "relatime"
+      ],
+      "/out": [
+        "rw",
+        "relatime"
+      ],
+      "/proc": [
+        "rw",
+        "nosuid",
+        "nodev",
+        "noexec",
+        "relatime"
+      ],
+      "/proc/acpi": [
+        "ro",
+        "relatime"
+      ],
+      "/proc/bus": [
+        "ro",
+        "nosuid",
+        "nodev",
+        "noexec",
+        "relatime"
+      ],
+      "/proc/fs": [
+        "ro",
+        "nosuid",
+        "nodev",
+        "noexec",
+        "relatime"
+      ],
+      "/proc/interrupts": [
+        "rw",
+        "nosuid"
+      ],
+      "/proc/irq": [
+        "ro",
+        "nosuid",
+        "nodev",
+        "noexec",
+        "relatime"
+      ],
+      "/proc/kcore": [
+        "rw",
+        "nosuid"
+      ],
+      "/proc/keys": [
+        "rw",
+        "nosuid"
+      ],
+      "/proc/latency_stats": [
+        "rw",
+        "nosuid"
+      ],
+      "/proc/scsi": [
+        "ro",
+        "relatime"
+      ],
+      "/proc/sys": [
+        "ro",
+        "nosuid",
+        "nodev",
+        "noexec",
+        "relatime"
+      ],
+      "/proc/sysrq-trigger": [
+        "ro",
+        "nosuid",
+        "nodev",
+        "noexec",
+        "relatime"
+      ],
+      "/proc/timer_list": [
+        "rw",
+        "nosuid"
+      ],
+      "/sys": [
+        "ro",
+        "nosuid",
+        "nodev",
+        "noexec",
+        "relatime"
+      ],
+      "/sys/firmware": [
+        "ro",
+        "relatime"
+      ],
+      "/sys/fs/cgroup": [
+        "ro",
+        "nosuid",
+        "nodev",
+        "noexec",
+        "relatime"
+      ],
+      "/tmp": [
+        "rw",
+        "nosuid",
+        "nodev",
+        "noexec",
+        "relatime"
+      ],
+      "/w": [
+        "ro",
+        "relatime"
+      ]
+    },
+    "network": "BLOCKED: OSError",
+    "numpy": "2.2.6",
+    "output_initially_empty": true,
+    "output_writable": true,
+    "python": "3.11.18",
+    "python_major_minor": [
+      3,
+      11
+    ],
+    "thread_environment": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "uid": 1001,
+    "visible_top": [
+      ".github",
+      "audit",
+      "k4kit",
+      "r118",
+      "r59"
+    ]
+  },
+  "errors": [],
+  "finished_utc": "2026-12-19T17:17:47+00:00",
+  "fixture_id": "C0051",
+  "fresh_power_claimed": false,
+  "image": {
+    "id": "sha256:c9f425d6d82a961bc89a35d8096a74348c287b443eb20790453f58fc9f086a3c",
+    "ref_requested": "p35-runtime:single-smoke",
+    "repo_digests": []
+  },
+  "image_build": {
+    "base_image_id": "sha256:e484a11851bc58292c6755ef9eb188c1a21601083ad015b13b279105ff4c7d65",
+    "base_inspect_sha256": "097198139d12324b01da597a0f4afcec544a7ab7fc7f0fd60b1b1906dbfdc014",
+    "base_repository_digest_used_in_from": "python@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254",
+    "base_requested": "python:3.11-slim-bookworm",
+    "dockerfile_source_sha256": "c0d25d6e1579096b76d74b7f2e5080bf0c724cab65a4c36350ee0fba48da779e",
+    "dockerfile_used_sha256": "628a63c34824e6ff6aeb45cc73e58530ad0f3277c7ed4df2fbe70198d2b9408a",
+    "production_admissible": false,
+    "requirements_sha256": "e77f49a16f8d4ac0422bca1d0192d657561c16083925ae7579e533bc04145848",
+    "scope": "PUBLIC_SINGLE_FIXTURE_PACKAGING_REPLAY",
+    "solver_executed": false,
+    "source_receipts": {
+      ".github/workflows/p35-real-model-smoke.yml": "798f6fd0ed096b58a927c0eaa871a9e0e4529119e0c3d2be867802097fe8b53c",
+      "audit/p35/draft_implementation/p35_pipeline.py": "3e9e9b6213cfcb1c58aa32ba71330d8a695b750d1052592c91e4be1eb4a0e262",
+      "audit/p35/draft_implementation/p35_reference.py": "af5b4fc0508ec5bac580ff593c7358b01c1d7d4a8ad8c60e0f9a8f64f2c67e41",
+      "audit/p35/launcher/MODEL_PREPARATION_BUDGET_DRAFT.json": "d6548278dcc1b3fc38fecdb4face733d7c422a416609f4c86f11da6f8870be14",
+      "audit/p35/launcher/REAL_MODEL_SMOKE_BUDGET.json": "7e382c47268008b2aa4af3cefcad44a88ef22e7ebcd9793503fb6611ea087b00",
+      "audit/p35/launcher/REAL_MODEL_SMOKE_SCORE_BUDGET.json": "ea4ffaabfa3e0ce0437f566cd7e5854e9eaa34bb66fd7b383ba3176e0ffb4837",
+      "audit/p35/launcher/launch.py": "34265edf6743b25ba83293aa5897cf333f8d16e6e1ab22b850e3b79151ece023",
+      "audit/p35/launcher/real_model_smoke.py": "9f3dc8940d121307e1fe1aeed81a7cef0c5d1ef41c06543d8ea3329f9b868f9d",
+      "audit/p35/score_recount_20261219/score_recount.py": "f060d42c4311fdecc253839249cec3c9bcd50b5ad30cd843af0b4854128e0258"
+    },
+    "target_executed": false
+  },
+  "model_preparation_resources": {
+    "aggregate_peak_rss_mb": 2528.8,
+    "budget": {
+      "max_cpu_seconds": 7200,
+      "max_ram_mb": 8192,
+      "max_wall_seconds": 3600
+    },
+    "command": [
+      "bash",
+      "audit/p35/launcher/build_model.sh",
+      "/home/runner/work/_temp/lm"
+    ],
+    "cpu_seconds": 18.611,
+    "exit_code": 0,
+    "max_rss_mb": 2528.8,
+    "per_process_peak_rss_mb": 2525.0,
+    "reason": null,
+    "sample_interval_s": 0.25,
+    "samples": 94,
+    "semantics": "aggregate over the job's process group: sampled resident memory and CPU time; per-process RLIMIT_AS = max_ram_mb; wall clock of the whole job",
+    "status": "COMPLETE",
+    "wall_seconds": 23.765,
+    "wrapper": "audit/run_bounded_agg.py"
+  },
+  "production_admissible": false,
+  "retained_artifacts": {
+    "BOUNDARY_RESULT.json": "3ae3da895b22061ea92673eb82e031cea5f2f289250eb4e536f8a2c17f85e55c",
+    "INDEPENDENT_WITNESSES_AND_REPRODUCTION.json": "474de26c2815167a45c18af81b8bc05f6badff8d78ed2a0fe5c60b0181ac8a4c",
+    "MODEL_PREPARATION_RESOURCES.json": "63a6b94ee39390f5715dc31eac6c930f5b9433cc4da9135e1d35c3b639057b05",
+    "SCORE_RECOUNT.json": "c5cca56cf68be854dde478f1a8426468b422fb9489ad2ec1fe75bb0dcadcc354",
+    "SCORE_RECOUNT_RESOURCES.json": "77b265c6669fe11ff3604dade80490fa1b2c2dcd6fc261a3d0b19ca1b8dac772",
+    "image_build_context/BASE_IMAGE_INSPECT.json": "097198139d12324b01da597a0f4afcec544a7ab7fc7f0fd60b1b1906dbfdc014",
+    "image_build_context/BUILD_CONTEXT_RECEIPT.json": "3a35436fce747cc4b89cf12d9dc14f1379b8cec1175e7eb353a76d2e642d990a",
+    "image_build_context/Dockerfile": "628a63c34824e6ff6aeb45cc73e58530ad0f3277c7ed4df2fbe70198d2b9408a",
+    "image_build_context/requirements.txt": "e77f49a16f8d4ac0422bca1d0192d657561c16083925ae7579e533bc04145848",
+    "score_stderr.txt": "7a56b3728762f753117dc02d9235587d085b9ab550b00c4b7b9277ec523bf163",
+    "score_stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "solver_output/resources.json": "cac7adcfade25b978a96cd597fda8f51a231fbb93bb4866dbae0df7adc991253",
+    "solver_output/run/answers.json": "98f8960e406dfbd4da23b366184e850b1100c66ce7706789444c476c5a5118be",
+    "solver_output/run/features.jsonl": "841d0f91cff37659f9a48bc8998efc0fe451647cc4d5240856d8f1e6745e54de",
+    "solver_output/run/features.log": "566bfc41d1f7a8e59b1994659dff0d3188f9e7009b69d7e70653a4e829294c31",
+    "solver_output/run/solver_log.txt": "3da0b12b171cf9e8bc41021d113f806f3b0f82bc8ddd5a431c1a8ad0a67d1544",
+    "solver_stderr.txt": "03508e087f79a6ae0429f4cbe2202b8b156bfb0277a55d53c2b9dc723639d319",
+    "solver_stdout.txt": "3da0b12b171cf9e8bc41021d113f806f3b0f82bc8ddd5a431c1a8ad0a67d1544",
+    "stage/STAGING_RECEIPT.json": "216823f1662663c7a282b850942930d9ad55096232906c1cba47c655f9b6d5a3",
+    "stage/inputs/challenges.json": "736550475296dbd7fc021ea7d83aff5298a8916a5ca25df65bcaf134186b7b98",
+    "stage/inputs/resources.json": "fca366b54f06078e26328e1bf9487f64140faa0dcc9350268d10d2d9fff18cec",
+    "stage/monitor/audit/run_bounded_agg.py": "95f08289573427e1927336854eaac664931bcf5aeadd518d0bbd2e171cf5b2e7",
+    "stage/source/.github/workflows/p33-reveal.yml": "cb7fa29118ac94de2f71352c4581e2743962eee9da80050d94a0db188e14e84c",
+    "stage/source/audit/p32/grammar.py": "539ed96658fe7747eeb8c614b41c1f31fbeb9fcbeb21284a94a10967138c8b36",
+    "stage/source/audit/p33/BUILDER_STEPS.md": "df21b3528a3d0c956f82fe7f682e7ae99fb4d6ce2c719d7ed079d51e11c77830",
+    "stage/source/audit/p33/FROZEN.json": "7a9196ce720f21b86b169b328b37dc35752261bdc7f6777a1d8bd717dfa5cf5a",
+    "stage/source/audit/p33/PREREGISTRATION.md": "2292e9b81b389b28a3388bb7cd6df12e75d9a1a4c08baa857bb141442c00fcb9",
+    "stage/source/audit/p33/PROTOCOL.sha256": "800da4887114ec2e2b0cbaf694d8dd04d62f5acd5c5bf16bc56bde4ae05b6c50",
+    "stage/source/audit/p33/builder.py": "1988f99a07ae6a97676757986db187a2a8ee9c9be0e750672bee21df0e5163e6",
+    "stage/source/audit/p33/evaluate.py": "18c5789a01f05814b21e8f1b651edc39c858f9e59437d7904b762d0db9f9c4ea",
+    "stage/source/audit/p33/fetch_pool.py": "1fb7d19cf2b3e7c235cda0a0d9c8ba979c497708a5dd22c56e66bdf40962d87e",
+    "stage/source/audit/p33/overlap_check.py": "4aa0c62a85afce3cd0306b2b7ade8f55ccc8709dd33e6eb8d3bdc975f97f304e",
+    "stage/source/audit/p33/reveal_check.py": "51bccea6b729d3d5ff2c97302bc823e79e27e93c3aa244a85d6d5c6d490c88c3",
+    "stage/source/audit/p33/sealing.py": "28619d5af922d898ccb58c3c978422371ae3382d1bda95aced1a5e225870019c",
+    "stage/source/audit/p33/solver/CAL.json": "bb1a21d713659fe0d4d00e06d077974f53f88fa769e0cca27591cb9ec431d69b",
+    "stage/source/audit/p33/solver/classify33.py": "12fdbd40acca1dca36009ca54daa3a151e345ddd98cb66d74b7ef93fa47babb0",
+    "stage/source/audit/p33/solver/lm33.py": "3060b21bdecf27a04adb03afdcfbc6c2c8a3585192dd7947f3c8ffe0ddb1b072",
+    "stage/source/audit/p33/solver/pilot33.py": "b34537413f41bc9a52cd230517bf5525d74464a0b7914f106be8abffe48cd7b2",
+    "stage/source/audit/p33/solver/run_frozen.py": "dedb8ae7e81c89068c05b7a144b1a51c07f5912c52cf7a246fe3f7614763b74f",
+    "stage/source/audit/p33/solver/solve33.py": "838e98cfa7159ec0bfb60b545b5c572f0d89c6a9eb10b4c86fd62060333122a6",
+    "stage/source/k4kit/data/quad_log10.f32": "d2a64e70154725a0c0d1901690df47c73086e0bfc112ad419aad2eb069f89a43",
+    "stage/source/k4kit/data/word_model_orth.tsv": "12392e2d463631bbcaafd7aa56eb2bc391325d8964e6f5c19b13786a48676877",
+    "stage/source/r118/masks118.py": "31c7f27ee5e246cf47c7eaf6d02a4cb7ca91180dfd6ac03e34c6e5fc2090789b",
+    "stage/source/r59/blind/LM_SHA256": "4ec351d6b885e2cedb72850f50eaba2f87f8507e15a733997103e672a66a2ed6"
+  },
+  "retries": 0,
+  "schema": "p35-single-public-fixture-replay-v1",
+  "scope": "PUBLIC_SINGLE_FIXTURE_PACKAGING_REPLAY",
+  "score_command": [
+    "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
+    "-B",
+    "-I",
+    "/home/runner/work/kryptos-k4/kryptos-k4/audit/run_bounded_agg.py",
+    "--manifest",
+    "/home/runner/work/kryptos-k4/kryptos-k4/audit/p35/launcher/REAL_MODEL_SMOKE_SCORE_BUDGET.json",
+    "--log",
+    "/home/runner/work/_temp/p35-single-fixture-smoke/SCORE_RECOUNT_RESOURCES.json",
+    "--",
+    "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
+    "-B",
+    "-I",
+    "/home/runner/work/kryptos-k4/kryptos-k4/audit/p35/score_recount_20261219/score_recount.py",
+    "--features",
+    "/home/runner/work/_temp/p35-single-fixture-smoke/solver_output/run/features.jsonl",
+    "--model",
+    "/home/runner/work/_temp/lm/lm6.bin",
+    "--expected-count",
+    "1",
+    "--report",
+    "/home/runner/work/_temp/p35-single-fixture-smoke/SCORE_RECOUNT.json"
+  ],
+  "score_exit_code": 0,
+  "score_resources": {
+    "aggregate_peak_rss_mb": 21.0,
+    "budget": {
+      "max_cpu_seconds": 300,
+      "max_ram_mb": 2048,
+      "max_wall_seconds": 300
+    },
+    "command": [
+      "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
+      "-B",
+      "-I",
+      "/home/runner/work/kryptos-k4/kryptos-k4/audit/p35/score_recount_20261219/score_recount.py",
+      "--features",
+      "/home/runner/work/_temp/p35-single-fixture-smoke/solver_output/run/features.jsonl",
+      "--model",
+      "/home/runner/work/_temp/lm/lm6.bin",
+      "--expected-count",
+      "1",
+      "--report",
+      "/home/runner/work/_temp/p35-single-fixture-smoke/SCORE_RECOUNT.json"
+    ],
+    "cpu_seconds": 7.587,
+    "exit_code": 0,
+    "max_rss_mb": 21.0,
+    "per_process_peak_rss_mb": 20.9,
+    "reason": null,
+    "sample_interval_s": 0.25,
+    "samples": 31,
+    "semantics": "aggregate over the job's process group: sampled resident memory and CPU time; per-process RLIMIT_AS = max_ram_mb; wall clock of the whole job",
+    "status": "COMPLETE",
+    "wall_seconds": 7.855,
+    "wrapper": "audit/run_bounded_agg.py"
+  },
+  "solver_command": [
+    "docker",
+    "run",
+    "--rm",
+    "--name",
+    "p35-one-fixture-2327",
+    "--network",
+    "none",
+    "--read-only",
+    "--cap-drop",
+    "ALL",
+    "--security-opt",
+    "no-new-privileges",
+    "--pids-limit",
+    "256",
+    "--memory",
+    "13g",
+    "--cpus",
+    "4",
+    "--tmpfs",
+    "/tmp:rw,size=256m",
+    "--shm-size",
+    "256m",
+    "-e",
+    "PYTHONDONTWRITEBYTECODE=1",
+    "-e",
+    "OMP_NUM_THREADS=1",
+    "-e",
+    "OPENBLAS_NUM_THREADS=1",
+    "-e",
+    "MKL_NUM_THREADS=1",
+    "--user",
+    "1001:1001",
+    "-v",
+    "/home/runner/work/_temp/p35-single-fixture-smoke/stage/source:/w:ro",
+    "-v",
+    "/home/runner/work/_temp/p35-single-fixture-smoke/stage/monitor:/m:ro",
+    "-v",
+    "/home/runner/work/_temp/p35-single-fixture-smoke/stage/inputs:/in:ro",
+    "-v",
+    "/home/runner/work/_temp/lm/lm6.bin:/model/lm6.bin:ro",
+    "-v",
+    "/home/runner/work/_temp/p35-single-fixture-smoke/solver_output:/out:rw",
+    "sha256:c9f425d6d82a961bc89a35d8096a74348c287b443eb20790453f58fc9f086a3c",
+    "python3",
+    "-B",
+    "-I",
+    "/m/audit/run_bounded_agg.py",
+    "--manifest",
+    "/in/resources.json",
+    "--log",
+    "/out/resources.json",
+    "--",
+    "python3",
+    "-B",
+    "-I",
+    "/w/audit/p33/solver/run_frozen.py",
+    "/in/challenges.json",
+    "/out/run",
+    "--lm6",
+    "/model/lm6.bin",
+    "--procs",
+    "4"
+  ],
+  "solver_exit_code": 0,
+  "solver_finished_utc": "2026-12-19T17:17:40+00:00",
+  "solver_resources": {
+    "aggregate_peak_rss_mb": 1701.7,
+    "budget": {
+      "max_cpu_seconds": 600,
+      "max_ram_mb": 12288,
+      "max_wall_seconds": 600
+    },
+    "command": [
+      "python3",
+      "-B",
+      "-I",
+      "/w/audit/p33/solver/run_frozen.py",
+      "/in/challenges.json",
+      "/out/run",
+      "--lm6",
+      "/model/lm6.bin",
+      "--procs",
+      "4"
+    ],
+    "cpu_seconds": 64.336,
+    "exit_code": 0,
+    "max_rss_mb": 1701.7,
+    "per_process_peak_rss_mb": 1601.2,
+    "reason": null,
+    "sample_interval_s": 0.25,
+    "samples": 257,
+    "semantics": "aggregate over the job's process group: sampled resident memory and CPU time; per-process RLIMIT_AS = max_ram_mb; wall clock of the whole job",
+    "status": "COMPLETE",
+    "wall_seconds": 64.384,
+    "wrapper": "audit/run_bounded_agg.py"
+  },
+  "solver_started_utc": "2026-12-19T17:16:35+00:00",
+  "source_commit": "e57472d99826eefe4aac4d1b76cce65ce3034244",
+  "source_receipts": {
+    ".github/workflows/p35-real-model-smoke.yml": "798f6fd0ed096b58a927c0eaa871a9e0e4529119e0c3d2be867802097fe8b53c",
+    "audit/p35/draft_implementation/p35_pipeline.py": "3e9e9b6213cfcb1c58aa32ba71330d8a695b750d1052592c91e4be1eb4a0e262",
+    "audit/p35/draft_implementation/p35_reference.py": "af5b4fc0508ec5bac580ff593c7358b01c1d7d4a8ad8c60e0f9a8f64f2c67e41",
+    "audit/p35/launcher/MODEL_PREPARATION_BUDGET_DRAFT.json": "d6548278dcc1b3fc38fecdb4face733d7c422a416609f4c86f11da6f8870be14",
+    "audit/p35/launcher/REAL_MODEL_SMOKE_BUDGET.json": "7e382c47268008b2aa4af3cefcad44a88ef22e7ebcd9793503fb6611ea087b00",
+    "audit/p35/launcher/REAL_MODEL_SMOKE_SCORE_BUDGET.json": "ea4ffaabfa3e0ce0437f566cd7e5854e9eaa34bb66fd7b383ba3176e0ffb4837",
+    "audit/p35/launcher/launch.py": "34265edf6743b25ba83293aa5897cf333f8d16e6e1ab22b850e3b79151ece023",
+    "audit/p35/launcher/real_model_smoke.py": "9f3dc8940d121307e1fe1aeed81a7cef0c5d1ef41c06543d8ea3329f9b868f9d",
+    "audit/p35/score_recount_20261219/score_recount.py": "f060d42c4311fdecc253839249cec3c9bcd50b5ad30cd843af0b4854128e0258"
+  },
+  "staging": {
+    "budget_sha256": "fca366b54f06078e26328e1bf9487f64140faa0dcc9350268d10d2d9fff18cec",
+    "fixture_id": "C0051",
+    "fresh_power_claimed": false,
+    "model_sha256": "b1a2a3c777dafd6eadc277ee50eb988858253a7843fedfc6903700c61a92a85a",
+    "n_inputs": 1,
+    "original_answers_path": "audit/p33/acceptance/rehearsal-1/answers.json",
+    "original_answers_sha256": "d185b2ee92eaa86b5737579bc74aed1493896395cce756804a1385cc6e58b3a5",
+    "original_challenges_path": "audit/p33/acceptance/rehearsal-1/challenges.json",
+    "original_challenges_sha256": "344910261766685a86d6462d28eb880877af4f337f6509d703c76dea668a3602",
+    "retained_input_fields": [
+      "id",
+      "ciphertext"
+    ],
+    "scope": "PUBLIC_SINGLE_FIXTURE_PACKAGING_REPLAY",
+    "single_fixture_sha256": "736550475296dbd7fc021ea7d83aff5298a8916a5ca25df65bcaf134186b7b98",
+    "solver_truth_or_seed_read": false,
+    "source_path_list_sha256": "be2e9613c1fc702f1db6da9f90b0e50ff6f66fd0ef0b2b7d1849ebe41f93f9d8",
+    "source_pins": {
+      ".github/workflows/p33-reveal.yml": "cb7fa29118ac94de2f71352c4581e2743962eee9da80050d94a0db188e14e84c",
+      "audit/p32/grammar.py": "539ed96658fe7747eeb8c614b41c1f31fbeb9fcbeb21284a94a10967138c8b36",
+      "audit/p33/BUILDER_STEPS.md": "df21b3528a3d0c956f82fe7f682e7ae99fb4d6ce2c719d7ed079d51e11c77830",
+      "audit/p33/FROZEN.json": "7a9196ce720f21b86b169b328b37dc35752261bdc7f6777a1d8bd717dfa5cf5a",
+      "audit/p33/PREREGISTRATION.md": "2292e9b81b389b28a3388bb7cd6df12e75d9a1a4c08baa857bb141442c00fcb9",
+      "audit/p33/PROTOCOL.sha256": "800da4887114ec2e2b0cbaf694d8dd04d62f5acd5c5bf16bc56bde4ae05b6c50",
+      "audit/p33/builder.py": "1988f99a07ae6a97676757986db187a2a8ee9c9be0e750672bee21df0e5163e6",
+      "audit/p33/evaluate.py": "18c5789a01f05814b21e8f1b651edc39c858f9e59437d7904b762d0db9f9c4ea",
+      "audit/p33/fetch_pool.py": "1fb7d19cf2b3e7c235cda0a0d9c8ba979c497708a5dd22c56e66bdf40962d87e",
+      "audit/p33/overlap_check.py": "4aa0c62a85afce3cd0306b2b7ade8f55ccc8709dd33e6eb8d3bdc975f97f304e",
+      "audit/p33/reveal_check.py": "51bccea6b729d3d5ff2c97302bc823e79e27e93c3aa244a85d6d5c6d490c88c3",
+      "audit/p33/sealing.py": "28619d5af922d898ccb58c3c978422371ae3382d1bda95aced1a5e225870019c",
+      "audit/p33/solver/CAL.json": "bb1a21d713659fe0d4d00e06d077974f53f88fa769e0cca27591cb9ec431d69b",
+      "audit/p33/solver/classify33.py": "12fdbd40acca1dca36009ca54daa3a151e345ddd98cb66d74b7ef93fa47babb0",
+      "audit/p33/solver/lm33.py": "3060b21bdecf27a04adb03afdcfbc6c2c8a3585192dd7947f3c8ffe0ddb1b072",
+      "audit/p33/solver/pilot33.py": "b34537413f41bc9a52cd230517bf5525d74464a0b7914f106be8abffe48cd7b2",
+      "audit/p33/solver/run_frozen.py": "dedb8ae7e81c89068c05b7a144b1a51c07f5912c52cf7a246fe3f7614763b74f",
+      "audit/p33/solver/solve33.py": "838e98cfa7159ec0bfb60b545b5c572f0d89c6a9eb10b4c86fd62060333122a6",
+      "k4kit/data/quad_log10.f32": "d2a64e70154725a0c0d1901690df47c73086e0bfc112ad419aad2eb069f89a43",
+      "k4kit/data/word_model_orth.tsv": "12392e2d463631bbcaafd7aa56eb2bc391325d8964e6f5c19b13786a48676877",
+      "r118/masks118.py": "31c7f27ee5e246cf47c7eaf6d02a4cb7ca91180dfd6ac03e34c6e5fc2090789b",
+      "r59/blind/LM_SHA256": "4ec351d6b885e2cedb72850f50eaba2f87f8507e15a733997103e672a66a2ed6"
+    },
+    "source_protocol_sha256": "800da4887114ec2e2b0cbaf694d8dd04d62f5acd5c5bf16bc56bde4ae05b6c50",
+    "target_executed": false,
+    "wrapper_sha256": "95f08289573427e1927336854eaac664931bcf5aeadd518d0bbd2e171cf5b2e7"
+  },
+  "started_utc": "2026-12-19T17:16:33+00:00",
+  "status": "COMPLETE",
+  "target_executed": false,
+  "truth_or_seed_read": false,
+  "verification_sha256": "474de26c2815167a45c18af81b8bc05f6badff8d78ed2a0fe5c60b0181ac8a4c",
+  "worker_count": 4
+}
