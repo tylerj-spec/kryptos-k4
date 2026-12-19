@@ -18,6 +18,28 @@ ROOT = HERE.parents[2]
 STANDIN = "C0051"
 
 
+def synthetic_source_id(custody):
+    """Read the actual nested v2 custody schema, refusing a missing/ambiguous map."""
+    if (custody.get("scope") != "SYNTHETIC_ONLY_DRAFT"
+            or custody.get("schema") != "p35-draft-private-custody-v2"):
+        raise ValueError("not a synthetic private custody v2 record")
+    mapping = custody.get("mapping")
+    if (not isinstance(mapping, dict) or set(mapping) != {"scope", "null_seed_hex", "mapping"}
+            or mapping["scope"] != "SYNTHETIC_ONLY_DRAFT"):
+        raise ValueError("private custody mapping must be the nested mapping object")
+    rows = mapping["mapping"]
+    if (not isinstance(rows, list) or len(rows) != 201
+            or {r.get("id") for r in rows} != {f"X{i:03d}" for i in range(201)}
+            or any(type(r.get("null_index")) is not int for r in rows)
+            or {r["null_index"] for r in rows} != set(range(201))):
+        raise ValueError("custody mapping must contain 201 unique IDs and indices")
+    for row in rows:
+        expected_role = "synthetic_source" if row["null_index"] == 0 else "null"
+        if row.get("role") != expected_role:
+            raise ValueError("custody role/index mismatch")
+    return next(row["id"] for row in rows if row["null_index"] == 0)
+
+
 def source(out):
     ch = json.loads((ROOT / "audit/p33/acceptance/rehearsal-1/challenges.json").read_text())
     ct = next(x["ciphertext"] for x in ch["challenges"] if x["id"] == STANDIN)
@@ -34,7 +56,7 @@ def report(private, launch, lm_path, out):
     import wholetext as W
     import lm33 as L
     custody = json.loads(Path(private).read_text())
-    standin = next(m["id"] for m in custody["mapping"] if m["null_index"] == 0)
+    standin = synthetic_source_id(custody)
     run = Path(launch) / "run"
     feats = {r["id"]: r for r in map(json.loads, (run / "features.jsonl").read_text().splitlines()) if r}
     ans = {a["id"]: a for a in json.loads((run / "answers.json").read_text())["answers"]}

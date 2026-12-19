@@ -1,0 +1,51 @@
+name: P35 launcher review - bounded deployment controls
+
+# Engineering only: no solver/model build, 201-input panel, target or private truth.
+on:
+  push:
+    branches: ['chatgpt/p35-deployment-review-*']
+    paths:
+      - 'audit/p35/launcher/**'
+      - '.github/workflows/p35-launch-review-engineering.yml'
+  pull_request:
+    paths:
+      - 'audit/p35/launcher/**'
+      - '.github/workflows/p35-launch-review-engineering.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: p35-launch-review-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  deployment-controls:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Bounded unit checks including target refusal
+        run: |
+          python3 -B -I audit/run_bounded_agg.py \
+            --manifest audit/p35/launcher/REVIEW_ENGINEERING_MANIFEST.json \
+            --log "$RUNNER_TEMP/p35-launch-unit-resources.json" \
+            -- python3 -B -I audit/p35/launcher/test_launch_review.py
+      - name: Build engineering runtime
+        run: docker build -t p35-runtime:review-engineering audit/p35/launcher
+      - name: Container boundary and child-resource fault controls
+        run: |
+          python3 -B -I audit/p35/launcher/docker_fault_probes.py \
+            --image p35-runtime:review-engineering --out "$RUNNER_TEMP/p35-deployment-controls"
+      - name: Preserve complete engineering evidence even on failure
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: p35-launcher-review-engineering
+          path: |
+            ${{ runner.temp }}/p35-launch-unit-resources.json
+            ${{ runner.temp }}/p35-deployment-controls
+          retention-days: 30
