@@ -1,0 +1,9 @@
+{
+  "scope": "Supplemental independent R105 synthetic audit panel; no K4 input",
+  "resource_budget": {
+    "max_wall_seconds": 1800,
+    "max_cpu_seconds": 1800,
+    "max_ram_mb": 2048,
+    "max_retries": 0
+  }
+}
