@@ -1,0 +1,14 @@
+{
+  "schema": "r106-v2-recount-artificial-checks-v1",
+  "scope": "ARTIFICIAL_ONLY_NO_REGISTERED_CASE_MODEL_TRUTH_RESULT_OR_OPTIMIZER_ACCESS",
+  "resource_budget": {
+    "max_wall_seconds": 60,
+    "max_cpu_seconds": 60,
+    "max_ram_mb": 512,
+    "max_retries": 0
+  },
+  "registered_solver_calls": 0,
+  "registered_input_reads": 0,
+  "model_bytes": "Only synthetic float32 bytes generated in memory by tests",
+  "failure_policy": "Each engineering execution uses a fresh receipt filename. Retain failures; no overwrite."
+}

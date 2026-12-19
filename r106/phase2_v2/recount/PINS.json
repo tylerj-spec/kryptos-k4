@@ -1,0 +1,13 @@
+{
+  "schema": "r106-v2-recount-author-pins-v1",
+  "status": "ACTUAL_PUBLISHED_FREEZES_PINNED",
+  "registration_commit": "c79e17ae63d762952b50c797ea2c9fd124e10fe5",
+  "registration_sha256": "1fd9c5050c6b63cd2eedacd19719072e8e4c25cc79dfed7d0275e84c72930ced",
+  "source_commit": "753404cfa7ccc5477c13e25ae66de768b9c4eceb",
+  "review_commit": "e234b65468aa27e40ca08fc6e0294fca5d7fb7d4",
+  "readiness_commit": "c9ae6bd836bd9187a170c18d3f90ff507b110951",
+  "source_manifest_sha256": "d60706a816dd9d1058fc5cf02c4f23938353e6a3e7c0e0a11963719693326dac",
+  "input_manifest_sha256": "4986891986263a6cc090d939c6699c80ab797e5011968334ace9ce0c6e1b4aa8",
+  "truth_manifest_sha256": "800907e874ee32dbbd110fdb5a04caed2f298a4a4b6004612bdd5fa7298c7ef6",
+  "note": "Actual published source/review/readiness commits supplied by the coordinator. These pins do not approve or execute a recount; its own source/review and all output freezes remain mandatory."
+}

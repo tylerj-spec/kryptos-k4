@@ -1,0 +1,17 @@
+{
+  "schema": "r106-v2-independent-recount-budget-v1",
+  "scope": "SAME_MODEL_SEPARATE_CODE_PATH_POST_FREEZE_RECOUNT",
+  "resource_budget": {
+    "max_wall_seconds": 300,
+    "max_cpu_seconds": 300,
+    "max_ram_mb": 2048,
+    "max_retries": 0
+  },
+  "registration_commit": "c79e17ae63d762952b50c797ea2c9fd124e10fe5",
+  "registration_sha256": "1fd9c5050c6b63cd2eedacd19719072e8e4c25cc79dfed7d0275e84c72930ced",
+  "fixed_wrapper_log": "r106/phase2_v2/recount/RECOUNT_RESOURCES.json",
+  "registered_solver_calls": 0,
+  "transient_proposals_replayed": 0,
+  "input_rule": "Source, named source review, author readiness, joint answers and evaluation must be immutable published freezes before actual registered artifact checks.",
+  "limits": "Checks every saved witness and scalar score, paired initial states, all stream counts, outer decisions and reference chains, primary gates and frozen evaluation. Does not replay transient inner/joint proposal scores or decisions; does not certify absence of omitted transient improvements. The enclosing wrapper must subsequently finish COMPLETE."
+}
