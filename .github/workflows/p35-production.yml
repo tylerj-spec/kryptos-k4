@@ -1,0 +1,57 @@
+name: P35 reviewed production phases
+
+# This first deployment contains artificial source checks only. It establishes
+# the actual workflow identity without creating a target batch or running a
+# solver. Production phases need a later reviewed, pinned workflow revision.
+on:
+  pull_request:
+    paths:
+      - 'audit/p35/adoption_20261219/**'
+      - '.github/workflows/p35-production.yml'
+
+permissions:
+  contents: read
+
+env:
+  OMP_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  GOMAXPROCS: '1'
+
+jobs:
+  artificial-source-tests:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.18'
+      - name: Fixed artificial admission tests
+        run: |
+          python3 -B -I audit/run_bounded_agg.py \
+            --manifest audit/p35/adoption_20261219/ENGINEERING_TEST_BUDGET.json \
+            --log "$RUNNER_TEMP/P35_ADMISSION_QA.json" -- \
+            python3 -B -I audit/p35/adoption_20261219/test_admission.py
+      - name: Fixed artificial phase and cleanup tests
+        run: |
+          python3 -B -I audit/run_bounded_agg.py \
+            --manifest audit/p35/adoption_20261219/PRODUCTION_SOURCE_TEST_BUDGET.json \
+            --log "$RUNNER_TEMP/P35_COMMON_QA.json" -- \
+            python3 -B -I audit/p35/adoption_20261219/test_production.py
+      - name: Fixed artificial post-freeze tests
+        run: |
+          python3 -B -I audit/run_bounded_agg.py \
+            --manifest audit/p35/adoption_20261219/PRODUCTION_SOURCE_TEST_BUDGET.json \
+            --log "$RUNNER_TEMP/P35_POSTFREEZE_QA.json" -- \
+            python3 -B -I audit/p35/adoption_20261219/test_postfreeze.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p35-artificial-source-qa-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/P35_*_QA.json
+          if-no-files-found: error
+          retention-days: 90
