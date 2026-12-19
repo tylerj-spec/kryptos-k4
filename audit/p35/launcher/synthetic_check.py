@@ -4,7 +4,7 @@
   synthetic_check.py source OUT.json
       Writes the synthetic source: rehearsal-1 challenge C0051 (revealed development O3 ciphertext, KRYPTOS alphabet,
       Vigenere, lag 24) in the draft pipeline's SYNTHETIC_ONLY_DRAFT format.
-  synthetic_check.py report PRIVATE_CUSTODY.json LAUNCH_DIR LM6.bin OUT.json
+  synthetic_check.py report PRIVATE_CUSTODY.json|- LAUNCH_DIR LM6.bin OUT.json
       Reads the (synthetic) private custody map to find the stand-in, then reports what the P35 statistic, classifier
       and whole-text diagnostic give for it, and whether its primary equals the revealed plaintext. A real run would
       open the map only after both review phases; this demonstration does it at once because nothing is at stake.
@@ -33,9 +33,19 @@ def report(private, launch, lm_path, out):
     import sealing as S
     import wholetext as W
     import lm33 as L
-    custody = json.loads(Path(private).read_text())
-    standin = next(m["id"] for m in custody["mapping"] if m["null_index"] == 0)
     run = Path(launch) / "run"
+    if private != "-":
+        custody = json.loads(Path(private).read_text())
+        standin = next(m["id"] for m in custody["mapping"]["mapping"] if m["null_index"] == 0)
+    else:
+        # No custody file (artifact-only report): the stand-in is the one input identical to C0051's ciphertext,
+        # since null index 0 is the identity permutation.
+        ch = json.loads((ROOT / "audit/p33/acceptance/rehearsal-1/challenges.json").read_text())
+        ct = next(x["ciphertext"] for x in ch["challenges"] if x["id"] == STANDIN)
+        ins = json.loads((Path(launch) / "stage/inputs/challenges.json").read_text())["challenges"]
+        hits = [x["id"] for x in ins if x["ciphertext"] == ct]
+        assert len(hits) == 1, hits
+        standin = hits[0]
     feats = {r["id"]: r for r in map(json.loads, (run / "features.jsonl").read_text().splitlines()) if r}
     ans = {a["id"]: a for a in json.loads((run / "answers.json").read_text())["answers"]}
     s = {cid: r["cands"]["O3"]["lm6"] for cid, r in feats.items()}

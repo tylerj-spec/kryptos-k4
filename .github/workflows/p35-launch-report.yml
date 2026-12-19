@@ -1,0 +1,57 @@
+name: P35 launcher - synthetic demonstration report (reads a finished run's artifact; no K4)
+
+on:
+  push:
+    branches: ['claude/p35-launcher-*']
+    paths:
+      - 'audit/p35/launcher/synthetic_check.py'
+      - '.github/workflows/p35-launch-report.yml'
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  report:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: p35-synthetic-launch
+          run-id: 50514041085
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/launch
+      - uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/lm/lm6.bin
+          key: r59-lm6-b1a2a3c777dafd6eadc277ee50eb988858253a7843fedfc6903700c61a92a85a
+      - name: Model
+        run: bash audit/p35/launcher/build_model.sh "$RUNNER_TEMP/lm"
+      - name: Print the receipt, resources and verify summary
+        run: |
+          cd "$RUNNER_TEMP/launch"
+          python3 - <<'PY'
+          import json
+          r = json.load(open("LAUNCH_RECEIPT.json"))
+          keep = ("status", "solver_exit_code", "verify_exit_code", "solver_wall_s", "image", "base_image_repo_digests",
+                  "model_sha256", "inputs_sha256", "launcher_sha256", "pipeline_sha256", "reference_sha256", "git_head",
+                  "staging_receipt_sha256", "boundary_checks")
+          print("RECEIPT", json.dumps({k: r.get(k) for k in keep}, sort_keys=True))
+          print("RESOURCES", json.dumps(json.load(open("resources.json")), sort_keys=True))
+          v = json.load(open("verified.json"))
+          print("VERIFIED", json.dumps({"n": v["n"], "all_witnesses_valid": v["all_witnesses_valid"],
+                                        "auxiliary_witnesses": len(v["auxiliary_witnesses"]),
+                                        "confident_O3": sum(p["o3_confident"] for p in v["primaries"])}))
+          print("OUTPUT_HASHES", json.dumps(r["outputs"], sort_keys=True))
+          PY
+      - name: Stand-in report
+        run: |
+          pip install numpy==2.2.6 -q
+          python3 -I audit/p35/launcher/synthetic_check.py report - "$RUNNER_TEMP/launch" "$RUNNER_TEMP/lm/lm6.bin" "$RUNNER_TEMP/report.json"

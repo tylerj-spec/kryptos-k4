@@ -61,6 +61,7 @@ jobs:
           pip install numpy==2.2.6 -q
           python3 -I audit/p35/launcher/synthetic_check.py report "$RUNNER_TEMP/private/custody.json" \
             "$RUNNER_TEMP/launch" "$RUNNER_TEMP/lm/lm6.bin" "$RUNNER_TEMP/launch/SYNTHETIC_REPORT.json" || true
+          cat "$RUNNER_TEMP/launch/LAUNCH_RECEIPT.json" || true
       - name: Keep the outputs
         if: always()
         uses: actions/upload-artifact@v4
