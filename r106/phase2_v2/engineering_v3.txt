@@ -1,0 +1,8 @@
+test_changed_challenge_bytes_refuse_before_parsing (__main__.Engineering.test_changed_challenge_bytes_refuse_before_parsing) ... ok
+test_changed_source_pin_refuses_before_challenge_or_scoring (__main__.Engineering.test_changed_source_pin_refuses_before_challenge_or_scoring) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.004s
+
+OK
+COMPLETE: 0.252 s wall, 0.239 s CPU, aggregate peak 0.2 MB

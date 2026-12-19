@@ -1,0 +1,27 @@
+{
+  "status": "COMPLETE",
+  "reason": null,
+  "exit_code": 0,
+  "wall_seconds": 0.252,
+  "max_rss_mb": 0.2,
+  "aggregate_peak_rss_mb": 0.2,
+  "per_process_peak_rss_mb": 34.6,
+  "cpu_seconds": 0.239,
+  "samples": 1,
+  "sample_interval_s": 0.25,
+  "budget": {
+    "max_wall_seconds": 120,
+    "max_ram_mb": 1024,
+    "max_cpu_seconds": 120
+  },
+  "semantics": "aggregate over the job's process group: sampled resident memory and CPU time; per-process RLIMIT_AS = max_ram_mb; wall clock of the whole job",
+  "wrapper": "audit/run_bounded_agg.py",
+  "command": [
+    "python3",
+    "-B",
+    "-I",
+    "r106/phase2_v2/test_engineering3.py",
+    "Engineering.test_changed_challenge_bytes_refuse_before_parsing",
+    "Engineering.test_changed_source_pin_refuses_before_challenge_or_scoring"
+  ]
+}

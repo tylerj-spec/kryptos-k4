@@ -1,0 +1,22 @@
+test_20_setting_literal_controls_before_acceptance (__main__.Engineering.test_20_setting_literal_controls_before_acceptance) ... ok
+test_accepted_worse_warm_start_rejection_and_inner_best (__main__.Engineering.test_accepted_worse_warm_start_rejection_and_inner_best) ... ok
+test_artificial_disk_run_self_accounting_and_active_snapshots (__main__.Engineering.test_artificial_disk_run_self_accounting_and_active_snapshots) ... ok
+test_clone_and_rejected_kernel_proposals_preserve_every_cache (__main__.Engineering.test_clone_and_rejected_kernel_proposals_preserve_every_cache) ... ok
+test_copy_references_bind_coordinates_and_all_state_fields (__main__.Engineering.test_copy_references_bind_coordinates_and_all_state_fields) ... ok
+test_counter_stream_rejection_and_boundary_receipts (__main__.Engineering.test_counter_stream_rejection_and_boundary_receipts) ... ok
+test_diagnostic_success_cannot_rescue_primary_or_nomination (__main__.Engineering.test_diagnostic_success_cannot_rescue_primary_or_nomination) ... ok
+test_external_success_clock_includes_resource_serialization (__main__.Engineering.test_external_success_clock_includes_resource_serialization) ... ok
+test_external_watchdog_reaps_same_group_and_preserves_failure (__main__.Engineering.test_external_watchdog_reaps_same_group_and_preserves_failure) ... ok
+test_failed_preflight_without_directory_can_freeze_receipts_only (__main__.Engineering.test_failed_preflight_without_directory_can_freeze_receipts_only) ... ok
+test_full_pending_witness_and_counters_survive_row_cap (__main__.Engineering.test_full_pending_witness_and_counters_survive_row_cap) ... ok
+test_missing_or_unapproved_readiness_refuses_before_data (__main__.Engineering.test_missing_or_unapproved_readiness_refuses_before_data) ... ok
+test_pending_json_survives_byte_cap_without_truncation (__main__.Engineering.test_pending_json_survives_byte_cap_without_truncation) ... ok
+test_resource_failure_overrides_complete_result (__main__.Engineering.test_resource_failure_overrides_complete_result) ... ok
+test_temperature_endpoints_and_acceptance_ties (__main__.Engineering.test_temperature_endpoints_and_acceptance_ties) ... ok
+test_ties_keep_first_best_and_words_ignore_acceptance_branch (__main__.Engineering.test_ties_keep_first_best_and_words_ignore_acceptance_branch) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.724s
+
+OK
+COMPLETE: 2.009 s wall, 1.867 s CPU, aggregate peak 53.1 MB

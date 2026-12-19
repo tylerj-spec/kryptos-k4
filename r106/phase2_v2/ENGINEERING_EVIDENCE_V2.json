@@ -1,0 +1,43 @@
+{
+  "actual_registered_execution": false,
+  "attempts": [
+    {
+      "aggregate_peak_rss_mb": 58.0,
+      "cpu_seconds": 0.484,
+      "resource_path": "engineering_resources_v1.json",
+      "resource_sha256": "5e7538722a2605c92b9802d9a8c256e6e1f8485433b47f21288089ffdb6004d0",
+      "status": "INCOMPLETE",
+      "transcript_path": "engineering_v1.txt",
+      "transcript_sha256": "2112a85e29fc2ab7bb26f7586e1fa39872602232f5d2c655a697e51b94e8aae7",
+      "version": 1,
+      "wall_seconds": 0.753
+    },
+    {
+      "aggregate_peak_rss_mb": 53.1,
+      "cpu_seconds": 1.867,
+      "resource_path": "engineering_resources_v2.json",
+      "resource_sha256": "5c6276f65ebf0229d8513575d8ce9e4503d3f18b72ad40457e88e9f78490a71e",
+      "status": "COMPLETE",
+      "transcript_path": "engineering_v2.txt",
+      "transcript_sha256": "2f276c27c7f744daff2c9f4793b5c60e95930be3b18058f5024dd7f9f1d60a6b",
+      "version": 2,
+      "wall_seconds": 2.009
+    }
+  ],
+  "correction": "The unchanged literal witness raises AssertionError for a corrupt primer; the first artificial test incorrectly expected ValueError. Only that expected exception changed before the successful second artificial run.",
+  "final_source_note": "All executable Python bytes match the successful artificial run. IMPLEMENTATION.md was finalized afterwards with its observed receipts; no registered test or profile was run.",
+  "initial_source_manifest": {
+    "path": "ENGINEERING_SOURCE_V1.sha256",
+    "sha256": "d2520624fe7c6488f6cf89cfe6cf2f3a93c04fbdf62b29a21a3c8011f449de05"
+  },
+  "readiness_created": false,
+  "registered_retries": 0,
+  "registration_commit": "c79e17ae63d762952b50c797ea2c9fd124e10fe5",
+  "registration_sha256": "1fd9c5050c6b63cd2eedacd19719072e8e4c25cc79dfed7d0275e84c72930ced",
+  "schema": "r106-v2-engineering-evidence-v1",
+  "scope": "ARTIFICIAL_ONLY_NO_REGISTERED_INPUT_MODEL_TRUTH_RESULT_READS",
+  "source_manifest_files": 19,
+  "source_manifest_sha256": "1c4fed77c74c2b747594f2350a8c4111ab1f13a813d7d8c6c54a4979d43b38c1",
+  "status": "PASS_ARTIFICIAL_ENGINEERING_ONLY",
+  "tests_passed": 16
+}
