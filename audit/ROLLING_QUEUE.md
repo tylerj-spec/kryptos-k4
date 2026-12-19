@@ -1,16 +1,18 @@
 # Rolling work queue
 
-## 19 Dec continuation after R106 phase 1 and P35 deployment merges
+## 19 Dec continuation after R106 V1 and P35 production integration (18:14 UTC)
 
-This update supersedes earlier pending states below. See current `CURRENT_STATUS.md` and the exact linked freezes.
+This update supersedes historical pending states below. Read `CURRENT_STATUS.md` and later source freezes before acting.
 
-- **Merged #186, L224:** R106 phase 1 is FEASIBLE_FOR_DEVELOPMENT after a complete source-frozen recount. All 10,000 proposed scores/decisions/streams and 740 retained/final witnesses agree, with thirty oracle records checked. Maximum projected 100,000-proposal cost is 4.526 seconds against 45; no recovery-power or K4 claim. Both original job and recount are finished, zero retries.
-- **Merged #187:** `r106/phase2/PREREGISTRATION.md` fixes one 25-case synthetic random-start recovery development version before implementation. Four starts, 100,000 total moves/case; ten positives, ten operational decoys, five reset rivals. Baselines occur only after joint-answer freeze. Source/review/readiness still precede execution. Do not spend a concealed panel or admit K4 from phase-1 feasibility.
-- **Merged #185:** Claude's scoped scientific review and ChatGPT's reciprocal review, corrected deployment boundaries and child cleanup, independent scalar LM6 recount, public full-model replay, and a preserved/reloaded image are retained. The C0051 replay and preserved-image replay both passed. Their source/runtime artifacts remain immutable.
-- **P35 next:** cross-host materialization of the exact retained image; real admission/custody/launch/evaluation integration; exact final registration/QA/source/image docket; actual two fresh restricted readers and scoped different-model delta review. These are operational adoption tasks, not a fresh a1 requirement or another owner-permission request. Keep the historical family/lag provenance and whole-text standard unchanged.
-- **Active work check:** original Claude 201-input synthetic run 50514041085 was still running at 17:35 UTC; it is a stand-in demonstration, not K4. Check its actual state before a follow-up; do not duplicate it or claim the original writable-stage alias was isolated.
+- **Merged #186 / L224:** R106 phase 1 correctness/cost result and recount complete. Do not rerun.
+- **Merged #189 / L225:** R106 phase 2 V1 is **DEV_NO_POWER_V1**, 0/10 positives at 90/97 and exact after 2.5 million proposals. All 5,565 retained witnesses and evaluation independently recounted; all jobs complete, zero retries. This is a development failure, not a method exclusion.
+- **Merged #192:** second and final R106 development version prospectively registered, with 21,620,000 total proposals and unchanged 60 s/case / 1,800 s total hard limits. Current session agents `r106_review` and `lm6_recount` actively own the implementation and separate auditor. Only artificial engineering checks have run. Review and remote source freeze precede the one actual 25-case job; no new baseline, third version, concealed panel or K4 input is admitted.
+- **Merged #185 / #190 / #191 / #193:** P35 core proof, exact cross-host runtime materialization, actual production adapters and guarded workflow. First materialization failure is retained. Exact-model producer/fresh-host restore source is being completed by the current `p35_review` agent; no actual model pair or target phase has started.
+- **P35 remaining:** the exact-model transfer proof, final registration/source/QA pins, actual two fresh restricted readers and scoped different-model delta review. These are validity requirements under existing owner authority; same-model agents do not replace the required different model or tools-empty reader contexts.
+- **Original Claude 201-input synthetic run 50514041085:** GitHub reports SUCCESS, completed 18:11 UTC; detailed artifacts await inspection. Public stand-in plus shuffles, not K4, and not corrected-boundary evidence. Do not repeat it.
+- **Coordinator:** fresh lookup reports the existing hourly continuation task PAUSED. No automatic worker is claimed. Current foreground session continues; see `audit/CONTINUATION_OBSERVATION_1814_20261219.json`.
 
-No new K4 result or plaintext nomination exists. Closed R127–R129 remains closed.
+No new K4 result or plaintext nomination exists. Closed R127–R129 remains closed. The finite public-claim check is recorded in `docs/K4_PUBLIC_RELEASE_CHECK_20261219.md`; it supplied no candidate to a generator.
 
 ## 19 Dec independent acceptance and scoped R105 verification
 
@@ -140,7 +142,7 @@ validation and complete witnesses, and reconciliation of lag 21 with R71.
 | R103 S3b identifiability | R102's code (re-verified in R103's own gate) | not needed | **done: IDENTIFIABLE (L192)** |
 | R104 feedback-chain decomposition and architecture | — | — | **done (L193).** R105 entry gate met for B known, F = A (19/24); the A-known mode is closed (0/24) |
 | R105 conditional synthetic solver | R103 operational false-consistency result and R104's feasibility gate | Narrow conditional GO independently verified, 19 Dec; broader batch partial | **VERIFIED within scope (L194):** original 42/50 at >= 90 reproduced; fresh 44/50 at >= 90 and 21 exact; full witnesses |
-| R106 joint synthetic solver | R105 GO | **Specific prerequisite met, 19 Dec**; see R105_SCOPED_DISPOSITION_20261219.md | **READY FOR A SEPARATE BOUNDED SYNTHETIC WORK ORDER**, F = A; new source/gates/review required, no K4 |
+| R106 joint synthetic solver | R105 GO | Phase 1 feasible; V1 **DEV_NO_POWER_V1** (#189/L225); V2 registered #192 | Final V2 implementation/recount source active; no registered V2 execution yet, no K4 |
 | R107 structured-key Slidefair feasibility | — | — | **done (L195): TESTABLE at p 1–8, 10, 11** by the exact check X107; WEAK at 9, 12, 16, 24, 36 and any key |
 
 ## Proposals P1–P4: done (Tyler, 27 Nov 2026: "Do the 4 proposals then we'll do the audit")

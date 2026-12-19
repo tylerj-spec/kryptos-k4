@@ -10,11 +10,17 @@ P33 a1 and P38 x2 answer freezes and approved registered reveals are complete (P
 
 The owner's R127–R129 lead remains closed. Do not retest it, add shuffles to it, tune from its clue counts or use it to choose candidates. Broader S123 and dependent K4 reviews remain open despite the narrow R105 verification.
 
-## Completed and newly registered work after PR #187
+## Completed and newly registered work through PR #193
 
-R106 phase 1 (#186, L224) and its independent transcript recount are complete and merged. Do not rerun either. Source/result chronology and all evidence are in `r106/PHASE1_REPORT.md`; the result is only FEASIBLE_FOR_DEVELOPMENT. Phase 2 V1's fixed development registration and public texts are merged in #187 under `r106/phase2/`. Inspect current source/readiness and actual processes before starting its one job. Do not infer execution permission from a draft plan or consume a concealed panel on a development failure.
+R106 phase 1 (#186, L224) and phase 2 V1 (#189, L225) are complete and independently recounted. Do not rerun them, their baselines or evaluations. V1 is DEV_NO_POWER_V1 with 0/10 positives at 90/97 and exact; it excludes no cipher family. Its complete report is `r106/phase2/PHASE2_V1_REPORT.md`.
 
-P35 core deployment work (#185) is merged. Corrected public C0051 replay 50516035706 and preserved-runtime replay 50516852099 are complete; do not duplicate them. The runtime storage receipt binds artifact 17321690344, ZIP/member hashes and tested image identity. Its expiry is recorded; an unavailable image is a stop, not permission to substitute a rebuild. New cross-host materialization and production integration must retain their own source/proof. The original separate synthetic 201-input job 50514041085 was active at 17:35 UTC; check live status rather than assuming it remains active.
+V2's prospective registration (#192) is the second and final allowed development version. At 18:14 UTC the foreground session's `r106_review` agent owns its implementation and `lm6_recount` owns the independent auditor. Only artificial engineering checks have run. Inspect remote source/review freezes and live processes before its single registered job; never duplicate the current team's work or consume a concealed panel on development failure.
+
+P35 core #185, cross-host materialization #190, production adapters #191 and guarded workflow #193 are merged. Corrected replay 50516035706, preserved-runtime replay 50516852099 and exact-image materialization 50519021398 are complete; do not duplicate. Preserve failed materialization 50518462616. The runtime storage receipt binds artifact 17321690344 and exact image bytes; unavailable/expired storage is a stop, not authority to rebuild a replacement. Exact-model readiness source is actively owned by `p35_review`; source review, PR CI and merge must precede its single main-branch producer/fresh-host restorer pair.
+
+The original separate 201-input synthetic job 50514041085 now reports SUCCESS, completed 18:11 UTC; detailed artifacts await inspection. Its old deployment boundary is not the corrected proof. No target preparation/solve phase has started. The actual PLAN/READINESS/EXECUTE files are absent.
+
+A fresh 18:14 UTC lookup reports the previously configured hourly coordinator paused. Do not mistake its schedule for an active process or silently infer the reason for the pause. The foreground session is still active. Keep the current owner/process record up to date before any later continuation.
 
 The current connector/CLI/browser check did not establish an available fresh Claude reader context. The request for scoped delta review is on #185. Keep that dependency visible and proceed with independent admissible synthetic work. A private Library custody folder is available, but no target seed/map/input preparation occurred. Successful actual save and byte readback must precede any later custody/launch claim; an empty folder is not a saved custody record.
 
@@ -28,7 +34,7 @@ After the exact final registration and required independent review are merged an
 
 Freeze every output and complete key before subsequent evaluation. Require the two distinct review phases, every lag block and the complete 97-letter message under the adopted protocol. Only then perform the separate fixed published-letter evaluation. No post-run substitution, extra restart, score refit, text repair or clue-guided search. A timeout is INCOMPLETE; a failed gate stays failed. A credible candidate invokes the charter's stop/review condition and must not be externally submitted without authorization.
 
-**R106 synthetic development:** the narrow R105 prerequisite is verified in `audit/reviews/R105_SCOPED_DISPOSITION_20261219.md`. The proposed work order is `audit/reviews/R106_SYNTHETIC_WORK_ORDER_DRAFT_20261219.md`. Complete its preregistration, source and independent review before any registered experiment. Develop only on permitted synthetic material, measure feasibility before expensive nested search, and reserve fresh validation truth until all answers are frozen. Failure is useful evidence and does not justify expanding the budget or replacing the controls. This stream admits no K4 input.
+**R106 synthetic development:** preserve V1 and the prospective V2 contract at `r106/phase2_v2/REGISTRATION.json`. Finish and review exact source before execution, freeze all answers before evaluation, and independently recount the recorded outputs. V2 changes the proposal budget prospectively while retaining the original hard resource ceilings; do not silently expand either during execution. Development failure does not admit a third version, concealed validation or K4. Different code paths written by the same model are not a different-model promotion review.
 
 ## Sources, reporting and continuation
 
