@@ -1,0 +1,71 @@
+name: P35 launcher - synthetic deployment demonstration (no K4)
+
+# Engineering demonstration only. The panel is one revealed development ciphertext (rehearsal-1 C0051) plus 200
+# shuffles, prepared by the draft pipeline, which refuses the canonical K4 source. launch.py refuses target mode.
+on:
+  push:
+    branches: ['claude/p35-launcher-*']
+    paths:
+      - 'audit/p35/launcher/**'
+      - '.github/workflows/p35-launch-synthetic.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: p35-launch-synthetic
+  cancel-in-progress: false
+
+jobs:
+  synthetic-deploy:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Runner record
+        run: |
+          nproc; free -m; docker version --format '{{.Server.Version}}'; python3 --version; uname -a
+      - name: Cache the pinned order-6 model (keyed by its registered digest)
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/lm/lm6.bin
+          key: r59-lm6-b1a2a3c777dafd6eadc277ee50eb988858253a7843fedfc6903700c61a92a85a
+      - name: Rebuild or verify the model (no target input)
+        run: bash audit/p35/launcher/build_model.sh "$RUNNER_TEMP/lm"
+      - name: Build the runtime image
+        run: |
+          docker build -t p35-runtime:synthetic audit/p35/launcher
+          docker image inspect python:3.11-slim-bookworm --format '{{json .RepoDigests}}'
+      - name: Prepare the synthetic 201-input panel
+        run: |
+          python3 -I audit/p35/launcher/synthetic_check.py source "$RUNNER_TEMP/source.json"
+          python3 -I audit/p35/draft_implementation/p35_pipeline.py prepare --source "$RUNNER_TEMP/source.json" \
+            --out "$RUNNER_TEMP/prep" --private-out "$RUNNER_TEMP/private"
+      - name: Launch (boundary checks, one bounded run, verify)
+        run: |
+          python3 -I audit/p35/launcher/launch.py --mode synthetic --prepared "$RUNNER_TEMP/prep" \
+            --model "$RUNNER_TEMP/lm/lm6.bin" --image p35-runtime:synthetic --out "$RUNNER_TEMP/launch"
+      - name: Target mode must refuse
+        run: |
+          if python3 -I audit/p35/launcher/launch.py --mode target --prepared x --model x --image x --out "$RUNNER_TEMP/t"; then
+            echo "target mode did not refuse"; exit 1; fi
+      - name: Engineering report for the stand-in
+        if: always()
+        run: |
+          pip install numpy==2.2.6 -q
+          python3 -I audit/p35/launcher/synthetic_check.py report "$RUNNER_TEMP/private/custody.json" \
+            "$RUNNER_TEMP/launch" "$RUNNER_TEMP/lm/lm6.bin" "$RUNNER_TEMP/launch/SYNTHETIC_REPORT.json" || true
+      - name: Keep the outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: p35-synthetic-launch
+          path: |
+            ${{ runner.temp }}/launch
+            !${{ runner.temp }}/launch/stage/source
+          retention-days: 30
