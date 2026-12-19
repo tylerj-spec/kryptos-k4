@@ -1,0 +1,393 @@
+{
+  "artifact_member_hashes": {
+    "LAUNCH_RECEIPT.json": {
+      "bytes": 3731,
+      "sha256": "cdf24462870cd2c5a6c41254073525b36ba150e5dc48a33734c4a231e73bcd98"
+    },
+    "heartbeat.jsonl": {
+      "bytes": 4348,
+      "sha256": "1e1247fd057f767ce5a1d9e3e756e8ee054b5ebfc3d9f4dec865f9dc20228a16"
+    },
+    "resources.json": {
+      "bytes": 755,
+      "sha256": "866949fdb558c979ea4e8797c6dae5862fd8fb79c8fca129f4de64503f4668e9"
+    },
+    "run/answers.json": {
+      "bytes": 43106,
+      "sha256": "d9cfbe392d6d7c2fac06d7d73abd370ec42c4e43cbd08af99c372f3e5ae84d29"
+    },
+    "run/features.jsonl": {
+      "bytes": 543684,
+      "sha256": "70f886453dcb8e975efedbaa7876ac0abbe5eaccaa1302b14145ad9b0198ff84"
+    },
+    "run/features.log": {
+      "bytes": 22863,
+      "sha256": "e875c1982e0314531a01b3e3440e8d01ff1accf56047ca25d229283a4a642934"
+    },
+    "run/solver_log.txt": {
+      "bytes": 266,
+      "sha256": "80f0470499040f019b8c0083542a0f7dd6db9df4c2393e98d9e86248b73ba024"
+    },
+    "stage/STAGING_RECEIPT.json": {
+      "bytes": 2863,
+      "sha256": "739e47a623ba480a38623ac399eabeed911baf62c25690892e70633c8c01139d"
+    },
+    "stage/inputs/challenges.json": {
+      "bytes": 30841,
+      "sha256": "e279a57e59e590b2950cda4eace7937e108e8d9844c036c04aa1bfec1c0e94d6"
+    },
+    "stage/inputs/resources.json": {
+      "bytes": 150,
+      "sha256": "6d6269033ea3651f22754f5f5de89c8a58dada1193bed52edf5973439e8ab8a9"
+    },
+    "stage/monitor/audit/run_bounded_agg.py": {
+      "bytes": 6156,
+      "sha256": "95f08289573427e1927336854eaac664931bcf5aeadd518d0bbd2e171cf5b2e7"
+    },
+    "verified.json": {
+      "bytes": 8709364,
+      "sha256": "0e59f8a8c237a5f28655b88692fb02f9750f18fa3b6f239c7500ca6ca23ea2f4"
+    }
+  },
+  "k4_plaintext_solution_claimed": false,
+  "limitations": [
+    "The old launcher sets stage=out/stage and mounts all of out at /out:rw. Source, inputs and monitor therefore have writable aliases under /out/stage despite their separate read-only mounts. The original probe never tests those aliases.",
+    "The artifact deliberately omits stage/source. Its 22-file pre-run pin receipt is retained, but this bundle cannot establish post-run source immutability.",
+    "The old launcher records an inspected image ID, then invokes probe and solver by the mutable p35-runtime:synthetic tag. This is not the corrected immutable-ID invocation path.",
+    "No SYNTHETIC_REPORT.json exists in the 12-member artifact. The workflow masks the optional reporting command with || true, so the successful job does not establish report success. Source review finds the reporter expects a flat custody mapping, whereas the original pipeline nests it. No job-log traceback was inspected to assert an exact observed exception.",
+    "Whole-text diagnostics and plaintext/key correctness against revealed sealed truth were not recreated. Full answer equality here means equality to the already public original rehearsal answer after changing only the case ID.",
+    "The rank fraction uses saved scores. The independent LM6 recount was not run; this review does not establish an independent numeric rescore.",
+    "The reported process-group resources cover the solver invocation. Model preparation, host verification and optional report work were outside that measured group.",
+    "This is one reused development fixture, not a fresh power experiment, target run, production-isolation proof or independently approved target readiness."
+  ],
+  "numerical_result_from_saved_outputs": {
+    "all_201_match_letter_multiset": true,
+    "all_reported_case_cpu_at_most_300": true,
+    "auxiliary_positions_verified_counts": {
+      "97": 1407
+    },
+    "auxiliary_witness_record_count": 1407,
+    "confident_O3_nulls": 0,
+    "matching_input_count": 1,
+    "max_reported_case_cpu_seconds": 91.67,
+    "n_answer_rows": 201,
+    "n_feature_rows": 201,
+    "n_inputs": 201,
+    "n_nulls": 200,
+    "n_saved_family_candidates": 1608,
+    "null_classifier_families": {
+      "ABSTAIN": 200
+    },
+    "null_score_max": -1.2173389292680301,
+    "null_score_median": -1.258980237864531,
+    "null_score_min": -1.3006277908571064,
+    "null_scores_ge_standin": 0,
+    "p_score_from_saved_values": 0.004975124378109453,
+    "primary_claim_metadata": {
+      "alphabet": "KA",
+      "family": "O3",
+      "lag": 24,
+      "mode": "VIG"
+    },
+    "primary_witness_record_count": 201,
+    "public_standin": "rehearsal-1 C0051",
+    "rank_formula": "(1 + number of 200 null saved scores >= stand-in saved score) / 201",
+    "score_method": "Arithmetic rank comparison of the original saved cands.O3.lm6 numbers; no LM6/model or solver execution.",
+    "staging_scope": "SYNTHETIC_ONLY_DRAFT",
+    "standin_O3_saved_score": -0.8303735687220393,
+    "standin_answer_metadata": {
+      "confidence": 1.0,
+      "family": "O3",
+      "ranking": [
+        "O3",
+        "D1",
+        "D3"
+      ],
+      "z": {
+        "D1": -0.87,
+        "D2": -13.327,
+        "D3": -4.377,
+        "O3": 21.172
+      }
+    },
+    "standin_ciphertext_sha256": "a5d711927d9b25848220f7fa3e3e0abbe00a3e04845c50346f077e00ac383756",
+    "standin_descending_score_rank_including_ties": 1,
+    "standin_full_answer_equal_to_original_after_id_normalization": true,
+    "standin_id": "X172",
+    "standin_witness_record_count": 97,
+    "synthetic_report_present": false,
+    "verified_all_witnesses_valid": true,
+    "verified_independent_review_claimed": false
+  },
+  "original_launch": {
+    "git_head": "11dd7d7030707b319b0e06d0584e57593d571d1c",
+    "inputs_sha256": "e279a57e59e590b2950cda4eace7937e108e8d9844c036c04aa1bfec1c0e94d6",
+    "launcher_sha256": "46c426aafac3cc19f49b8ad8183e64604401df408ab56b56811bacc80dbffe16",
+    "mode": "synthetic",
+    "model_sha256": "b1a2a3c777dafd6eadc277ee50eb988858253a7843fedfc6903700c61a92a85a",
+    "pipeline_sha256": "3e9e9b6213cfcb1c58aa32ba71330d8a695b750d1052592c91e4be1eb4a0e262",
+    "procs": 4,
+    "reference_sha256": "af5b4fc0508ec5bac580ff593c7358b01c1d7d4a8ad8c60e0f9a8f64f2c67e41",
+    "retries": 0,
+    "schema": "p35-launch-receipt-v1",
+    "solver_exit_code": 0,
+    "solver_finished_utc": "2026-12-19T18:10:54+00:00",
+    "solver_started_utc": "2026-12-19T16:57:28+00:00",
+    "solver_wall_s": 4405.4,
+    "staging_receipt_sha256": "739e47a623ba480a38623ac399eabeed911baf62c25690892e70633c8c01139d",
+    "started_utc": "2026-12-19T16:57:26+00:00",
+    "status": "COMPLETE",
+    "verify_exit_code": 0
+  },
+  "original_solver_resource_receipt": {
+    "aggregate_peak_rss_mb": 6404.1,
+    "budget": {
+      "max_cpu_seconds": 21600,
+      "max_ram_mb": 12288,
+      "max_wall_seconds": 7200
+    },
+    "cpu_seconds": 17177.329,
+    "exit_code": 0,
+    "max_rss_mb": 6404.1,
+    "per_process_peak_rss_mb": 1698.3,
+    "reason": null,
+    "sample_interval_s": 0.25,
+    "samples": 17512,
+    "semantics": "aggregate over the job's process group: sampled resident memory and CPU time; per-process RLIMIT_AS = max_ram_mb; wall clock of the whole job",
+    "status": "COMPLETE",
+    "wall_seconds": 4405.209,
+    "wrapper": "audit/run_bounded_agg.py"
+  },
+  "original_stage_admission": {
+    "execution_ready": false,
+    "image_digest_at_stage_time": null,
+    "scope": "SYNTHETIC_ONLY_DRAFT",
+    "solver_executed_at_stage_time": false
+  },
+  "provenance": {
+    "artifact": {
+      "created_at": "2026-12-19T18:10:59Z",
+      "expired_at_review": false,
+      "expires_at": "2027-01-18T18:10:59Z",
+      "id": 17322494477,
+      "metadata_url": "https://api.github.com/repos/tylerj-spec/kryptos-k4/actions/artifacts/17322494477",
+      "name": "p35-synthetic-launch",
+      "workflow_run": {
+        "head_branch": "claude/p35-launcher-20261219",
+        "head_repository_id": 1430106958,
+        "head_sha": "11dd7d7030707b319b0e06d0584e57593d571d1c",
+        "id": 50514041085,
+        "repository_id": 1430106958
+      },
+      "zip_bytes": 874769,
+      "zip_sha256": "85d01e5b9fb5dee9805b6d82415b02cef1fd375a48f019e06bff1c4ea0ea4e80"
+    },
+    "job": {
+      "completed_at": "2026-12-19T18:11:11Z",
+      "conclusion": "success",
+      "head_sha": "11dd7d7030707b319b0e06d0584e57593d571d1c",
+      "html_url": "https://github.com/tylerj-spec/kryptos-k4/actions/runs/50514041085/job/155864450069",
+      "id": 155864450069,
+      "name": "synthetic-deploy",
+      "run_attempt": 1,
+      "run_id": 50514041085,
+      "started_at": "2026-12-19T16:56:40Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completed_at": "2026-12-19T16:56:42Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "started_at": "2026-12-19T16:56:41Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-19T16:56:51Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@v4",
+          "number": 2,
+          "started_at": "2026-12-19T16:56:42Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-19T16:56:51Z",
+          "conclusion": "success",
+          "name": "Run actions/setup-python@v5",
+          "number": 3,
+          "started_at": "2026-12-19T16:56:51Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-19T16:56:51Z",
+          "conclusion": "success",
+          "name": "Runner record",
+          "number": 4,
+          "started_at": "2026-12-19T16:56:51Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-19T16:56:51Z",
+          "conclusion": "success",
+          "name": "Cache the pinned order-6 model (keyed by its registered digest)",
+          "number": 5,
+          "started_at": "2026-12-19T16:56:51Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-19T16:57:11Z",
+          "conclusion": "success",
+          "name": "Rebuild or verify the model (no target input)",
+          "number": 6,
+          "started_at": "2026-12-19T16:56:51Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-19T16:57:26Z",
+          "conclusion": "success",
+          "name": "Build the runtime image",
+          "number": 7,
+          "started_at": "2026-12-19T16:57:11Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-19T16:57:26Z",
+          "conclusion": "success",
+          "name": "Prepare the synthetic 201-input panel",
+          "number": 8,
+          "started_at": "2026-12-19T16:57:26Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-19T18:10:55Z",
+          "conclusion": "success",
+          "name": "Launch (boundary checks, one bounded run, verify)",
+          "number": 9,
+          "started_at": "2026-12-19T16:57:26Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-19T18:10:55Z",
+          "conclusion": "success",
+          "name": "Target mode must refuse",
+          "number": 10,
+          "started_at": "2026-12-19T18:10:55Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-19T18:10:58Z",
+          "conclusion": "success",
+          "name": "Engineering report for the stand-in",
+          "number": 11,
+          "started_at": "2026-12-19T18:10:55Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-19T18:10:59Z",
+          "conclusion": "success",
+          "name": "Keep the outputs",
+          "number": 12,
+          "started_at": "2026-12-19T18:10:58Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-19T18:11:04Z",
+          "conclusion": "success",
+          "name": "Post Cache the pinned order-6 model (keyed by its registered digest)",
+          "number": 22,
+          "started_at": "2026-12-19T18:10:59Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-19T18:11:04Z",
+          "conclusion": "success",
+          "name": "Post Run actions/setup-python@v5",
+          "number": 23,
+          "started_at": "2026-12-19T18:11:04Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-19T18:11:04Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v4",
+          "number": 24,
+          "started_at": "2026-12-19T18:11:04Z",
+          "status": "completed"
+        },
+        {
+          "completed_at": "2026-12-19T18:11:04Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 25,
+          "started_at": "2026-12-19T18:11:04Z",
+          "status": "completed"
+        }
+      ]
+    },
+    "run": {
+      "conclusion": "success",
+      "created_at": "2026-12-19T16:56:34Z",
+      "event": "push",
+      "head_branch": "claude/p35-launcher-20261219",
+      "head_sha": "11dd7d7030707b319b0e06d0584e57593d571d1c",
+      "html_url": "https://github.com/tylerj-spec/kryptos-k4/actions/runs/50514041085",
+      "id": 50514041085,
+      "run_attempt": 1,
+      "run_number": 2,
+      "status": "completed",
+      "updated_at": "2026-12-19T18:11:12Z",
+      "workflow_id": 460568845,
+      "workflow_path": ".github/workflows/p35-launch-synthetic.yml"
+    }
+  },
+  "recorded_runtime": {
+    "base_image_repo_digests": [
+      "python@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254"
+    ],
+    "boundary_receipt_sufficient_for_production": false,
+    "image_id_observed_before_run": "sha256:7b19dda314af0cae93219e8ab5c967e444fc430d9e83d667996acbce261be0cb",
+    "image_ref_used_for_probe_and_solve": "p35-runtime:synthetic",
+    "numpy": "2.2.6",
+    "original_boundary_all_ok": true,
+    "python": "3.11.18",
+    "recorded_direct_mount_probes_readonly": true,
+    "recorded_network_probe_blocked": true,
+    "recorded_nonroot": true
+  },
+  "review_actions": {
+    "new_seed_or_shuffle_created": false,
+    "raw_host_or_docker_logs_republished": false,
+    "read_existing_public_artifact": true,
+    "read_or_executed_model": false,
+    "read_original_public_challenge_and_answer_files": true,
+    "read_private_custody_or_seed_or_truth": false,
+    "remote_mutation_performed": false,
+    "reran_solver_or_verifier": false,
+    "target_accessed": false
+  },
+  "review_checks": {
+    "all_201_have_exact_eight_family_inventory": true,
+    "all_7_original_launch_output_hashes_match": true,
+    "all_input_lengths_97": true,
+    "all_inputs_features_answers_and_primary_ids_match": true,
+    "inputs_features_answers_cross_file_hashes_match": true,
+    "n_source_pins_declared_by_original_stage": 22,
+    "original_launcher_pipeline_reference_bytes_match_recorded_hashes": true,
+    "source_tree_in_artifact": false,
+    "staging_receipt_hash_matches_launch": true,
+    "zip_sha256_and_bytes_match_actual_artifact_metadata": true
+  },
+  "schema": "p35-original-201-engineering-review-v1",
+  "scope": "Retrospective review of one public rehearsal-1 C0051 fixture plus 200 shuffles; no K4",
+  "source_file_sha256_at_run_commit": {
+    ".github/workflows/p35-launch-synthetic.yml": "d65b763258dca65f0b9760dc2ba9952b2ba7bbac6953e040ff2505a2bac47935",
+    "audit/p33/acceptance/rehearsal-1/answers.json": "d185b2ee92eaa86b5737579bc74aed1493896395cce756804a1385cc6e58b3a5",
+    "audit/p33/acceptance/rehearsal-1/challenges.json": "344910261766685a86d6462d28eb880877af4f337f6509d703c76dea668a3602",
+    "audit/p35/draft_implementation/p35_pipeline.py": "3e9e9b6213cfcb1c58aa32ba71330d8a695b750d1052592c91e4be1eb4a0e262",
+    "audit/p35/draft_implementation/p35_reference.py": "af5b4fc0508ec5bac580ff593c7358b01c1d7d4a8ad8c60e0f9a8f64f2c67e41",
+    "audit/p35/launcher/launch.py": "46c426aafac3cc19f49b8ad8183e64604401df408ab56b56811bacc80dbffe16",
+    "audit/p35/launcher/synthetic_check.py": "f6165c8116e785fe8ac0821a4c465debe7fe7be9e43ac29344390d9e22b47715"
+  },
+  "status": "REVIEW_COMPLETE_PUBLIC_REPLAY_ONLY",
+  "target_adoption_granted": false
+}
