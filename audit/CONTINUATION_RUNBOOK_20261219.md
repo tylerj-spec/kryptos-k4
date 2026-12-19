@@ -10,6 +10,14 @@ P33 a1 and P38 x2 answer freezes and approved registered reveals are complete (P
 
 The owner's R127–R129 lead remains closed. Do not retest it, add shuffles to it, tune from its clue counts or use it to choose candidates. Broader S123 and dependent K4 reviews remain open despite the narrow R105 verification.
 
+## Completed and newly registered work after PR #187
+
+R106 phase 1 (#186, L224) and its independent transcript recount are complete and merged. Do not rerun either. Source/result chronology and all evidence are in `r106/PHASE1_REPORT.md`; the result is only FEASIBLE_FOR_DEVELOPMENT. Phase 2 V1's fixed development registration and public texts are merged in #187 under `r106/phase2/`. Inspect current source/readiness and actual processes before starting its one job. Do not infer execution permission from a draft plan or consume a concealed panel on a development failure.
+
+P35 core deployment work (#185) is merged. Corrected public C0051 replay 50516035706 and preserved-runtime replay 50516852099 are complete; do not duplicate them. The runtime storage receipt binds artifact 17321690344, ZIP/member hashes and tested image identity. Its expiry is recorded; an unavailable image is a stop, not permission to substitute a rebuild. New cross-host materialization and production integration must retain their own source/proof. The original separate synthetic 201-input job 50514041085 was active at 17:35 UTC; check live status rather than assuming it remains active.
+
+The current connector/CLI/browser check did not establish an available fresh Claude reader context. The request for scoped delta review is on #185. Keep that dependency visible and proceed with independent admissible synthetic work. A private Library custody folder is available, but no target seed/map/input preparation occurred. Successful actual save and byte readback must precede any later custody/launch claim; an empty folder is not a saved custody record.
+
 ## Two useful work streams
 
 **P35:** review and finish the prospective exploratory pipeline under `audit/p35/`. ChatGPT-authored draft code needs actual Claude/different-model review of the exact revised commit. Same-model subsidiary checks do not fill that role. Finish the actual runtime/image, source/model/QA pins, input boundaries, network/mount controls, attempt record and resource enforcement before adoption. Run the aggregate monitor inside the worker namespace, and demonstrate the claimed deployment on synthetic inputs. Green integrity CI, an acceptance recount and synthetic mock fixtures do not establish those operational gates by themselves.

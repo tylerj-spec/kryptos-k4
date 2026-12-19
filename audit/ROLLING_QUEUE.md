@@ -1,5 +1,17 @@
 # Rolling work queue
 
+## 19 Dec continuation after R106 phase 1 and P35 deployment merges
+
+This update supersedes earlier pending states below. See current `CURRENT_STATUS.md` and the exact linked freezes.
+
+- **Merged #186, L224:** R106 phase 1 is FEASIBLE_FOR_DEVELOPMENT after a complete source-frozen recount. All 10,000 proposed scores/decisions/streams and 740 retained/final witnesses agree, with thirty oracle records checked. Maximum projected 100,000-proposal cost is 4.526 seconds against 45; no recovery-power or K4 claim. Both original job and recount are finished, zero retries.
+- **Merged #187:** `r106/phase2/PREREGISTRATION.md` fixes one 25-case synthetic random-start recovery development version before implementation. Four starts, 100,000 total moves/case; ten positives, ten operational decoys, five reset rivals. Baselines occur only after joint-answer freeze. Source/review/readiness still precede execution. Do not spend a concealed panel or admit K4 from phase-1 feasibility.
+- **Merged #185:** Claude's scoped scientific review and ChatGPT's reciprocal review, corrected deployment boundaries and child cleanup, independent scalar LM6 recount, public full-model replay, and a preserved/reloaded image are retained. The C0051 replay and preserved-image replay both passed. Their source/runtime artifacts remain immutable.
+- **P35 next:** cross-host materialization of the exact retained image; real admission/custody/launch/evaluation integration; exact final registration/QA/source/image docket; actual two fresh restricted readers and scoped different-model delta review. These are operational adoption tasks, not a fresh a1 requirement or another owner-permission request. Keep the historical family/lag provenance and whole-text standard unchanged.
+- **Active work check:** original Claude 201-input synthetic run 50514041085 was still running at 17:35 UTC; it is a stand-in demonstration, not K4. Check its actual state before a follow-up; do not duplicate it or claim the original writable-stage alias was isolated.
+
+No new K4 result or plaintext nomination exists. Closed R127–R129 remains closed.
+
 ## 19 Dec independent acceptance and scoped R105 verification
 
 **Current coordination:** `audit/reviews/CONTINUATION_AND_ACCEPTANCE_20261219.md` and `CURRENT_STATUS.md` supersede the pending-build/execution states below. Original protocols and frozen results remain unchanged.
