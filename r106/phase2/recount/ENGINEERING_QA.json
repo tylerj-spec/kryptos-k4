@@ -1,0 +1,9 @@
+{
+  "schema": "r106-phase2-recount-artificial-checks-v1",
+  "scope": "ARTIFICIAL_ONLY_NO_REGISTERED_INPUTS_MODELS_RESULTS_OR_SOLVER_CALLS",
+  "resource_budget": {"max_wall_seconds": 60, "max_cpu_seconds": 60, "max_ram_mb": 512, "max_retries": 0},
+  "registered_solver_calls": 0,
+  "registered_case_reads": 0,
+  "model_bytes_read": "Only artificial float32 bytes constructed by the tests",
+  "failure_policy": "Retain each resource receipt under a fresh name; do not overwrite a failed check."
+}
