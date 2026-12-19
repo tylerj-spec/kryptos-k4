@@ -39,8 +39,9 @@ jobs:
         run: bash audit/p35/launcher/build_model.sh "$RUNNER_TEMP/lm"
       - name: Build the runtime image
         run: |
-          docker build -t p35-runtime:synthetic audit/p35/launcher
+          docker pull python:3.11-slim-bookworm
           docker image inspect python:3.11-slim-bookworm --format '{{json .RepoDigests}}'
+          docker build -t p35-runtime:synthetic audit/p35/launcher
       - name: Prepare the synthetic 201-input panel
         run: |
           python3 -I audit/p35/launcher/synthetic_check.py source "$RUNNER_TEMP/source.json"
