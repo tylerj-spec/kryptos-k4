@@ -1,5 +1,5 @@
 {
-  "status": "RUNNING",
+  "status": "FINISHED",
   "environment": "connected ChatGPT workspace, not personal laptop or GitHub Actions",
   "started_utc": "2026-12-19T16:09:49.988347+00:00",
   "wrapper_pid": 6,
@@ -25,5 +25,7 @@
     "max_retries": 0
   },
   "original_guard_cpu_unchanged": 1300.0,
-  "manifest_sha256": "8b430e252b30032f302b41e4bd457a1d23e2b63a57ac5013098bc264f92bc0b7"
+  "manifest_sha256": "8b430e252b30032f302b41e4bd457a1d23e2b63a57ac5013098bc264f92bc0b7",
+  "exit_code": 0,
+  "finished_utc": "2026-12-19T16:21:43.064443+00:00"
 }

@@ -1,0 +1,49 @@
+name: P35 draft synthetic engineering (no target or optimizer)
+
+on:
+  pull_request:
+    paths:
+      - "audit/p35/**"
+      - ".github/workflows/p35-draft-engineering.yml"
+  push:
+    branches: [main]
+    paths:
+      - "audit/p35/**"
+      - ".github/workflows/p35-draft-engineering.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  synthetic-contract-checks:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install the pinned engineering-test dependency
+        run: python -m pip install numpy==2.3.5
+      - name: Run bounded synthetic golden and corruption checks
+        env:
+          OMP_NUM_THREADS: '1'
+          OPENBLAS_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+        run: |
+          python3 -B -I audit/run_bounded_agg.py \
+            --manifest audit/p35/draft_implementation/SYNTHETIC_TEST_MANIFEST.json \
+            --log "$RUNNER_TEMP/p35-draft-engineering-resources.json" \
+            -- python3 -B -I audit/p35/draft_implementation/test_p35_draft.py
+      - name: Retain the engineering resource record
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: p35-draft-engineering-resources
+          path: ${{ runner.temp }}/p35-draft-engineering-resources.json
+          if-no-files-found: warn
+          retention-days: 30

@@ -1,0 +1,50 @@
+{
+  "K4_executed": false,
+  "K4_input_read": false,
+  "checks": [
+    "six literal golden cipher examples",
+    "4056 scalar cells against original evaluator",
+    "all 60 O3 alphabet/mode/lag settings",
+    "ragged routes and omission witnesses",
+    "wrong or missing key and malformed claim rejection",
+    "deterministic 201-input preparation and unbiased rejection sampling",
+    "duplicate shuffle retention and map integrity",
+    "input/output set integrity and no extra input fields",
+    "transport allowlist, hashes, traversal and symlink rejection",
+    "classifier agreement and exact c*=0.5 boundary",
+    "fixed O3 primary despite another classifier winner",
+    "reported per-case CPU cap",
+    "merged output freeze then whole-text then lag-block review chronology",
+    "no clue access on hash, history or primary-substitution failure",
+    "raw-only initial review packet",
+    "whole-text preservation and full lag-block coverage",
+    "empirical p ties and exact null count",
+    "integrity completion does not imply scientific acceptance"
+  ],
+  "environment": {
+    "MKL_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1,
+    "OPENBLAS_NUM_THREADS": 1,
+    "numpy": "2.3.5",
+    "python": "3.12.16"
+  },
+  "final_resource_receipt": "SYNTHETIC_TEST_RESOURCES.json",
+  "fresh_panel_truth_accessed": false,
+  "git_mutations": false,
+  "independent_review_claimed": false,
+  "initial_failure": "Auxiliary witness serialization depended on feature insertion order; fixed by sorting feature names before retention.",
+  "new_blind_capability_panel": false,
+  "optimizer_executed": false,
+  "production_runtime_qualified": false,
+  "scope": "SYNTHETIC_ONLY_DRAFT",
+  "source_sha256": {
+    "SYNTHETIC_TEST_MANIFEST.json": "7643dab24c195120a52dd4cbc3d2202b8abeb338aad44ae3d19bdd22f5b83d12",
+    "p35_pipeline.py": "be23dc47fd117f5b9bdd1b7d39dbe21e25dfbaf4ebfda856635dd6d9376960eb",
+    "p35_reference.py": "af5b4fc0508ec5bac580ff593c7358b01c1d7d4a8ad8c60e0f9a8f64f2c67e41",
+    "test_p35_draft.py": "fac9bb4857ea3a5aa4e1ea8211823fa2eb1e88efc9ac17e1df8ad8ea030c8d34"
+  },
+  "status": "PASS",
+  "test_framework": "stdlib unittest",
+  "tests_passed": 18,
+  "warning": "Synthetic contract tests only. Manufactured scores and mock review/history fixtures are not scientific acceptance evidence."
+}
