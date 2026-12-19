@@ -1,0 +1,229 @@
+{
+  "S105_calls": 0,
+  "case": "D001",
+  "counters": {
+    "accepted": 38534,
+    "active_start": 3,
+    "case": "D001",
+    "completed_proposals": 100000,
+    "completed_starts": 4,
+    "final_states": 9,
+    "local_proposal": 24999,
+    "proposal_types": [
+      80000,
+      10000,
+      5000,
+      5000
+    ],
+    "retained_states": 227,
+    "schema": "r106-phase2-case-progress-v1",
+    "status": "COMPLETE",
+    "streams": {
+      "acceptance": {
+        "blocks_generated": 3125,
+        "buffer_position": 8,
+        "domain": "solve/D001/accept/3",
+        "words_consumed": 25000
+      },
+      "initial": {
+        "blocks_generated": 7,
+        "buffer_position": 4,
+        "domain": "solve/D001/start/3",
+        "words_consumed": 52
+      },
+      "proposal": {
+        "blocks_generated": 6094,
+        "buffer_position": 6,
+        "domain": "solve/D001/proposals/3",
+        "words_consumed": 48750
+      }
+    }
+  },
+  "model_sha256": "d2a64e70154725a0c0d1901690df47c73086e0bfc112ad419aad2eb069f89a43",
+  "nomination": {
+    "agreement_threshold": 90,
+    "agreements_to_winner": [
+      97,
+      7,
+      2,
+      4
+    ],
+    "nominated": false,
+    "score_threshold_integer": -4300000,
+    "winner_start": 0
+  },
+  "resource_status": "PENDING_EXTERNAL_CASE_WATCHDOG",
+  "schema": "r106-phase2-case-result-v1",
+  "starts": [
+    {
+      "T0": 3.5,
+      "accepted": 1250,
+      "accepted_types": [
+        1236,
+        14,
+        0,
+        0
+      ],
+      "best_integer_score": -5032807,
+      "best_proposal": 20448,
+      "final_integer_score": -5032807,
+      "proposal_types": [
+        20000,
+        2500,
+        1250,
+        1250
+      ],
+      "proposals": 25000,
+      "start": 0,
+      "streams": {
+        "acceptance": {
+          "blocks_generated": 3125,
+          "buffer_position": 8,
+          "domain": "solve/D001/accept/0",
+          "words_consumed": 25000
+        },
+        "initial": {
+          "blocks_generated": 7,
+          "buffer_position": 4,
+          "domain": "solve/D001/start/0",
+          "words_consumed": 52
+        },
+        "proposal": {
+          "blocks_generated": 6094,
+          "buffer_position": 6,
+          "domain": "solve/D001/proposals/0",
+          "words_consumed": 48750
+        }
+      },
+      "strict_improvements": 68
+    },
+    {
+      "T0": 10.0,
+      "accepted": 5581,
+      "accepted_types": [
+        5505,
+        64,
+        7,
+        5
+      ],
+      "best_integer_score": -5103593,
+      "best_proposal": 24592,
+      "final_integer_score": -5103593,
+      "proposal_types": [
+        20000,
+        2500,
+        1250,
+        1250
+      ],
+      "proposals": 25000,
+      "start": 1,
+      "streams": {
+        "acceptance": {
+          "blocks_generated": 3125,
+          "buffer_position": 8,
+          "domain": "solve/D001/accept/1",
+          "words_consumed": 25000
+        },
+        "initial": {
+          "blocks_generated": 7,
+          "buffer_position": 4,
+          "domain": "solve/D001/start/1",
+          "words_consumed": 52
+        },
+        "proposal": {
+          "blocks_generated": 6094,
+          "buffer_position": 6,
+          "domain": "solve/D001/proposals/1",
+          "words_consumed": 48750
+        }
+      },
+      "strict_improvements": 78
+    },
+    {
+      "T0": 30.0,
+      "accepted": 12576,
+      "accepted_types": [
+        11543,
+        607,
+        211,
+        215
+      ],
+      "best_integer_score": -5557964,
+      "best_proposal": 24695,
+      "final_integer_score": -5557964,
+      "proposal_types": [
+        20000,
+        2500,
+        1250,
+        1250
+      ],
+      "proposals": 25000,
+      "start": 2,
+      "streams": {
+        "acceptance": {
+          "blocks_generated": 3125,
+          "buffer_position": 8,
+          "domain": "solve/D001/accept/2",
+          "words_consumed": 25000
+        },
+        "initial": {
+          "blocks_generated": 7,
+          "buffer_position": 4,
+          "domain": "solve/D001/start/2",
+          "words_consumed": 52
+        },
+        "proposal": {
+          "blocks_generated": 6094,
+          "buffer_position": 6,
+          "domain": "solve/D001/proposals/2",
+          "words_consumed": 48750
+        }
+      },
+      "strict_improvements": 31
+    },
+    {
+      "T0": 100.0,
+      "accepted": 19127,
+      "accepted_types": [
+        16265,
+        1502,
+        682,
+        678
+      ],
+      "best_integer_score": -5414820,
+      "best_proposal": 24880,
+      "final_integer_score": -5416155,
+      "proposal_types": [
+        20000,
+        2500,
+        1250,
+        1250
+      ],
+      "proposals": 25000,
+      "start": 3,
+      "streams": {
+        "acceptance": {
+          "blocks_generated": 3125,
+          "buffer_position": 8,
+          "domain": "solve/D001/accept/3",
+          "words_consumed": 25000
+        },
+        "initial": {
+          "blocks_generated": 7,
+          "buffer_position": 4,
+          "domain": "solve/D001/start/3",
+          "words_consumed": 52
+        },
+        "proposal": {
+          "blocks_generated": 6094,
+          "buffer_position": 6,
+          "domain": "solve/D001/proposals/3",
+          "words_consumed": 48750
+        }
+      },
+      "strict_improvements": 46
+    }
+  ],
+  "status": "COMPLETE",
+  "worker_solve_seconds": 1.5851108390002082
+}

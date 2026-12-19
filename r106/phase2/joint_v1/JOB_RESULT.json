@@ -1,0 +1,49 @@
+{
+  "candidate_count": 25,
+  "controls": {
+    "counts": {
+      "acceptance_decisions": 1600,
+      "complete_witnesses": 160,
+      "corrupt_witness_rejections": 80,
+      "independent_scores": 1600,
+      "initial_states": 80,
+      "invalid_boundary_rejections": 40,
+      "lag_sign_settings": 20,
+      "proposals": 1600,
+      "retained_state_checks": 1600
+    },
+    "kernel_sha256": "782c3525a828760b8dcf5c8404b0a12ba95d83c7f875a4e2755eac01278c2b6f",
+    "model_sha256": "d2a64e70154725a0c0d1901690df47c73086e0bfc112ad419aad2eb069f89a43",
+    "proposal_types": [
+      1280,
+      160,
+      80,
+      80
+    ],
+    "reference_sha256": "24f5b2db2ecf09034bbbb9a64850d752e893244111d12928901bbf2a3027ad37",
+    "schema": "r106-phase2-controls-v1",
+    "scope": "ARTIFICIAL_ALGEBRA_AND_ADAPTER_CONTROLS_ONLY",
+    "status": "PASS"
+  },
+  "counters": {
+    "S105_calls": 0,
+    "completed_cases": 25,
+    "completed_proposals": 2500000,
+    "completed_starts": 100,
+    "final_states": 225,
+    "proposal_types": [
+      2000000,
+      250000,
+      125000,
+      125000
+    ],
+    "retained_states": 5338,
+    "status": "COMPLETE"
+  },
+  "recovery_verdict": "NOT_EVALUATED_BEFORE_FREEZE",
+  "resource_status": "PENDING_AGGREGATE_WRAPPER",
+  "retained_final_state_count": 225,
+  "schema": "r106-phase2-joint-result-v1",
+  "status": "COMPLETE",
+  "truth_access": "PROCEDURAL_SEPARATION_ONLY_NO_TRUTH_FILE_READ_BY_SEARCH"
+}
