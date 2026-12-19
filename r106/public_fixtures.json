@@ -1,0 +1,699 @@
+{
+  "control": [
+    {
+      "A": "GCHQRTUSADWNYPXLBVIOMEFZJK",
+      "B": "JWZEKQOBLSFHXNGMYRVDCIAUTP",
+      "L": 1,
+      "c": 2,
+      "ciphertext": "PQALFAAFLAQAJAQALFAAFLAQAJAQALFAAFLAQAJAQALFAAFLAQAJAQALFAAFLAQAJAQALFAAFLAQAJAQALFAAFLAQAJAQALFA",
+      "domain": "control/00/keys",
+      "id": "C00",
+      "index": 0,
+      "plaintext": "AEKSCOCSKEAYYAEKSCOCSKEAYYAEKSCOCSKEAYYAEKSCOCSKEAYYAEKSCOCSKEAYYAEKSCOCSKEAYYAEKSCOCSKEAYYAEKSCO",
+      "primer": [
+        17
+      ],
+      "s1": 1,
+      "s2": 1,
+      "starts": [
+        8
+      ]
+    },
+    {
+      "A": "ZRTAJSLKOIMGXNEWFQBVDPYHCU",
+      "B": "YLGEPQNKVSOZDHBMUACJWITFRX",
+      "L": 1,
+      "c": 10,
+      "ciphertext": "SVYNGZSCBWDCOGVYNGZSCBWDCOGVYNGZSCBWDCOGVYNGZSCBWDCOGVYNGZSCBWDCOGVYNGZSCBWDCOGVYNGZSCBWDCOGVYNGZ",
+      "domain": "control/01/keys",
+      "id": "C01",
+      "index": 1,
+      "plaintext": "BFLTDPDTLFBZZBFLTDPDTLFBZZBFLTDPDTLFBZZBFLTDPDTLFBZZBFLTDPDTLFBZZBFLTDPDTLFBZZBFLTDPDTLFBZZBFLTDP",
+      "primer": [
+        17
+      ],
+      "s1": 1,
+      "s2": -1,
+      "starts": [
+        18
+      ]
+    },
+    {
+      "A": "YAWJVEXCOHITKBZFUQMDNRLGSP",
+      "B": "ZJSGLQAMUOIPCHTXNFRBYKVWDE",
+      "L": 1,
+      "c": 23,
+      "ciphertext": "UMSEUPOCKRHGWFMSEUPOCKRHGWFMSEUPOCKRHGWFMSEUPOCKRHGWFMSEUPOCKRHGWFMSEUPOCKRHGWFMSEUPOCKRHGWFMSEUP",
+      "domain": "control/02/keys",
+      "id": "C02",
+      "index": 2,
+      "plaintext": "CGMUEQEUMGCAACGMUEQEUMGCAACGMUEQEUMGCAACGMUEQEUMGCAACGMUEQEUMGCAACGMUEQEUMGCAACGMUEQEUMGCAACGMUEQ",
+      "primer": [
+        15
+      ],
+      "s1": -1,
+      "s2": 1,
+      "starts": [
+        7
+      ]
+    },
+    {
+      "A": "BFGEZPRCTHQMXJASDNLVKOIWUY",
+      "B": "BWSOCAVQGIPEXHLFTYDUJKRZMN",
+      "L": 1,
+      "c": 10,
+      "ciphertext": "UEPBTOOTBPEJPJEPBTOOTBPEJPJEPBTOOTBPEJPJEPBTOOTBPEJPJEPBTOOTBPEJPJEPBTOOTBPEJPJEPBTOOTBPEJPJEPBTO",
+      "domain": "control/03/keys",
+      "id": "C03",
+      "index": 3,
+      "plaintext": "DHNVFRFVNHDBBDHNVFRFVNHDBBDHNVFRFVNHDBBDHNVFRFVNHDBBDHNVFRFVNHDBBDHNVFRFVNHDBBDHNVFRFVNHDBBDHNVFR",
+      "primer": [
+        9
+      ],
+      "s1": -1,
+      "s2": -1,
+      "starts": [
+        16
+      ]
+    },
+    {
+      "A": "QFIGBJERKHNZTCVMYWLXOADUSP",
+      "B": "FZSVITEWBMCGHNAUYLPOQJDKRX",
+      "L": 2,
+      "c": 3,
+      "ciphertext": "ZBVDFPMPFDVPDDPVDFPMPFDVPDDPVDFPMPFDVPDDPVDFPMPFDVPDDPVDFPMPFDVPDDPVDFPMPFDVPDDPVDFPMPFDVPDDPVDFP",
+      "domain": "control/04/keys",
+      "id": "C04",
+      "index": 4,
+      "plaintext": "EIOWGSGWOIECCEIOWGSGWOIECCEIOWGSGWOIECCEIOWGSGWOIECCEIOWGSGWOIECCEIOWGSGWOIECCEIOWGSGWOIECCEIOWGS",
+      "primer": [
+        21,
+        6
+      ],
+      "s1": 1,
+      "s2": 1,
+      "starts": [
+        6,
+        2
+      ]
+    },
+    {
+      "A": "VYLFOGWJZKQDTACRUMNPHEXIBS",
+      "B": "YMAVXNEQHJKSFULPDIWCTGZBRO",
+      "L": 2,
+      "c": 2,
+      "ciphertext": "APWIVWAFMUFEKTRWIVWAFMUFEKTRWIVWAFMUFEKTRWIVWAFMUFEKTRWIVWAFMUFEKTRWIVWAFMUFEKTRWIVWAFMUFEKTRWIVW",
+      "domain": "control/05/keys",
+      "id": "C05",
+      "index": 5,
+      "plaintext": "FJPXHTHXPJFDDFJPXHTHXPJFDDFJPXHTHXPJFDDFJPXHTHXPJFDDFJPXHTHXPJFDDFJPXHTHXPJFDDFJPXHTHXPJFDDFJPXHT",
+      "primer": [
+        25,
+        8
+      ],
+      "s1": 1,
+      "s2": -1,
+      "starts": [
+        3,
+        7
+      ]
+    },
+    {
+      "A": "AZPXJOKWSHRFLVNMTYIDBQCEUG",
+      "B": "MDXRYINHTZJVFQKCWOESABGPUL",
+      "L": 2,
+      "c": 18,
+      "ciphertext": "IZGHBVELCRKDAWZGHBVELCRKDAWZGHBVELCRKDAWZGHBVELCRKDAWZGHBVELCRKDAWZGHBVELCRKDAWZGHBVELCRKDAWZGHBV",
+      "domain": "control/06/keys",
+      "id": "C06",
+      "index": 6,
+      "plaintext": "GKQYIUIYQKGEEGKQYIUIYQKGEEGKQYIUIYQKGEEGKQYIUIYQKGEEGKQYIUIYQKGEEGKQYIUIYQKGEEGKQYIUIYQKGEEGKQYIU",
+      "primer": [
+        4,
+        15
+      ],
+      "s1": -1,
+      "s2": 1,
+      "starts": [
+        25,
+        6
+      ]
+    },
+    {
+      "A": "DASTKPUMWLNHBGXYVQOEFRCJZI",
+      "B": "FXPNJYGBWDMAIVOTCSRQUHZLEK",
+      "L": 2,
+      "c": 4,
+      "ciphertext": "AJELICMCILEXKKXELICMCILEXKKXELICMCILEXKKXELICMCILEXKKXELICMCILEXKKXELICMCILEXKKXELICMCILEXKKXELIC",
+      "domain": "control/07/keys",
+      "id": "C07",
+      "index": 7,
+      "plaintext": "HLRZJVJZRLHFFHLRZJVJZRLHFFHLRZJVJZRLHFFHLRZJVJZRLHFFHLRZJVJZRLHFFHLRZJVJZRLHFFHLRZJVJZRLHFFHLRZJV",
+      "primer": [
+        22,
+        13
+      ],
+      "s1": -1,
+      "s2": -1,
+      "starts": [
+        11,
+        9
+      ]
+    },
+    {
+      "A": "GYEQNXPJOVIKFRTLHWZUDMSCBA",
+      "B": "DRPCVONSLJTHBAWZUQXEKMFYGI",
+      "L": 3,
+      "c": 10,
+      "ciphertext": "UHHEUYKKYUENOVONEUYKKYUENOVONEUYKKYUENOVONEUYKKYUENOVONEUYKKYUENOVONEUYKKYUENOVONEUYKKYUENOVONEUY",
+      "domain": "control/08/keys",
+      "id": "C08",
+      "index": 8,
+      "plaintext": "IMSAKWKASMIGGIMSAKWKASMIGGIMSAKWKASMIGGIMSAKWKASMIGGIMSAKWKASMIGGIMSAKWKASMIGGIMSAKWKASMIGGIMSAKW",
+      "primer": [
+        6,
+        16,
+        15
+      ],
+      "s1": 1,
+      "s2": 1,
+      "starts": [
+        10,
+        21,
+        22
+      ]
+    },
+    {
+      "A": "HPLBXODNCKWJRUQZYFGAMESTVI",
+      "B": "QDOLTZCMBSVIKYAHXWFEGRUJPN",
+      "L": 3,
+      "c": 0,
+      "ciphertext": "XWYFRMNDEZBLEQMJFRMNDEZBLEQMJFRMNDEZBLEQMJFRMNDEZBLEQMJFRMNDEZBLEQMJFRMNDEZBLEQMJFRMNDEZBLEQMJFRM",
+      "domain": "control/09/keys",
+      "id": "C09",
+      "index": 9,
+      "plaintext": "JNTBLXLBTNJHHJNTBLXLBTNJHHJNTBLXLBTNJHHJNTBLXLBTNJHHJNTBLXLBTNJHHJNTBLXLBTNJHHJNTBLXLBTNJHHJNTBLX",
+      "primer": [
+        5,
+        10,
+        16
+      ],
+      "s1": 1,
+      "s2": -1,
+      "starts": [
+        11,
+        7,
+        23
+      ]
+    },
+    {
+      "A": "XTNVMBOGZWISARYFPHQKUCEDJL",
+      "B": "FTCRWAUBEDXKLYIPGJZSQOMHVN",
+      "L": 3,
+      "c": 16,
+      "ciphertext": "ZAKIZMBNXIZFLGQUIZMBNXIZFLGQUIZMBNXIZFLGQUIZMBNXIZFLGQUIZMBNXIZFLGQUIZMBNXIZFLGQUIZMBNXIZFLGQUIZM",
+      "domain": "control/10/keys",
+      "id": "C10",
+      "index": 10,
+      "plaintext": "KOUCMYMCUOKIIKOUCMYMCUOKIIKOUCMYMCUOKIIKOUCMYMCUOKIIKOUCMYMCUOKIIKOUCMYMCUOKIIKOUCMYMCUOKIIKOUCMY",
+      "primer": [
+        11,
+        11,
+        5
+      ],
+      "s1": -1,
+      "s2": 1,
+      "starts": [
+        19,
+        6,
+        20
+      ]
+    },
+    {
+      "A": "WKIJEYFSLDORQPZXCUNMTVABGH",
+      "B": "WAVRKOXSBMHZDNJCPUFTLGYEQI",
+      "L": 3,
+      "c": 11,
+      "ciphertext": "PLGLXVHHVXLNGGGNLXVHHVXLNGGGNLXVHHVXLNGGGNLXVHHVXLNGGGNLXVHHVXLNGGGNLXVHHVXLNGGGNLXVHHVXLNGGGNLXV",
+      "domain": "control/11/keys",
+      "id": "C11",
+      "index": 11,
+      "plaintext": "LPVDNZNDVPLJJLPVDNZNDVPLJJLPVDNZNDVPLJJLPVDNZNDVPLJJLPVDNZNDVPLJJLPVDNZNDVPLJJLPVDNZNDVPLJJLPVDNZ",
+      "primer": [
+        24,
+        7,
+        16
+      ],
+      "s1": -1,
+      "s2": -1,
+      "starts": [
+        8,
+        13,
+        21
+      ]
+    },
+    {
+      "A": "IVROHKLUZTSPNDQBMGAWJXECYF",
+      "B": "ZNHOSJFTXVUPWQEGCKDBAILYRM",
+      "L": 4,
+      "c": 1,
+      "ciphertext": "TVWSATYBYTAHMJJMHATYBYTAHMJJMHATYBYTAHMJJMHATYBYTAHMJJMHATYBYTAHMJJMHATYBYTAHMJJMHATYBYTAHMJJMHAT",
+      "domain": "control/12/keys",
+      "id": "C12",
+      "index": 12,
+      "plaintext": "MQWEOAOEWQMKKMQWEOAOEWQMKKMQWEOAOEWQMKKMQWEOAOEWQMKKMQWEOAOEWQMKKMQWEOAOEWQMKKMQWEOAOEWQMKKMQWEOA",
+      "primer": [
+        17,
+        21,
+        19,
+        8
+      ],
+      "s1": 1,
+      "s2": 1,
+      "starts": [
+        16,
+        14,
+        19,
+        22
+      ]
+    },
+    {
+      "A": "OGSWXUBPIAYNJZMRLEFDTCHKVQ",
+      "B": "PQOJKCNYDRHWEBGLVSMZXUIFAT",
+      "L": 4,
+      "c": 20,
+      "ciphertext": "JIKUVWFXSJAMNVADIVWFXSJAMNVADIVWFXSJAMNVADIVWFXSJAMNVADIVWFXSJAMNVADIVWFXSJAMNVADIVWFXSJAMNVADIVW",
+      "domain": "control/13/keys",
+      "id": "C13",
+      "index": 13,
+      "plaintext": "NRXFPBPFXRNLLNRXFPBPFXRNLLNRXFPBPFXRNLLNRXFPBPFXRNLLNRXFPBPFXRNLLNRXFPBPFXRNLLNRXFPBPFXRNLLNRXFPB",
+      "primer": [
+        18,
+        7,
+        0,
+        3
+      ],
+      "s1": 1,
+      "s2": -1,
+      "starts": [
+        11,
+        15,
+        4,
+        18
+      ]
+    },
+    {
+      "A": "IYVEFGSZDCLBTRJONMKPHAUQWX",
+      "B": "UHZKMBPJWDYIOCGRAEXSFQNLVT",
+      "L": 4,
+      "c": 15,
+      "ciphertext": "JNYIJOSRIXLKTPVBHJOSRIXLKTPVBHJOSRIXLKTPVBHJOSRIXLKTPVBHJOSRIXLKTPVBHJOSRIXLKTPVBHJOSRIXLKTPVBHJO",
+      "domain": "control/14/keys",
+      "id": "C14",
+      "index": 14,
+      "plaintext": "OSYGQCQGYSOMMOSYGQCQGYSOMMOSYGQCQGYSOMMOSYGQCQGYSOMMOSYGQCQGYSOMMOSYGQCQGYSOMMOSYGQCQGYSOMMOSYGQC",
+      "primer": [
+        22,
+        2,
+        11,
+        16
+      ],
+      "s1": -1,
+      "s2": 1,
+      "starts": [
+        15,
+        6,
+        1,
+        5
+      ]
+    },
+    {
+      "A": "HKYQJPMWDESNBRUTXLVAGFZIOC",
+      "B": "RTGJUBMEVQXKWPYNSDHZOILAFC",
+      "L": 4,
+      "c": 23,
+      "ciphertext": "DRSEBRYAYRBWSJJSWBRYAYRBWSJJSWBRYAYRBWSJJSWBRYAYRBWSJJSWBRYAYRBWSJJSWBRYAYRBWSJJSWBRYAYRBWSJJSWBR",
+      "domain": "control/15/keys",
+      "id": "C15",
+      "index": 15,
+      "plaintext": "PTZHRDRHZTPNNPTZHRDRHZTPNNPTZHRDRHZTPNNPTZHRDRHZTPNNPTZHRDRHZTPNNPTZHRDRHZTPNNPTZHRDRHZTPNNPTZHRD",
+      "primer": [
+        22,
+        15,
+        12,
+        7
+      ],
+      "s1": -1,
+      "s2": -1,
+      "starts": [
+        5,
+        15,
+        22,
+        0
+      ]
+    },
+    {
+      "A": "ZRTBWPXFHVMUKQDCAEGILJSONY",
+      "B": "KXTDJSNUZYMRVIPBOEQFWAHCLG",
+      "L": 5,
+      "c": 6,
+      "ciphertext": "WFTNSMIBBIMGHYTYHGMIBBIMGHYTYHGMIBBIMGHYTYHGMIBBIMGHYTYHGMIBBIMGHYTYHGMIBBIMGHYTYHGMIBBIMGHYTYHGM",
+      "domain": "control/16/keys",
+      "id": "C16",
+      "index": 16,
+      "plaintext": "QUAISESIAUQOOQUAISESIAUQOOQUAISESIAUQOOQUAISESIAUQOOQUAISESIAUQOOQUAISESIAUQOOQUAISESIAUQOOQUAISE",
+      "primer": [
+        7,
+        8,
+        12,
+        13,
+        9
+      ],
+      "s1": 1,
+      "s2": 1,
+      "starts": [
+        13,
+        11,
+        16,
+        19,
+        22
+      ]
+    },
+    {
+      "A": "ROUVGWKMZCNPEAILYXQJHDSTBF",
+      "B": "KWVEPLZGCYNHRJIDAUSMXQTFOB",
+      "L": 5,
+      "c": 4,
+      "ciphertext": "OTHODEOBYNLSTZPVRAEOBYNLSTZPVRAEOBYNLSTZPVRAEOBYNLSTZPVRAEOBYNLSTZPVRAEOBYNLSTZPVRAEOBYNLSTZPVRAE",
+      "domain": "control/17/keys",
+      "id": "C17",
+      "index": 17,
+      "plaintext": "RVBJTFTJBVRPPRVBJTFTJBVRPPRVBJTFTJBVRPPRVBJTFTJBVRPPRVBJTFTJBVRPPRVBJTFTJBVRPPRVBJTFTJBVRPPRVBJTF",
+      "primer": [
+        24,
+        19,
+        13,
+        5,
+        18
+      ],
+      "s1": 1,
+      "s2": -1,
+      "starts": [
+        0,
+        3,
+        24,
+        19,
+        23
+      ]
+    },
+    {
+      "A": "VNXOQAMYWKRJTEBHDZGPSCFLUI",
+      "B": "XYHPMTBAQVUDNZKSILEGJWCFRO",
+      "L": 5,
+      "c": 9,
+      "ciphertext": "ODMJTDGWFOAPKUVQMSDGWFOAPKUVQMSDGWFOAPKUVQMSDGWFOAPKUVQMSDGWFOAPKUVQMSDGWFOAPKUVQMSDGWFOAPKUVQMSD",
+      "domain": "control/18/keys",
+      "id": "C18",
+      "index": 18,
+      "plaintext": "SWCKUGUKCWSQQSWCKUGUKCWSQQSWCKUGUKCWSQQSWCKUGUKCWSQQSWCKUGUKCWSQQSWCKUGUKCWSQQSWCKUGUKCWSQQSWCKUG",
+      "primer": [
+        19,
+        19,
+        25,
+        3,
+        3
+      ],
+      "s1": -1,
+      "s2": 1,
+      "starts": [
+        20,
+        8,
+        21,
+        9,
+        24
+      ]
+    },
+    {
+      "A": "XRBIYUEMVJZDWTSKNGFPLHOQCA",
+      "B": "YJTEWGOSHDIPFLRNMKZAXQBUCV",
+      "L": 5,
+      "c": 12,
+      "ciphertext": "WPPNSWWSSWWEKRFRKEWWSSWWEKRFRKEWWSSWWEKRFRKEWWSSWWEKRFRKEWWSSWWEKRFRKEWWSSWWEKRFRKEWWSSWWEKRFRKEW",
+      "domain": "control/19/keys",
+      "id": "C19",
+      "index": 19,
+      "plaintext": "TXDLVHVLDXTRRTXDLVHVLDXTRRTXDLVHVLDXTRRTXDLVHVLDXTRRTXDLVHVLDXTRRTXDLVHVLDXTRRTXDLVHVLDXTRRTXDLVH",
+      "primer": [
+        17,
+        11,
+        22,
+        9,
+        15
+      ],
+      "s1": -1,
+      "s2": -1,
+      "starts": [
+        13,
+        0,
+        11,
+        20,
+        8
+      ]
+    }
+  ],
+  "profile": [
+    {
+      "A": "OJTKGEHANQFMDVPLSUZRCBWIYX",
+      "B": "VEFUIZXLKQRHJSGCMYDTOBWNPA",
+      "L": 1,
+      "c": 14,
+      "ciphertext": "QPTILVACZADLUHDSIVRMFFVGFCRCBIDSGOYFRDZFZXTPABULHDSQEXYJSFFNGBLVTCKKNXBMSBIDSTTAZMYPZXIMNQRWGHLPW",
+      "domain": "fixture/00/keys",
+      "id": "F00",
+      "index": 0,
+      "plaintext": "BEFORESUNRISETHEBAKERARRANGEDTHEEMPTYTRAYSBESIDETHEOVENHERASSISTANTWEIGHEDTHEFLOURWHILEASMALLDELI",
+      "primer": [
+        14
+      ],
+      "s1": 1,
+      "s2": -1,
+      "starts": [
+        21
+      ]
+    },
+    {
+      "A": "MSLQJOAFYNIPRGHBVEWKUTXZCD",
+      "B": "JGLTXEFMZICSDHVUPNYOAQKBRW",
+      "L": 1,
+      "c": 19,
+      "ciphertext": "FLRBDSXIOOKTBSNUAIRNPTBIONVJHTEHBPABLRQCALHZGEDALRKKIXUVQWWPZTGECFVRUQKSFQEKBNAEKUDUGLRYFYKUNFGZB",
+      "domain": "fixture/01/keys",
+      "id": "F01",
+      "index": 1,
+      "plaintext": "THEGARDENERCARRIEDAWOODENBASKETDOWNTHEPATHANDGATHEREDRIPEBEANSFORSUPPERAFTERWATERINGTHEYOUNGPLANT",
+      "primer": [
+        11
+      ],
+      "s1": 1,
+      "s2": 1,
+      "starts": [
+        21
+      ]
+    },
+    {
+      "A": "LBYJTKUCWQOFZMXSPRAHDNEVGI",
+      "B": "PSYCFURJDTOQAGEZIBHNMLKVXW",
+      "L": 2,
+      "c": 19,
+      "ciphertext": "YDNJPQZSYQJFMDBAHLWMBUHQMEBOPRHGGQHKBXKDNISEDJDYQJIQPEOLVFDHTJZGZHPSIMMNGWHIOXHRTXZFMNNQPEPHKZUKD",
+      "domain": "fixture/02/keys",
+      "id": "F02",
+      "index": 2,
+      "plaintext": "APATIENTTEACHERSPREADTHEDRAWINGSACROSSATABLESOTHECHILDRENCOULDEXAMINEEVERYPICTUREEACHCHILDCHOSEAF",
+      "primer": [
+        10,
+        18
+      ],
+      "s1": 1,
+      "s2": -1,
+      "starts": [
+        18,
+        16
+      ]
+    },
+    {
+      "A": "NTGXDVASKHYIMERJQPZLBOWCUF",
+      "B": "OAWRGBSNJCQMEVIZKYXDTPHULF",
+      "L": 2,
+      "c": 3,
+      "ciphertext": "BIXPDHDWCUCKJXPNCOYKYDFKBWYXZTTWRTCGQOYMHKPOQQBIMEFFMIXUFNMBIRVWGHPYKYOMUWKXIAMAJMVANSMSFYOHYVGKY",
+      "domain": "fixture/03/keys",
+      "id": "F03",
+      "index": 3,
+      "plaintext": "HEAVYRAINHADFILLEDTHESHALLOWPONDNEARTHEFARMHOUSETWONEIGHBORSCLEAREDTHEROADSIDEDITCHTOGETHERANDTHE",
+      "primer": [
+        22,
+        1
+      ],
+      "s1": 1,
+      "s2": 1,
+      "starts": [
+        9,
+        13
+      ]
+    },
+    {
+      "A": "XDWGNPTQMEHLZFAKYJOCBRUVIS",
+      "B": "ZQUGHYRBFAJSWXCNIOKTMVPDEL",
+      "L": 3,
+      "c": 21,
+      "ciphertext": "LZIDMYDZRAZPFIATFSZXPRJLBEWEYPYHGPZWJBHXAXJZYMIKTBOVYVBCIMGQQILMFJPFDFUVXNFUDUAYBVBNDACCIEDPGZMZL",
+      "domain": "fixture/04/keys",
+      "id": "F04",
+      "index": 4,
+      "plaintext": "THEMECHANICPLACEDEACHSMALLPARTINASEPARATETRAYBEFOREOPENINGTHEDAMAGEDPUMPAWORNSEALEXPLAINEDTHELEAK",
+      "primer": [
+        19,
+        16,
+        7
+      ],
+      "s1": 1,
+      "s2": -1,
+      "starts": [
+        6,
+        10,
+        9
+      ]
+    },
+    {
+      "A": "XQYJNWKZBUAVSPOLEHGRTFCMID",
+      "B": "CYFGQVKLHBXDIEORAPSNTUMWZJ",
+      "L": 3,
+      "c": 5,
+      "ciphertext": "XUSKRXTXVEIXKLXDJIEGKDLBGLRJWOQJSLLIXDBWNITZXJOEJOUBOUVWYGDOLWGDYKRYJUAVCBXOAZQEPXQJRHDABLXUGVRJA",
+      "domain": "fixture/05/keys",
+      "id": "F05",
+      "index": 5,
+      "plaintext": "ATTHEVILLAGEHALLAGROUPOFVOLUNTEERSSORTEDTHEDONATEDCOATSBYSIZETHEYATTACHEDPLAINLABELSTOTHEBOXESAND",
+      "primer": [
+        0,
+        1,
+        24
+      ],
+      "s1": 1,
+      "s2": 1,
+      "starts": [
+        10,
+        20,
+        20
+      ]
+    },
+    {
+      "A": "KVZIJAXNLQMGSFOTRUHBEWCPYD",
+      "B": "IOPDFJLYVTCUQEBHMWAXRGKSZN",
+      "L": 4,
+      "c": 8,
+      "ciphertext": "CZJXZLULCYJFUEXFHFSGLCVFKSEOIBNNSHYZOCELNNPJVWUYDHZFVSGCKSXDWMXDXYJINVRNQBZMPDEEUUVKKJXLCKCTARXMJ",
+      "domain": "fixture/06/keys",
+      "id": "F06",
+      "index": 6,
+      "plaintext": "THECARPENTERMEASUREDTHEWINDOWFRAMETWICEBEFORECUTTINGTHEFINALSTRIPOFWOODSHETESTEDTHEFITAGAINSTTHES",
+      "primer": [
+        21,
+        6,
+        11,
+        23
+      ],
+      "s1": 1,
+      "s2": -1,
+      "starts": [
+        15,
+        18,
+        20,
+        22
+      ]
+    },
+    {
+      "A": "OVDHSZBEFPRGUWMNXKJTLQICYA",
+      "B": "FGPKWIJSANMRHYDZCXQLBUTVOE",
+      "L": 4,
+      "c": 8,
+      "ciphertext": "OGUJNWETAEEGAEEXXAWPWATXKZBXDUEBVUCXXGNAIAPVXEGDHXTBIRDXNRIZTFSRGCAGAOZQYVZUVKNVXEGDMXTZSDBTQXWKQ",
+      "domain": "fixture/07/keys",
+      "id": "F07",
+      "index": 7,
+      "plaintext": "ANELDERLYREADERRETURNEDABORROWEDNOVELTOTHELIBRARYANDASKEDABOUTTHENEXTVOLUMETHELIBRARIANCHECKEDASH",
+      "primer": [
+        25,
+        12,
+        14,
+        12
+      ],
+      "s1": 1,
+      "s2": 1,
+      "starts": [
+        25,
+        15,
+        7,
+        20
+      ]
+    },
+    {
+      "A": "JQPYVZIMGTBOKENHFDCARXLWUS",
+      "B": "IQXYUROWGJLBZCHMSVNFAKEPTD",
+      "L": 5,
+      "c": 10,
+      "ciphertext": "ZJMAIKXLHSOJBELJVCIEHHDXWIGVNKIUEWJPIKUGJRCOJZJCLGVRRZBMBLEJRRZKSUJZMAHZDLQRSMZYAZJOBLPBHMXVADACS",
+      "domain": "fixture/08/keys",
+      "id": "F08",
+      "index": 8,
+      "plaintext": "THEFARMERSFINISHEDLOADINGTHELASTSACKSBEFORETHEAFTERNOONSHOWERBEGANTHEYCOVEREDTHEWAGONWITHAHEAVYCA",
+      "primer": [
+        3,
+        20,
+        2,
+        4,
+        7
+      ],
+      "s1": 1,
+      "s2": -1,
+      "starts": [
+        9,
+        15,
+        13,
+        16,
+        19
+      ]
+    },
+    {
+      "A": "SCGZHKIABFTOJUXLMDNWEQVPRY",
+      "B": "LEMNQYFJKIZTBUXSRPGACVDOHW",
+      "L": 5,
+      "c": 11,
+      "ciphertext": "TDZWRCLIHIXJYNXZHAUXZBNYVFDKQHTNQIQXAHLMZBTLNFCZUXXFWGWSSWOGSNZXIUDYUWGDBLDQWZIWIFGDSWNZLYVSVVFII",
+      "domain": "fixture/09/keys",
+      "id": "F09",
+      "index": 9,
+      "plaintext": "AYOUNGMUSICIANPRACTICEDTHEDIFFICULTPASSAGESLOWLYUNTILEVERYNOTESOUNDEDCLEARTHENSHECLOSEDTHEMUSICBO",
+      "primer": [
+        4,
+        23,
+        25,
+        12,
+        24
+      ],
+      "s1": 1,
+      "s2": 1,
+      "starts": [
+        7,
+        25,
+        11,
+        13,
+        18
+      ]
+    }
+  ],
+  "purpose": "EXPOSED_DEVELOPMENT_ONLY",
+  "schema": "r106-phase1-public-fixtures-v1",
+  "seed_prefix": "R106-P1-20261219-v1"
+}
