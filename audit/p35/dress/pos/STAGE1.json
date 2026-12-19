@@ -1,0 +1,77 @@
+{
+ "A_confident_O3": true,
+ "B_n": 20,
+ "B_nulls_ge": 0,
+ "B_p_add1": 0.047619047619047616,
+ "B_pass": true,
+ "W": {
+  "blocks": [
+   -0.7968,
+   -0.62,
+   -0.5642,
+   -0.7185
+  ],
+  "lag": 24,
+  "min_block": -0.7968,
+  "pass": true,
+  "whole": -0.6753
+ },
+ "W_pass": true,
+ "files": {
+  "answers.json": "540e8b761cfa7960bee6dd835f8242411e255e259e01f904b9083acf8c460c22",
+  "challenges.json": "f944a508f2aa44db3f15d1ea9c55f3948579a2a7bc9fafd1263a47dc415b91d6",
+  "features.jsonl": "c4c19931bea3c262428ffa0321839da86aa6dbcdc915049b88a484c0cf18f3ac",
+  "solver_log.txt": "47b68bba330a0cdb2b562bce4c3a08c13cdbb86d880684e9e1bcc3c1d0966887"
+ },
+ "k4_answer": {
+  "claim": {
+   "alphabet": "KA",
+   "family": "O3",
+   "lag": 24,
+   "mode": "VIG",
+   "primer": "PREYBEZUKHOVLUSTREREFERR"
+  },
+  "confidence": 1.0,
+  "family": "O3",
+  "id": "K4",
+  "plaintext": "ROUNDTHEMSCAREDANDWRETCHEDANDFLEDATMYBROTHERSTHREATSOMUCHASTHEYCOULDSEEOFTHEROADLONDONWARDBETWEEN",
+  "ranking": [
+   "O3",
+   "D1",
+   "D3"
+  ],
+  "z": {
+   "D1": -0.87,
+   "D2": -13.327,
+   "D3": -4.377,
+   "O3": 21.172
+  }
+ },
+ "o3_witness_all": {
+  "invalid_ids": [],
+  "n": 21,
+  "valid": 21
+ },
+ "outcome_stage1": "SIGNAL_WHOLE_TEXT_PASS",
+ "primary": {
+  "claim": {
+   "alphabet": "KA",
+   "family": "O3",
+   "lag": 24,
+   "mode": "VIG",
+   "primer": "PREYBEZUKHOVLUSTREREFERR"
+  },
+  "family": "O3",
+  "lm6": -0.8303735687220393,
+  "plaintext": "ROUNDTHEMSCAREDANDWRETCHEDANDFLEDATMYBROTHERSTHREATSOMUCHASTHEYCOULDSEEOFTHEROADLONDONWARDBETWEEN",
+  "score": -4.373023624005525
+ },
+ "primary_witness_97": true,
+ "schema": "p35-stage1-v1",
+ "thresholds": {
+  "c_star": 0.5,
+  "max_null_ge": 1,
+  "t_block": -1.1,
+  "t_text": -Infinity
+ }
+}

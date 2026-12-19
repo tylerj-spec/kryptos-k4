@@ -8,9 +8,8 @@ Independent review: NONE. Requested from ChatGPT (different model), as the 9 Dec
 Round type: A (blind) for candidate generation, labelled **EXPLORATORY** (§1).
 
 ## 0. Preconditions, in order (each with evidence on `main` before the next)
-1. **a1 certifies O3.** `audit/p33/acceptance/a1/answers.json` and `solver_log.txt` (now on branch
-   `chatgpt/p33-a1-frozen-answers-20261216`, 33 confident O3 labels) merged; seed revealed; `p33-reveal.yml` scores O3
-   certified under P33's frozen bars (PREREGISTRATION §6: confident top-1 ≥ 32/40, exact within ≥ 50%, no N1/N2
+1. **a1 certifies O3.** `audit/p33/acceptance/a1/answers.json` and `solver_log.txt` (33 confident O3 labels) are on
+   `main` (PR #174, 19 Dec). Still needed: the seed reveal, then `p33-reveal.yml` scoring O3 as certified under P33's frozen bars (PREREGISTRATION §6: confident top-1 ≥ 32/40, exact within ≥ 50%, no N1/N2
    confidently named O3). **If O3 is not certified, this draft is void** (P33 §2). Nothing here is tuned on a1.
 2. **x2 condition (fixed now, before x2's truth is revealed).** After the reveal and `score_near.py`: every x2
    challenge the solver confidently named O3 whose truth is not O3-equivalent must fail W. X009 and X019 already fail W
@@ -89,7 +88,7 @@ reported as an anomaly for audit, since those families are already decided on K4
 | SIGNAL_W_PASS | 24/24 and witness exact | VERIFIED_BLIND_CANDIDATE (exploratory) | Stop. Tyler told at once. ChatGPT re-derives from method and key only. No external submission |
 | SIGNAL_W_PASS | 20–23/24 | NEAR, no claim | The configuration is rejected (`r53/BLIND_RULES.md` item 4). Tyler decides under D-3 whether any error-model follow-up is registered |
 | SIGNAL_W_PASS | ≤ 19/24 | POSTFREEZE_CONDITIONAL_EXCL for this reading | Reported |
-| SIGNAL_W_FAIL | any X | STRUCTURED_FALSE_RISK | Reported with block scores; read block by block by a different model; cannot be promoted without a new registered round. If X is 24/24, Tyler is told at once |
+| SIGNAL_W_FAIL | any X | STRUCTURED_FALSE_RISK | Reported with block scores and read block by block by a different model before stage 2's result is shown to it. Respelled or phonetic English counts as English (Tyler's stated openness; W cannot see it). If every block is judged English and X is 24/24 with an exact witness, Tyler is told at once and the reading gets the same re-derivation as a VERIFIED candidate, labelled W-FAIL. Otherwise no claim |
 
 No reading, key or score from stage 2 seeds, filters, re-ranks or restarts anything.
 
