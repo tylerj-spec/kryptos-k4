@@ -30,10 +30,19 @@ PARAMETERS = {
     "blind_evaluation": {"output_freeze_ref", "whole_text_reviews_ref", "lag_block_reviews_ref", "custody_reveal_ref"},
     "clue_evaluation": {"output_freeze_ref", "whole_text_reviews_ref", "lag_block_reviews_ref", "custody_reveal_ref", "blind_evaluation_ref"},
 }
-FREEZE_ROLES = {"inputs", "features", "answers", "verified", "score_recount", "resources", "custody_commitment",
+FREEZE_ROLES = {"inputs", "features", "answers", "verified", "score_recount", "w_diagnostic", "resources", "custody_commitment",
                 "review_roster", "launch_receipt", "prestart_claim", "solver_log", "features_log", "container_stdout", "container_stderr"}
-LOCAL_FREEZE_ROLES = {"inputs", "features", "answers", "verified", "score_recount", "resources",
+LOCAL_FREEZE_ROLES = {"inputs", "features", "answers", "verified", "score_recount", "w_diagnostic", "resources",
                       "prestart_claim", "solver_log", "features_log"}
+W_SOURCE = "audit/p35/adoption_20261219/w_diagnostic.py"
+W_RULE_ID = "p35-w-block-diagnostic-v1-20261219"
+# Disposition F2 of Claude's scoped adoption review: Tyler welcomes respelled English (k4kit/CLAUDE.md). The frozen
+# draft text in p35_pipeline.py is unchanged (its bytes are bound to the preserved runtime's provenance); the adopted
+# reader instructions extend it here, and every packet and review binds this exact text by hash.
+RESPELLING_RULE = (" A word spelled unconventionally, for example phonetically or with Germanic spelling, counts as "
+                   "explained only if no letter is changed; list every such word in your reason.")
+INITIAL_INSTRUCTIONS = P.INITIAL_INSTRUCTIONS + RESPELLING_RULE
+BLOCK_INSTRUCTIONS = P.BLOCK_INSTRUCTIONS
 MERGED_FREEZE_ROLES = FREEZE_ROLES - LOCAL_FREEZE_ROLES
 
 
@@ -214,9 +223,24 @@ def verification_phase(parameters, control, client, reader, checked, plan, reque
             P.file_sha(run / "features.jsonl") == P.digest(raw_features) and
             P.file_sha(inputs_path) == P.digest(raw_inputs) and P.file_sha(run / "answers.json") == P.digest(raw_answers),
             "model pin or input/output bytes changed during verification")
+    w_source = plan["evaluation"]["w_diagnostic_source"]
+    require(w_source["path"] == W_SOURCE and checked["sources"]["adapter_files"].get(W_SOURCE) == w_source["sha256"] and
+            P.file_sha(ROOT / W_SOURCE) == w_source["sha256"], "W diagnostic source not pinned")
+    w_out = control / "W_DIAGNOSTIC.json"
+    require(not os.path.lexists(w_out), "W diagnostic output already exists")
+    command = [sys.executable, "-I", str(ROOT / W_SOURCE), "--features", str(run / "features.jsonl"),
+               "--model", str(model), "--report", str(w_out), "--expected-count", "201"]
+    with (control / "w_diagnostic.stdout.txt").open("xb") as stdout, (control / "w_diagnostic.stderr.txt").open("xb") as stderr:
+        # Diagnostic only: same bounded phase, no new session or allowance. It decides nothing.
+        completed = subprocess.run(command, stdout=stdout, stderr=stderr)
+    w_report = P.read(w_out)
+    require(completed.returncode == 0 and w_report.get("status") == "PASS" and w_report.get("rule_id") == W_RULE_ID and
+            w_report.get("diagnostic_only") is True and w_report.get("input", {}).get("sha256") == P.digest(raw_features) and
+            set(w_report.get("rows", {})) == IDS and not w_report.get("errors"), "W diagnostic incomplete")
     verified.update({"inputs_sha256": P.digest(raw_inputs), "features_sha256": P.digest(raw_features),
                      "answers_sha256": P.digest(raw_answers), "model_scores_recomputed": True,
                      "score_recount_sha256": P.file_sha(recount_out), "model_sha256": P.MODEL_SHA,
+                     "w_diagnostic_sha256": P.file_sha(w_out),
                      "readiness_ref": request["readiness_ref"], "plan_ref": request["plan_ref"],
                      "custody_ref": parameters["custody_ref"], "roster_sha256": P.digest(roster_raw)})
     write_new(control / "VERIFIED.json", verified)
@@ -224,7 +248,7 @@ def verification_phase(parameters, control, client, reader, checked, plan, reque
     # These descriptions tell the coordinator exactly which immutable bytes the
     # later merged output freeze must bind. No manifest is auto-approved here.
     source_files = {"inputs": inputs_path, "features": run / "features.jsonl", "answers": run / "answers.json",
-                    "verified": control / "VERIFIED.json", "score_recount": recount_out,
+                    "verified": control / "VERIFIED.json", "score_recount": recount_out, "w_diagnostic": w_out,
                     "resources": output / "resources.json", "prestart_claim": control / "SINGLE_SOLVE_CLAIM.json",
                     "solver_log": run / "solver_log.txt", "features_log": run / "features.log"}
     return {"status": "COMPLETE", "phase": "verify", "n": 201, "witnesses": 1608,
@@ -286,7 +310,8 @@ def load_freeze(reader, checked, plan, request, reference):
             verified.get("readiness_ref") == request["readiness_ref"] and verified.get("plan_ref") == request["plan_ref"],
             "frozen verification is not complete")
     for key, role in (("inputs_sha256", "inputs"), ("features_sha256", "features"), ("answers_sha256", "answers"),
-                      ("score_recount_sha256", "score_recount"), ("roster_sha256", "review_roster")):
+                      ("score_recount_sha256", "score_recount"), ("w_diagnostic_sha256", "w_diagnostic"),
+                      ("roster_sha256", "review_roster")):
         require(verified.get(key) == P.digest(blobs[role]), "verification/freeze hash differs")
     require(verified.get("model_sha256") == P.MODEL_SHA, "frozen model pin differs")
     P.validate_resources(P.parse(blobs["resources"]))
@@ -303,6 +328,10 @@ def load_freeze(reader, checked, plan, request, reference):
             all(recount["counts"].get(key) == 201 for key in ("expected_rows", "physical_rows", "unique_ids", "validated_candidates", "scores_within_bound")) and
             recount["counts"].get("failed_rows") == recount["counts"].get("skipped_rows") == 0 and not recount.get("errors"),
             "frozen independent model-score recount incomplete")
+    w_report = P.parse(blobs["w_diagnostic"])
+    require(w_report.get("status") == "PASS" and w_report.get("rule_id") == W_RULE_ID and w_report.get("diagnostic_only") is True and
+            w_report.get("input", {}).get("sha256") == P.digest(blobs["features"]) and set(w_report.get("rows", {})) == IDS,
+            "frozen W diagnostic incomplete")
     roster, roster_raw, roster_ref = checked_roster(reader, checked)
     require(blobs["review_roster"] == roster_raw, "output freeze contains another roster")
     commitment = A.check_custody(reader, verified["custody_ref"], blobs["inputs"])
@@ -325,7 +354,7 @@ def load_freeze(reader, checked, plan, request, reference):
 def whole_packet(verified, roster_raw):
     primaries = P.indexed(verified["primaries"], IDS)
     return {"schema": "p35-adopted-reader-packet-v1", "phase": "WHOLE_TEXT",
-            "instructions": P.INITIAL_INSTRUCTIONS, "instructions_sha256": P.digest(P.INITIAL_INSTRUCTIONS.encode()),
+            "instructions": INITIAL_INSTRUCTIONS, "instructions_sha256": P.digest(INITIAL_INSTRUCTIONS.encode()),
             "roster_sha256": P.digest(roster_raw), "primary_record_sha256": P.digest(P.encode(verified)),
             "records": [{"id": cid, "plaintext": R.letters(primaries[cid]["candidate"]["plaintext"], 97)} for cid in sorted(IDS)]}
 
@@ -340,7 +369,7 @@ def read_review_doc(reader, plan, reference, phase, freeze_ref, verified_raw, ro
     key = "whole_text_reviews" if phase == "WHOLE_TEXT" else "lag_block_reviews"
     require(reference["path"] == plan["evaluation"]["paths"][key], "review document path differs")
     doc = A.merged_json(reader, reference)
-    instructions = P.INITIAL_INSTRUCTIONS if phase == "WHOLE_TEXT" else P.BLOCK_INSTRUCTIONS
+    instructions = INITIAL_INSTRUCTIONS if phase == "WHOLE_TEXT" else BLOCK_INSTRUCTIONS
     require(doc.get("schema") == "p35-adopted-readability-reviews-v1" and doc.get("scope") == A.SCOPE and
             doc.get("phase") == phase and doc.get("instructions_sha256") == P.digest(instructions.encode()) and
             doc.get("roster_sha256") == P.digest(roster_raw) and doc.get("primary_record_sha256") == P.digest(verified_raw),
@@ -409,7 +438,7 @@ def lag_packet(verified, roster_raw, whole_ref, whole):
                         "blocks": [{"start": i, "end": min(i + lag, 97), "text": text[i:min(i + lag, 97)]} for i in range(0, 97, lag)],
                         "frozen_initial_reviews": first[cid]["reviews"]})
     return {"schema": "p35-adopted-reader-packet-v1", "phase": "LAG_BLOCKS",
-            "instructions": P.BLOCK_INSTRUCTIONS, "instructions_sha256": P.digest(P.BLOCK_INSTRUCTIONS.encode()),
+            "instructions": BLOCK_INSTRUCTIONS, "instructions_sha256": P.digest(BLOCK_INSTRUCTIONS.encode()),
             "roster_sha256": P.digest(roster_raw), "primary_record_sha256": P.digest(P.encode(verified)),
             "whole_text_reviews_ref": whole_ref, "records": records}
 
@@ -494,7 +523,7 @@ def reveal_source(reader, plan, parameters, inputs, commitment_raw, readiness_re
     return source_id, private
 
 
-def blind_result(verified, source_id, review_outcomes, evidence):
+def blind_result(verified, source_id, review_outcomes, evidence, w_report=None):
     primaries = P.indexed(verified["primaries"], IDS)
     scores = {cid: R.number(row["candidate"]["lm6"]) for cid, row in primaries.items()}
     null_ids = sorted(IDS - {source_id})
@@ -505,7 +534,15 @@ def blind_result(verified, source_id, review_outcomes, evidence):
     clean = not any(row["recognition_or_access_breach"] for row in review_outcomes.values())
     signal = confident and p_score <= .01
     readable = review_outcomes[source_id]["whole_text_and_blocks_pass"]
-    return {"schema": "p35-adopted-blind-evaluation-v1", "scope": A.SCOPE, "status": "COMPLETE",
+    # F1: W is reported beside the reader verdicts and decides nothing. A reader PASS with a W FAIL (or the reverse)
+    # is a disagreement that goes to Tyler with the block scores before the clue phase.
+    w_rows = (w_report or {}).get("rows", {})
+    w_source = w_rows.get(source_id)
+    w_fields = {"w_diagnostic_available": w_source is not None,
+                "w_source": w_source, "w_null_pass_count": sum(1 for cid in null_ids if w_rows.get(cid, {}).get("pass")),
+                "w_reader_disagreement": w_source is not None and bool(w_source["pass"]) != bool(readable),
+                "w_decides_outcome": False}
+    return {"schema": "p35-adopted-blind-evaluation-v1", **w_fields, "scope": A.SCOPE, "status": "COMPLETE",
             "source_id": source_id, "n_nulls": 200, "source_saved_lm6": scores[source_id],
             "score_tail_count_ge": score_tail, "score_rank_strict": 1 + sum(scores[cid] > scores[source_id] for cid in null_ids),
             "p_score": p_score, "label": primary["label"], "confidence": primary["confidence"],
@@ -556,6 +593,21 @@ def load_published_positions(reader, metadata):
     return sorted(positions.items())
 
 
+def clue_disposition(blind, matches):
+    """F4. Returns (disposition, candidate, owner_decision_required_d3) for the one fixed source primary."""
+    require(type(matches) is int and 0 <= matches <= 24, "match count out of range")
+    eligible = blind["classifier_and_score_signal"] and blind["whole_text_and_blocks_pass"] and blind["review_access_clean"]
+    if not blind["review_access_clean"]:
+        return "INVALID_REVIEW_ACCESS", False, False
+    if not eligible:
+        return "NO_SIGNAL_WITH_THIS_SEARCH", False, False
+    if matches == 24:
+        return "CANDIDATE_FOR_INDEPENDENT_VERIFICATION", True, False
+    # An eligible reading that disagrees with any confirmed position is a REJECTED CONFIGURATION (draft §9;
+    # r53/BLIND_RULES.md item 4). 20-23/24 is still rejected, but Tyler is told under D-3; no claim is made.
+    return "REJECTED_CONFIGURATION", False, matches >= 20
+
+
 def run_phase(phase, *, request, control, client, reader, checked, plan):
     require(phase in PHASES and request.get("phase") == phase, "unsupported post-solve phase")
     require(plan["phases"][phase]["adapter"] == SOURCE_PATH and
@@ -590,7 +642,7 @@ def run_phase(phase, *, request, control, client, reader, checked, plan):
     source_id, private = reveal_source(reader, plan, parameters, P.parse(blobs["inputs"]), blobs["custody_commitment"],
                                       request["readiness_ref"], verified["custody_ref"])
     evidence = {key: parameters[key] for key in ("output_freeze_ref", "whole_text_reviews_ref", "lag_block_reviews_ref", "custody_reveal_ref")}
-    blind = blind_result(verified, source_id, reviews, evidence)
+    blind = blind_result(verified, source_id, reviews, evidence, P.parse(blobs["w_diagnostic"]))
     if phase == "blind_evaluation":
         write_new(control / "BLIND_EVALUATION.json", blind)
         return {"status": "COMPLETE", "phase": phase, "report_sha256": P.digest(P.encode(blind)),
@@ -605,8 +657,7 @@ def run_phase(phase, *, request, control, client, reader, checked, plan):
     primaries = P.indexed(verified["primaries"], IDS)
     matches = {cid: sum(primary["candidate"]["plaintext"][i] == ch for i, ch in positions) for cid, primary in primaries.items()}
     null_ids = sorted(IDS - {source_id})
-    eligible = blind["classifier_and_score_signal"] and blind["whole_text_and_blocks_pass"] and blind["review_access_clean"]
-    candidate = eligible and matches[source_id] == 24
+    disposition, candidate, owner_d3 = clue_disposition(blind, matches[source_id])
     report = {"schema": "p35-adopted-clue-evaluation-v1", "scope": A.SCOPE, "status": "COMPLETE",
               "source_id": source_id, "matches": matches[source_id], "published_positions": 24,
               "secondary_match_tail_count_ge": sum(matches[cid] >= matches[source_id] for cid in null_ids),
@@ -614,8 +665,8 @@ def run_phase(phase, *, request, control, client, reader, checked, plan):
               "p_score": blind["p_score"], "classifier_and_score_signal": blind["classifier_and_score_signal"],
               "whole_text_and_blocks_pass": blind["whole_text_and_blocks_pass"], "review_access_clean": blind["review_access_clean"],
               "all_97_witness_positions_verified": True, "candidate_for_independent_verification": candidate,
-              "disposition": "CANDIDATE_FOR_INDEPENDENT_VERIFICATION" if candidate else
-                             "INVALID_REVIEW_ACCESS" if not blind["review_access_clean"] else "NO_SIGNAL_WITH_THIS_SEARCH",
+              "disposition": disposition,
+              "owner_decision_required_d3": owner_d3, "w_reader_disagreement": blind.get("w_reader_disagreement"),
               "clue_reference": plan["evaluation"]["clue_reference"], "blind_evaluation_ref": blind_ref,
               "evidence": evidence, "null_records": [{"id": cid, "matches": matches[cid]} for cid in null_ids],
               "limitations": "Secondary exploratory diagnostic. This is never VERIFIED SOLUTION, a probability of truth, or a general family exclusion."}

@@ -180,7 +180,7 @@ def check_plan(reader, readiness_ref, plan_ref):
 
 def validate_evaluation_contract(reader, plan, adapters):
     evaluation = plan["evaluation"]
-    require(set(evaluation) == {"schema", "paths", "score_recount_source", "clue_reference"}
+    require(set(evaluation) == {"schema", "paths", "score_recount_source", "w_diagnostic_source", "clue_reference"}
             and evaluation["schema"] == "p35-postfreeze-contract-v1"
             and set(evaluation["paths"]) == EVALUATION_PATHS, "complete fixed evaluation contract required")
     paths = list(evaluation["paths"].values())
@@ -191,6 +191,10 @@ def validate_evaluation_contract(reader, plan, adapters):
     require(set(score) == {"path", "sha256"}
             and score["path"] == "audit/p35/score_recount_20261219/score_recount.py"
             and adapters.get(score["path"]) == score["sha256"], "saved-score auditor must be the reviewed source")
+    w_source = evaluation["w_diagnostic_source"]
+    require(set(w_source) == {"path", "sha256"}
+            and w_source["path"] == "audit/p35/adoption_20261219/w_diagnostic.py"
+            and adapters.get(w_source["path"]) == w_source["sha256"], "W diagnostic must be the reviewed source")
     clue = evaluation["clue_reference"]
     require(set(clue) == {"path", "commit", "sha256", "format", "symbol", "index_base"}
             and clue["format"] in {"json_positions", "python_literal_positions"}

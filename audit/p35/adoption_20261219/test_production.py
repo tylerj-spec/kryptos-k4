@@ -121,10 +121,12 @@ class ProductionTests(unittest.TestCase):
         self.plan["custody_storage"] = self.reader.add("public_fixture/storage.json", self.storage)
         self.checked = {"round": "r999", "sources": {"adapter_files": {path: "c" * 64 for path in
                          C.SOURCE_PATHS | {self.plan["workflow"]["path"], "audit/p35/adoption_20261219/postfreeze.py",
-                                           "audit/p35/score_recount_20261219/score_recount.py"}}}}
+                                           "audit/p35/score_recount_20261219/score_recount.py",
+                                           "audit/p35/adoption_20261219/w_diagnostic.py"}}}}
         self.plan["evaluation"] = {"schema": "p35-postfreeze-contract-v1",
                                    "paths": {name: "r999/" + name.upper() + ".json" for name in C.EVALUATION_PATHS},
                                    "score_recount_source": {"path": "audit/p35/score_recount_20261219/score_recount.py", "sha256": "c" * 64},
+                                   "w_diagnostic_source": {"path": "audit/p35/adoption_20261219/w_diagnostic.py", "sha256": "c" * 64},
                                    "clue_reference": {"path": "public_artificial/POSITIONS.py", "commit": EVIDENCE,
                                                       "sha256": "d" * 64, "format": "python_literal_positions",
                                                       "symbol": "PUBLIC_ARTIFICIAL_POSITIONS", "index_base": 0}}

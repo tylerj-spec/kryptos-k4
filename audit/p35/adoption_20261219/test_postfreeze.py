@@ -97,14 +97,14 @@ def artificial_reviews(verified):
     first_packet = F.whole_packet(verified, roster_raw)
     packet_ref = reader.add("2" * 40, paths["whole_text_packet"], first_packet)
     whole = {"schema": "p35-adopted-readability-reviews-v1", "scope": A.SCOPE, "phase": "WHOLE_TEXT",
-             "instructions_sha256": P.digest(P.INITIAL_INSTRUCTIONS.encode()), "roster_sha256": P.digest(roster_raw),
+             "instructions_sha256": P.digest(F.INITIAL_INSTRUCTIONS.encode()), "roster_sha256": P.digest(roster_raw),
              "primary_record_sha256": P.digest(verified_raw), "packet_ref": packet_ref,
              "records": [initial_case(cid, fixed_roster) for cid in sorted(F.IDS)]}
     whole_ref = reader.add("3" * 40, paths["whole_text_reviews"], whole)
     second_packet = F.lag_packet(verified, roster_raw, whole_ref, whole)
     lag_packet_ref = reader.add("4" * 40, paths["lag_block_packet"], second_packet)
     blocks = {"schema": "p35-adopted-readability-reviews-v1", "scope": A.SCOPE, "phase": "LAG_BLOCKS",
-              "instructions_sha256": P.digest(P.BLOCK_INSTRUCTIONS.encode()), "roster_sha256": P.digest(roster_raw),
+              "instructions_sha256": P.digest(F.BLOCK_INSTRUCTIONS.encode()), "roster_sha256": P.digest(roster_raw),
               "primary_record_sha256": P.digest(verified_raw), "packet_ref": lag_packet_ref, "whole_text_reviews_ref": whole_ref,
               "records": copy.deepcopy(whole["records"])}
     spans = [[i, min(i + 24, 97)] for i in range(0, 97, 24)]
@@ -229,6 +229,35 @@ class PostfreezeArtificialTests(unittest.TestCase):
             F.reveal_source(reader, plan, parameters, {}, b"{}", {}, {})
         self.assertEqual(reader.read_calls, [])
 
+    def test_f2_adopted_instructions_carry_the_respelling_rule(self):
+        packet = F.whole_packet(self.verified, P.encode(roster()))
+        self.assertIn("no letter is changed", packet["instructions"])
+        self.assertTrue(packet["instructions"].startswith(P.INITIAL_INSTRUCTIONS))
+        self.assertNotEqual(packet["instructions_sha256"], P.digest(P.INITIAL_INSTRUCTIONS.encode()))
+
+    def test_f1_w_is_reported_and_never_decides(self):
+        outcomes = {cid: {"whole_text_and_blocks_pass": True, "recognition_or_access_breach": False} for cid in F.IDS}
+        rows = {cid: {"lag": 24, "blocks": [-1.5], "min_block": -1.5, "whole": -1.5, "pass": False} for cid in F.IDS}
+        without = F.blind_result(self.verified, "X000", outcomes, {})
+        with_w = F.blind_result(self.verified, "X000", outcomes, {}, {"rows": rows})
+        self.assertFalse(without["w_diagnostic_available"])
+        self.assertTrue(with_w["w_reader_disagreement"])
+        self.assertFalse(with_w["w_decides_outcome"])
+        for key in ("disposition", "p_score", "classifier_and_score_signal", "whole_text_and_blocks_pass"):
+            self.assertEqual(with_w[key], without[key])
+
+    def test_f4_rejected_configuration_and_owner_flag(self):
+        good = {"classifier_and_score_signal": True, "whole_text_and_blocks_pass": True, "review_access_clean": True}
+        self.assertEqual(F.clue_disposition(good, 24), ("CANDIDATE_FOR_INDEPENDENT_VERIFICATION", True, False))
+        self.assertEqual(F.clue_disposition(good, 23), ("REJECTED_CONFIGURATION", False, True))
+        self.assertEqual(F.clue_disposition(good, 20), ("REJECTED_CONFIGURATION", False, True))
+        self.assertEqual(F.clue_disposition(good, 19), ("REJECTED_CONFIGURATION", False, False))
+        self.assertEqual(F.clue_disposition({**good, "whole_text_and_blocks_pass": False}, 24),
+                         ("NO_SIGNAL_WITH_THIS_SEARCH", False, False))
+        self.assertEqual(F.clue_disposition({**good, "review_access_clean": False}, 24), ("INVALID_REVIEW_ACCESS", False, False))
+        with self.assertRaises(ValueError):
+            F.clue_disposition(good, 25)
+
     def test_literal_reference_standin_no_module_execution(self):
         reader = FakeGit()
         raw = b'TOY_POSITIONS = {1: "AAAAAAAAAAAAAAAAAAAAAAAA"}\nraise RuntimeError("MUST_NOT_EXECUTE")\n'
@@ -300,19 +329,34 @@ class PostfreezeArtificialTests(unittest.TestCase):
             auditor = root / auditor_path
             auditor.parent.mkdir(parents=True)
             auditor.write_bytes(b'raise RuntimeError("ARTIFICIAL SOURCE MUST NEVER EXECUTE")\n')
+            w_script = root / F.W_SOURCE
+            w_script.parent.mkdir(parents=True)
+            w_script.write_bytes(b'raise RuntimeError("ARTIFICIAL W SOURCE MUST NEVER EXECUTE")\n')
             plan = {"round": "r999", "phases": {"preflight": {"receipt_path": preflight_ref["path"]}},
                     "evaluation": {"paths": {"output_freeze": "r999/OUTPUT_FREEZE.json", "verified": "r999/frozen/VERIFIED.json",
                                               "score_recount": "r999/frozen/LM6_RECOUNT.json"},
-                                   "score_recount_source": {"path": auditor_path, "sha256": P.file_sha(auditor)}}}
+                                   "score_recount_source": {"path": auditor_path, "sha256": P.file_sha(auditor)},
+                                   "w_diagnostic_source": {"path": F.W_SOURCE, "sha256": P.file_sha(w_script)}}}
             checked = {"readiness_ref": ready_ref, "runtime": {"image_id": image_id},
-                       "sources": {"adapter_files": {auditor_path: P.file_sha(auditor)}}}
+                       "sources": {"adapter_files": {auditor_path: P.file_sha(auditor), F.W_SOURCE: P.file_sha(w_script)}}}
             parameters = {"inputs_path": str(inputs_path), "solver_output": str(output), "model_path": str(model_path),
                           "launch_receipt_ref": launch_ref, "launch_stdout_ref": stdout_ref, "launch_stderr_ref": stderr_ref,
                           "custody_ref": custody_ref}
             request = {"readiness_ref": ready_ref, "plan_ref": plan_ref, "predecessors": [prep_ref, preflight_ref]}
-            auditor_calls = []
+            auditor_calls, w_calls = [], []
 
             def fake_recount(command, **kwargs):
+                if command[2] == str(w_script):
+                    self.assertEqual(command[command.index("--model") + 1], str(model_path))
+                    w_calls.append(command)
+                    rows = {f"X{i:03d}": {"lag": 24, "blocks": [-1.0] * 4, "min_block": -1.0, "whole": -1.0, "pass": i == 0}
+                            for i in range(201)}
+                    report = {"schema": "p35-w-diagnostic-v1", "rule_id": F.W_RULE_ID, "status": "PASS", "diagnostic_only": True,
+                              "test_fixture": "ARTIFICIAL MOCK; NO MODEL OR W SOURCE EXECUTED",
+                              "input": {"sha256": P.digest(raw_features)}, "rows": rows, "errors": []}
+                    with Path(command[command.index("--report") + 1]).open("xb") as stream:
+                        stream.write(P.encode(report))
+                    return F.subprocess.CompletedProcess(command, 0)
                 self.assertEqual(command[2], str(auditor))
                 self.assertEqual(command[command.index("--model") + 1], str(model_path))
                 self.assertEqual(command[-2:], ["--expected-count", "201"])
@@ -340,6 +384,7 @@ class PostfreezeArtificialTests(unittest.TestCase):
                     mock.patch.object(F.subprocess, "run", side_effect=fake_recount):
                 result = F.verification_phase(parameters, control, object(), reader, checked, plan, request)
                 self.assertEqual(len(auditor_calls), 1)
+                self.assertEqual(len(w_calls), 1)
                 self.assertEqual(result["witnesses"], 1608)
                 self.assertEqual(set(result["files_to_freeze"]) | set(result["merged_files_to_freeze"]), F.FREEZE_ROLES)
                 verify_ref = reader.add("5" * 40, "r999/verify/PHASE_RESULT.json",
@@ -362,7 +407,7 @@ class PostfreezeArtificialTests(unittest.TestCase):
                 self.assertEqual(returned_roster, fixed_roster)
                 # Each replacement is itself correctly hashed by its new fake
                 # output manifest; the earlier verification receipt must reject it.
-                for role in ("verified", "solver_log", "features_log", "resources", "custody_commitment",
+                for role in ("verified", "w_diagnostic", "solver_log", "features_log", "resources", "custody_commitment",
                              "prestart_claim", "container_stdout", "container_stderr"):
                     with self.subTest(replaced_role=role):
                         altered = copy.deepcopy(frozen)
