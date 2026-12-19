@@ -1,0 +1,5 @@
+solver p33-solver-v2; 21 challenges; menu p33-dev-menu-2
+labels: {'ABSTAIN': 21}
+confident (>= c* 0.5): {}
+CPU s per challenge: max 62.0, median 56.9 (budget 300)
+answers.json sha256 1936fca7642cf4784c90f3fba64b7f05ea001a4ba8ee3928440641e3a7c54826

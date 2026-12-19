@@ -1,0 +1,63 @@
+{
+  "all_ok": true,
+  "case": "cpu",
+  "expected_reason_prefix": "aggregate CPU budget exceeded",
+  "production_admissible": false,
+  "reaped_by_supervisor": [
+    {
+      "pid": 9,
+      "status": 9
+    }
+  ],
+  "resource_log": {
+    "aggregate_peak_rss_mb": 32.6,
+    "budget": {
+      "max_cpu_seconds": 1,
+      "max_ram_mb": 256,
+      "max_wall_seconds": 15
+    },
+    "command": [
+      "/usr/local/bin/python3",
+      "-I",
+      "/w/audit/engineering_fault_probe.py",
+      "job",
+      "cpu"
+    ],
+    "cpu_seconds": 1.24,
+    "exit_code": -9,
+    "max_rss_mb": 32.6,
+    "per_process_peak_rss_mb": 16.2,
+    "reason": "aggregate CPU budget exceeded (1.2 s > 1 s)",
+    "sample_interval_s": 0.25,
+    "samples": 6,
+    "semantics": "aggregate over the job's process group: sampled resident memory and CPU time; per-process RLIMIT_AS = max_ram_mb; wall clock of the whole job",
+    "status": "INCOMPLETE",
+    "wall_seconds": 1.254,
+    "wrapper": "audit/run_bounded_agg.py"
+  },
+  "schema": "p35-launcher-resource-fault-v1",
+  "scope": "SYNTHETIC_DEPLOYMENT_ENGINEERING",
+  "solver_executed": false,
+  "surviving_group_members": [],
+  "surviving_recorded_workers": [],
+  "target_executed": false,
+  "worker_identities": {
+    "pgid": 8,
+    "workers": [
+      {
+        "pgid": 8,
+        "pid": 8,
+        "start_ticks": 6921,
+        "state": "R"
+      },
+      {
+        "pgid": 8,
+        "pid": 9,
+        "start_ticks": 6924,
+        "state": "R"
+      }
+    ]
+  },
+  "wrapper_returncode": 1,
+  "wrapper_sha256": "95f08289573427e1927336854eaac664931bcf5aeadd518d0bbd2e171cf5b2e7"
+}

@@ -1,0 +1,33 @@
+{
+  "all_ok": true,
+  "cases": {
+    "cpu": {
+      "all_ok": true,
+      "container_returncode": 0,
+      "reason": "aggregate CPU budget exceeded (1.2 s > 1 s)",
+      "surviving_group_members": []
+    },
+    "memory": {
+      "all_ok": true,
+      "container_returncode": 0,
+      "reason": "aggregate memory budget exceeded (368.8 MB > 256 MB)",
+      "surviving_group_members": []
+    },
+    "wall": {
+      "all_ok": true,
+      "container_returncode": 0,
+      "reason": "wall-clock budget exceeded",
+      "surviving_group_members": []
+    }
+  },
+  "image": {
+    "id": "sha256:f1884211384edc1173d51b90eac6a8300c749eaf013490215ccc2c49fdcacd35",
+    "ref_requested": "p35-runtime:review-engineering",
+    "repo_digests": []
+  },
+  "production_admissible": false,
+  "real_model_used": false,
+  "scope": "SYNTHETIC_DEPLOYMENT_ENGINEERING",
+  "solver_executed": false,
+  "target_executed": false
+}

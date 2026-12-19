@@ -1,0 +1,11 @@
+{
+  "scope": "PUBLIC_SINGLE_FIXTURE_SAVED_SCORE_RECOUNT",
+  "fixture_id": "C0051",
+  "expected_feature_count": 1,
+  "target_executed": false,
+  "resource_budget": {
+    "max_wall_seconds": 300,
+    "max_cpu_seconds": 300,
+    "max_ram_mb": 2048
+  }
+}

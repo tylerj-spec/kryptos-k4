@@ -1,0 +1,9 @@
+{
+  "scope": "SYNTHETIC_DEPLOYMENT_ENGINEERING",
+  "description": "Bounded launcher unit checks only; no solver, real model or target input",
+  "resource_budget": {
+    "max_wall_seconds": 90,
+    "max_cpu_seconds": 60,
+    "max_ram_mb": 1024
+  }
+}

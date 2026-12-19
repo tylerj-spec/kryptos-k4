@@ -1,0 +1,26 @@
+{
+  "status": "INCOMPLETE",
+  "reason": "wall-clock budget exceeded",
+  "exit_code": -9,
+  "wall_seconds": 1.004,
+  "max_rss_mb": 32.3,
+  "aggregate_peak_rss_mb": 32.3,
+  "per_process_peak_rss_mb": 16.0,
+  "cpu_seconds": 0.04,
+  "samples": 5,
+  "sample_interval_s": 0.25,
+  "budget": {
+    "max_wall_seconds": 1,
+    "max_ram_mb": 256,
+    "max_cpu_seconds": 8
+  },
+  "semantics": "aggregate over the job's process group: sampled resident memory and CPU time; per-process RLIMIT_AS = max_ram_mb; wall clock of the whole job",
+  "wrapper": "audit/run_bounded_agg.py",
+  "command": [
+    "/usr/local/bin/python3",
+    "-I",
+    "/w/audit/engineering_fault_probe.py",
+    "job",
+    "wall"
+  ]
+}

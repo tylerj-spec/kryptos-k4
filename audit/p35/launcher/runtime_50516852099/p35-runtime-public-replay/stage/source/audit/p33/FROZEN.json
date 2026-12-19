@@ -1,0 +1,15 @@
+{
+ "c_star": 0.5,
+ "counts": {"D1": 40, "D2": 40, "D3": 40, "D4": 40, "O3": 40, "N1": 50, "N2": 50, "N3": 50, "O1": 50, "O2": 50},
+ "cpu_budget_s": 300,
+ "menu": "p33-dev-menu-2",
+ "solver": "p33-solver-v2",
+ "thresholds": {
+  "exact_within_top1": 0.5,
+  "family_min_n": 25,
+  "max_confident_false": 1,
+  "negatives_min_n": 200,
+  "recoverable_min_n": 200,
+  "top1": 0.8
+ }
+}

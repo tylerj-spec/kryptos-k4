@@ -1,0 +1,8 @@
+{
+  "scope": "Independent LM6 scorer, small synthetic models and CLI failure behavior only",
+  "resource_budget": {
+    "max_wall_seconds": 60,
+    "max_cpu_seconds": 60,
+    "max_ram_mb": 512
+  }
+}
