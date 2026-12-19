@@ -1,0 +1,50 @@
+{
+  "S105_calls": 0,
+  "artificial_checks": [
+    {
+      "receipt": "engineering_resources_v1.json",
+      "scope": "80 artificial proposals with artificial scores, no registered inputs/model/control-suite or S105 calls",
+      "status": "PASS",
+      "tests": 8
+    },
+    {
+      "reason": "Named source review found inability to archive preflight failures before output-directory creation; a narrow archive fix and artificial regression test were added. Prior passing receipt retained.",
+      "receipt": "engineering_resources_v2.json",
+      "scope": "Final source artificial adapter checks; no registered case/control-suite or S105 calls",
+      "status": "PASS",
+      "tests": 9
+    }
+  ],
+  "author": "/root/r106_review, ChatGPT/GPT-6 Astra Pro",
+  "build_input_manifest_sha256": "83042edf319960fdb91c21235189a0ee95528cb57fddc949a9d3010cd1b3552e",
+  "concealed_panels": 0,
+  "independence": "Same-model engineering implementation; source review separately provided by /root/lm6_recount and root",
+  "input_manifest_sha256": "d0a0b4426e8661efceba6565423562f81acb06d0facaea881591ae40ab3182e2",
+  "notes": "No source commit/push or approved readiness was created by the author. Root must publish exact source/input freeze and reviewed readiness before the single registered sequence.",
+  "receipts_sha256": {
+    "PREPARATION_RECEIPT.json": "c507169c85476704522c44268587598456bbcff0020c5f565028995c9d1faf46",
+    "engineering_resources_v1.json": "8278c7e071bf114e17b918cfc72b0ba1a8779958f25e1836ce17f16e8b7d0c11",
+    "engineering_resources_v2.json": "a45899810e4af301fa4b4cd9c2ccec758608944424258733010a0d860696c8e9",
+    "engineering_stderr_v1.txt": "4685e8c62fa746f402142f7e61d9930246f83c225bbb45bad37f317e21cd7c09",
+    "engineering_stderr_v2.txt": "5f0aed165a2d56296cf4bf0def92d7c42e374996670beb260e7db5009a894bf3",
+    "engineering_stdout_v1.txt": "d2bbfb796827a5966bc1038a4a80df6da99839fc7b212ce470bb52f0cb2b2668",
+    "engineering_stdout_v2.txt": "d2bbfb796827a5966bc1038a4a80df6da99839fc7b212ce470bb52f0cb2b2668",
+    "preparation_resources_v1.json": "d0d5a87643959794b9290503014331bf4973d52fad4b3150421b15716612e6cf",
+    "preparation_stderr_v1.txt": "778d57aad2df7ecaa38c768d787de149b5af0a9e5679364134493ba07c2ec10d",
+    "preparation_stdout_v1.txt": "4e682c53f19d5131caf05f71dbcce1002662af2f90c31b4f49f1154827b5e9f4"
+  },
+  "registered_case_calls": 0,
+  "registered_control_suite_calls": 0,
+  "registered_joint_jobs": 0,
+  "runtime_observed": {
+    "byteorder": "little",
+    "machine": "x86_64",
+    "numpy_version": "2.3.5",
+    "python_version": "3.12.16",
+    "system": "Linux"
+  },
+  "schema": "r106-phase2-pre-freeze-engineering-evidence-v1",
+  "source_manifest_sha256": "cfa60b542063d53713a5c7a62ace77b398a92f19be219b7eb08d84570f2cf156",
+  "status": "ARTIFICIAL_CHECKS_PASS_PUBLIC_PREPARATION_COMPLETE_REGISTERED_SEQUENCE_NOT_RUN",
+  "truth_manifest_sha256": "800907e874ee32dbbd110fdb5a04caed2f298a4a4b6004612bdd5fa7298c7ef6"
+}

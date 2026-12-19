@@ -1,0 +1,15 @@
+{
+  "S105_calls": 0,
+  "challenge_sha256": "99410cf7e26d6e79ae8b35e99cfa840b07fb3633c5867e0e316c7f41e5a06dce",
+  "counts": {
+    "positive": 10,
+    "reset_rival": 5,
+    "shuffled": 5,
+    "uniform": 5
+  },
+  "optimizer_calls": 0,
+  "registration_commit": "aef301645ad6fc8c5f056b44fb6ada20be122b3b",
+  "schema": "r106-phase2-public-preparation-v1",
+  "scope": "PUBLIC_GENERATION_ONLY_NO_SELECTION",
+  "truth_sha256": "a07a9c20c7b691d372ad3dba5817ca724e5ce9e315adaf6efa8f375cca4cbd2e"
+}
