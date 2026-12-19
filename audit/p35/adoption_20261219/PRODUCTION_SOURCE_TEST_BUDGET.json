@@ -1,0 +1,14 @@
+{
+  "schema": "p35-production-source-engineering-budget-v1",
+  "scope": "PUBLIC_ARTIFICIAL_FIXTURES_ONLY",
+  "resource_budget": {
+    "max_wall_seconds": 120,
+    "max_cpu_seconds": 120,
+    "max_ram_mb": 1024
+  },
+  "target_accessed": false,
+  "real_placement_seed_created": false,
+  "remote_mutation_permitted": false,
+  "real_docker_or_solver_permitted": false,
+  "retries": 0
+}
