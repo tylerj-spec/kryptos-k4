@@ -1,0 +1,21 @@
+{
+  "scope": "Separate supplemental S105 synthetic truth reveal; no K4 input",
+  "prepared_utc": "2026-12-19T16:19:14.652925+00:00",
+  "prepared_after_confirmed_answer_merge": true,
+  "accuracy_evaluated": false,
+  "registration_commit": "2057f2296311149e358a1ad060c59ac25113f414",
+  "registration_merge_commit": "aaa34e54402f143668f5e1f76d218112456d4b04",
+  "prospective_disposition_commit": "d8e8e86cd1a8d1797fa47d26730b5300666d2b82",
+  "prospective_audit_merge_commit": "744ea1bcb3fb375eaa4e857d1bdee09b5596e442",
+  "answer_commit": "f022e53e406435275a9491a8ebc5c057586379a7",
+  "answer_merge_commit": "f193923bfe70875731b377e1af78dd4bc048d85c",
+  "answer_pr": 179,
+  "answers_sha256": "ca9f17dfcbb9a284a31d617f2f4c06c59121935f5601c34ccba08e1d4594114d",
+  "inputs_sha256": "7b289a1e52f54d765c596c74323a985f3b1534013b8268c55b0f7bf304347921",
+  "truth_sha256": "ae71e2801e17fd86efc4af791463849f4a3a20027ff8b1d5be741bf64e49ce3b",
+  "texts_sha256": "83df2f7e7732264d5e1257d49683e1361db76a603705254ff4a1e267aad769b5",
+  "all_precommitted_hashes_match": true,
+  "truth_cases": 80,
+  "reviewer_paragraphs": 70,
+  "next_step": "Commit this separate reveal before running the unchanged evaluator once."
+}

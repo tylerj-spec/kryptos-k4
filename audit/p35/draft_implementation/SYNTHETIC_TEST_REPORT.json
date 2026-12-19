@@ -1,0 +1,103 @@
+{
+  "K4_executed": false,
+  "K4_input_read": false,
+  "bars_changed": false,
+  "budgets_changed": false,
+  "custody_changes": [
+    "unchanged public null seed and 200 nulls",
+    "distinct fresh secret placement seed before execution",
+    "private seed/map/source provenance outside Git",
+    "strict hash-only public commitment",
+    "pre-start commit check hook with execution timing explicitly unproved",
+    "public freeze excludes raw map and seed",
+    "post-review matching reveal with registered-path history check",
+    "procedural reviewer isolation still required for public ciphertext recognition"
+  ],
+  "development_resource_receipts": {
+    "SYNTHETIC_TEST_RESOURCES_CUSTODY_CHECK1.json": "1730db40f1ad0e80b3492d301bbe3d507e9a6c99a93281cac990b1964bd2c06a",
+    "SYNTHETIC_TEST_RESOURCES_INITIAL.json": "6b29c361d5639672553180768f144bfb3ed42cf648233a8ee9f64058b3621b92",
+    "SYNTHETIC_TEST_RESOURCES_INTERMEDIATE.json": "dd17ec6e87d54f15f831fcbb053887805195118a03a15690bbd6f4760c28e0c6",
+    "SYNTHETIC_TEST_RESOURCES_PHASE_CHECK.json": "555df1c3f1f5f845753dedc8c6fd6ac755ff0922568a63b719521d271c11c77e",
+    "SYNTHETIC_TEST_RESOURCES_PRE_CUSTODY.json": "99f1c764a05aa9c93f650a791a17d14f07fecd99847a822bcbc2eeccdbbb3e11"
+  },
+  "draft_preregistration_sha256": "b92ceec1b64144da6a83c3a3128b8f86cfde0117532e632d32311d197a710b20",
+  "environment": {
+    "MKL_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1,
+    "OPENBLAS_NUM_THREADS": 1,
+    "numpy": "2.3.5",
+    "python": "3.12.16"
+  },
+  "final_resource_receipt": "SYNTHETIC_TEST_RESOURCES.json",
+  "final_resource_receipt_sha256": "2be22713577f0ddff9c464f13d07bfd3ea452c636736b838b2074a1e75d7f7b1",
+  "final_resources": {
+    "aggregate_peak_rss_mb": 136.5,
+    "budget": {
+      "max_cpu_seconds": 60,
+      "max_ram_mb": 1024,
+      "max_wall_seconds": 90
+    },
+    "cpu_seconds": 18.512,
+    "wall_seconds": 18.531
+  },
+  "fresh_panel_truth_accessed": false,
+  "frozen_P33_changed": false,
+  "git_mutations": false,
+  "independent_review_claimed": false,
+  "initial_failure": "The earlier suite caught auxiliary witness insertion-order dependence; this remains fixed. Later pre-adoption review identified predictable public placement and premature public mapping, corrected before any target run.",
+  "model_scores_recomputed": false,
+  "new_blind_capability_panel": false,
+  "optimizer_executed": false,
+  "other_contract_fixes": [
+    "one frozen global reviewer roster for all 201 cases",
+    "same-model subsidiary agents/versions count as one reviewer",
+    "ASCII letters/spacing/punctuation only",
+    "exact top-level and per-row solver input fields",
+    "raw score/rank/tail/label/confidence and per-null scalars reported"
+  ],
+  "primary_changed": false,
+  "prior_report": "SYNTHETIC_TEST_REPORT_PRE_CUSTODY.json",
+  "prior_report_sha256": "f0a75227a3b9ce6ee225a7ce8cc3bcf5b87423ccf2d9f459e92de2e780582b20",
+  "production_runtime_qualified": false,
+  "public_nulls_changed": false,
+  "revision": "2026-12-19 pre-adoption custody correction",
+  "scope": "SYNTHETIC_ONLY_DRAFT",
+  "source_sha256": {
+    "README.md": "7be494103cf646fcf053a169c2e91fc38f77a23636e706769b66a592648b9a52",
+    "SYNTHETIC_TEST_MANIFEST.json": "7643dab24c195120a52dd4cbc3d2202b8abeb338aad44ae3d19bdd22f5b83d12",
+    "p35_pipeline.py": "3e9e9b6213cfcb1c58aa32ba71330d8a695b750d1052592c91e4be1eb4a0e262",
+    "p35_reference.py": "af5b4fc0508ec5bac580ff593c7358b01c1d7d4a8ad8c60e0f9a8f64f2c67e41",
+    "test_p35_draft.py": "fcbe5dde0e498aac25efb9844f5861f8abf82310848eab8766dde54dc515d735"
+  },
+  "status": "PASS",
+  "test_framework": "stdlib unittest",
+  "test_names": [
+    "test_201_shuffle_determinism_and_integrity",
+    "test_4056_scalar_cells_against_original",
+    "test_all_60_o3_settings_against_original",
+    "test_auxiliary_ragged_routes_and_omissions",
+    "test_classifier_matches_frozen_pure_function",
+    "test_cstar_boundary_and_abstention",
+    "test_custody_commit_check_requires_merged_pre_start_commit",
+    "test_custody_reveal_must_follow_both_reviews_and_match_commitment",
+    "test_empirical_ties_counts_and_invalid_scores",
+    "test_every_case_must_use_one_frozen_reviewer_roster",
+    "test_fixed_primary_never_switched_to_classifier_winner",
+    "test_freeze_before_clue_access_and_complete_fixture",
+    "test_initial_packet_contains_no_scores_keys_mapping_or_lags",
+    "test_input_scope_duplicate_and_extra_fields_fail",
+    "test_integrity_completion_is_not_scientific_acceptance",
+    "test_literal_golden_cipher_examples",
+    "test_missing_outputs_changed_cstar_budget_fail",
+    "test_missing_wrong_primer_and_modified_cipher_fail",
+    "test_pass_cannot_hide_digits_unicode_or_case_expansion",
+    "test_preparer_keeps_seed_map_and_identity_provenance_private",
+    "test_private_placement_changes_identity_without_changing_nulls",
+    "test_public_commitment_rejects_map_or_seed_fields",
+    "test_readability_repairs_gaps_disagreement_rejected",
+    "test_seed_and_rejection_sampling",
+    "test_transport_allowlist_and_symlink_refusal"
+  ],
+  "tests_passed": 25,
+  "warning": "Synthetic contract tests only. Mock scores, reviewer identities and history are not scientific acceptance evidence. Actual launcher timing, identity authentication, reviewer access controls, image/isolation and different-model adoption sign-off remain pending."
+}

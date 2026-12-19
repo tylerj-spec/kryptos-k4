@@ -1,0 +1,483 @@
+{
+ "schema": "p33-overlap-v1",
+ "k": 20,
+ "run_flag": 40,
+ "texts": [
+  "/workspace/scratch/4194bdfcd7f4/kryptos-data-20261219/corpus/train.txt",
+  "/workspace/scratch/4194bdfcd7f4/kryptos-data-20261219/devpool/Heart-of-Darkness_219.txt",
+  "/workspace/scratch/4194bdfcd7f4/kryptos-data-20261219/devpool/The-Adventures-of-Tom-Sawyer_74.txt",
+  "/workspace/scratch/4194bdfcd7f4/kryptos-data-20261219/devpool/The-Picture-of-Dorian-Gray_174.txt",
+  "/workspace/scratch/4194bdfcd7f4/kryptos-data-20261219/devpool/The-Time-Machine_35.txt",
+  "/workspace/scratch/4194bdfcd7f4/kryptos-data-20261219/devpool/The-War-of-the-Worlds_36.txt",
+  "/workspace/scratch/4194bdfcd7f4/kryptos-data-20261219/devpool/Treasure-Island_120.txt"
+ ],
+ "pool_grams": 24363771,
+ "challenges": 450,
+ "contaminated": [],
+ "hits": [
+  {
+   "id": "C0005",
+   "family": "D3",
+   "stream": "plaintext",
+   "shared_20grams": 2,
+   "longest_shared_run": 21,
+   "contaminated": false
+  },
+  {
+   "id": "C0011",
+   "family": "N3",
+   "stream": "plaintext",
+   "shared_20grams": 2,
+   "longest_shared_run": 21,
+   "contaminated": false
+  },
+  {
+   "id": "C0017",
+   "family": "O1",
+   "stream": "plaintext",
+   "shared_20grams": 2,
+   "longest_shared_run": 21,
+   "contaminated": false
+  },
+  {
+   "id": "C0031",
+   "family": "O2",
+   "stream": "plaintext",
+   "shared_20grams": 4,
+   "longest_shared_run": 21,
+   "contaminated": false
+  },
+  {
+   "id": "C0033",
+   "family": "O3",
+   "stream": "plaintext",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0039",
+   "family": "O1",
+   "stream": "key_text",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0046",
+   "family": "O2",
+   "stream": "plaintext",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0053",
+   "family": "O1",
+   "stream": "key_text",
+   "shared_20grams": 6,
+   "longest_shared_run": 25,
+   "contaminated": false
+  },
+  {
+   "id": "C0061",
+   "family": "N3",
+   "stream": "plaintext",
+   "shared_20grams": 4,
+   "longest_shared_run": 23,
+   "contaminated": false
+  },
+  {
+   "id": "C0068",
+   "family": "D4",
+   "stream": "plaintext",
+   "shared_20grams": 3,
+   "longest_shared_run": 22,
+   "contaminated": false
+  },
+  {
+   "id": "C0069",
+   "family": "D4",
+   "stream": "plaintext",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0075",
+   "family": "O3",
+   "stream": "plaintext",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0085",
+   "family": "O2",
+   "stream": "key_text",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0097",
+   "family": "D2",
+   "stream": "plaintext",
+   "shared_20grams": 3,
+   "longest_shared_run": 21,
+   "contaminated": false
+  },
+  {
+   "id": "C0098",
+   "family": "D4",
+   "stream": "plaintext",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0105",
+   "family": "O3",
+   "stream": "plaintext",
+   "shared_20grams": 2,
+   "longest_shared_run": 21,
+   "contaminated": false
+  },
+  {
+   "id": "C0106",
+   "family": "O2",
+   "stream": "key_text",
+   "shared_20grams": 3,
+   "longest_shared_run": 21,
+   "contaminated": false
+  },
+  {
+   "id": "C0121",
+   "family": "N1",
+   "stream": "plaintext",
+   "shared_20grams": 11,
+   "longest_shared_run": 27,
+   "contaminated": false
+  },
+  {
+   "id": "C0140",
+   "family": "N3",
+   "stream": "plaintext",
+   "shared_20grams": 2,
+   "longest_shared_run": 21,
+   "contaminated": false
+  },
+  {
+   "id": "C0142",
+   "family": "O2",
+   "stream": "plaintext",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0147",
+   "family": "D3",
+   "stream": "plaintext",
+   "shared_20grams": 3,
+   "longest_shared_run": 21,
+   "contaminated": false
+  },
+  {
+   "id": "C0156",
+   "family": "O1",
+   "stream": "plaintext",
+   "shared_20grams": 2,
+   "longest_shared_run": 21,
+   "contaminated": false
+  },
+  {
+   "id": "C0157",
+   "family": "N1",
+   "stream": "plaintext",
+   "shared_20grams": 2,
+   "longest_shared_run": 21,
+   "contaminated": false
+  },
+  {
+   "id": "C0167",
+   "family": "D3",
+   "stream": "plaintext",
+   "shared_20grams": 5,
+   "longest_shared_run": 24,
+   "contaminated": false
+  },
+  {
+   "id": "C0181",
+   "family": "O1",
+   "stream": "key_text",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0201",
+   "family": "O2",
+   "stream": "plaintext",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0211",
+   "family": "O2",
+   "stream": "key_text",
+   "shared_20grams": 2,
+   "longest_shared_run": 21,
+   "contaminated": false
+  },
+  {
+   "id": "C0215",
+   "family": "O2",
+   "stream": "key_text",
+   "shared_20grams": 2,
+   "longest_shared_run": 21,
+   "contaminated": false
+  },
+  {
+   "id": "C0220",
+   "family": "O2",
+   "stream": "key_text",
+   "shared_20grams": 19,
+   "longest_shared_run": 38,
+   "contaminated": false
+  },
+  {
+   "id": "C0223",
+   "family": "O2",
+   "stream": "key_text",
+   "shared_20grams": 3,
+   "longest_shared_run": 22,
+   "contaminated": false
+  },
+  {
+   "id": "C0229",
+   "family": "O2",
+   "stream": "plaintext",
+   "shared_20grams": 5,
+   "longest_shared_run": 24,
+   "contaminated": false
+  },
+  {
+   "id": "C0235",
+   "family": "D1",
+   "stream": "plaintext",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0239",
+   "family": "O2",
+   "stream": "key_text",
+   "shared_20grams": 4,
+   "longest_shared_run": 22,
+   "contaminated": false
+  },
+  {
+   "id": "C0248",
+   "family": "N1",
+   "stream": "plaintext",
+   "shared_20grams": 9,
+   "longest_shared_run": 24,
+   "contaminated": false
+  },
+  {
+   "id": "C0259",
+   "family": "D3",
+   "stream": "plaintext",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0262",
+   "family": "O1",
+   "stream": "key_text",
+   "shared_20grams": 3,
+   "longest_shared_run": 22,
+   "contaminated": false
+  },
+  {
+   "id": "C0270",
+   "family": "N1",
+   "stream": "plaintext",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0271",
+   "family": "O1",
+   "stream": "key_text",
+   "shared_20grams": 2,
+   "longest_shared_run": 21,
+   "contaminated": false
+  },
+  {
+   "id": "C0279",
+   "family": "N1",
+   "stream": "plaintext",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0284",
+   "family": "O2",
+   "stream": "key_text",
+   "shared_20grams": 2,
+   "longest_shared_run": 21,
+   "contaminated": false
+  },
+  {
+   "id": "C0288",
+   "family": "D4",
+   "stream": "plaintext",
+   "shared_20grams": 2,
+   "longest_shared_run": 21,
+   "contaminated": false
+  },
+  {
+   "id": "C0293",
+   "family": "D4",
+   "stream": "plaintext",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0298",
+   "family": "O2",
+   "stream": "key_text",
+   "shared_20grams": 3,
+   "longest_shared_run": 22,
+   "contaminated": false
+  },
+  {
+   "id": "C0299",
+   "family": "N1",
+   "stream": "plaintext",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0310",
+   "family": "O1",
+   "stream": "plaintext",
+   "shared_20grams": 5,
+   "longest_shared_run": 24,
+   "contaminated": false
+  },
+  {
+   "id": "C0328",
+   "family": "O3",
+   "stream": "plaintext",
+   "shared_20grams": 6,
+   "longest_shared_run": 24,
+   "contaminated": false
+  },
+  {
+   "id": "C0335",
+   "family": "D4",
+   "stream": "plaintext",
+   "shared_20grams": 6,
+   "longest_shared_run": 25,
+   "contaminated": false
+  },
+  {
+   "id": "C0337",
+   "family": "N3",
+   "stream": "plaintext",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0340",
+   "family": "N1",
+   "stream": "plaintext",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0342",
+   "family": "D1",
+   "stream": "plaintext",
+   "shared_20grams": 3,
+   "longest_shared_run": 22,
+   "contaminated": false
+  },
+  {
+   "id": "C0355",
+   "family": "O2",
+   "stream": "key_text",
+   "shared_20grams": 3,
+   "longest_shared_run": 22,
+   "contaminated": false
+  },
+  {
+   "id": "C0363",
+   "family": "N3",
+   "stream": "plaintext",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0365",
+   "family": "N3",
+   "stream": "plaintext",
+   "shared_20grams": 2,
+   "longest_shared_run": 21,
+   "contaminated": false
+  },
+  {
+   "id": "C0370",
+   "family": "O3",
+   "stream": "plaintext",
+   "shared_20grams": 4,
+   "longest_shared_run": 23,
+   "contaminated": false
+  },
+  {
+   "id": "C0373",
+   "family": "N1",
+   "stream": "plaintext",
+   "shared_20grams": 1,
+   "longest_shared_run": 20,
+   "contaminated": false
+  },
+  {
+   "id": "C0389",
+   "family": "D3",
+   "stream": "plaintext",
+   "shared_20grams": 4,
+   "longest_shared_run": 22,
+   "contaminated": false
+  },
+  {
+   "id": "C0439",
+   "family": "N1",
+   "stream": "plaintext",
+   "shared_20grams": 5,
+   "longest_shared_run": 24,
+   "contaminated": false
+  },
+  {
+   "id": "C0446",
+   "family": "O2",
+   "stream": "key_text",
+   "shared_20grams": 2,
+   "longest_shared_run": 21,
+   "contaminated": false
+  }
+ ]
+}

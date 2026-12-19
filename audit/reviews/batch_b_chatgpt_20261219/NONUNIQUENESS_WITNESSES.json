@@ -1,0 +1,217 @@
+{
+  "scope": "Synthetic nonuniqueness witness; no K4 input or inference",
+  "prose_1": "HE SAT BESIDE AN OLD OAK AND READ A BRIEF NOTE AS RAIN DRIPPED FROM ITS LEAVES INTO A DAMP GRASSY LANE BESIDE A SMALL POND",
+  "prose_2": "WE SAT BESIDE AN OLD OAK AND READ A BRIEF NOTE AS RAIN DRIPPED FROM ITS LEAVES INTO A DAMP GRASSY LANE BESIDE A SMALL POND",
+  "plaintext_1": "HESATBESIDEANOLDOAKANDREADABRIEFNOTEASRAINDRIPPEDFROMITSLEAVESINTOADAMPGRASSYLANEBESIDEASMALLPOND",
+  "plaintext_2": "WESATBESIDEANOLDOAKANDREADABRIEFNOTEASRAINDRIPPEDFROMITSLEAVESINTOADAMPGRASSYLANEBESIDEASMALLPOND",
+  "positions_different": 1,
+  "mechanism": "F=A, plaintext relabelling absorbed into the free plaintext alphabet",
+  "seed": 202612190103,
+  "witnesses": [
+    {
+      "L": 1,
+      "s1": -1,
+      "s2": -1,
+      "A1": "MKZCGONYPJRSTEDVIXLUBWQFHA",
+      "A2": "MKZCGONYPJRSTEDVIXLUBHQFWA",
+      "B": "IRMVWHXPFJNDECOBKQGLAZSYTU",
+      "constant": 11,
+      "primer": [
+        2
+      ],
+      "ciphertext": "WICRIHWCNPNUXIOHGPDDXQCOUTTGPDFRFIAEURKMSBQCDCZKNIWSXZJOFXUYJCNBLAPTTEVUYMRBLEAXGWWCNPNURIEARDTIQ",
+      "same_ciphertext_all_97": true,
+      "both_inverse_witnesses": true
+    },
+    {
+      "L": 1,
+      "s1": -1,
+      "s2": 1,
+      "A1": "EZULIDHNQTCMSOPKVAFXWBYGJR",
+      "A2": "EZULIDWNQTCMSOPKVAFXHBYGJR",
+      "B": "EXFSJRVBTAGZMQPNDKCOUHWLYI",
+      "constant": 12,
+      "primer": [
+        5
+      ],
+      "ciphertext": "ICEBUEBEUZKHWVWGJTPGWPCZHYETTBDULVDHHKIUIAPCBFMEBIRYPOBAHNHQFEUAGTTYECASGUKMFRYWOKBEUZKHKQVEMXQCP",
+      "same_ciphertext_all_97": true,
+      "both_inverse_witnesses": true
+    },
+    {
+      "L": 1,
+      "s1": 1,
+      "s2": -1,
+      "A1": "EMLXKDYPOQTVUZWIHNFJSBGARC",
+      "A2": "EMLXKDYPOQTVUZHIWNFJSBGARC",
+      "B": "WCRNIZPGFBEALQXOUKMHJDTSVY",
+      "constant": 19,
+      "primer": [
+        15
+      ],
+      "ciphertext": "ZNQTPIVQXBXUQEQTTFWLQGLDUCAKTEIAMEDBUUSMADGLEAHLVPYNLGXNCKUGFQXDLKFCASYFDMUHZOXQRXVQXBXUUWOVHVJRG",
+      "same_ciphertext_all_97": true,
+      "both_inverse_witnesses": true
+    },
+    {
+      "L": 1,
+      "s1": 1,
+      "s2": 1,
+      "A1": "VIOSHYRGTUQAEMDZLFBKPXJNCW",
+      "A2": "VIOSWYRGTUQAEMDZLFBKPXJNCH",
+      "B": "GSYHFDLJKOVEBAIRXTUNWCZPMQ",
+      "constant": 7,
+      "primer": [
+        22
+      ],
+      "ciphertext": "GPZCGJEZEZJFRLQEPWEERUSQFLLVDIWVCLTSFCXMNDUSIYCAJBFRZCXUGOFUNZEDBTWLLDIKWMCARYKRXEEZEZJFCPDKATHLU",
+      "same_ciphertext_all_97": true,
+      "both_inverse_witnesses": true
+    },
+    {
+      "L": 3,
+      "s1": -1,
+      "s2": -1,
+      "A1": "DTYRALSNQZPCKXHBUJIEGOMVWF",
+      "A2": "DTYRALSNQZPCKXWBUJIEGOMVHF",
+      "B": "BNSJCPMDFRYWLHOTQKEIUZAGVX",
+      "constant": 2,
+      "primer": [
+        8,
+        15,
+        19
+      ],
+      "ciphertext": "UAHYFDPZZRJMZOIZLIQJKQZSVXPRXMUBJOSSJZMUCEVDJETKEIMDDDMBPFEBQEHSZTKNJSECJOSIAKEICRSJZRJMAHUKNOSQE",
+      "same_ciphertext_all_97": true,
+      "both_inverse_witnesses": true
+    },
+    {
+      "L": 3,
+      "s1": -1,
+      "s2": 1,
+      "A1": "WRBIUEZSCAFYLKTHGODXPNQVMJ",
+      "A2": "HRBIUEZSCAFYLKTWGODXPNQVMJ",
+      "B": "PNDRJQIHYUACSLZWTGBMOKEVXF",
+      "constant": 16,
+      "primer": [
+        17,
+        9,
+        17
+      ],
+      "ciphertext": "DJAEHKOVWRBALJLMTMKXJCXIFFSVHELHXJSIXVOTOEHBYZVZBPOGDZMHHFZQTBAPUDDSXNZULNFAZCZIVVIZWRBANVTCDQCHB",
+      "same_ciphertext_all_97": true,
+      "both_inverse_witnesses": true
+    },
+    {
+      "L": 3,
+      "s1": 1,
+      "s2": -1,
+      "A1": "TCDYKXONRAGZSELPMBFQVUWJIH",
+      "A2": "TCDYKXONRAGZSELPMBFQVUHJIW",
+      "B": "WAMGDLZSUPXIVFNTKOBECJHRYQ",
+      "constant": 1,
+      "primer": [
+        12,
+        13,
+        4
+      ],
+      "ciphertext": "IWKINZLFUKMVZCZHAHGDQQWSUJRPSKRIXCPSDFHAFWCIBNUKNDHLQOJRONYSADLJTPGGDUNMEJGLJGYLWPSWUKMVIDAGQSECN",
+      "same_ciphertext_all_97": true,
+      "both_inverse_witnesses": true
+    },
+    {
+      "L": 3,
+      "s1": 1,
+      "s2": 1,
+      "A1": "CDLVJAISMQNOBYGHTEKRPZWFXU",
+      "A2": "CDLVJAISMQNOBYGWTEKRPZHFXU",
+      "B": "COZWGHKQBENSJFMDYXATRLPUVI",
+      "constant": 19,
+      "primer": [
+        25,
+        1,
+        20
+      ],
+      "ciphertext": "MAOFCJDYSSXGGLCGDCJEBJXRIFDNFGPEELKREYWWKPIAEMKYMNWHVARBOCHVOHZRYNBNEKMJRAMTSZHYJNRXSSXGOAWZWAKHM",
+      "same_ciphertext_all_97": true,
+      "both_inverse_witnesses": true
+    },
+    {
+      "L": 5,
+      "s1": -1,
+      "s2": -1,
+      "A1": "YEBQADIKLRJGSZTNWPFOHXVCMU",
+      "A2": "YEBQADIKLRJGSZTNHPFOWXVCMU",
+      "B": "TRUODYBZVJSINPKCFWEAMLGHQX",
+      "constant": 5,
+      "primer": [
+        9,
+        13,
+        3,
+        20,
+        10
+      ],
+      "ciphertext": "CNWFGJOZLNUTDBEXVNYAIZEHHIGMLLXJKOIOJDOPQNKPLVXXWZYLBMXSDBLLEIQNLICMNALFWHLUMKHDEOGCSXUTZRGGAUKNE",
+      "same_ciphertext_all_97": true,
+      "both_inverse_witnesses": true
+    },
+    {
+      "L": 5,
+      "s1": -1,
+      "s2": 1,
+      "A1": "WCIFATLDSHZBGYKMQVXOPUJNER",
+      "A2": "HCIFATLDSWZBGYKMQVXOPUJNER",
+      "B": "MTBZFKJPUCAENRHVDOSGYLXQIW",
+      "constant": 19,
+      "primer": [
+        21,
+        13,
+        9,
+        5,
+        15
+      ],
+      "ciphertext": "NVTTAOGGLOJRFBYAFNILZKICGCXPSLBYPWDGSURYVMYGLTXBESHYBIOAJAOPZOVMKIQHNCSETGMKSNGFZLTVHAJRGJXEOPVMS",
+      "same_ciphertext_all_97": true,
+      "both_inverse_witnesses": true
+    },
+    {
+      "L": 5,
+      "s1": 1,
+      "s2": -1,
+      "A1": "OUAZJCLMXBVIHKRGDPWSQENTFY",
+      "A2": "OUAZJCLMXBVIWKRGDPHSQENTFY",
+      "B": "CXZYGOJKMESHFPVBLITRADWQUN",
+      "constant": 16,
+      "primer": [
+        22,
+        17,
+        19,
+        9,
+        24
+      ],
+      "ciphertext": "MFFHDPLLNEZQROJHVWYFWJZULSZHENDFYZZLAPGDJSPLNWHDTYPNZHBDWGKYTYJSYDNDWCKYVLZTCMLRTCOKOHZQLFZXAVESC",
+      "same_ciphertext_all_97": true,
+      "both_inverse_witnesses": true
+    },
+    {
+      "L": 5,
+      "s1": 1,
+      "s2": 1,
+      "A1": "CRAOFSMKZQDIBPYWJUEGHLNXVT",
+      "A2": "CRAOFSMKZQDIBPYHJUEGWLNXVT",
+      "B": "DTCLHKRMPAXZYUFSNWJBEGVQOI",
+      "constant": 3,
+      "primer": [
+        6,
+        12,
+        2,
+        12,
+        18
+      ],
+      "ciphertext": "DHMFWAUUNYMQHWPKPTUDANRCMASNVNKAZMUUAHMHRTJKNTYKFJWBTORATTNDDLRTDOXOTPBOFMFGXIMHDLNXXKMQUESNDGYTP",
+      "same_ciphertext_all_97": true,
+      "both_inverse_witnesses": true
+    }
+  ],
+  "source_sha256": "1d1ace2c34294553cc7dea1a5c33a309f27ad880cef50b407278faf6bcebe50c"
+}

@@ -1,4 +1,4 @@
-# Plaintext progress — 5 December 2026
+# Plaintext progress — 19 December 2026
 
 This is the live, plain-language scorecard requested by Tyler: how much actual K4 plaintext recovery has been
 demonstrated, alongside the tests that make a recovery claim credible.
@@ -20,7 +20,7 @@ the saved counts; `audit/reviews/R120_R129_CHATGPT_SCOPED_AUDIT_20261202.md`).
 | Is that above a matched chance baseline? | **Inconclusive (R129).** The identical search ran on 300 new K4 shuffles. 5 of their top candidates agree with at least 5 letters, and one with 6 (mean 1.63). The chance rate is estimated at 5/300 ≈ 1.7% (95% interval 0.5–3.8%). The registered add-one p₀ = 6/301 ≈ 0.020 lies between the bars (≤ 0.01 above chance; ≥ 0.05 chance). It is not corrected for the project's many K4 tests, so it is not strong evidence. It supersedes R127's p₀ = 1/31, the floor of a 30-shuffle test | `r129/eval/EVALUATION.json`, `primary`; `r129/audit/ERRATUM_1.md` |
 | Highest agreement over all 20 frozen K4 outputs, against the same for each null | **5/24; 79 of 300 new nulls reach at least 5** (p = 0.27; R127: 7 of 30). Not unusual | `r129/eval/EVALUATION.json`, `secondary` |
 | Was the candidate's language score unusual against the identical search on shuffles? | **No.** 241 of 330 shuffles (R127 and R129) scored at least as highly (rank 242/331), and K4 is below the acceptance threshold | `r127/k4/EVALUATION.json`, `r129/eval/EVALUATION.json` |
-| Registered outcome | **NO_SIGNAL** (R127), provisional on the R105 audit; the clue agreement's confirmatory test is **INCONCLUSIVE** (R129) | `r127/RESULT.md`, `r129/RESULT.md` |
+| Registered outcome | **NO_SIGNAL** (R127), with the broader solver/pipeline audit still open; the clue agreement's confirmatory test is **INCONCLUSIVE** (R129) | `r127/RESULT.md`, `r129/RESULT.md` |
 | Earlier blind attempt | R111 (S105): candidate chosen before checking 1/24; best of its 20 outputs 5/24; no matched baseline | `r111/k4/CLUE_CHECK.json` |
 | Did R112–R126 recover new K4 plaintext? | **No.** They are synthetic studies, exact exclusions, or K4 runs stopped at their gates (R125, R126) | Their registrations and results |
 | Independently verified K4 solution | **None** | Research charter answer criteria; current audit status |
@@ -37,6 +37,29 @@ does not establish a rising trend.
 
 These figures describe synthetic ciphertexts with known test truth. They are not K4 letter counts.
 
+### 19 December independent acceptance
+
+P33 a1 passed its original frozen acceptance gates after the answers were merged before the seed reveal. Across 200 recoverable cases, the independent recount finds 174 correct confident family labels and 150 literal exact plaintexts. The registered scheduled-key alternative raises overall exact readings to 158; within correct-family identifications it is 157/174, not 158/174. All 250 negatives abstain. The original overlap check flags zero cases and independent scalar equations reproduce every retained witness.
+
+For the O3 autokey family, 33/40 are correctly identified, 23/40 recover the literal plaintext exactly, and one additional scheduled-key reading gives 24/33 registered exact within correct identifications. Exact recovery is 0/5 under the stronger Germanic mask and 0/4 under omissions. These small groups expose limitations, not exclusion of masked/error-bearing K4.
+
+P38 x2's 50 independent near-family cases produced two confidently wrong O3 readings. They match 65/97 and 68/97 synthetic letters, with convincing first 64/66-letter prefixes and broken endings. Both still re-encrypt exactly under their claimed method. This is direct evidence that a growing match count or plausible prefix is insufficient without one coherent complete text and the correct mechanism.
+
+See [the complete independent acceptance and risk review](reviews/CONTINUATION_AND_ACCEPTANCE_20261219.md). No new K4 candidate was generated; the latest actual target result and closed R127–R129 status above are unchanged. P35 has a prospective draft and synthetic-only draft implementation; independent adoption/deployment review is still required.
+
+### 19 December independent S105 validation
+
+| Test | At least 90/97 correct | At least 95/97 correct | Exactly 97/97 correct |
+|---|---:|---:|---:|
+| Unchanged original R105 replay | 42/50 | 31/50 | **17/50** |
+| Fresh reviewer-authored panel, frozen answers before reveal | 44/50 | 33/50 | **21/50** |
+
+Every non-timing original result reproduced. The new panel met all unchanged recovery/separation bars and retained valid full keys and witnesses for all 80 positive/decoy outputs. All 70 planted originals and all result rows were independently checked. Five of six fresh-panel misses nevertheless scored above every decoy, including one with only 6/97 correct letters; score alone is not a certificate.
+
+The [scoped R105 disposition](reviews/R105_SCOPED_DISPOSITION_20261219.md) independently verifies the narrow conditional GO, with B, lag and signs supplied and F = A. It clears only the specific prerequisite for separately registered synthetic R106 development. It does not close broader batch B/R114/S123 review, promote dependent K4 results, or recover a new K4 letter.
+
+### Earlier conditional solver evidence
+
 | R114 task | At least 90/97 correct | At least 95/97 correct | Exactly 97/97 correct |
 |---|---:|---:|---:|
 | Carter panel, true setting supplied | 167/200 | 133/200 | **90/200 (45%)** |
@@ -45,7 +68,7 @@ These figures describe synthetic ciphertexts with known test truth. They are not
 
 These are useful measured capabilities, with source/freshness, sample-size, witness and model-provenance
 qualifications in the [28 November review](reviews/R115_R119_CHATGPT_REVIEW_20261128.md).
-R114 does not independently verify R105's original GO. R106 remains blocked on that substantive review.
+R114 alone did not independently verify R105's original GO. The separate 19 December audit above now verifies the narrow conditional GO; R114's remaining scope and witness limitations are preserved.
 
 R118 found that one strong respelling substantially hurts both tested solvers. For S105, >=90 recovery changes
 from 33/40 to 4/40 and exact recovery from 16/40 to 0/40. One registered telegram-style transformation showed

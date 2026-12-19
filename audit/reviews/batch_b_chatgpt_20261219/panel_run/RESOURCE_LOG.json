@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETE",
+  "reason": null,
+  "exit_code": 0,
+  "wall_seconds": 574.537,
+  "max_rss_mb": 357.6,
+  "aggregate_peak_rss_mb": 357.6,
+  "per_process_peak_rss_mb": 357.3,
+  "cpu_seconds": 573.882,
+  "samples": 2293,
+  "sample_interval_s": 0.25,
+  "budget": {
+    "max_wall_seconds": 1800,
+    "max_ram_mb": 2048,
+    "max_cpu_seconds": 1800
+  },
+  "semantics": "aggregate over the job's process group: sampled resident memory and CPU time; per-process RLIMIT_AS = max_ram_mb; wall clock of the whole job",
+  "wrapper": "audit/run_bounded_agg.py",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "/workspace/scratch/4194bdfcd7f4/r105_independent_runtime_20261219/run_panel.py",
+    "--runtime",
+    "/workspace/scratch/4194bdfcd7f4/r105_independent_runtime_20261219",
+    "--inputs",
+    "/workspace/scratch/4194bdfcd7f4/r105_independent_runtime_20261219/inputs.json",
+    "--inputs-sha256",
+    "7b289a1e52f54d765c596c74323a985f3b1534013b8268c55b0f7bf304347921",
+    "--out",
+    "/workspace/scratch/4194bdfcd7f4/kryptos-continuation-20261219/audit/reviews/batch_b_chatgpt_20261219/panel_run"
+  ]
+}

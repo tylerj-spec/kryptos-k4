@@ -1,5 +1,21 @@
 # Rolling work queue
 
+## 19 Dec independent acceptance and scoped R105 verification
+
+**Current coordination:** `audit/reviews/CONTINUATION_AND_ACCEPTANCE_20261219.md` and `CURRENT_STATUS.md` supersede the pending-build/execution states below. Original protocols and frozen results remain unchanged.
+
+- **P33 a1 completed:** answer freeze #174 merged before reveal #177; original gates pass. O3 33/40 identified, 23 literal exact texts plus one registered scheduled-key reading; 24/33 registered exact among correctly identified O3. Original overlap test: zero flagged cases, longest shared run 38 below the predeclared 40 threshold. All 175 retained a1 witnesses independently valid.
+- **P38 x2 completed:** exact committed truth revealed in #177; 2/50 confident false O3 labels, 0 equivalent readings, 48 abstentions. Both false readings have correct opening blocks and broken endings under reset feedback. Independent risk review requires the existing whole-97-letter/no-repair standard; no retrospective numeric P38 gate is introduced.
+- **S105 audit executions COMPLETE:** the original replay reproduces every non-timing field (42/50 at >= 90, 17/50 exact). The fresh 80-case panel (#176 registration, #179 answer freeze, #180 separate reveal) passes all original bars: 44/50 at >= 90, 21/50 exact, all 80 complete witnesses. Five of six misses still exceed every decoy score. Both bounded workspace processes have finished; do not launch duplicates.
+- **R106 specific synthetic prerequisite now met:** `audit/reviews/R105_SCOPED_DISPOSITION_20261219.md` applies the decision fixed before panel reveal. The original replay, fresh-panel pass, complete witnesses and mathematical review independently verify the narrow R105 GO. R106 still needs a separate bounded synthetic work order and its own gates. This does not close all batch B/R114/S123 work or authorize dependent K4 search.
+- **Claude's next concrete work:** review/adopt `audit/p35/DRAFT_PREREGISTRATION_20261219.md` and ChatGPT's draft implementation under `audit/p35/draft_implementation/`, preserving v2 and its exploratory scope. It requires actual source/image/QA pins, engineering checks and independent implementation review before target input. Standing D-8 supplies owner authority after validity gates. The draft is not a run authorization by itself.
+- **Source track:** P39-A/B improve operation/error-channel evidence; no new sourced K4 construction emerged. Preserve mirror-source provenance qualifications and the additive K2 error-channel correction.
+- **K5 rechecked 19 Dec:** all three approved official sources fetched through the restricted intake filter; no authenticated ciphertext or release link found. See `audit/reviews/k5_intake_20261219/INTAKE_20261219.md`; R133 still waits for a real provenance addendum.
+- **Concrete R106 preparation:** `audit/reviews/R106_SYNTHETIC_WORK_ORDER_DRAFT_20261219.md` proposes measured feasibility, bounded development and fresh concealed validation. Numeric proposals are drafts, not retroactive registrations.
+- **Hourly follow-through enabled:** see `audit/CONTINUATION_RUNBOOK_20261219.md` and the dated monitor receipt. It checks actual state, avoids duplicate completed/active jobs and advances only work whose validity gates are met.
+
+No new K4 experiment or plaintext candidate was produced in this continuation; existing registered CI replays historical frozen evidence. The R127–R129 lead remains closed. Reports and live planning must distinguish literal exact recovery, the registered scheduled-key alternative, family identification, mechanical witnesses and actual K4 results.
+
 ## 16 Dec independent ChatGPT execution update (no K4 input)
 
 P33 a1 build is merged (#172; 450/450 builder audit, 40 independently selected books); P38 x2 build is merged (#171; 50 challenges). The initial Ubuntu 26.04 solver execution stopped at the required model hash check; an older Ubuntu 22.04 environment reproduced the exact R59 binary digest. Frozen x2 and a1 execution jobs have been launched: [x2 run](https://github.com/tylerj-spec/kryptos-k4/actions/runs/49953652268), [a1 run](https://github.com/tylerj-spec/kryptos-k4/actions/runs/49953811553). Check their actual status and do not duplicate while active. Answers/log must merge before separate independent truth/seed reveal. The owner does not need to create a1 manually. No K4 test authorized by these launches; unchanged preregistered gates and independent P35 review still required. P39-A historical source recovered: CP uses distinct normal and mixed alphabet roles, independently reproduced 36/36 witness; no new distinct mathematical construction yet. See `audit/reviews/CHATGPT_CONSTRUCTION_EXECUTION_20261216.md` for custody, execution provenance and the source card. This update supersedes the earlier pending-builder/source status below, not the frozen protocols.
@@ -52,7 +68,7 @@ P33 a1 build is merged (#172; 450/450 builder audit, 40 independently selected b
 | **P34:** Discriminating statistical predictions | Ciphertext-only design; no K4 until frozen | Controlled family comparison, multiplicity adjustment, independent review | P31–P33 |
 | **P35:** One blind K4 test | CONDITIONAL only | Frozen preselected candidate + complete 97-position method/key witness; separate 24-letter check | Passed P33/P34 and substantive audit |
 | **P36:** Independent fallback | Maintain, low active spend | K5 release provenance and registered shared-key test; sealed method verifier | Official data availability |
-| **Audit B/C4–C7** | Independent critical path | Re-derive R102–R105; audit S123 and one exact exclusion kernel | R106 and dependent K4 searches remain blocked |
+| **Audit B/C4–C7** | Independent critical path | R105 narrow GO verified 19 Dec; broader source/claim closeouts, S123 and an exact exclusion kernel remain | R106 synthetic entry gate cleared narrowly; dependent K4 searches remain blocked |
 
 **Interpretation:** R133's synthetic shared-key test is **conditional**, not evidence K5 shares K4's keystream. P27 reports K5 unreleased on official pages as of 6 Dec 2026. R135 (L223) is merged and is another exact *scoped* running-key exclusion, not a plaintext recovery. Existing ledger entries and study results are unchanged by this strategy note.
 
@@ -75,7 +91,7 @@ kept in git history.
 | Batch | Rounds | Auditor | Status |
 |---|---|---|---|
 | A | R98, R99, R100, R101 (L187–L190) | ChatGPT | **assigned 25 Nov 2026; in progress** |
-| B | R102, R103, R104, R105 (L191–L194) | ChatGPT | **ready for audit (26 Nov 2026)**; R106 waits on it |
+| B | R102, R103, R104, R105 (L191–L194) | ChatGPT | **PARTIAL, 19 Dec:** narrow R105 GO independently verified, clearing the specific R106 synthetic prerequisite; no blanket batch closeout |
 | C1 | R107–R111 (L195–L199) | ChatGPT | **ready for substantive audit**, after batch B; partial reviews do not close the group |
 | C2 | R112–R115 (L200–L203) | ChatGPT | **ready for substantive audit**; checker equations, validation and scorer scope |
 | C3 | R116–R119 (L204–L207) | ChatGPT | **ready for substantive audit**; retain B/C2 code and result dependencies |
@@ -85,7 +101,7 @@ kept in git history.
 
 **5 Dec decisions (Tyler, after the ChatGPT scoped audit of R120–R129, `audit/reviews/R120_R129_CHATGPT_SCOPED_AUDIT_20261202.md`; recorded in `audit/reviews/R120_R129_AUDIT_CLOSEOUT_20261205.md`):**
 1. **The R127–R129 plaintext lead is closed.** No further shuffles or re-analysis of R127's 5/24.
-2. **Next priority: the foundational R102–R105 audit (batch B) and a full review of the S123 recovery pipeline (C4–C6).** These are for an independent auditor. R106 stays blocked.
+2. **Next priority: the foundational R102–R105 audit (batch B) and a full review of the S123 recovery pipeline (C4–C6).** These are for an independent auditor. The 19 Dec scoped disposition clears only R106's synthetic entry prerequisite; broader dependent K4 use stays blocked.
 3. **No dependent K4 searches.** No K4 search may depend on S105, S123 or any other unverified solver claim until that review is done (stop condition 5). Independent, newly justified construction research may continue.
 4. **Complete witnesses.** Every retained solver output keeps its full key material (Procedure Amendment 1, `audit/reviews/PROCEDURE_AMENDMENT_1_WITNESSES_20261205.md`). R124, R127 and R129 kept plaintexts and scores but not keys (R129 Erratum 1).
 
@@ -105,14 +121,14 @@ of R105 and R108–R111. It corrects claim scope and identifies audit priorities
 verify R105's GO for R106. Priorities: shared equation builders/DFS-only decisions, independent-text solver
 validation and complete witnesses, and reconciliation of lag 21 with R71.
 
-## Current batch: `audit/reviews/BATCH_WORK_ORDER_R102_R107.md`
+## Original batch and current dependency dispositions: `audit/reviews/BATCH_WORK_ORDER_R102_R107.md`
 | Item | Depends on | Dependency verified? | Status |
 |---|---|---|---|
 | R102 S3b algebra | — | — | **done: VERIFIED (L191).** C5 refuted the 'no exact crib check' claim |
 | R103 S3b identifiability | R102's code (re-verified in R103's own gate) | not needed | **done: IDENTIFIABLE (L192)** |
 | R104 feedback-chain decomposition and architecture | — | — | **done (L193).** R105 entry gate met for B known, F = A (19/24); the A-known mode is closed (0/24) |
-| R105 conditional synthetic solver | R103 IDENTIFIABLE and R104's feasibility gate | entry met (R103, R104); both unaudited, batch B | **done: GO (L194)** for B known, F = A: 42/50 plants |
-| R106 joint synthetic solver | R105 GO | **must be independently verified**; not yet (batch B) | **blocked until ChatGPT verifies R105** |
+| R105 conditional synthetic solver | R103 operational false-consistency result and R104's feasibility gate | Narrow conditional GO independently verified, 19 Dec; broader batch partial | **VERIFIED within scope (L194):** original 42/50 at >= 90 reproduced; fresh 44/50 at >= 90 and 21 exact; full witnesses |
+| R106 joint synthetic solver | R105 GO | **Specific prerequisite met, 19 Dec**; see R105_SCOPED_DISPOSITION_20261219.md | **READY FOR A SEPARATE BOUNDED SYNTHETIC WORK ORDER**, F = A; new source/gates/review required, no K4 |
 | R107 structured-key Slidefair feasibility | — | — | **done (L195): TESTABLE at p 1–8, 10, 11** by the exact check X107; WEAK at 9, 12, 16, 24, 36 and any key |
 
 ## Proposals P1–P4: done (Tyler, 27 Nov 2026: "Do the 4 proposals then we'll do the audit")
