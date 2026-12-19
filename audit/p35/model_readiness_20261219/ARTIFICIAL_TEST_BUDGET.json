@@ -1,0 +1,12 @@
+{
+  "schema": "p35-model-readiness-artificial-qa-v1",
+  "scope": "PUBLIC_ARTIFICIAL_FIXTURES_ONLY",
+  "resource_budget": {
+    "max_wall_seconds": 60,
+    "max_cpu_seconds": 60,
+    "max_ram_mb": 512
+  },
+  "real_model_build_or_read_permitted": false,
+  "network_or_remote_mutation_permitted": false,
+  "target_input_permitted": false
+}

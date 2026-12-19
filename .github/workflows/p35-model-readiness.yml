@@ -1,0 +1,189 @@
+name: P35 before-target main model readiness
+
+# Only reviewed source/budget changes can trigger the one main pair. Evidence
+# and documentation commits cannot rerun it. Live first-run/attempt checks also
+# refuse later main invocations, and no workflow-dispatch event is exposed.
+on:
+  pull_request:
+    paths:
+      - 'audit/p35/model_readiness_20261219/**'
+      - '.github/workflows/p35-model-readiness.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'audit/p35/model_readiness_20261219/model_readiness.py'
+      - 'audit/p35/model_readiness_20261219/test_model_readiness.py'
+      - 'audit/p35/model_readiness_20261219/SOURCE_MANIFEST.json'
+      - 'audit/p35/model_readiness_20261219/PRODUCER_BUDGET.json'
+      - 'audit/p35/model_readiness_20261219/RESTORER_BUDGET.json'
+      - 'audit/p35/model_readiness_20261219/ARTIFICIAL_TEST_BUDGET.json'
+      - '.github/workflows/p35-model-readiness.yml'
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: p35-model-readiness-${{ github.event_name }}-${{ github.event.pull_request.number || 'main' }}
+  cancel-in-progress: false
+
+env:
+  OMP_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  GOMAXPROCS: '1'
+
+jobs:
+  artificial-source-tests:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11.18'
+      - name: Check committed source freeze and artificial cases only
+        run: |
+          python3 -B -I audit/p35/model_readiness_20261219/model_readiness.py check-source
+          python3 -B -I audit/run_bounded_agg.py \
+            --manifest audit/p35/model_readiness_20261219/ARTIFICIAL_TEST_BUDGET.json \
+            --log "$RUNNER_TEMP/P35_MODEL_READINESS_QA.json" -- \
+            python3 -B -I audit/p35/model_readiness_20261219/test_model_readiness.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: p35-model-readiness-artificial-qa-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/P35_MODEL_READINESS_QA.json
+          if-no-files-found: error
+          retention-days: 90
+
+  producer:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    name: Produce exact P35 model
+    runs-on: ubuntu-22.04
+    timeout-minutes: 100
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    outputs:
+      model_artifact_id: ${{ steps.model_artifact.outputs.artifact-id }}
+      model_artifact_digest: ${{ steps.model_artifact.outputs.artifact-digest }}
+      proof_artifact_id: ${{ steps.proof_artifact.outputs.artifact-id }}
+      proof_artifact_digest: ${{ steps.proof_artifact.outputs.artifact-digest }}
+      producer_receipt_sha: ${{ steps.finalize.outputs.receipt_sha256 }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11.18'
+      - name: Admit only the first before-target main producer
+        id: admission
+        run: python3 -B -I audit/p35/model_readiness_20261219/model_readiness.py admit --role producer
+      - name: One bounded exact-model preparation
+        timeout-minutes: 62
+        run: |
+          python3 -B -I "$GITHUB_WORKSPACE/audit/run_bounded_agg.py" \
+            --manifest "$GITHUB_WORKSPACE/audit/p35/model_readiness_20261219/PRODUCER_BUDGET.json" \
+            --log "$RUNNER_TEMP/p35-model-readiness-producer/RESOURCES.json" -- \
+            python3 -B -I "$GITHUB_WORKSPACE/audit/p35/model_readiness_20261219/model_readiness.py" produce
+      - name: Freeze original bounded producer result
+        id: finalize
+        if: always() && steps.admission.outcome == 'success'
+        run: python3 -B -I audit/p35/model_readiness_20261219/model_readiness.py finalize --role producer
+      - name: Preserve the exact binary once for later restoration without rebuilding
+        id: model_artifact
+        timeout-minutes: 20
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: p35-exact-model-${{ github.run_id }}-attempt-1
+          path: ${{ runner.temp }}/p35-model/lm6.bin
+          compression-level: 0
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90
+      - name: Save the new exact default-branch cache
+        timeout-minutes: 10
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: ${{ runner.temp }}/p35-model/lm6.bin
+          key: p35-lm6-b1a2a3c777dafd6eadc277ee50eb988858253a7843fedfc6903700c61a92a85a-v1
+      - name: Bind actual cache entry and binary artifact identity
+        env:
+          MODEL_ARTIFACT_ID: ${{ steps.model_artifact.outputs.artifact-id }}
+          MODEL_ARTIFACT_DIGEST: ${{ steps.model_artifact.outputs.artifact-digest }}
+        run: |
+          python3 -B -I audit/p35/model_readiness_20261219/model_readiness.py producer-storage \
+            --artifact-id "$MODEL_ARTIFACT_ID" --artifact-digest "$MODEL_ARTIFACT_DIGEST"
+      - name: Retain only small producer evidence, including failures
+        id: proof_artifact
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: p35-model-producer-evidence-${{ github.run_id }}-attempt-1
+          path: ${{ runner.temp }}/p35-model-readiness-producer/*.json
+          if-no-files-found: error
+          retention-days: 90
+
+  restorer:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    name: Restore exact P35 model on fresh host
+    needs: producer
+    runs-on: ubuntu-22.04
+    timeout-minutes: 35
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11.18'
+      - name: Record fresh-host model absence before restore
+        id: admission
+        run: python3 -B -I audit/p35/model_readiness_20261219/model_readiness.py admit --role restorer
+      - name: Restore only the exact main-branch key and path
+        id: model_cache
+        timeout-minutes: 10
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: ${{ runner.temp }}/p35-model/lm6.bin
+          key: p35-lm6-b1a2a3c777dafd6eadc277ee50eb988858253a7843fedfc6903700c61a92a85a-v1
+          fail-on-cache-miss: true
+      - name: Bounded exact cache and preserved-artifact proof
+        timeout-minutes: 12
+        env:
+          P35_CACHE_HIT: ${{ steps.model_cache.outputs.cache-hit }}
+          P35_CACHE_PRIMARY_KEY: ${{ steps.model_cache.outputs.cache-primary-key }}
+          P35_CACHE_MATCHED_KEY: ${{ steps.model_cache.outputs.cache-matched-key }}
+          MODEL_ARTIFACT_ID: ${{ needs.producer.outputs.model_artifact_id }}
+          MODEL_ARTIFACT_DIGEST: ${{ needs.producer.outputs.model_artifact_digest }}
+          PROOF_ARTIFACT_ID: ${{ needs.producer.outputs.proof_artifact_id }}
+          PROOF_ARTIFACT_DIGEST: ${{ needs.producer.outputs.proof_artifact_digest }}
+          PRODUCER_RECEIPT_SHA: ${{ needs.producer.outputs.producer_receipt_sha }}
+        run: |
+          python3 -B -I "$GITHUB_WORKSPACE/audit/run_bounded_agg.py" \
+            --manifest "$GITHUB_WORKSPACE/audit/p35/model_readiness_20261219/RESTORER_BUDGET.json" \
+            --log "$RUNNER_TEMP/p35-model-readiness-restorer/RESOURCES.json" -- \
+            python3 -B -I "$GITHUB_WORKSPACE/audit/p35/model_readiness_20261219/model_readiness.py" restore \
+            --model-artifact-id "$MODEL_ARTIFACT_ID" --model-artifact-digest "$MODEL_ARTIFACT_DIGEST" \
+            --proof-artifact-id "$PROOF_ARTIFACT_ID" --proof-artifact-digest "$PROOF_ARTIFACT_DIGEST" \
+            --producer-receipt-sha "$PRODUCER_RECEIPT_SHA"
+      - name: Freeze original restorer resources and result
+        if: always() && steps.admission.outcome == 'success'
+        run: python3 -B -I audit/p35/model_readiness_20261219/model_readiness.py finalize --role restorer
+      - name: Retain only small final proof and failure evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: p35-model-readiness-evidence-${{ github.run_id }}-attempt-1
+          path: ${{ runner.temp }}/p35-model-readiness-restorer/*.json
+          if-no-files-found: error
+          retention-days: 90
