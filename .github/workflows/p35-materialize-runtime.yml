@@ -7,6 +7,7 @@ on:
     branches: ['chatgpt/p35-runtime-materialize-*']
     paths:
       - 'audit/p35/launcher/materialize_runtime.py'
+      - 'audit/p35/launcher/MATERIALIZE_ENGINEERING_MANIFEST.json'
       - '.github/workflows/p35-materialize-runtime.yml'
 
 permissions:

@@ -8,7 +8,9 @@ on success or failure once a fresh writable output exists. Existing outputs
 are refused; a recorded failure raises MaterializationError. It never runs
 the solver, controls, input preparation, or evaluation. The CLI additionally
 runs the existing dummy-model fault probes on that exact image under their
-unchanged 90 wall / 60 CPU / 1024 MiB host-process-group budget.
+source-corrected 90 wall / 60 CPU / 2048 MiB host-process-group budget.
+The original 1024-MiB host attempt failed before its first fault control; its
+receipt remains preserved. Inner container fault limits are unchanged.
 
 Archives remain in scratch, outside the small evidence directory. The Actions
 job provides the global 15-minute deadline. Docker daemon transfer/load usage
@@ -57,8 +59,9 @@ DEPENDENCIES = {
     "audit/p35/launcher/REVIEW_ENGINEERING_MANIFEST.json": "481366fd21b629d43d9f04aa44060ce7116bd37abc2bf47f342555e6856ebcef",
     "audit/run_bounded_agg.py": "95f08289573427e1927336854eaac664931bcf5aeadd518d0bbd2e171cf5b2e7",
 }
-SOURCE_FILES = ("audit/p35/launcher/materialize_runtime.py", WORKFLOW, *DEPENDENCIES)
-PROBE_BUDGET = {"max_wall_seconds": 90, "max_cpu_seconds": 60, "max_ram_mb": 1024}
+SOURCE_FILES = ("audit/p35/launcher/materialize_runtime.py", WORKFLOW,
+                "audit/p35/launcher/MATERIALIZE_ENGINEERING_MANIFEST.json", *DEPENDENCIES)
+PROBE_BUDGET = {"max_wall_seconds": 90, "max_cpu_seconds": 60, "max_ram_mb": 2048}
 FAULTS = {
     "wall": ("wall-clock budget exceeded", {"max_wall_seconds": 1, "max_cpu_seconds": 8, "max_ram_mb": 256}, 2),
     "cpu": ("aggregate CPU budget exceeded", {"max_wall_seconds": 15, "max_cpu_seconds": 1, "max_ram_mb": 256}, 2),
@@ -259,6 +262,7 @@ def materialize(*, out: Path, scratch: Path) -> dict:
                       receipt=receipt, label="inner_archive_before_load")
         # Strip API credentials from all Docker and later probe environments.
         env = {key: value for key, value in os.environ.items() if key not in {"GH_TOKEN", "GITHUB_TOKEN"}}
+        env["GOMAXPROCS"] = "1"
         _, version_raw = command(["docker", "version", "--format", "{{json .Server}}"], out=out,
                                  log=receipt["commands"], name="docker_server", env=env)
         version = json.loads(version_raw)
@@ -295,7 +299,7 @@ def check_controls(out, expected_command):
     require(resource["status"] == "COMPLETE" and resource["reason"] is None and resource["exit_code"] == 0
             and resource["budget"] == PROBE_BUDGET and resource["command"] == expected_command
             and type(resource["samples"]) is int and resource["samples"] > 0, "control wrapper did not complete")
-    for key, cap in (("wall_seconds", 90), ("cpu_seconds", 60), ("aggregate_peak_rss_mb", 1024)):
+    for key, cap in (("wall_seconds", 90), ("cpu_seconds", 60), ("aggregate_peak_rss_mb", 2048)):
         value = resource[key]
         require(type(value) in {int, float} and math.isfinite(value) and 0 <= value <= cap,
                 "control resource value differs: " + key)
@@ -333,7 +337,7 @@ def main():
     args = parser.parse_args()
     out, scratch = fresh_paths(args.out, args.scratch)
     out.mkdir(parents=True, mode=0o700, exist_ok=False)
-    receipt = {"schema": "p35-materialized-runtime-controls-v1", "status": "INCOMPLETE",
+    receipt = {"schema": "p35-materialized-runtime-controls-v2", "prior_failed_run_id": 50518462616, "status": "INCOMPLETE",
                "scope": "FIXED_RUNTIME_MATERIALIZATION_AND_DUMMY_CONTROLS", **dict(PINNED_RUNTIME),
                "independence": "SAME_MODEL_SEPARATE_CODE_PATH_ENGINEERING",
                "solver_executed": False, "target_executed": False, "real_model_used": False,
@@ -343,6 +347,8 @@ def main():
     write_new(out / "STARTED.json", receipt)
     loaded = False
     env = {key: value for key, value in os.environ.items() if key not in {"GH_TOKEN", "GITHUB_TOKEN"}}
+    env["GOMAXPROCS"] = "1"
+    receipt["host_docker_runtime_environment"] = {"GOMAXPROCS": "1"}
     try:
         context = {key: os.environ.get(key) for key in
                    ("GITHUB_REPOSITORY", "GITHUB_SHA", "GITHUB_RUN_ID", "GITHUB_RUN_ATTEMPT", "GITHUB_REF",
@@ -358,8 +364,8 @@ def main():
         loaded = True
         require(loaded_receipt["source_commit"] == context["GITHUB_SHA"], "checkout differs from Actions source")
         receipt.update({key: loaded_receipt[key] for key in ("source_commit", "source_sha256")})
-        manifest = HERE / "REVIEW_ENGINEERING_MANIFEST.json"
-        require(read_json(manifest)["resource_budget"] == PROBE_BUDGET, "existing probe budget changed")
+        manifest = HERE / "MATERIALIZE_ENGINEERING_MANIFEST.json"
+        require(read_json(manifest)["resource_budget"] == PROBE_BUDGET, "registered materializer-v2 host budget changed")
         probe = [sys.executable, "-B", "-I", str(HERE / "docker_fault_probes.py"),
                  "--image", PINNED_RUNTIME["image_id"], "--out", str(out / "controls")]
         bounded = [sys.executable, "-B", "-I", str(ROOT / "audit/run_bounded_agg.py"),
