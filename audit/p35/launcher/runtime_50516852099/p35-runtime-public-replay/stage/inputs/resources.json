@@ -1,0 +1,15 @@
+{
+  "fixture_id": "C0051",
+  "fresh_power_claimed": false,
+  "n_inputs": 1,
+  "reported_cpu_seconds_per_case_cap": 300,
+  "resource_budget": {
+    "max_cpu_seconds": 600,
+    "max_ram_mb": 12288,
+    "max_wall_seconds": 600
+  },
+  "retries": 0,
+  "scope": "PUBLIC_SINGLE_FIXTURE_PACKAGING_REPLAY",
+  "target_executed": false,
+  "worker_count": 4
+}

@@ -1,0 +1,133 @@
+{
+  "archive": "runtime_image.tar.gz",
+  "archive_bytes": 72316086,
+  "archive_sha256": "62e6d9a18fc5bee1216018dbd88c6d1a78df730092fd0b15f0d13e42f1a6c06b",
+  "base": "python@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254",
+  "build_context_receipt_sha256": "96fe864801fa7a1d75ef93c33b22c35a25a2cbafd3eeeaef6a47042d4a93ebfe",
+  "commands": [
+    {
+      "argv": [
+        "docker",
+        "pull",
+        "python@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "docker.io/library/python@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254: Pulling from library/python\n4f533ded4139: Pulling fs layer\nc018e305cfbc: Pulling fs layer\nf4644834a552: Pulling fs layer\n0741e9ab4be0: Pulling fs layer\n0741e9ab4be0: Waiting\nc018e305cfbc: Verifying Checksum\nc018e305cfbc: Download complete\nf4644834a552: Verifying Checksum\nf4644834a552: Download complete\n4f533ded4139: Verifying Checksum\n4f533ded4139: Download complete\n0741e9ab4be0: Download complete\n4f533ded4139: Pull complete\nc018e305cfbc: Pull complete\nf4644834a552: Pull complete\n0741e9ab4be0: Pull complete\nDigest: sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254\nStatus: Downloaded newer image for python@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254\ndocker.io/library/python@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "python@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "[\n    {\n        \"Id\": \"sha256:e484a11851bc58292c6755ef9eb188c1a21601083ad015b13b279105ff4c7d65\",\n        \"RepoTags\": [],\n        \"RepoDigests\": [\n            \"python@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254\"\n        ],\n        \"Parent\": \"\",\n        \"Comment\": \"buildkit.dockerfile.v0\",\n        \"Created\": \"2026-12-19T03:10:00.201379903Z\",\n        \"DockerVersion\": \"\",\n        \"Author\": \"\",\n        \"Config\": {\n            \"Hostname\": \"\",\n            \"Domainname\": \"\",\n            \"User\": \"\",\n            \"AttachStdin\": false,\n            \"AttachStdout\": false,\n            \"AttachStderr\": false,\n            \"Tty\": false,\n            \"OpenStdin\": false,\n            \"StdinOnce\": false,\n            \"Env\": [\n                \"PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin\",\n                \"LANG=C.UTF-8\",\n                \"GPG_KEY=A035C8C19219BA821ECEA86B64E628F8D684696D\",\n                \"PYTHON_VERSION=3.11.18\",\n                \"PYTHON_SHA256=9120e0a653868f6e3698d36cdd99e5a58903ec9469e448f21d98f7b16d8fa290\"\n            ],\n            \"Cmd\": [\n                \"python3\"\n            ],\n            \"Image\": \"\",\n            \"Volumes\": null,\n            \"WorkingDir\": \"\",\n            \"Entrypoint\": null,\n            \"OnBuild\": null,\n            \"Labels\": null\n        },\n        \"Architecture\": \"amd64\",\n        \"Os\": \"linux\",\n        \"Size\": 129335704,\n        \"GraphDriver\": {\n            \"Data\": {\n                \"LowerDir\": \"/var/lib/docker/overlay2/83b42bc8a4e7ae3dee1d783ff9c6cdf476176bf1f8c4533189a30867631b2829/diff:/var/lib/docker/overlay2/705db5806b5164106093fff3d7a9a9a32a4baf214679017224bb58ca171a9ce5/diff:/var/lib/docker/overlay2/c8248ad2b50ae95e6d1fc822f4907d7700bde84a06d01b490533b195cddf51e2/diff\",\n                \"MergedDir\": \"/var/lib/docker/overlay2/6b6eac1b9964ae737a1e5575579a028dd010a29a7b4b6f1f17f40a92fe1520e7/merged\",\n                \"UpperDir\": \"/var/lib/docker/overlay2/6b6eac1b9964ae737a1e5575579a028dd010a29a7b4b6f1f17f40a92fe1520e7/diff\",\n                \"WorkDir\": \"/var/lib/docker/overlay2/6b6eac1b9964ae737a1e5575579a028dd010a29a7b4b6f1f17f40a92fe1520e7/work\"\n            },\n            \"Name\": \"overlay2\"\n        },\n        \"RootFS\": {\n            \"Type\": \"layers\",\n            \"Layers\": [\n                \"sha256:ec942b7e34ffedd8bc90eaa194d0b91defc1448e9ba4e797e025c7fcb0bbc7c2\",\n                \"sha256:22984515bfb747d37271977881c453945a4cd4bb2058422d5d07aa5f62520e2b\",\n                \"sha256:75395b4cc77dd879c89d781b22cecfb2870c3c6f5a91bcd7bb340f598c55fd30\",\n                \"sha256:108a555d30ec9ce0dfc9159a6f616e694953b5c7f122427d2adeb9ec8e399733\"\n            ]\n        },\n        \"Metadata\": {\n            \"LastTagTime\": \"0001-01-01T00:00:00Z\"\n        }\n    }\n]\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "build",
+        "--pull=false",
+        "-t",
+        "p35-runtime:retained-public-replay",
+        "/home/runner/work/_temp/p35-preserved-runtime/image_context"
+      ],
+      "exit_code": 0,
+      "stderr": "#0 building with \"default\" instance using docker driver\n\n#1 [internal] load build definition from Dockerfile\n#1 transferring dockerfile: 677B done\n#1 DONE 0.0s\n\n#2 [internal] load metadata for docker.io/library/python@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254\n#2 DONE 0.0s\n\n#3 [internal] load .dockerignore\n#3 transferring context: 2B done\n#3 DONE 0.0s\n\n#4 [internal] load build context\n#4 transferring context: 135B done\n#4 DONE 0.0s\n\n#5 [1/3] FROM docker.io/library/python@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254\n#5 DONE 0.0s\n\n#6 [2/3] COPY requirements.txt /tmp/requirements.txt\n#6 DONE 0.0s\n\n#7 [3/3] RUN pip install --no-cache-dir --require-hashes -r /tmp/requirements.txt && rm /tmp/requirements.txt     && python3 -c \"import numpy, sys; print(sys.version.split()[0], numpy.__version__)\"\n#7 1.809 Collecting numpy==2.2.6 (from -r /tmp/requirements.txt (line 1))\n#7 1.858   Downloading numpy-2.2.6-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.8 MB)\n#7 1.994      \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501 16.8/16.8 MB 161.6 MB/s eta 0:00:00\n#7 2.071 Installing collected packages: numpy\n#7 3.846 Successfully installed numpy-2.2.6\n#7 3.847 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv\n#7 3.945 \n#7 3.945 [notice] A new release of pip is available: 24.0 -> 26.3.1\n#7 3.945 [notice] To update, run: pip install --upgrade pip\n#7 4.159 3.11.18 2.2.6\n#7 DONE 4.3s\n\n#8 exporting to image\n#8 exporting layers\n#8 exporting layers 0.7s done\n#8 writing image sha256:dd9f369d31ca23a87091d1132c951b675a747a81fd5c6096ce730cf2daa486ac done\n#8 naming to docker.io/library/p35-runtime:retained-public-replay done\n#8 DONE 0.7s\n",
+      "stdout": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "p35-runtime:retained-public-replay"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "[\n    {\n        \"Id\": \"sha256:dd9f369d31ca23a87091d1132c951b675a747a81fd5c6096ce730cf2daa486ac\",\n        \"RepoTags\": [\n            \"p35-runtime:retained-public-replay\"\n        ],\n        \"RepoDigests\": [],\n        \"Parent\": \"\",\n        \"Comment\": \"buildkit.dockerfile.v0\",\n        \"Created\": \"2026-12-19T17:23:49.90742851Z\",\n        \"DockerVersion\": \"\",\n        \"Author\": \"\",\n        \"Config\": {\n            \"Hostname\": \"\",\n            \"Domainname\": \"\",\n            \"User\": \"\",\n            \"AttachStdin\": false,\n            \"AttachStdout\": false,\n            \"AttachStderr\": false,\n            \"Tty\": false,\n            \"OpenStdin\": false,\n            \"StdinOnce\": false,\n            \"Env\": [\n                \"PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin\",\n                \"LANG=C.UTF-8\",\n                \"GPG_KEY=A035C8C19219BA821ECEA86B64E628F8D684696D\",\n                \"PYTHON_VERSION=3.11.18\",\n                \"PYTHON_SHA256=9120e0a653868f6e3698d36cdd99e5a58903ec9469e448f21d98f7b16d8fa290\",\n                \"PYTHONDONTWRITEBYTECODE=1\",\n                \"OMP_NUM_THREADS=1\",\n                \"OPENBLAS_NUM_THREADS=1\",\n                \"MKL_NUM_THREADS=1\"\n            ],\n            \"Cmd\": [\n                \"python3\"\n            ],\n            \"Image\": \"\",\n            \"Volumes\": null,\n            \"WorkingDir\": \"\",\n            \"Entrypoint\": null,\n            \"OnBuild\": null,\n            \"Labels\": null\n        },\n        \"Architecture\": \"amd64\",\n        \"Os\": \"linux\",\n        \"Size\": 212536512,\n        \"GraphDriver\": {\n            \"Data\": {\n                \"LowerDir\": \"/var/lib/docker/overlay2/vgm38ghkf1c686mdufz1qlrhq/diff:/var/lib/docker/overlay2/6b6eac1b9964ae737a1e5575579a028dd010a29a7b4b6f1f17f40a92fe1520e7/diff:/var/lib/docker/overlay2/83b42bc8a4e7ae3dee1d783ff9c6cdf476176bf1f8c4533189a30867631b2829/diff:/var/lib/docker/overlay2/705db5806b5164106093fff3d7a9a9a32a4baf214679017224bb58ca171a9ce5/diff:/var/lib/docker/overlay2/c8248ad2b50ae95e6d1fc822f4907d7700bde84a06d01b490533b195cddf51e2/diff\",\n                \"MergedDir\": \"/var/lib/docker/overlay2/luq3e8brtutsmmlyvku9lbg3x/merged\",\n                \"UpperDir\": \"/var/lib/docker/overlay2/luq3e8brtutsmmlyvku9lbg3x/diff\",\n                \"WorkDir\": \"/var/lib/docker/overlay2/luq3e8brtutsmmlyvku9lbg3x/work\"\n            },\n            \"Name\": \"overlay2\"\n        },\n        \"RootFS\": {\n            \"Type\": \"layers\",\n            \"Layers\": [\n                \"sha256:ec942b7e34ffedd8bc90eaa194d0b91defc1448e9ba4e797e025c7fcb0bbc7c2\",\n                \"sha256:22984515bfb747d37271977881c453945a4cd4bb2058422d5d07aa5f62520e2b\",\n                \"sha256:75395b4cc77dd879c89d781b22cecfb2870c3c6f5a91bcd7bb340f598c55fd30\",\n                \"sha256:108a555d30ec9ce0dfc9159a6f616e694953b5c7f122427d2adeb9ec8e399733\",\n                \"sha256:bd67306d28f844e63b5b7971c0c7527eb55f9f9b95b26b4126919ac0ff6a249e\",\n                \"sha256:eb6dbe954210c50299c0cfc84b75f6d193e57266b55cba85f5649bff2a64533a\"\n            ]\n        },\n        \"Metadata\": {\n            \"LastTagTime\": \"2026-12-19T17:23:50.629185899Z\"\n        }\n    }\n]\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "save",
+        "--output",
+        "/home/runner/work/_temp/p35-preserved-runtime/runtime_image.tar",
+        "sha256:dd9f369d31ca23a87091d1132c951b675a747a81fd5c6096ce730cf2daa486ac"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "rm",
+        "p35-runtime:retained-public-replay"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "Untagged: p35-runtime:retained-public-replay\nDeleted: sha256:dd9f369d31ca23a87091d1132c951b675a747a81fd5c6096ce730cf2daa486ac\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "sha256:dd9f369d31ca23a87091d1132c951b675a747a81fd5c6096ce730cf2daa486ac"
+      ],
+      "exit_code": 1,
+      "expected_absent": true,
+      "stderr": "Error response from daemon: No such image: sha256:dd9f369d31ca23a87091d1132c951b675a747a81fd5c6096ce730cf2daa486ac\n",
+      "stdout": "[]\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "load",
+        "--input",
+        "/home/runner/work/_temp/p35-preserved-runtime/runtime_image.tar.gz"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "Loaded image ID: sha256:dd9f369d31ca23a87091d1132c951b675a747a81fd5c6096ce730cf2daa486ac\n"
+    },
+    {
+      "argv": [
+        "docker",
+        "image",
+        "inspect",
+        "sha256:dd9f369d31ca23a87091d1132c951b675a747a81fd5c6096ce730cf2daa486ac"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "[\n    {\n        \"Id\": \"sha256:dd9f369d31ca23a87091d1132c951b675a747a81fd5c6096ce730cf2daa486ac\",\n        \"RepoTags\": [],\n        \"RepoDigests\": [],\n        \"Parent\": \"\",\n        \"Comment\": \"buildkit.dockerfile.v0\",\n        \"Created\": \"2026-12-19T17:23:49.90742851Z\",\n        \"DockerVersion\": \"\",\n        \"Author\": \"\",\n        \"Config\": {\n            \"Hostname\": \"\",\n            \"Domainname\": \"\",\n            \"User\": \"\",\n            \"AttachStdin\": false,\n            \"AttachStdout\": false,\n            \"AttachStderr\": false,\n            \"Tty\": false,\n            \"OpenStdin\": false,\n            \"StdinOnce\": false,\n            \"Env\": [\n                \"PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin\",\n                \"LANG=C.UTF-8\",\n                \"GPG_KEY=A035C8C19219BA821ECEA86B64E628F8D684696D\",\n                \"PYTHON_VERSION=3.11.18\",\n                \"PYTHON_SHA256=9120e0a653868f6e3698d36cdd99e5a58903ec9469e448f21d98f7b16d8fa290\",\n                \"PYTHONDONTWRITEBYTECODE=1\",\n                \"OMP_NUM_THREADS=1\",\n                \"OPENBLAS_NUM_THREADS=1\",\n                \"MKL_NUM_THREADS=1\"\n            ],\n            \"Cmd\": [\n                \"python3\"\n            ],\n            \"Image\": \"\",\n            \"Volumes\": null,\n            \"WorkingDir\": \"\",\n            \"Entrypoint\": null,\n            \"OnBuild\": null,\n            \"Labels\": null\n        },\n        \"Architecture\": \"amd64\",\n        \"Os\": \"linux\",\n        \"Size\": 212536512,\n        \"GraphDriver\": {\n            \"Data\": {\n                \"LowerDir\": \"/var/lib/docker/overlay2/vgm38ghkf1c686mdufz1qlrhq/diff:/var/lib/docker/overlay2/6b6eac1b9964ae737a1e5575579a028dd010a29a7b4b6f1f17f40a92fe1520e7/diff:/var/lib/docker/overlay2/83b42bc8a4e7ae3dee1d783ff9c6cdf476176bf1f8c4533189a30867631b2829/diff:/var/lib/docker/overlay2/705db5806b5164106093fff3d7a9a9a32a4baf214679017224bb58ca171a9ce5/diff:/var/lib/docker/overlay2/c8248ad2b50ae95e6d1fc822f4907d7700bde84a06d01b490533b195cddf51e2/diff\",\n                \"MergedDir\": \"/var/lib/docker/overlay2/luq3e8brtutsmmlyvku9lbg3x/merged\",\n                \"UpperDir\": \"/var/lib/docker/overlay2/luq3e8brtutsmmlyvku9lbg3x/diff\",\n                \"WorkDir\": \"/var/lib/docker/overlay2/luq3e8brtutsmmlyvku9lbg3x/work\"\n            },\n            \"Name\": \"overlay2\"\n        },\n        \"RootFS\": {\n            \"Type\": \"layers\",\n            \"Layers\": [\n                \"sha256:ec942b7e34ffedd8bc90eaa194d0b91defc1448e9ba4e797e025c7fcb0bbc7c2\",\n                \"sha256:22984515bfb747d37271977881c453945a4cd4bb2058422d5d07aa5f62520e2b\",\n                \"sha256:75395b4cc77dd879c89d781b22cecfb2870c3c6f5a91bcd7bb340f598c55fd30\",\n                \"sha256:108a555d30ec9ce0dfc9159a6f616e694953b5c7f122427d2adeb9ec8e399733\",\n                \"sha256:bd67306d28f844e63b5b7971c0c7527eb55f9f9b95b26b4126919ac0ff6a249e\",\n                \"sha256:eb6dbe954210c50299c0cfc84b75f6d193e57266b55cba85f5649bff2a64533a\"\n            ]\n        },\n        \"Metadata\": {\n            \"LastTagTime\": \"0001-01-01T00:00:00Z\"\n        }\n    }\n]\n"
+    }
+  ],
+  "errors": [],
+  "finished_utc": "2026-12-19T17:24:02+00:00",
+  "image_id": "sha256:dd9f369d31ca23a87091d1132c951b675a747a81fd5c6096ce730cf2daa486ac",
+  "load_identity_equal": true,
+  "production_authorized": false,
+  "retries": 0,
+  "schema": "p35-runtime-artifact-v1",
+  "scope": "RUNTIME_ARTIFACT_PREPARATION_AND_PUBLIC_REPLAY_ONLY",
+  "source_commit": "7ffa769fa37b2ecc6658e1b74c78410cb8b9be15",
+  "source_sha256": {
+    ".github/workflows/p35-runtime-artifact.yml": "0003f5c6e9f1fe9afa3d4262234c9d84fd4c827ac87551b30d5a25ce66744dec",
+    "audit/p35/launcher/Dockerfile": "c0d25d6e1579096b76d74b7f2e5080bf0c724cab65a4c36350ee0fba48da779e",
+    "audit/p35/launcher/launch.py": "34265edf6743b25ba83293aa5897cf333f8d16e6e1ab22b850e3b79151ece023",
+    "audit/p35/launcher/real_model_smoke.py": "9f3dc8940d121307e1fe1aeed81a7cef0c5d1ef41c06543d8ea3329f9b868f9d",
+    "audit/p35/launcher/requirements.txt": "e77f49a16f8d4ac0422bca1d0192d657561c16083925ae7579e533bc04145848",
+    "audit/p35/launcher/runtime_artifact.py": "54f7a5576167e603e27b875edb6fa29c78c51d795e31547d642a7c2bc0706b3a"
+  },
+  "started_utc": "2026-12-19T17:23:41+00:00",
+  "status": "READY_FOR_PUBLIC_REPLAY",
+  "target_executed": false
+}

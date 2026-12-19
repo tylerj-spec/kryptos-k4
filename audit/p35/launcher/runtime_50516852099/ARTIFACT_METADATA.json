@@ -1,0 +1,21 @@
+{
+  "architecture": "amd64",
+  "archive_bytes": 72316086,
+  "archive_sha256": "62e6d9a18fc5bee1216018dbd88c6d1a78df730092fd0b15f0d13e42f1a6c06b",
+  "archive_storage": "GitHub Actions artifact; the large image archive is not duplicated in this Git tree",
+  "artifact_bytes": 73980820,
+  "artifact_id": 17321690344,
+  "artifact_member": "p35-preserved-runtime/runtime_image.tar.gz",
+  "artifact_name": "p35-preserved-runtime-and-public-replay",
+  "artifact_sha256": "14d92ca3de05d3e58b770135c5d6f0889b5d9282fb2602755a5e842300b60e71",
+  "expires_at": "2027-03-19T17:23:03Z",
+  "image_id": "sha256:dd9f369d31ca23a87091d1132c951b675a747a81fd5c6096ce730cf2daa486ac",
+  "job_id": 155873176483,
+  "os": "linux",
+  "outer_and_inner_hashes_independently_verified": true,
+  "repository": "tylerj-spec/kryptos-k4",
+  "schema": "p35-uploaded-runtime-artifact-metadata-v1",
+  "source_commit": "7ffa769fa37b2ecc6658e1b74c78410cb8b9be15",
+  "target_executed": false,
+  "workflow_run_id": 50516852099
+}

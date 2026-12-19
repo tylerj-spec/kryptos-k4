@@ -1,0 +1,24 @@
+{
+  "base_image_id": "sha256:e484a11851bc58292c6755ef9eb188c1a21601083ad015b13b279105ff4c7d65",
+  "base_inspect_sha256": "dc6d1c771e894b5c72f71d8a775484bfc653e5f136477c330e796038c686a227",
+  "base_repository_digest_used_in_from": "python@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254",
+  "base_requested": "python:3.11-slim-bookworm",
+  "dockerfile_source_sha256": "c0d25d6e1579096b76d74b7f2e5080bf0c724cab65a4c36350ee0fba48da779e",
+  "dockerfile_used_sha256": "628a63c34824e6ff6aeb45cc73e58530ad0f3277c7ed4df2fbe70198d2b9408a",
+  "production_admissible": false,
+  "requirements_sha256": "e77f49a16f8d4ac0422bca1d0192d657561c16083925ae7579e533bc04145848",
+  "scope": "PUBLIC_SINGLE_FIXTURE_PACKAGING_REPLAY",
+  "solver_executed": false,
+  "source_receipts": {
+    ".github/workflows/p35-real-model-smoke.yml": "798f6fd0ed096b58a927c0eaa871a9e0e4529119e0c3d2be867802097fe8b53c",
+    "audit/p35/draft_implementation/p35_pipeline.py": "3e9e9b6213cfcb1c58aa32ba71330d8a695b750d1052592c91e4be1eb4a0e262",
+    "audit/p35/draft_implementation/p35_reference.py": "af5b4fc0508ec5bac580ff593c7358b01c1d7d4a8ad8c60e0f9a8f64f2c67e41",
+    "audit/p35/launcher/MODEL_PREPARATION_BUDGET_DRAFT.json": "d6548278dcc1b3fc38fecdb4face733d7c422a416609f4c86f11da6f8870be14",
+    "audit/p35/launcher/REAL_MODEL_SMOKE_BUDGET.json": "7e382c47268008b2aa4af3cefcad44a88ef22e7ebcd9793503fb6611ea087b00",
+    "audit/p35/launcher/REAL_MODEL_SMOKE_SCORE_BUDGET.json": "ea4ffaabfa3e0ce0437f566cd7e5854e9eaa34bb66fd7b383ba3176e0ffb4837",
+    "audit/p35/launcher/launch.py": "34265edf6743b25ba83293aa5897cf333f8d16e6e1ab22b850e3b79151ece023",
+    "audit/p35/launcher/real_model_smoke.py": "9f3dc8940d121307e1fe1aeed81a7cef0c5d1ef41c06543d8ea3329f9b868f9d",
+    "audit/p35/score_recount_20261219/score_recount.py": "f060d42c4311fdecc253839249cec3c9bcd50b5ad30cd843af0b4854128e0258"
+  },
+  "target_executed": false
+}
