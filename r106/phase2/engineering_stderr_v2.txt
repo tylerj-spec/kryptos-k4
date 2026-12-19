@@ -1,0 +1,15 @@
+test_changed_input_and_truth_field_rejection (__main__.ArtificialEngineering.test_changed_input_and_truth_field_rejection) ... ok
+test_counter_stream_and_rejection (__main__.ArtificialEngineering.test_counter_stream_and_rejection) ... ok
+test_missing_readiness_and_exclusive_write (__main__.ArtificialEngineering.test_missing_readiness_and_exclusive_write) ... ok
+test_nomination_boundary_and_tie (__main__.ArtificialEngineering.test_nomination_boundary_and_tie) ... ok
+test_preflight_failure_can_be_frozen_without_outputs (__main__.ArtificialEngineering.test_preflight_failure_can_be_frozen_without_outputs) ... ok
+test_resource_failure_overrides_result (__main__.ArtificialEngineering.test_resource_failure_overrides_result) ... ok
+test_same_group_watchdog_and_timeout_cleanup (__main__.ArtificialEngineering.test_same_group_watchdog_and_timeout_cleanup) ... ok
+test_schedule_temperature_and_acceptance_edges (__main__.ArtificialEngineering.test_schedule_temperature_and_acceptance_edges) ... ok
+test_tiny_artificial_kernel_adapter_and_primer (__main__.ArtificialEngineering.test_tiny_artificial_kernel_adapter_and_primer) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.339s
+
+OK
+COMPLETE: 0.753 s wall, 0.422 s CPU, aggregate peak 42.1 MB

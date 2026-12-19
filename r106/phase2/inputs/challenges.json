@@ -1,0 +1,730 @@
+{
+  "cases": [
+    {
+      "L": 1,
+      "ciphertext": "HKZFGVIPRRTGTVDWDPZPLJRPRPDSPXVYRLJAKZMACKLNHEGCKZTTPIWYMGGINTOFPNZVSMTVHNVTOPCVTWZCUKZSDTICOJKNA",
+      "id": "D000",
+      "s1": 1,
+      "s2": 1,
+      "streams": [
+        {
+          "acceptance": "solve/D000/accept/0",
+          "initial": "solve/D000/start/0",
+          "proposal": "solve/D000/proposals/0"
+        },
+        {
+          "acceptance": "solve/D000/accept/1",
+          "initial": "solve/D000/start/1",
+          "proposal": "solve/D000/proposals/1"
+        },
+        {
+          "acceptance": "solve/D000/accept/2",
+          "initial": "solve/D000/start/2",
+          "proposal": "solve/D000/proposals/2"
+        },
+        {
+          "acceptance": "solve/D000/accept/3",
+          "initial": "solve/D000/start/3",
+          "proposal": "solve/D000/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 1,
+      "ciphertext": "SWTRZZTUVJWQRGWGGGAHDQHPWDJXOGSNEKSJGNHHOIEKXLIMAFALADCOSFWAZXCLQTPSAFZGGDTPNPHFORRQHHXEXSAZZLKGI",
+      "id": "D001",
+      "s1": 1,
+      "s2": -1,
+      "streams": [
+        {
+          "acceptance": "solve/D001/accept/0",
+          "initial": "solve/D001/start/0",
+          "proposal": "solve/D001/proposals/0"
+        },
+        {
+          "acceptance": "solve/D001/accept/1",
+          "initial": "solve/D001/start/1",
+          "proposal": "solve/D001/proposals/1"
+        },
+        {
+          "acceptance": "solve/D001/accept/2",
+          "initial": "solve/D001/start/2",
+          "proposal": "solve/D001/proposals/2"
+        },
+        {
+          "acceptance": "solve/D001/accept/3",
+          "initial": "solve/D001/start/3",
+          "proposal": "solve/D001/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 2,
+      "ciphertext": "QYQKHUIYJUSMYZDKMMGBGVNUTPCCHAHCEHOHZEWIQWTRMUIFUVRWSOGISMDDGCHXTXHVTOOQTWMMERDEJETMYQQWSOUNHRYWE",
+      "id": "D002",
+      "s1": -1,
+      "s2": 1,
+      "streams": [
+        {
+          "acceptance": "solve/D002/accept/0",
+          "initial": "solve/D002/start/0",
+          "proposal": "solve/D002/proposals/0"
+        },
+        {
+          "acceptance": "solve/D002/accept/1",
+          "initial": "solve/D002/start/1",
+          "proposal": "solve/D002/proposals/1"
+        },
+        {
+          "acceptance": "solve/D002/accept/2",
+          "initial": "solve/D002/start/2",
+          "proposal": "solve/D002/proposals/2"
+        },
+        {
+          "acceptance": "solve/D002/accept/3",
+          "initial": "solve/D002/start/3",
+          "proposal": "solve/D002/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 3,
+      "ciphertext": "ZJRQEPLLMJXLQNLWFXDTCNRZERIRNTJOBRRHZKIXSZDMOOYLOYFIYFFKVPMYRZPNVQEVFFJSNRLYGEBJXLBBEKKJIROXGFLOW",
+      "id": "D003",
+      "s1": 1,
+      "s2": 1,
+      "streams": [
+        {
+          "acceptance": "solve/D003/accept/0",
+          "initial": "solve/D003/start/0",
+          "proposal": "solve/D003/proposals/0"
+        },
+        {
+          "acceptance": "solve/D003/accept/1",
+          "initial": "solve/D003/start/1",
+          "proposal": "solve/D003/proposals/1"
+        },
+        {
+          "acceptance": "solve/D003/accept/2",
+          "initial": "solve/D003/start/2",
+          "proposal": "solve/D003/proposals/2"
+        },
+        {
+          "acceptance": "solve/D003/accept/3",
+          "initial": "solve/D003/start/3",
+          "proposal": "solve/D003/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 3,
+      "ciphertext": "MVGBOSQGUENJNPDQUCGWKMLDMOERXMAZQOBEUNZIPIVGOLGRJNKHKHBBDCSNMJDQMZIUTXUHAJYSKWPKMHWZIFBTGTQKEGOGN",
+      "id": "D004",
+      "s1": 1,
+      "s2": -1,
+      "streams": [
+        {
+          "acceptance": "solve/D004/accept/0",
+          "initial": "solve/D004/start/0",
+          "proposal": "solve/D004/proposals/0"
+        },
+        {
+          "acceptance": "solve/D004/accept/1",
+          "initial": "solve/D004/start/1",
+          "proposal": "solve/D004/proposals/1"
+        },
+        {
+          "acceptance": "solve/D004/accept/2",
+          "initial": "solve/D004/start/2",
+          "proposal": "solve/D004/proposals/2"
+        },
+        {
+          "acceptance": "solve/D004/accept/3",
+          "initial": "solve/D004/start/3",
+          "proposal": "solve/D004/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 4,
+      "ciphertext": "QRYFPWGVHLCOAHGQGCGJXRBYITDHTAYEHGGGFAEYUDRWJYZYEMMLPBOYJXTMMCCJACCUZZEMFCPHOOZRAOZXBHUVGPRYGDMZH",
+      "id": "D005",
+      "s1": -1,
+      "s2": -1,
+      "streams": [
+        {
+          "acceptance": "solve/D005/accept/0",
+          "initial": "solve/D005/start/0",
+          "proposal": "solve/D005/proposals/0"
+        },
+        {
+          "acceptance": "solve/D005/accept/1",
+          "initial": "solve/D005/start/1",
+          "proposal": "solve/D005/proposals/1"
+        },
+        {
+          "acceptance": "solve/D005/accept/2",
+          "initial": "solve/D005/start/2",
+          "proposal": "solve/D005/proposals/2"
+        },
+        {
+          "acceptance": "solve/D005/accept/3",
+          "initial": "solve/D005/start/3",
+          "proposal": "solve/D005/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 2,
+      "ciphertext": "XLLEUMIMJKDBFWSKYXNTIXYAVUMUCLYLYYGWIYLWJIUEYLBKSEIPEYROQRBHQVNTLLUTJQHVBGYCEXEZIAXUNEUINLXYHVUZA",
+      "id": "D006",
+      "s1": 1,
+      "s2": 1,
+      "streams": [
+        {
+          "acceptance": "solve/D006/accept/0",
+          "initial": "solve/D006/start/0",
+          "proposal": "solve/D006/proposals/0"
+        },
+        {
+          "acceptance": "solve/D006/accept/1",
+          "initial": "solve/D006/start/1",
+          "proposal": "solve/D006/proposals/1"
+        },
+        {
+          "acceptance": "solve/D006/accept/2",
+          "initial": "solve/D006/start/2",
+          "proposal": "solve/D006/proposals/2"
+        },
+        {
+          "acceptance": "solve/D006/accept/3",
+          "initial": "solve/D006/start/3",
+          "proposal": "solve/D006/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 4,
+      "ciphertext": "WTNRVLQYDMUSHWLWNUAYXRAZPAPYXANSWFKAYLRDMAIIZNQKOSIHQBMWEPETTPUAXYZVBMCQXYJOJWVOHIALVZKPJJQLYOKKP",
+      "id": "D007",
+      "s1": -1,
+      "s2": 1,
+      "streams": [
+        {
+          "acceptance": "solve/D007/accept/0",
+          "initial": "solve/D007/start/0",
+          "proposal": "solve/D007/proposals/0"
+        },
+        {
+          "acceptance": "solve/D007/accept/1",
+          "initial": "solve/D007/start/1",
+          "proposal": "solve/D007/proposals/1"
+        },
+        {
+          "acceptance": "solve/D007/accept/2",
+          "initial": "solve/D007/start/2",
+          "proposal": "solve/D007/proposals/2"
+        },
+        {
+          "acceptance": "solve/D007/accept/3",
+          "initial": "solve/D007/start/3",
+          "proposal": "solve/D007/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 2,
+      "ciphertext": "GOQWXMRJVGANVCOPLZNDNCMSXLXUZVOVICSEHZWYISRHZJBJLKNBVONWDLGWMAZJKIGTXEVLJJBORMQQAEVZVJMZGDQXFXBIY",
+      "id": "D008",
+      "s1": -1,
+      "s2": 1,
+      "streams": [
+        {
+          "acceptance": "solve/D008/accept/0",
+          "initial": "solve/D008/start/0",
+          "proposal": "solve/D008/proposals/0"
+        },
+        {
+          "acceptance": "solve/D008/accept/1",
+          "initial": "solve/D008/start/1",
+          "proposal": "solve/D008/proposals/1"
+        },
+        {
+          "acceptance": "solve/D008/accept/2",
+          "initial": "solve/D008/start/2",
+          "proposal": "solve/D008/proposals/2"
+        },
+        {
+          "acceptance": "solve/D008/accept/3",
+          "initial": "solve/D008/start/3",
+          "proposal": "solve/D008/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 1,
+      "ciphertext": "PWGGYMASJYVWHHUAHGMMCYIXUAEAOXRMAHMPGILUAEHNHFWPUYKQBRSIZNLLTURULLDWXUAEXZAIEHXDWKPEIVPWLXHXUXCVF",
+      "id": "D009",
+      "s1": 1,
+      "s2": -1,
+      "streams": [
+        {
+          "acceptance": "solve/D009/accept/0",
+          "initial": "solve/D009/start/0",
+          "proposal": "solve/D009/proposals/0"
+        },
+        {
+          "acceptance": "solve/D009/accept/1",
+          "initial": "solve/D009/start/1",
+          "proposal": "solve/D009/proposals/1"
+        },
+        {
+          "acceptance": "solve/D009/accept/2",
+          "initial": "solve/D009/start/2",
+          "proposal": "solve/D009/proposals/2"
+        },
+        {
+          "acceptance": "solve/D009/accept/3",
+          "initial": "solve/D009/start/3",
+          "proposal": "solve/D009/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 4,
+      "ciphertext": "EKWLYSFBFFFLFFFCLXOLSXTCQDICGYFIIYPLYJLXRXUWAFLZZCNIKGULYGYDTDNFUEXZXTDNRBDAEAGWAFLZLCNQCRHDJLOVJ",
+      "id": "D010",
+      "s1": -1,
+      "s2": -1,
+      "streams": [
+        {
+          "acceptance": "solve/D010/accept/0",
+          "initial": "solve/D010/start/0",
+          "proposal": "solve/D010/proposals/0"
+        },
+        {
+          "acceptance": "solve/D010/accept/1",
+          "initial": "solve/D010/start/1",
+          "proposal": "solve/D010/proposals/1"
+        },
+        {
+          "acceptance": "solve/D010/accept/2",
+          "initial": "solve/D010/start/2",
+          "proposal": "solve/D010/proposals/2"
+        },
+        {
+          "acceptance": "solve/D010/accept/3",
+          "initial": "solve/D010/start/3",
+          "proposal": "solve/D010/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 4,
+      "ciphertext": "LCTHOLZUDFMKWYCYJKJZSKPDDFEGHOQNYDFZCVYQSMDBPZWFABGUPQKDDFCIVLRRYRCHUPQHSBOFKAYEMTPIDWCBZDDLHBNFZ",
+      "id": "D011",
+      "s1": -1,
+      "s2": 1,
+      "streams": [
+        {
+          "acceptance": "solve/D011/accept/0",
+          "initial": "solve/D011/start/0",
+          "proposal": "solve/D011/proposals/0"
+        },
+        {
+          "acceptance": "solve/D011/accept/1",
+          "initial": "solve/D011/start/1",
+          "proposal": "solve/D011/proposals/1"
+        },
+        {
+          "acceptance": "solve/D011/accept/2",
+          "initial": "solve/D011/start/2",
+          "proposal": "solve/D011/proposals/2"
+        },
+        {
+          "acceptance": "solve/D011/accept/3",
+          "initial": "solve/D011/start/3",
+          "proposal": "solve/D011/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 1,
+      "ciphertext": "CROATDROZFALABWFAWLZLPYVPCINDHWFVHLYSGAPGTYRRDALBWFKBPSDFLPJVDLLRCQNXISAFDHWFOXSPHFJSBYUJPIDVOLPJ",
+      "id": "D012",
+      "s1": 1,
+      "s2": -1,
+      "streams": [
+        {
+          "acceptance": "solve/D012/accept/0",
+          "initial": "solve/D012/start/0",
+          "proposal": "solve/D012/proposals/0"
+        },
+        {
+          "acceptance": "solve/D012/accept/1",
+          "initial": "solve/D012/start/1",
+          "proposal": "solve/D012/proposals/1"
+        },
+        {
+          "acceptance": "solve/D012/accept/2",
+          "initial": "solve/D012/start/2",
+          "proposal": "solve/D012/proposals/2"
+        },
+        {
+          "acceptance": "solve/D012/accept/3",
+          "initial": "solve/D012/start/3",
+          "proposal": "solve/D012/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 5,
+      "ciphertext": "VXXHCQTURMBEECREUIIQCBGVUQXFSBUIEHSTPUITTTAXRYQSBUXIXATPUQBMMUEMLUKICMBAEOMEYFYEMINABNVAFUYIMPVTC",
+      "id": "D013",
+      "s1": 1,
+      "s2": 1,
+      "streams": [
+        {
+          "acceptance": "solve/D013/accept/0",
+          "initial": "solve/D013/start/0",
+          "proposal": "solve/D013/proposals/0"
+        },
+        {
+          "acceptance": "solve/D013/accept/1",
+          "initial": "solve/D013/start/1",
+          "proposal": "solve/D013/proposals/1"
+        },
+        {
+          "acceptance": "solve/D013/accept/2",
+          "initial": "solve/D013/start/2",
+          "proposal": "solve/D013/proposals/2"
+        },
+        {
+          "acceptance": "solve/D013/accept/3",
+          "initial": "solve/D013/start/3",
+          "proposal": "solve/D013/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 3,
+      "ciphertext": "VZJLDKTZHZYTJJEVZOKFQTBGEVQMYXYZNQGVYKZQQSCOXZTWUODYHLEDACKNTYTRMPPLRFXKBXWOTNDKPXTKXIUITFQQCDPLW",
+      "id": "D014",
+      "s1": 1,
+      "s2": -1,
+      "streams": [
+        {
+          "acceptance": "solve/D014/accept/0",
+          "initial": "solve/D014/start/0",
+          "proposal": "solve/D014/proposals/0"
+        },
+        {
+          "acceptance": "solve/D014/accept/1",
+          "initial": "solve/D014/start/1",
+          "proposal": "solve/D014/proposals/1"
+        },
+        {
+          "acceptance": "solve/D014/accept/2",
+          "initial": "solve/D014/start/2",
+          "proposal": "solve/D014/proposals/2"
+        },
+        {
+          "acceptance": "solve/D014/accept/3",
+          "initial": "solve/D014/start/3",
+          "proposal": "solve/D014/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 4,
+      "ciphertext": "KGVOQTPKAVNCKWCCHAMPBVHUHPPQNPVDKIWMOKAKZRTYKVPVVTOZJVMCPPTATWHBZGTOVYMDONUICFYPPVWTKDSJTDXPPZTPJ",
+      "id": "D015",
+      "s1": -1,
+      "s2": -1,
+      "streams": [
+        {
+          "acceptance": "solve/D015/accept/0",
+          "initial": "solve/D015/start/0",
+          "proposal": "solve/D015/proposals/0"
+        },
+        {
+          "acceptance": "solve/D015/accept/1",
+          "initial": "solve/D015/start/1",
+          "proposal": "solve/D015/proposals/1"
+        },
+        {
+          "acceptance": "solve/D015/accept/2",
+          "initial": "solve/D015/start/2",
+          "proposal": "solve/D015/proposals/2"
+        },
+        {
+          "acceptance": "solve/D015/accept/3",
+          "initial": "solve/D015/start/3",
+          "proposal": "solve/D015/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 3,
+      "ciphertext": "BHOOFEVRVZOVYNYYQGWMLTSHZCUWKEZGBIDPWDLLGNVETCVDUYMOUTZXAYUNZTTGPFFZPSZDGMZYYCNXQPPNBGZQSNQDCCSTL",
+      "id": "D016",
+      "s1": 1,
+      "s2": 1,
+      "streams": [
+        {
+          "acceptance": "solve/D016/accept/0",
+          "initial": "solve/D016/start/0",
+          "proposal": "solve/D016/proposals/0"
+        },
+        {
+          "acceptance": "solve/D016/accept/1",
+          "initial": "solve/D016/start/1",
+          "proposal": "solve/D016/proposals/1"
+        },
+        {
+          "acceptance": "solve/D016/accept/2",
+          "initial": "solve/D016/start/2",
+          "proposal": "solve/D016/proposals/2"
+        },
+        {
+          "acceptance": "solve/D016/accept/3",
+          "initial": "solve/D016/start/3",
+          "proposal": "solve/D016/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 1,
+      "ciphertext": "MOWORNPZQQCJPCADHPFXRIJSNRKREUIHKABWBPPAKXBKYHDYLCHCUEOJHXJPQUHPGFAUUPHLQWPGHZSCLYITCJRBHZBNCBQZT",
+      "id": "D017",
+      "s1": 1,
+      "s2": 1,
+      "streams": [
+        {
+          "acceptance": "solve/D017/accept/0",
+          "initial": "solve/D017/start/0",
+          "proposal": "solve/D017/proposals/0"
+        },
+        {
+          "acceptance": "solve/D017/accept/1",
+          "initial": "solve/D017/start/1",
+          "proposal": "solve/D017/proposals/1"
+        },
+        {
+          "acceptance": "solve/D017/accept/2",
+          "initial": "solve/D017/start/2",
+          "proposal": "solve/D017/proposals/2"
+        },
+        {
+          "acceptance": "solve/D017/accept/3",
+          "initial": "solve/D017/start/3",
+          "proposal": "solve/D017/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 2,
+      "ciphertext": "TEWLGYGBICIGNKEIZADGDTOSSXBCVRNMAXIWJPDQCTUPJEWBVQYETDJCCUMWVFYXWCIDGDPTEMSKLEUENQIEUGTGODPCXDTGD",
+      "id": "D018",
+      "s1": -1,
+      "s2": -1,
+      "streams": [
+        {
+          "acceptance": "solve/D018/accept/0",
+          "initial": "solve/D018/start/0",
+          "proposal": "solve/D018/proposals/0"
+        },
+        {
+          "acceptance": "solve/D018/accept/1",
+          "initial": "solve/D018/start/1",
+          "proposal": "solve/D018/proposals/1"
+        },
+        {
+          "acceptance": "solve/D018/accept/2",
+          "initial": "solve/D018/start/2",
+          "proposal": "solve/D018/proposals/2"
+        },
+        {
+          "acceptance": "solve/D018/accept/3",
+          "initial": "solve/D018/start/3",
+          "proposal": "solve/D018/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 2,
+      "ciphertext": "AVKLCHOZKKVVVLBVNGEETBWGKJWOOTWKNAVAIPPCJCEGQHZNPLBIADMOEXIFSLDXLHSLXKDGVPFCCYWEBNTZBHBANKPAAZZUA",
+      "id": "D019",
+      "s1": -1,
+      "s2": -1,
+      "streams": [
+        {
+          "acceptance": "solve/D019/accept/0",
+          "initial": "solve/D019/start/0",
+          "proposal": "solve/D019/proposals/0"
+        },
+        {
+          "acceptance": "solve/D019/accept/1",
+          "initial": "solve/D019/start/1",
+          "proposal": "solve/D019/proposals/1"
+        },
+        {
+          "acceptance": "solve/D019/accept/2",
+          "initial": "solve/D019/start/2",
+          "proposal": "solve/D019/proposals/2"
+        },
+        {
+          "acceptance": "solve/D019/accept/3",
+          "initial": "solve/D019/start/3",
+          "proposal": "solve/D019/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 5,
+      "ciphertext": "UEWEEMJMDHCJVFOHLKHPBJLVBZLFVPCBLDTMHDWZOKDULZDCYWJMKLGTVSPAGELUERSDIWMUKHZFMBDDJZSWJBZWXIUVGMGHM",
+      "id": "D020",
+      "s1": 1,
+      "s2": -1,
+      "streams": [
+        {
+          "acceptance": "solve/D020/accept/0",
+          "initial": "solve/D020/start/0",
+          "proposal": "solve/D020/proposals/0"
+        },
+        {
+          "acceptance": "solve/D020/accept/1",
+          "initial": "solve/D020/start/1",
+          "proposal": "solve/D020/proposals/1"
+        },
+        {
+          "acceptance": "solve/D020/accept/2",
+          "initial": "solve/D020/start/2",
+          "proposal": "solve/D020/proposals/2"
+        },
+        {
+          "acceptance": "solve/D020/accept/3",
+          "initial": "solve/D020/start/3",
+          "proposal": "solve/D020/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 3,
+      "ciphertext": "LERPEACBTJNREGIAJLZPWQLCGJCXRHFYTSRRSVHJBGKWXRRVXZBWZDIHBRNANUUPEEVBMXBLYTYHZBVNAHAQWVMBQLDTMOPEH",
+      "id": "D021",
+      "s1": -1,
+      "s2": 1,
+      "streams": [
+        {
+          "acceptance": "solve/D021/accept/0",
+          "initial": "solve/D021/start/0",
+          "proposal": "solve/D021/proposals/0"
+        },
+        {
+          "acceptance": "solve/D021/accept/1",
+          "initial": "solve/D021/start/1",
+          "proposal": "solve/D021/proposals/1"
+        },
+        {
+          "acceptance": "solve/D021/accept/2",
+          "initial": "solve/D021/start/2",
+          "proposal": "solve/D021/proposals/2"
+        },
+        {
+          "acceptance": "solve/D021/accept/3",
+          "initial": "solve/D021/start/3",
+          "proposal": "solve/D021/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 5,
+      "ciphertext": "GYCRZNIJYLQLOMJLGQIWAKUQBGBGYGOYGWRQOVOSHKBDLFOWJCHUGYOWRJYTKGFRTAAVLXXYEJXXPMVUBLETOJSXOHKGZEXHT",
+      "id": "D022",
+      "s1": 1,
+      "s2": -1,
+      "streams": [
+        {
+          "acceptance": "solve/D022/accept/0",
+          "initial": "solve/D022/start/0",
+          "proposal": "solve/D022/proposals/0"
+        },
+        {
+          "acceptance": "solve/D022/accept/1",
+          "initial": "solve/D022/start/1",
+          "proposal": "solve/D022/proposals/1"
+        },
+        {
+          "acceptance": "solve/D022/accept/2",
+          "initial": "solve/D022/start/2",
+          "proposal": "solve/D022/proposals/2"
+        },
+        {
+          "acceptance": "solve/D022/accept/3",
+          "initial": "solve/D022/start/3",
+          "proposal": "solve/D022/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 5,
+      "ciphertext": "PXSNYINIYBQPFEGRUHUFTBCVHHABFQOASFGHXLYABMZCEDQDIHKGJDSNNYLSTJNRFLBWGVIIRQGACEDNICCSDJFLXFIQJBNOE",
+      "id": "D023",
+      "s1": 1,
+      "s2": -1,
+      "streams": [
+        {
+          "acceptance": "solve/D023/accept/0",
+          "initial": "solve/D023/start/0",
+          "proposal": "solve/D023/proposals/0"
+        },
+        {
+          "acceptance": "solve/D023/accept/1",
+          "initial": "solve/D023/start/1",
+          "proposal": "solve/D023/proposals/1"
+        },
+        {
+          "acceptance": "solve/D023/accept/2",
+          "initial": "solve/D023/start/2",
+          "proposal": "solve/D023/proposals/2"
+        },
+        {
+          "acceptance": "solve/D023/accept/3",
+          "initial": "solve/D023/start/3",
+          "proposal": "solve/D023/proposals/3"
+        }
+      ]
+    },
+    {
+      "L": 5,
+      "ciphertext": "HMNRODZUOECASRMJGINMJYUGZZKIYEQUKCYMIODMKYYDCYJQLOLYHNISOHBGSWQOUNKHXHUKYVPNXXLDMZUMCXUABHCDFZZMU",
+      "id": "D024",
+      "s1": 1,
+      "s2": 1,
+      "streams": [
+        {
+          "acceptance": "solve/D024/accept/0",
+          "initial": "solve/D024/start/0",
+          "proposal": "solve/D024/proposals/0"
+        },
+        {
+          "acceptance": "solve/D024/accept/1",
+          "initial": "solve/D024/start/1",
+          "proposal": "solve/D024/proposals/1"
+        },
+        {
+          "acceptance": "solve/D024/accept/2",
+          "initial": "solve/D024/start/2",
+          "proposal": "solve/D024/proposals/2"
+        },
+        {
+          "acceptance": "solve/D024/accept/3",
+          "initial": "solve/D024/start/3",
+          "proposal": "solve/D024/proposals/3"
+        }
+      ]
+    }
+  ],
+  "schema": "r106-phase2-challenges-v1"
+}

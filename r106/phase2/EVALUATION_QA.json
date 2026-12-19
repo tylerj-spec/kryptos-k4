@@ -1,0 +1,15 @@
+{
+  "schema": "k4-qa-v2",
+  "mode": "crib_assisted",
+  "stage": "gate",
+  "preregistration_path": "r106/phase2/PREREGISTRATION.md",
+  "preregistration_commit": "aef301645ad6fc8c5f056b44fb6ada20be122b3b",
+  "preregistration_sha256": "dbc0f2191fe74749d9e0ed96117f7c4820ff9a9898eb1b11c8f94fc58b9bc0ca",
+  "resource_budget": {"max_wall_seconds": 300, "max_cpu_seconds": 300, "max_ram_mb": 2048, "max_retries": 0},
+  "scope": "Post-freeze public development evaluation only; independent literal all-position witnesses and integer scores, retained-state ordering, deterministic stream draw recount, fixed endpoints/nomination bars",
+  "new_proposals": 0,
+  "S105_calls": 0,
+  "gate_verdict": "NOT_RUN",
+  "fixed_output_directory": "r106/phase2/evaluation_v1",
+  "notes": "Both joint and baseline Git answer freezes are mandatory. A later independently authored recount has its separately registered 300-second/2048-MiB allocation and is not implemented or invoked by this evaluator."
+}

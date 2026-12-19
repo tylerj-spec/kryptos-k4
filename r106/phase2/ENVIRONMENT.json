@@ -1,0 +1,12 @@
+{
+  "schema": "r106-phase2-environment-v1",
+  "required_runtime": {"python_version": "3.12.16", "numpy_version": "2.3.5", "system": "Linux", "machine": "x86_64", "byteorder": "little"},
+  "numerical_threads": 1,
+  "search_workers": 1,
+  "controller": "One non-search supervisory process, same process group as workers under audit/run_bounded_agg.py",
+  "kernel_sha256": "782c3525a828760b8dcf5c8404b0a12ba95d83c7f875a4e2755eac01278c2b6f",
+  "reference_sha256": "24f5b2db2ecf09034bbbb9a64850d752e893244111d12928901bbf2a3027ad37",
+  "model_sha256": "d2a64e70154725a0c0d1901690df47c73086e0bfc112ad419aad2eb069f89a43",
+  "floating_score_conversion": "Unchanged phase-1 little-endian float32 to float64, multiply by10000, round ties to even, signed int64",
+  "model_provenance": "Pinned inherited bytes; full training provenance remains unresolved"
+}

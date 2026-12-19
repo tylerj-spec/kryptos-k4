@@ -1,0 +1,2769 @@
+{
+  "audit_provenance": {
+    "audit_source_commit": "e4770ea4a5f3a1bab6c8964c2f826bc90118e947",
+    "audit_source_manifest_sha256": "614f66f71408bf004d3674f84db6f218db5c88834755df4158f8208abb1cfdbe",
+    "audit_source_sha256": {
+      "r106/phase2/recount/ENGINEERING_QA.json": "bbd133d4b3cf2a3c81ec6dc826f1d53d67aad726cfda56ea97ab70d07128c462",
+      "r106/phase2/recount/QA_MANIFEST.json": "60feb5d095f7da4ecf113775c1a134eb91a4bb7b8d24f705e1651b6f69adeddb",
+      "r106/phase2/recount/README.md": "07a513742721a75e0caff070a96f2494f1154a0a74d0fc30c1735c2fd894befe",
+      "r106/phase2/recount/recount.py": "a1d3fb6bcea193f842a67fadf3288c825311a9ad6ebe282ec8bf83c3c640442b",
+      "r106/phase2/recount/test_recount.py": "4a5670a83147ef9dca4d29c8c3280f64199de2ea4e59fc228ad3afbd9aaa11c5"
+    },
+    "review": {
+      "audit_source_commit": "e4770ea4a5f3a1bab6c8964c2f826bc90118e947",
+      "audit_source_manifest_sha256": "614f66f71408bf004d3674f84db6f218db5c88834755df4158f8208abb1cfdbe",
+      "decision": "APPROVE_POST_FREEZE_RECOUNT",
+      "independence": "SAME_MODEL_CODE_REVIEW",
+      "reviewer": "/root/r106_review",
+      "reviewer_model_or_person": "ChatGPT / GPT-6 Astra Pro",
+      "schema": "r106-phase2-recount-source-review-v1"
+    },
+    "review_commit": "073f01fb7a954d10db2281f47254fa2898c0f14b",
+    "review_sha256": "ff5d16654576c030632b4dcbf464576b31776f3319b18fb2036ce54ff3d32894",
+    "wrapper_command": [
+      "python3",
+      "-B",
+      "-I",
+      "audit/run_bounded_agg.py",
+      "--manifest",
+      "r106/phase2/recount/QA_MANIFEST.json",
+      "--log",
+      "r106/phase2/recount/RECOUNT_RESOURCES.json",
+      "--",
+      "python3",
+      "-B",
+      "-I",
+      "r106/phase2/recount/recount.py",
+      "--audit-commit",
+      "e4770ea4a5f3a1bab6c8964c2f826bc90118e947",
+      "--review-commit",
+      "073f01fb7a954d10db2281f47254fa2898c0f14b",
+      "--joint-freeze",
+      "fddad6632497e399f877d6db99137586605b20e7",
+      "--baseline-freeze",
+      "975ed2be0207299fe8f6e0e9fe8f24917c92910c",
+      "--evaluation-freeze",
+      "0687d4af24a685af77580bc760a3e24b1becc599",
+      "--report",
+      "r106/phase2/recount/RECOUNT_REPORT.json"
+    ]
+  },
+  "audit_resource_status": "PENDING_EXTERNAL_WRAPPER_RECEIPT",
+  "auditor_controls": {
+    "corrupt_witnesses_rejected": 7,
+    "full_toy_witnesses": 1,
+    "optimizer_calls": 0,
+    "registered_data_reads": 0,
+    "schema": "r106-phase2-recount-artificial-controls-v1",
+    "status": "PASS"
+  },
+  "baselines": [
+    {
+      "case": "D012",
+      "endpoints": {
+        "80": true,
+        "90": true,
+        "95": true,
+        "97": true
+      },
+      "integer_score": -3962905,
+      "interpretation": "DESCRIPTIVE_SUPPLIED_B_CONTROL_NOT_A_NEW_S105_GATE",
+      "joint_matches": 3,
+      "matches": 97,
+      "name": "P00"
+    },
+    {
+      "case": "D024",
+      "endpoints": {
+        "80": false,
+        "90": false,
+        "95": false,
+        "97": false
+      },
+      "integer_score": -4459462,
+      "interpretation": "DESCRIPTIVE_SUPPLIED_B_CONTROL_NOT_A_NEW_S105_GATE",
+      "joint_matches": 4,
+      "matches": 4,
+      "name": "P09"
+    }
+  ],
+  "cases": [
+    {
+      "L": 1,
+      "case": "D000",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 30.55078125,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D000",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.4727899999999998,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 81,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.09765625,
+        "wall_seconds": 1.6480710809996708,
+        "worker_pid": 93,
+        "workers": 1
+      },
+      "class": "positive",
+      "endpoints": {
+        "80": false,
+        "90": false,
+        "95": false,
+        "97": false
+      },
+      "integer_score": -5055298,
+      "name": "P01",
+      "nominated": false,
+      "retained_witnesses": 228,
+      "start_agreements": [
+        5,
+        97,
+        4,
+        3
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5377737,
+          "best_matches": 8,
+          "final_integer_score": -5377737,
+          "final_matches": 8,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5055298,
+          "best_matches": 4,
+          "final_integer_score": -5055298,
+          "final_matches": 4,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5155142,
+          "best_matches": 6,
+          "final_integer_score": -5155142,
+          "final_matches": 6,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5686708,
+          "best_matches": 5,
+          "final_integer_score": -5686708,
+          "final_matches": 5,
+          "start": 3
+        }
+      ],
+      "top_matches": 4,
+      "winner_start": 1
+    },
+    {
+      "L": 1,
+      "case": "D001",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 29.4296875,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D001",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.505113,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 84,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.109375,
+        "wall_seconds": 1.7050013779999063,
+        "worker_pid": 94,
+        "workers": 1
+      },
+      "class": "uniform",
+      "endpoints": {
+        "80": null,
+        "90": null,
+        "95": null,
+        "97": null
+      },
+      "integer_score": -5032807,
+      "name": "U_1",
+      "nominated": false,
+      "retained_witnesses": 236,
+      "start_agreements": [
+        97,
+        7,
+        2,
+        4
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5032807,
+          "best_matches": null,
+          "final_integer_score": -5032807,
+          "final_matches": null,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5103593,
+          "best_matches": null,
+          "final_integer_score": -5103593,
+          "final_matches": null,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5557964,
+          "best_matches": null,
+          "final_integer_score": -5557964,
+          "final_matches": null,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5414820,
+          "best_matches": null,
+          "final_integer_score": -5416155,
+          "final_matches": null,
+          "start": 3
+        }
+      ],
+      "top_matches": null,
+      "winner_start": 0
+    },
+    {
+      "L": 2,
+      "case": "D002",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 29.33984375,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D002",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.4634699999999998,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 82,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.125,
+        "wall_seconds": 1.6637014070001896,
+        "worker_pid": 95,
+        "workers": 1
+      },
+      "class": "positive",
+      "endpoints": {
+        "80": false,
+        "90": false,
+        "95": false,
+        "97": false
+      },
+      "integer_score": -5109376,
+      "name": "P02",
+      "nominated": false,
+      "retained_witnesses": 245,
+      "start_agreements": [
+        6,
+        97,
+        5,
+        6
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5496710,
+          "best_matches": 8,
+          "final_integer_score": -5527087,
+          "final_matches": 6,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5109376,
+          "best_matches": 4,
+          "final_integer_score": -5109376,
+          "final_matches": 4,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5442045,
+          "best_matches": 5,
+          "final_integer_score": -5442045,
+          "final_matches": 5,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5563203,
+          "best_matches": 6,
+          "final_integer_score": -5563203,
+          "final_matches": 6,
+          "start": 3
+        }
+      ],
+      "top_matches": 4,
+      "winner_start": 1
+    },
+    {
+      "L": 3,
+      "case": "D003",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 29.44140625,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D003",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.4527139999999998,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 81,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.12890625,
+        "wall_seconds": 1.6406411379998644,
+        "worker_pid": 96,
+        "workers": 1
+      },
+      "class": "positive",
+      "endpoints": {
+        "80": false,
+        "90": false,
+        "95": false,
+        "97": false
+      },
+      "integer_score": -4860081,
+      "name": "P05",
+      "nominated": false,
+      "retained_witnesses": 194,
+      "start_agreements": [
+        97,
+        5,
+        1,
+        6
+      ],
+      "starts": [
+        {
+          "best_integer_score": -4860081,
+          "best_matches": 3,
+          "final_integer_score": -4874723,
+          "final_matches": 2,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5253078,
+          "best_matches": 9,
+          "final_integer_score": -5264794,
+          "final_matches": 8,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5375237,
+          "best_matches": 9,
+          "final_integer_score": -5381638,
+          "final_matches": 9,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5503087,
+          "best_matches": 3,
+          "final_integer_score": -5576430,
+          "final_matches": 4,
+          "start": 3
+        }
+      ],
+      "top_matches": 3,
+      "winner_start": 0
+    },
+    {
+      "L": 3,
+      "case": "D004",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 29.39453125,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D004",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.495164,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 82,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.12890625,
+        "wall_seconds": 1.6651315819999581,
+        "worker_pid": 97,
+        "workers": 1
+      },
+      "class": "positive",
+      "endpoints": {
+        "80": false,
+        "90": false,
+        "95": false,
+        "97": false
+      },
+      "integer_score": -5273159,
+      "name": "P04",
+      "nominated": false,
+      "retained_witnesses": 202,
+      "start_agreements": [
+        5,
+        8,
+        97,
+        3
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5567684,
+          "best_matches": 3,
+          "final_integer_score": -5567684,
+          "final_matches": 3,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5498867,
+          "best_matches": 6,
+          "final_integer_score": -5499569,
+          "final_matches": 3,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5273159,
+          "best_matches": 5,
+          "final_integer_score": -5275875,
+          "final_matches": 5,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5341240,
+          "best_matches": 6,
+          "final_integer_score": -5341240,
+          "final_matches": 6,
+          "start": 3
+        }
+      ],
+      "top_matches": 5,
+      "winner_start": 2
+    },
+    {
+      "L": 4,
+      "case": "D005",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 29.41015625,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D005",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.5854570000000001,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 87,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.12890625,
+        "wall_seconds": 1.7815043159998822,
+        "worker_pid": 98,
+        "workers": 1
+      },
+      "class": "reset_rival",
+      "endpoints": {
+        "80": false,
+        "90": false,
+        "95": false,
+        "97": false
+      },
+      "integer_score": -5079226,
+      "name": "R_4",
+      "nominated": false,
+      "retained_witnesses": 198,
+      "start_agreements": [
+        7,
+        97,
+        5,
+        2
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5215618,
+          "best_matches": 7,
+          "final_integer_score": -5233841,
+          "final_matches": 6,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5079226,
+          "best_matches": 4,
+          "final_integer_score": -5079226,
+          "final_matches": 4,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5460525,
+          "best_matches": 6,
+          "final_integer_score": -5460525,
+          "final_matches": 6,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5626327,
+          "best_matches": 11,
+          "final_integer_score": -5626327,
+          "final_matches": 11,
+          "start": 3
+        }
+      ],
+      "top_matches": 4,
+      "winner_start": 1
+    },
+    {
+      "L": 2,
+      "case": "D006",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 30.47265625,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D006",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.682737,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 92,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.12890625,
+        "wall_seconds": 1.8772189409996827,
+        "worker_pid": 99,
+        "workers": 1
+      },
+      "class": "reset_rival",
+      "endpoints": {
+        "80": false,
+        "90": false,
+        "95": false,
+        "97": false
+      },
+      "integer_score": -4925303,
+      "name": "R_2",
+      "nominated": false,
+      "retained_witnesses": 239,
+      "start_agreements": [
+        97,
+        8,
+        8,
+        3
+      ],
+      "starts": [
+        {
+          "best_integer_score": -4925303,
+          "best_matches": 5,
+          "final_integer_score": -4925303,
+          "final_matches": 5,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5085071,
+          "best_matches": 3,
+          "final_integer_score": -5085071,
+          "final_matches": 3,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5233990,
+          "best_matches": 5,
+          "final_integer_score": -5233990,
+          "final_matches": 5,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5749184,
+          "best_matches": 5,
+          "final_integer_score": -5749184,
+          "final_matches": 5,
+          "start": 3
+        }
+      ],
+      "top_matches": 5,
+      "winner_start": 0
+    },
+    {
+      "L": 4,
+      "case": "D007",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 34.6953125,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D007",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.630097,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 90,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.12890625,
+        "wall_seconds": 1.8368409849999807,
+        "worker_pid": 100,
+        "workers": 1
+      },
+      "class": "uniform",
+      "endpoints": {
+        "80": null,
+        "90": null,
+        "95": null,
+        "97": null
+      },
+      "integer_score": -5059505,
+      "name": "U_4",
+      "nominated": false,
+      "retained_witnesses": 251,
+      "start_agreements": [
+        97,
+        6,
+        3,
+        8
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5059505,
+          "best_matches": null,
+          "final_integer_score": -5089764,
+          "final_matches": null,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5142848,
+          "best_matches": null,
+          "final_integer_score": -5153153,
+          "final_matches": null,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5210288,
+          "best_matches": null,
+          "final_integer_score": -5210437,
+          "final_matches": null,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5759814,
+          "best_matches": null,
+          "final_integer_score": -5759814,
+          "final_matches": null,
+          "start": 3
+        }
+      ],
+      "top_matches": null,
+      "winner_start": 0
+    },
+    {
+      "L": 2,
+      "case": "D008",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 29.41796875,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D008",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.545028,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 83,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.12890625,
+        "wall_seconds": 1.705644334000226,
+        "worker_pid": 101,
+        "workers": 1
+      },
+      "class": "uniform",
+      "endpoints": {
+        "80": null,
+        "90": null,
+        "95": null,
+        "97": null
+      },
+      "integer_score": -5035945,
+      "name": "U_2",
+      "nominated": false,
+      "retained_witnesses": 225,
+      "start_agreements": [
+        3,
+        7,
+        97,
+        5
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5399510,
+          "best_matches": null,
+          "final_integer_score": -5521902,
+          "final_matches": null,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5133367,
+          "best_matches": null,
+          "final_integer_score": -5133367,
+          "final_matches": null,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5035945,
+          "best_matches": null,
+          "final_integer_score": -5035945,
+          "final_matches": null,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5657946,
+          "best_matches": null,
+          "final_integer_score": -5657946,
+          "final_matches": null,
+          "start": 3
+        }
+      ],
+      "top_matches": null,
+      "winner_start": 2
+    },
+    {
+      "L": 1,
+      "case": "D009",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 34.40234375,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D009",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.526122,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 82,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.12890625,
+        "wall_seconds": 1.6690708090000044,
+        "worker_pid": 102,
+        "workers": 1
+      },
+      "class": "reset_rival",
+      "endpoints": {
+        "80": false,
+        "90": false,
+        "95": false,
+        "97": false
+      },
+      "integer_score": -4974784,
+      "name": "R_1",
+      "nominated": false,
+      "retained_witnesses": 209,
+      "start_agreements": [
+        97,
+        5,
+        8,
+        7
+      ],
+      "starts": [
+        {
+          "best_integer_score": -4974784,
+          "best_matches": 5,
+          "final_integer_score": -4974784,
+          "final_matches": 5,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5316168,
+          "best_matches": 3,
+          "final_integer_score": -5318920,
+          "final_matches": 3,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5277724,
+          "best_matches": 8,
+          "final_integer_score": -5295627,
+          "final_matches": 8,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5844203,
+          "best_matches": 4,
+          "final_integer_score": -5844744,
+          "final_matches": 4,
+          "start": 3
+        }
+      ],
+      "top_matches": 5,
+      "winner_start": 0
+    },
+    {
+      "L": 4,
+      "case": "D010",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 36.8828125,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D010",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.527902,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 82,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.12890625,
+        "wall_seconds": 1.6727564090001579,
+        "worker_pid": 103,
+        "workers": 1
+      },
+      "class": "positive",
+      "endpoints": {
+        "80": false,
+        "90": false,
+        "95": false,
+        "97": false
+      },
+      "integer_score": -4940476,
+      "name": "P07",
+      "nominated": false,
+      "retained_witnesses": 246,
+      "start_agreements": [
+        0,
+        3,
+        97,
+        6
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5025089,
+          "best_matches": 5,
+          "final_integer_score": -5036225,
+          "final_matches": 2,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5004792,
+          "best_matches": 9,
+          "final_integer_score": -5004792,
+          "final_matches": 9,
+          "start": 1
+        },
+        {
+          "best_integer_score": -4940476,
+          "best_matches": 3,
+          "final_integer_score": -4940476,
+          "final_matches": 3,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5427750,
+          "best_matches": 2,
+          "final_integer_score": -5428281,
+          "final_matches": 2,
+          "start": 3
+        }
+      ],
+      "top_matches": 3,
+      "winner_start": 2
+    },
+    {
+      "L": 4,
+      "case": "D011",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 29.40625,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D011",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.758438,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 97,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.12890625,
+        "wall_seconds": 1.9916052510002373,
+        "worker_pid": 104,
+        "workers": 1
+      },
+      "class": "positive",
+      "endpoints": {
+        "80": false,
+        "90": false,
+        "95": false,
+        "97": false
+      },
+      "integer_score": -5148017,
+      "name": "P06",
+      "nominated": false,
+      "retained_witnesses": 213,
+      "start_agreements": [
+        10,
+        3,
+        97,
+        4
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5178555,
+          "best_matches": 0,
+          "final_integer_score": -5189288,
+          "final_matches": 0,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5260838,
+          "best_matches": 3,
+          "final_integer_score": -5273664,
+          "final_matches": 6,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5148017,
+          "best_matches": 6,
+          "final_integer_score": -5148017,
+          "final_matches": 6,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5499820,
+          "best_matches": 7,
+          "final_integer_score": -5499820,
+          "final_matches": 7,
+          "start": 3
+        }
+      ],
+      "top_matches": 6,
+      "winner_start": 2
+    },
+    {
+      "L": 1,
+      "case": "D012",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 29.40234375,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D012",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.759545,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 101,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.18359375,
+        "wall_seconds": 2.0725431810001282,
+        "worker_pid": 105,
+        "workers": 1
+      },
+      "class": "positive",
+      "endpoints": {
+        "80": false,
+        "90": false,
+        "95": false,
+        "97": false
+      },
+      "integer_score": -5292366,
+      "name": "P00",
+      "nominated": false,
+      "retained_witnesses": 195,
+      "start_agreements": [
+        6,
+        5,
+        97,
+        3
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5411012,
+          "best_matches": 2,
+          "final_integer_score": -5411012,
+          "final_matches": 2,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5344283,
+          "best_matches": 3,
+          "final_integer_score": -5355611,
+          "final_matches": 4,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5292366,
+          "best_matches": 3,
+          "final_integer_score": -5292366,
+          "final_matches": 3,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5574011,
+          "best_matches": 10,
+          "final_integer_score": -5574011,
+          "final_matches": 10,
+          "start": 3
+        }
+      ],
+      "top_matches": 3,
+      "winner_start": 2
+    },
+    {
+      "L": 5,
+      "case": "D013",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 29.42578125,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D013",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.666521,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 92,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.23046875,
+        "wall_seconds": 1.8807599790002314,
+        "worker_pid": 106,
+        "workers": 1
+      },
+      "class": "shuffled",
+      "endpoints": {
+        "80": null,
+        "90": null,
+        "95": null,
+        "97": null
+      },
+      "integer_score": -4874317,
+      "name": "S_5",
+      "nominated": false,
+      "retained_witnesses": 252,
+      "start_agreements": [
+        7,
+        97,
+        4,
+        3
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5006981,
+          "best_matches": null,
+          "final_integer_score": -5006981,
+          "final_matches": null,
+          "start": 0
+        },
+        {
+          "best_integer_score": -4874317,
+          "best_matches": null,
+          "final_integer_score": -4874317,
+          "final_matches": null,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5220030,
+          "best_matches": null,
+          "final_integer_score": -5220869,
+          "final_matches": null,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5764479,
+          "best_matches": null,
+          "final_integer_score": -5764479,
+          "final_matches": null,
+          "start": 3
+        }
+      ],
+      "top_matches": null,
+      "winner_start": 1
+    },
+    {
+      "L": 3,
+      "case": "D014",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 29.359375,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D014",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.6150499999999999,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 90,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.2421875,
+        "wall_seconds": 1.8445033670000157,
+        "worker_pid": 107,
+        "workers": 1
+      },
+      "class": "uniform",
+      "endpoints": {
+        "80": null,
+        "90": null,
+        "95": null,
+        "97": null
+      },
+      "integer_score": -5084400,
+      "name": "U_3",
+      "nominated": false,
+      "retained_witnesses": 198,
+      "start_agreements": [
+        97,
+        6,
+        5,
+        4
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5084400,
+          "best_matches": null,
+          "final_integer_score": -5084400,
+          "final_matches": null,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5132052,
+          "best_matches": null,
+          "final_integer_score": -5132052,
+          "final_matches": null,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5584907,
+          "best_matches": null,
+          "final_integer_score": -5584907,
+          "final_matches": null,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5669363,
+          "best_matches": null,
+          "final_integer_score": -5669363,
+          "final_matches": null,
+          "start": 3
+        }
+      ],
+      "top_matches": null,
+      "winner_start": 0
+    },
+    {
+      "L": 4,
+      "case": "D015",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 29.34765625,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D015",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.6108449999999999,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 88,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.2421875,
+        "wall_seconds": 1.799498027000027,
+        "worker_pid": 108,
+        "workers": 1
+      },
+      "class": "shuffled",
+      "endpoints": {
+        "80": null,
+        "90": null,
+        "95": null,
+        "97": null
+      },
+      "integer_score": -5195950,
+      "name": "S_4",
+      "nominated": false,
+      "retained_witnesses": 217,
+      "start_agreements": [
+        7,
+        3,
+        97,
+        9
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5407211,
+          "best_matches": null,
+          "final_integer_score": -5407211,
+          "final_matches": null,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5346256,
+          "best_matches": null,
+          "final_integer_score": -5346634,
+          "final_matches": null,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5195950,
+          "best_matches": null,
+          "final_integer_score": -5195950,
+          "final_matches": null,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5495959,
+          "best_matches": null,
+          "final_integer_score": -5495959,
+          "final_matches": null,
+          "start": 3
+        }
+      ],
+      "top_matches": null,
+      "winner_start": 2
+    },
+    {
+      "L": 3,
+      "case": "D016",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 36.84765625,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D016",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.566319,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 84,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.2421875,
+        "wall_seconds": 1.723818213999948,
+        "worker_pid": 109,
+        "workers": 1
+      },
+      "class": "shuffled",
+      "endpoints": {
+        "80": null,
+        "90": null,
+        "95": null,
+        "97": null
+      },
+      "integer_score": -5363622,
+      "name": "S_3",
+      "nominated": false,
+      "retained_witnesses": 186,
+      "start_agreements": [
+        4,
+        5,
+        97,
+        5
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5538386,
+          "best_matches": null,
+          "final_integer_score": -5563146,
+          "final_matches": null,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5430183,
+          "best_matches": null,
+          "final_integer_score": -5430183,
+          "final_matches": null,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5363622,
+          "best_matches": null,
+          "final_integer_score": -5363622,
+          "final_matches": null,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5498846,
+          "best_matches": null,
+          "final_integer_score": -5499491,
+          "final_matches": null,
+          "start": 3
+        }
+      ],
+      "top_matches": null,
+      "winner_start": 2
+    },
+    {
+      "L": 1,
+      "case": "D017",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 37.4453125,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D017",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.49146,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 80,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.2421875,
+        "wall_seconds": 1.6231588759997067,
+        "worker_pid": 110,
+        "workers": 1
+      },
+      "class": "shuffled",
+      "endpoints": {
+        "80": null,
+        "90": null,
+        "95": null,
+        "97": null
+      },
+      "integer_score": -5094475,
+      "name": "S_1",
+      "nominated": false,
+      "retained_witnesses": 217,
+      "start_agreements": [
+        97,
+        4,
+        3,
+        0
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5094475,
+          "best_matches": null,
+          "final_integer_score": -5095432,
+          "final_matches": null,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5169259,
+          "best_matches": null,
+          "final_integer_score": -5169259,
+          "final_matches": null,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5461595,
+          "best_matches": null,
+          "final_integer_score": -5461595,
+          "final_matches": null,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5477584,
+          "best_matches": null,
+          "final_integer_score": -5477584,
+          "final_matches": null,
+          "start": 3
+        }
+      ],
+      "top_matches": null,
+      "winner_start": 0
+    },
+    {
+      "L": 2,
+      "case": "D018",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 32.5546875,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D018",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.466501,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 79,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.2421875,
+        "wall_seconds": 1.6045320739999624,
+        "worker_pid": 111,
+        "workers": 1
+      },
+      "class": "positive",
+      "endpoints": {
+        "80": false,
+        "90": false,
+        "95": false,
+        "97": false
+      },
+      "integer_score": -5031976,
+      "name": "P03",
+      "nominated": false,
+      "retained_witnesses": 243,
+      "start_agreements": [
+        3,
+        97,
+        1,
+        1
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5087311,
+          "best_matches": 8,
+          "final_integer_score": -5087311,
+          "final_matches": 8,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5031976,
+          "best_matches": 11,
+          "final_integer_score": -5031976,
+          "final_matches": 11,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5467037,
+          "best_matches": 4,
+          "final_integer_score": -5469877,
+          "final_matches": 3,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5527164,
+          "best_matches": 6,
+          "final_integer_score": -5527164,
+          "final_matches": 6,
+          "start": 3
+        }
+      ],
+      "top_matches": 11,
+      "winner_start": 1
+    },
+    {
+      "L": 2,
+      "case": "D019",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 30.4765625,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D019",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.6912760000000002,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 91,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.2421875,
+        "wall_seconds": 1.8702458429997932,
+        "worker_pid": 112,
+        "workers": 1
+      },
+      "class": "shuffled",
+      "endpoints": {
+        "80": null,
+        "90": null,
+        "95": null,
+        "97": null
+      },
+      "integer_score": -5232040,
+      "name": "S_2",
+      "nominated": false,
+      "retained_witnesses": 194,
+      "start_agreements": [
+        5,
+        97,
+        1,
+        6
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5468842,
+          "best_matches": null,
+          "final_integer_score": -5468842,
+          "final_matches": null,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5232040,
+          "best_matches": null,
+          "final_integer_score": -5298042,
+          "final_matches": null,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5388033,
+          "best_matches": null,
+          "final_integer_score": -5390035,
+          "final_matches": null,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5573279,
+          "best_matches": null,
+          "final_integer_score": -5573279,
+          "final_matches": null,
+          "start": 3
+        }
+      ],
+      "top_matches": null,
+      "winner_start": 1
+    },
+    {
+      "L": 5,
+      "case": "D020",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 30.296875,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D020",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.605749,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 87,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.2421875,
+        "wall_seconds": 1.7753467049997198,
+        "worker_pid": 113,
+        "workers": 1
+      },
+      "class": "reset_rival",
+      "endpoints": {
+        "80": false,
+        "90": false,
+        "95": false,
+        "97": false
+      },
+      "integer_score": -5115228,
+      "name": "R_5",
+      "nominated": false,
+      "retained_witnesses": 246,
+      "start_agreements": [
+        5,
+        97,
+        7,
+        0
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5129002,
+          "best_matches": 8,
+          "final_integer_score": -5129002,
+          "final_matches": 8,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5115228,
+          "best_matches": 8,
+          "final_integer_score": -5119061,
+          "final_matches": 7,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5381831,
+          "best_matches": 8,
+          "final_integer_score": -5381831,
+          "final_matches": 8,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5266141,
+          "best_matches": 7,
+          "final_integer_score": -5266141,
+          "final_matches": 7,
+          "start": 3
+        }
+      ],
+      "top_matches": 8,
+      "winner_start": 1
+    },
+    {
+      "L": 3,
+      "case": "D021",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 34.12890625,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D021",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.537692,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 83,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.2421875,
+        "wall_seconds": 1.6872399239996412,
+        "worker_pid": 114,
+        "workers": 1
+      },
+      "class": "reset_rival",
+      "endpoints": {
+        "80": false,
+        "90": false,
+        "95": false,
+        "97": false
+      },
+      "integer_score": -5318632,
+      "name": "R_3",
+      "nominated": false,
+      "retained_witnesses": 216,
+      "start_agreements": [
+        97,
+        2,
+        7,
+        5
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5318632,
+          "best_matches": 6,
+          "final_integer_score": -5333679,
+          "final_matches": 6,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5445006,
+          "best_matches": 5,
+          "final_integer_score": -5445006,
+          "final_matches": 5,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5339309,
+          "best_matches": 7,
+          "final_integer_score": -5370467,
+          "final_matches": 6,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5695726,
+          "best_matches": 4,
+          "final_integer_score": -5695726,
+          "final_matches": 4,
+          "start": 3
+        }
+      ],
+      "top_matches": 6,
+      "winner_start": 0
+    },
+    {
+      "L": 5,
+      "case": "D022",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 29.3984375,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D022",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.6008980000000002,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 86,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.2421875,
+        "wall_seconds": 1.7619489220001014,
+        "worker_pid": 115,
+        "workers": 1
+      },
+      "class": "positive",
+      "endpoints": {
+        "80": false,
+        "90": false,
+        "95": false,
+        "97": false
+      },
+      "integer_score": -5051335,
+      "name": "P08",
+      "nominated": false,
+      "retained_witnesses": 227,
+      "start_agreements": [
+        97,
+        2,
+        5,
+        6
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5051335,
+          "best_matches": 4,
+          "final_integer_score": -5059358,
+          "final_matches": 4,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5393319,
+          "best_matches": 7,
+          "final_integer_score": -5400124,
+          "final_matches": 8,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5197832,
+          "best_matches": 4,
+          "final_integer_score": -5197832,
+          "final_matches": 4,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5412968,
+          "best_matches": 6,
+          "final_integer_score": -5412968,
+          "final_matches": 6,
+          "start": 3
+        }
+      ],
+      "top_matches": 4,
+      "winner_start": 0
+    },
+    {
+      "L": 5,
+      "case": "D023",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 29.51953125,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D023",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.6278599999999999,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 87,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.2421875,
+        "wall_seconds": 1.790176053000323,
+        "worker_pid": 116,
+        "workers": 1
+      },
+      "class": "uniform",
+      "endpoints": {
+        "80": null,
+        "90": null,
+        "95": null,
+        "97": null
+      },
+      "integer_score": -5024782,
+      "name": "U_5",
+      "nominated": false,
+      "retained_witnesses": 237,
+      "start_agreements": [
+        8,
+        3,
+        97,
+        1
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5213416,
+          "best_matches": null,
+          "final_integer_score": -5213416,
+          "final_matches": null,
+          "start": 0
+        },
+        {
+          "best_integer_score": -5081576,
+          "best_matches": null,
+          "final_integer_score": -5081576,
+          "final_matches": null,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5024782,
+          "best_matches": null,
+          "final_integer_score": -5024782,
+          "final_matches": null,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5423539,
+          "best_matches": null,
+          "final_integer_score": -5423539,
+          "final_matches": null,
+          "start": 3
+        }
+      ],
+      "top_matches": null,
+      "winner_start": 2
+    },
+    {
+      "L": 5,
+      "case": "D024",
+      "case_resources": {
+        "aggregate_peak_rss_mb": 29.44140625,
+        "budget": {
+          "max_cpu_seconds": 60,
+          "max_ram_mb": 2048,
+          "max_wall_seconds": 60.0
+        },
+        "cleanup": "DIRECT_CHILD_REAPED_NO_EXPECTED_DESCENDANTS",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+          "--worker",
+          "joint",
+          "--case",
+          "D024",
+          "--parent-pid",
+          "8",
+          "--parent-pgid",
+          "8"
+        ],
+        "cpu_seconds": 1.5001659999999999,
+        "exit_code": 0,
+        "expected_pgid": 8,
+        "numerical_threads": 1,
+        "observed_pgids": [
+          8
+        ],
+        "reason": null,
+        "retries": 0,
+        "sample_interval_s": 0.02,
+        "samples": 81,
+        "schema": "r106-phase2-case-resources-v1",
+        "status": "COMPLETE",
+        "unexpected_descendants": [],
+        "wait4_peak_rss_mb": 41.2421875,
+        "wall_seconds": 1.64495505900004,
+        "worker_pid": 117,
+        "workers": 1
+      },
+      "class": "positive",
+      "endpoints": {
+        "80": false,
+        "90": false,
+        "95": false,
+        "97": false
+      },
+      "integer_score": -4973634,
+      "name": "P09",
+      "nominated": false,
+      "retained_witnesses": 249,
+      "start_agreements": [
+        11,
+        97,
+        10,
+        2
+      ],
+      "starts": [
+        {
+          "best_integer_score": -5049882,
+          "best_matches": 6,
+          "final_integer_score": -5049882,
+          "final_matches": 6,
+          "start": 0
+        },
+        {
+          "best_integer_score": -4973634,
+          "best_matches": 4,
+          "final_integer_score": -4977816,
+          "final_matches": 3,
+          "start": 1
+        },
+        {
+          "best_integer_score": -5351237,
+          "best_matches": 5,
+          "final_integer_score": -5351237,
+          "final_matches": 5,
+          "start": 2
+        },
+        {
+          "best_integer_score": -5464092,
+          "best_matches": 2,
+          "final_integer_score": -5464092,
+          "final_matches": 2,
+          "start": 3
+        }
+      ],
+      "top_matches": 4,
+      "winner_start": 1
+    }
+  ],
+  "decision": {
+    "correct_positive_nominations_at_least90": 0,
+    "development_verdict": "DEV_NO_POWER_V1",
+    "operational_decoy_nominations": 0,
+    "positive_90_by_lag": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "positive_endpoints": {
+      "80": 0,
+      "90": 0,
+      "95": 0,
+      "97": 0
+    },
+    "recovery_bar_pass": false,
+    "rival_endpoints": {
+      "80": 0,
+      "90": 0,
+      "95": 0,
+      "97": 0
+    },
+    "rivals_requiring_disposition": [],
+    "wrong_positive_nominations_below90": 0
+  },
+  "errors": [],
+  "finished_utc": "2026-12-19T17:58:18.731588+00:00",
+  "fixed_input_construction": "MATCH",
+  "frozen_evaluation": "MATCH",
+  "independence": "SAME_MODEL_SEPARATE_CODE_PATH_RECOUNT",
+  "input_freezes": {
+    "baseline": {
+      "commit": "975ed2be0207299fe8f6e0e9fe8f24917c92910c",
+      "files": 18,
+      "manifest_sha256": "bb57c2cd0f854398029a9916dadfadbb63930a2cf29cd8506a38eb4eecac2a0c",
+      "resource_status": "COMPLETE"
+    },
+    "evaluation": {
+      "commit": "0687d4af24a685af77580bc760a3e24b1becc599",
+      "files": 6,
+      "manifest_sha256": "c5d0be4723e23c9ce9c93e9c4842a2859afefc7aef1ed22ea13ee336ef4e239d",
+      "resource_status": "COMPLETE"
+    },
+    "joint": {
+      "commit": "fddad6632497e399f877d6db99137586605b20e7",
+      "files": 208,
+      "manifest_sha256": "73b24173947183cccc17db72e05a1af772fb20b6a8ee4e28af83183a3be9fcca",
+      "resource_status": "COMPLETE"
+    }
+  },
+  "limitations": [
+    "Exposed development; no different-model/person scientific review or concealed recovery certification.",
+    "Every saved witness and deterministic stream count is checked. Transient scores and acceptance decisions are not replayed; completeness relies on the frozen source and recorded work contract.",
+    "Git hashes bind local immutable blobs. Publishing/fetching commits and enforcing the one run across hosts remain coordinator responsibilities.",
+    "PASS requires the enclosing 300-second/2048-MiB wrapper to finish COMPLETE; this report precedes that receipt."
+  ],
+  "model_sha256": "d2a64e70154725a0c0d1901690df47c73086e0bfc112ad419aad2eb069f89a43",
+  "registered_solver_calls": 0,
+  "requested_freezes": {
+    "baseline": "975ed2be0207299fe8f6e0e9fe8f24917c92910c",
+    "evaluation": "0687d4af24a685af77580bc760a3e24b1becc599",
+    "joint": "fddad6632497e399f877d6db99137586605b20e7"
+  },
+  "runtime": {
+    "implementation": "CPython",
+    "machine": "x86_64",
+    "python": "3.12.16",
+    "system": "Linux"
+  },
+  "schema": "r106-phase2-independent-recount-v1",
+  "source_authored_without_result_access": true,
+  "source_manifest_sha256": "cfa60b542063d53713a5c7a62ace77b398a92f19be219b7eb08d84570f2cf156",
+  "started_utc": "2026-12-19T17:58:10.059693+00:00",
+  "status": "PASS",
+  "target_access": false,
+  "verified_counts": {
+    "all_witness_rows": 5565,
+    "baseline_rows": 2,
+    "cases": 25,
+    "final_state_rows": 225,
+    "positions_per_witness": 97,
+    "registered_proposal_count": 2500000,
+    "retained_history_rows": 5338,
+    "starts": 100,
+    "transient_proposals_replayed": 0
+  },
+  "verified_frozen_files": {
+    "0687d4af24a685af77580bc760a3e24b1becc599:r106/phase2/evaluation_ATTEMPT.json": "70bc969709a218e89c382f845426dc924c6d437aa4da541d94a98c704468baa3",
+    "0687d4af24a685af77580bc760a3e24b1becc599:r106/phase2/evaluation_resources.json": "bae7c2797e5310d5ccc2f4fe8cefeac64b100140c85a34f1c18b65dee6856590",
+    "0687d4af24a685af77580bc760a3e24b1becc599:r106/phase2/evaluation_v1/JOB_RESULT.json": "483a876db046b806987388d044a297f28a59540d9c3b821850e7dedfb8049c9e",
+    "0687d4af24a685af77580bc760a3e24b1becc599:r106/phase2/evaluation_v1/PROGRESS.json": "048fa3cb5e5f1910d0ea7f8aa42f2c42817c0a9d0c4d7dd16916175f35e5acb1",
+    "0687d4af24a685af77580bc760a3e24b1becc599:r106/phase2/evaluation_v1/REPORT.json": "483a876db046b806987388d044a297f28a59540d9c3b821850e7dedfb8049c9e",
+    "0687d4af24a685af77580bc760a3e24b1becc599:r106/phase2/evaluation_v1/STARTED.json": "40ab1f7a9558ddeb44f2bdb191108bd3200fc2708e77482e4ec3399b01f1c15c",
+    "975ed2be0207299fe8f6e0e9fe8f24917c92910c:r106/phase2/baseline_ATTEMPT.json": "0b8e4939bb9ec12acf02662f74f2fc435d0a68951ab595e69b60bfcf51b420bf",
+    "975ed2be0207299fe8f6e0e9fe8f24917c92910c:r106/phase2/baseline_resources.json": "688c69e9eada29ca78923e94209283217c79bc00ce82ca4d8b8fb3c8be4c3250",
+    "975ed2be0207299fe8f6e0e9fe8f24917c92910c:r106/phase2/baselines_v1/JOB_RESULT.json": "b7d4da8eb36895e9228dae643000dcd9fe3c81602eea4b34741efc99acfaef31",
+    "975ed2be0207299fe8f6e0e9fe8f24917c92910c:r106/phase2/baselines_v1/P00/BASELINE_INPUT.json": "e74baf6b458dc6b12fba837703351422bf415535bca38ad7d4b82cd2bde4af2e",
+    "975ed2be0207299fe8f6e0e9fe8f24917c92910c:r106/phase2/baselines_v1/P00/BASELINE_RESULT.json": "980a8e65fdacb5b1a6523f94ab65e4e3b1599a1fddaa43e0c3d64d5d9b7a129e",
+    "975ed2be0207299fe8f6e0e9fe8f24917c92910c:r106/phase2/baselines_v1/P00/CASE_STARTED.json": "084937311980aaa966f3963644956ec75e4194aefdc5a4d3b47d3e5e203d6c1f",
+    "975ed2be0207299fe8f6e0e9fe8f24917c92910c:r106/phase2/baselines_v1/P00/RESOURCES.json": "ac12a129f2248133c896c8b0d89c4d3ed1dce9987736eb8d24a4c8aa94c3044e",
+    "975ed2be0207299fe8f6e0e9fe8f24917c92910c:r106/phase2/baselines_v1/P00/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "975ed2be0207299fe8f6e0e9fe8f24917c92910c:r106/phase2/baselines_v1/P00/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "975ed2be0207299fe8f6e0e9fe8f24917c92910c:r106/phase2/baselines_v1/P09/BASELINE_INPUT.json": "d5ef61b83bf6e91ca0ed72f191c65c0bb7e39d16583d9a14898889894100ce76",
+    "975ed2be0207299fe8f6e0e9fe8f24917c92910c:r106/phase2/baselines_v1/P09/BASELINE_RESULT.json": "a5c05eaaa14222a8d708555c1dd058de4886f6ee0f52191f5988a10122b5c8a0",
+    "975ed2be0207299fe8f6e0e9fe8f24917c92910c:r106/phase2/baselines_v1/P09/CASE_STARTED.json": "47d7ef7e0b884f597160e434aa0218d2dd287b54d9799997da499f851f6c2819",
+    "975ed2be0207299fe8f6e0e9fe8f24917c92910c:r106/phase2/baselines_v1/P09/RESOURCES.json": "ce8c871145cb11f0dfe05638baa97a76f1aa57e5d22b07a66a3308fef9f72ada",
+    "975ed2be0207299fe8f6e0e9fe8f24917c92910c:r106/phase2/baselines_v1/P09/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "975ed2be0207299fe8f6e0e9fe8f24917c92910c:r106/phase2/baselines_v1/P09/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "975ed2be0207299fe8f6e0e9fe8f24917c92910c:r106/phase2/baselines_v1/PROGRESS.json": "905f42d5b7e444e86321b7e80057153f3213f09be0c905f42e3a54ed8708d301",
+    "975ed2be0207299fe8f6e0e9fe8f24917c92910c:r106/phase2/baselines_v1/RESULTS.json": "9ed33fd517b3d885640e8788b30a422076c18e0b8cee185faff791a36bfc9ee2",
+    "975ed2be0207299fe8f6e0e9fe8f24917c92910c:r106/phase2/baselines_v1/STARTED.json": "6f8ac463241fcd68dae65ada776773dcdfe264ddb74a279fea2a0a6282a78b9c",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:audit/run_bounded_agg.py": "95f08289573427e1927336854eaac664931bcf5aeadd518d0bbd2e171cf5b2e7",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:k4kit/data/quad_log10.f32": "d2a64e70154725a0c0d1901690df47c73086e0bfc112ad419aad2eb069f89a43",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r105/solve105.py": "ba31ac473b072280c198b326690fb242591aed25681a673f676dad77a13368c0",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/kernel106.py": "782c3525a828760b8dcf5c8404b0a12ba95d83c7f875a4e2755eac01278c2b6f",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/phase2/BASELINE_QA.json": "1b17d3ad4978bae8d0b9079cbe8db75f5995d05faa6397ebd9fe33f07d3e39c2",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/phase2/ENGINEERING_QA.json": "6c861500223322a9df333f42d69d4feb07d523ed32ec092ea3aec6cd11d318c5",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/phase2/ENVIRONMENT.json": "042fc4e7e05f6ac16fe3f0a5a3153654128593bf09e22e558af48a1702e1d6cc",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/phase2/EVALUATION_QA.json": "c788e672ccc04ed3c5595ae3ed277a9e5859328465628488fac5b48232d502d5",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/phase2/PREPARATION_QA.json": "303beba3066fe72bf78d8e924d60cefdf55207b1003238643bcde5cc44cf0d50",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/phase2/PREREGISTRATION.md": "dbc0f2191fe74749d9e0ed96117f7c4820ff9a9898eb1b11c8f94fc58b9bc0ca",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/phase2/PUBLIC_TEXTS.md": "13c15b38b14367ec04608fca2e7faa878e3f9a6ab775cc4289fd70654a35a6de",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/phase2/QA_MANIFEST.json": "fa6eb9e0b721cddf966e381b787773830206311132ca5c989b1699485a756435",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/phase2/README.md": "fb659cad00a91bc43b78bfc50677801596862175ec4fe02ab9964f34cf539a34",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/phase2/build2.py": "ccfe1cc7ffb4749752f1bc93035e24c0aa472d0847278885a0ac9ef330f37b49",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/phase2/controls2.py": "ecf006d9ee37e3acc350a386912ac03bdf0738d44156de917b9454f1b0359cb4",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/phase2/evaluate2.py": "9694a70b1f85ee8623618609802790f14f30f449c2d002f5b727ac80a13b3834",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/phase2/freeze2.py": "e06f9a28816f467071ab11166f801db0ac005a1cc3fad1b21803ec9d7db466b7",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/phase2/inputs/challenges.json": "99410cf7e26d6e79ae8b35e99cfa840b07fb3633c5867e0e316c7f41e5a06dce",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/phase2/jobs2.py": "98c97691907b2d2d761f7cf462e588872e169be168e2d836d7f756497634b317",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/phase2/protocol2.py": "19f4dddc847ee50b659df2991ad79d4fbeddd7ef18480a72089d8043069bfc53",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/phase2/public_truth/TRUTH.json": "a07a9c20c7b691d372ad3dba5817ca724e5ce9e315adaf6efa8f375cca4cbd2e",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/phase2/search2.py": "ca5bd1dd246c5a30301948a396d9251ab127bb389ca7972e5583d000555515f3",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/phase2/test_engineering2.py": "312de1b6cafed86dbba3534c11929d15df31a5648498a3d80abd0182f9492bab",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/public_fixtures.json": "334630280a0338d3d580c518edd704aa56d2517a539d4114950d26a657f62d67",
+    "b1f71c11410b3cbbd082ee90384d9211fa59d367:r106/reference106.py": "24f5b2db2ecf09034bbbb9a64850d752e893244111d12928901bbf2a3027ad37",
+    "e4770ea4a5f3a1bab6c8964c2f826bc90118e947:r106/phase2/recount/ENGINEERING_QA.json": "bbd133d4b3cf2a3c81ec6dc826f1d53d67aad726cfda56ea97ab70d07128c462",
+    "e4770ea4a5f3a1bab6c8964c2f826bc90118e947:r106/phase2/recount/QA_MANIFEST.json": "60feb5d095f7da4ecf113775c1a134eb91a4bb7b8d24f705e1651b6f69adeddb",
+    "e4770ea4a5f3a1bab6c8964c2f826bc90118e947:r106/phase2/recount/README.md": "07a513742721a75e0caff070a96f2494f1154a0a74d0fc30c1735c2fd894befe",
+    "e4770ea4a5f3a1bab6c8964c2f826bc90118e947:r106/phase2/recount/recount.py": "a1d3fb6bcea193f842a67fadf3288c825311a9ad6ebe282ec8bf83c3c640442b",
+    "e4770ea4a5f3a1bab6c8964c2f826bc90118e947:r106/phase2/recount/test_recount.py": "4a5670a83147ef9dca4d29c8c3280f64199de2ea4e59fc228ad3afbd9aaa11c5",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_ATTEMPT.json": "35af3de16b49c8ed3e67afc53cb51568981ca965874ed7341c1ad35ee7508761",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_resources.json": "3942cfa4f27777ddd1d834b928d49daaefdb399950af5d065c6d3c92a0f8b71c",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/ANSWERS.json": "30b9523bb4d0649446d2d59d56a323ff00c80d4403b8031cd41c384e7c6215ba",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/CASE_RESULTS.json": "22c20bf27e4d3d97ae380e6d4e495abaa716f247c0810fd2671ec98c8b46e3be",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/CONTROLS.json": "b4dcf1e67c4ff4a67f3e89b360060a7b403fa08ae5b4768b41ad34abc34a4920",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D000/CASE_RESULT.json": "b45570969ad6144002e58501d012a8ab0a7c8e7bda02f531de96566d5fd969b6",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D000/CASE_STARTED.json": "9d1c65f8c1484bf205ceb2444fd8be551dcba0f7b46550ab3336d5561b4d5d05",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D000/FINAL_STATES.json": "342139bd9f65fa54b7f8f2e0ab49d42bd690b5b4ee2f1491dff7e1b7e737cf47",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D000/IMPROVEMENTS.jsonl": "f4b85d191fdaa06209c9a0fa07d2e4d4bd458bf8fc4a3c4634a3e1421ede6ec0",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D000/PROGRESS.json": "bf85d517e7222ae4bf34d2af035ad0d377fe8a7f76cb7fa69142a1a40920ccce",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D000/RESOURCES.json": "a1c429cd789e6dac62e32d3485b229abda1377334c2575a90d6d63f4a3b51c82",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D000/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D000/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D001/CASE_RESULT.json": "5c3e18f269d6823f6d720ef71940a0978b2aef8033b4c24a634363b07b11f461",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D001/CASE_STARTED.json": "9c952e824f1c1bdb48b48d7ea5917a3b786813a364cbebd1c7c5235571dadfe6",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D001/FINAL_STATES.json": "437cd2bb1fed911848b055e3daa1c1c9832c48fdfa35c91d63d10d6768462e3c",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D001/IMPROVEMENTS.jsonl": "c7bf0cdef1f01636bd52adc9a473aff480ccfae7f7beb9ec65546b1b272e7d14",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D001/PROGRESS.json": "7f15bc2c3a46dfedf455b44d275b5e8b6e7bc6ae787607ce994f72b2c7f1384d",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D001/RESOURCES.json": "f03eefb7b44c2e2a081ddd3a07e491b2c605502c6ad9ab9a5e66bfe2db18f0ad",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D001/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D001/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D002/CASE_RESULT.json": "1c40949d7281de9ba4b5cf12545457902d9e5c45ec70bd9763e2af1f33708450",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D002/CASE_STARTED.json": "dbb8c4341718e41487926ea1c9113ba4c15940783642fc61c9f8c6a02c1ddf4f",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D002/FINAL_STATES.json": "f84369635d263de87877078c7fa43ea1c3f2716af4399885d4b6a059c86766c3",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D002/IMPROVEMENTS.jsonl": "508d4328b2fd9f6ecf6c528ae8208b162d98def32d927aa1c29ac185e73b50ec",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D002/PROGRESS.json": "001f886a361b9641000249427cf3962c5b53edede068789abcf2b004faf90b42",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D002/RESOURCES.json": "d2b91348f78f5d7cc2655490261f637e06ee6d9ebd1619b1f04488aabf79469c",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D002/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D002/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D003/CASE_RESULT.json": "6ee4ac94772f0b53220b915d80f949b82dcf69b9b05f5eb8093fbf324c046723",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D003/CASE_STARTED.json": "c83bbd9ddcdcfef53006b2031d19b8a6192abb06d81060d8e854390316d4b99c",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D003/FINAL_STATES.json": "91de98555734a27e776c3865ac2c86620bda118795db13297e5f7b0b655ea6b7",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D003/IMPROVEMENTS.jsonl": "5c0617683e0878fdad1188c8ad4e370a91df9024ab008189b6e0b4ade78b7555",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D003/PROGRESS.json": "57d858e2e3a17a6f997d5dd07ac97892016fe6273a8049ccbf06bff49a6f88a8",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D003/RESOURCES.json": "19e482fb4f778e3400b721ba9dcca3ac52bf32f20d293bfc8680918ce58e7aaf",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D003/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D003/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D004/CASE_RESULT.json": "bfe36ba560578a4ee4105b2662d1921a4b9a2d7ef940a7e49d0823987a4d21ec",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D004/CASE_STARTED.json": "b6be66ffb2982b9bfa39071d26637536c503c64d185de578160ba152ca1b3af5",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D004/FINAL_STATES.json": "b4e665ff28a14735943e3be77c0cb5b0a35715cdaa2e5d10131d74bf02f57ad0",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D004/IMPROVEMENTS.jsonl": "655582fb23be315a625d121c3265a8444cac0f37818a113526784950dd928524",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D004/PROGRESS.json": "64b45976fb4dc087fb6f59657a8123c3ec92869fc8e8ffa16e1372da25f20bb1",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D004/RESOURCES.json": "15957d7a5fcba24710568e63743cf33f8758aa0a2e2c0b99c53c8c92874982b1",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D004/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D004/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D005/CASE_RESULT.json": "9ebe15bd5268ce90903fbca4d41fc6d2509957141beb94b32198f318690e5025",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D005/CASE_STARTED.json": "cb8794d0839deed310ce308552005f20f1d839309cfbd842dadaffb1d04cf9ff",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D005/FINAL_STATES.json": "68e3fa0c13dee4785bcc1ad372cbfa91c371557508b2ef17ccaf5bd00acd0925",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D005/IMPROVEMENTS.jsonl": "0052d902a0957c3a51f8b1fbdb625715cc750dfd7176a4d6142bbaa8f793819a",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D005/PROGRESS.json": "9d9544907575ba1f6635c1ccd44a0445864f870a76923e4fe0a58be15dc999b9",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D005/RESOURCES.json": "7de2f868aff3f2a2d17498360a8d1448a7e8fe6161c8276d0e48e0b9b378714f",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D005/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D005/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D006/CASE_RESULT.json": "33ce92b085f92514bcc82deeb99dc70042daf92e58f04661f4cf181bbafe7f24",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D006/CASE_STARTED.json": "1bfa50eb0cd12310c035dfec1dc005269237b8ba23e6a5eff96a41ad4dbaf54d",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D006/FINAL_STATES.json": "fc10b4c20dd90604f18a226a829ae392c7cf9537fc55da653ac78a8361c0a61e",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D006/IMPROVEMENTS.jsonl": "47b31753ddf320fa7b1692f7d07347a5e94e4ef45a1d25c298940c4b194b11df",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D006/PROGRESS.json": "48578d36c08758626284131dec8f8c2e91aa27ed92f20abf02b4d4d53b127a8d",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D006/RESOURCES.json": "6788b5c7e6b15a22cc7fcf538cf2e810b932b475b1a12f2d173d5ae1a8fdc686",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D006/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D006/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D007/CASE_RESULT.json": "d1e558b4f7be97fc046044d8328499705da457c2ae0211b81a2d1d1525677839",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D007/CASE_STARTED.json": "8112ecb7d3067c12e2ef31d2ff86b669341a33fda8d69b9f7cb0800abe2ac331",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D007/FINAL_STATES.json": "ce8f483639b05cc993567b5c357c5bc39874b6438da7314a38f90419a6055e3e",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D007/IMPROVEMENTS.jsonl": "766d1ed06bdd5a91d97c78065c20e551c51be8016f26432ffc7ddd7dff4eccc0",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D007/PROGRESS.json": "3c051a8093596a8429c01344abda4b7084f1493d7c4689e3c65b6dc91d3735e9",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D007/RESOURCES.json": "117700071a550ffd039a0af484385cd96978e099fd014f52c711aab3cea85a2d",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D007/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D007/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D008/CASE_RESULT.json": "b571f6d242bb0fae17eab28636db0b47d3bcfc31fb62b5e28ef7415b555ed596",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D008/CASE_STARTED.json": "f34b9c06cef22d57c6a3dbd22a3d8980ab811018881d5d1bb4bbe3a77f3386a8",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D008/FINAL_STATES.json": "7170d8b5465748249268e6b97bfb212064bd0b960e92b05fd0d6ff2bd8be3978",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D008/IMPROVEMENTS.jsonl": "5bc5db224cf7df893f0737e625b5af809ee3cbce0f5a59a74e5895e056dd1e93",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D008/PROGRESS.json": "84b423410a4460e8bf2760bbafe20b73b19121252698c093263f302da20eb6c1",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D008/RESOURCES.json": "a15c34b5500739c56b5aaecdd6ec7f565ca78af90d807b8d787d2401a00737fd",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D008/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D008/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D009/CASE_RESULT.json": "a8ba500e591e2fab86c72749daae8e567c26ed30d41defc5a18a34d6d207c264",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D009/CASE_STARTED.json": "71e7ac98af819ad2bc8052076805f032f5d01e200df0a8db418d6a4d6d4073fe",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D009/FINAL_STATES.json": "830cceff97afa8832ea236c5b9852c79623309aa9a057926d0d8392e9c5d2d45",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D009/IMPROVEMENTS.jsonl": "4890b20ea9aa14d686c0d04b7ef7c826897dc19bfc5df15822477818513b8bbe",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D009/PROGRESS.json": "55657ab230e8b43d8744cfab15ca371938800a63ef4808766119108b2be0fddf",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D009/RESOURCES.json": "46adf2aeb296d24e294f97a8a29b4364700ad5a947588229582b913be6f565e2",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D009/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D009/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D010/CASE_RESULT.json": "7b3338d2ae482013d2de23d6f8f699b70ab4686c99298043e3bdb90bac27d75c",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D010/CASE_STARTED.json": "4d4f249fb6c3004c78449e538a3c159f1341a2c96992965ca23732e0c67dc1ae",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D010/FINAL_STATES.json": "743b50e421bf7e0c0c147f93dd84d0a85798289909f914eeb4ad2c97d9a4b18b",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D010/IMPROVEMENTS.jsonl": "45432e1d8e3ed647a26bebceed3fb75587f0a3d507fc5c63443668a2bdef9a10",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D010/PROGRESS.json": "d1de26ff721c1086505e91bba76c67b4962cae2c905172b5f272c78db77db123",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D010/RESOURCES.json": "6c26e1989accdf5569abeaa61eb327f7108efe1c216ff883aed8dba5b423552a",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D010/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D010/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D011/CASE_RESULT.json": "f872f4fa1ce9b102748d3f541dcdd7c4f60053886979c08243e5063e6e51c3ff",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D011/CASE_STARTED.json": "ba105fc167889219a469d66a9b27f6b2560b3d9cb097afeec7b010ac7baafb1d",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D011/FINAL_STATES.json": "ea5f674645e83773ee217de4a8d04a6ad13f1cde19c8235c48647ba1780c583c",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D011/IMPROVEMENTS.jsonl": "b7e6f485eb95c6602763446b3ce5049e3f7b599969dc38f25d4cae3aaa0c4d21",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D011/PROGRESS.json": "a2526b8ba078248a2e358ae991f6a5e57fd3278da4eec1bdfb5e123fbcb78d32",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D011/RESOURCES.json": "29e9d21ca804d03e86ddb077b85266675b615400793769059b8dc7073c6af383",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D011/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D011/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D012/CASE_RESULT.json": "8206e2cf96fe851c5067b6373a81f9a7aba4e94d4d57d26c7a25051f3b2bd7c0",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D012/CASE_STARTED.json": "fb1965b203b40751e2fa709ea81736c10ab13099d4c426973635eaaf2fa62774",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D012/FINAL_STATES.json": "69c833aa3bfe3d263c9723de19be7b4c8b3d56ddda022ca568af80acd13dae9a",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D012/IMPROVEMENTS.jsonl": "7e8a86743147fe8b108af1726b507707d28940c89e4dc5b24820f0d03cf1da13",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D012/PROGRESS.json": "18f35e33b74a59d7c41cf618fc6f3c79ad0b8323b83566ca8d3e183429c23007",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D012/RESOURCES.json": "9b813b3902ff113b2cfba4c704f891fd3773d45daf8151bfaa93f73cddaa114c",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D012/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D012/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D013/CASE_RESULT.json": "caa641e5adc05746bb95ddc98952e27ee55aef7c71946823682568a1fb203250",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D013/CASE_STARTED.json": "32e75f14b819f0bca92b238f94ab8feb6a5f3c7a70709d8580a9d71524805333",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D013/FINAL_STATES.json": "2f805f6c0c1ae37437992c50d785552779f278d949a42a54224bef6584379269",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D013/IMPROVEMENTS.jsonl": "eaf464cd13edfcf2ffc9ed54045623d5eb2a503ba2bb0eceaa3d91f214b1d443",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D013/PROGRESS.json": "643f198f522238cbae90c9b753a7ca7bc18b483b1fc5f32f9cc84e9cbb1c2223",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D013/RESOURCES.json": "c7e53e0102ed1515818832d9a276f079ded488e46bea55b3ac6402a15755bfb6",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D013/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D013/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D014/CASE_RESULT.json": "d4b7bcaf0521fea43e97fabcf78e600d04ef852631e02a1696d713edcd98ca10",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D014/CASE_STARTED.json": "49ef17793976d13015874cb3f0cccccac9bcb06fc67d97d3fbb992fb9b5eee6c",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D014/FINAL_STATES.json": "8c6ef55f2c977ee4472f5b4c7a751f4f380423c7f1bfbec6f9176dadefeab197",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D014/IMPROVEMENTS.jsonl": "cce5d24d0f1a48c0fff9243d1f3fddb6fe44d7c4b86374bb468a90103a955cf0",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D014/PROGRESS.json": "e6619387ec7a747d057ae6f107b1a47bdb6da6567b8dd829a875dfa6a2108b37",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D014/RESOURCES.json": "7451033d14ba7bf5e6c8cd39ee8e498b0435cee23369bd187dc5ba1d70c4273a",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D014/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D014/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D015/CASE_RESULT.json": "5164da4eaf251aff580ec3eec29b062acd27e4abd0bfbb079279cedccf17534b",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D015/CASE_STARTED.json": "988a695bc627df35546d158c13ba771b6dbc039186db164d87c7bf836b97b076",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D015/FINAL_STATES.json": "fe1e6a7f7edff84be4986df92e2c3a1c68ba41d19dd9bc0c66cd4382e7db55b0",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D015/IMPROVEMENTS.jsonl": "da6480bafc521d2bac666f65796a2fa24f22de6434e05a66ba4911c32166d575",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D015/PROGRESS.json": "713e917d625c397535a14764ee5d5968ba68a309f8f6637851633117bef2775b",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D015/RESOURCES.json": "e373a4ff34b51e25865697ecfe50ec582ed1b241b1644c96502d838d5cce9142",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D015/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D015/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D016/CASE_RESULT.json": "ee7d663286ada232ad611c9dcad174cf021b56edbffd2c55c5b719fc4c60f88a",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D016/CASE_STARTED.json": "0735fce1c19cb8eafadd304fcdc909838db0a8ce3bb5e5b6e64db1df4e77bfd8",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D016/FINAL_STATES.json": "55912f3aca0388c2ba72e5048c36f70bcb01a343465f818afd7181ca0eac9c35",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D016/IMPROVEMENTS.jsonl": "e3298c6b1b037c0583a3b8490d1736e6e81617821d45e5fdbfcc1ffcefea87c9",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D016/PROGRESS.json": "5c6ad1549fdb97d61ff171c3d94f5df697854dc8d957dddb194c06bdf23f3dd5",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D016/RESOURCES.json": "b4daf0f28f39687122c17dff1b07ef2807d69ecc6fd820ab21ddc0d58a7f55f1",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D016/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D016/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D017/CASE_RESULT.json": "d045ebebc2200e9e5ba4f7dc15f15c11bcc81124ac2f9c28328487f97ced1c56",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D017/CASE_STARTED.json": "bbd74b72b2778d4f6779acbeaa3d08e2fd65c1c9e043b50819a0c1ddaeaa679b",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D017/FINAL_STATES.json": "261e59280e14813c98d0371538c1f848231c63a7ab27e57c4691cdaba8e2e4b2",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D017/IMPROVEMENTS.jsonl": "d24f62965ac02970e58b6fb32e9d921e1f91e26076cfd5323950590a1f19dfaf",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D017/PROGRESS.json": "0c12264adf1a25b41c49f3d89f9d22a80a72a3ebf19934efe92f62e974ea5dfc",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D017/RESOURCES.json": "4a13041a740bc9da03d2d3ab665955e53312a7cb6fca77042ef11133894a55c9",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D017/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D017/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D018/CASE_RESULT.json": "f7d22c1b562f09c029ea47411a00a62cf381efe819c176115e570159db688367",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D018/CASE_STARTED.json": "771a53edd5a070b313c74030d12645c55ee9901e138b27c9c51fbb3ca55bb8fe",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D018/FINAL_STATES.json": "c634442307423a07a21dc2b2e0ec8dae84b045db811f883e12ebb2be37aabca9",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D018/IMPROVEMENTS.jsonl": "a5ba7b8ff38d6a642863cad71478caef10e192e7cfad116977eb4681b81d4c85",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D018/PROGRESS.json": "69a401c6ac59a32af84b555cfbf9fdfa60ef07c9aaf3bcf3a554d6541af2e10b",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D018/RESOURCES.json": "bc6eb233f2c1c39b35dd1ee6ef7bac38391a8d5469f784f4b30e758afb0f5749",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D018/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D018/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D019/CASE_RESULT.json": "78586c3fa7d38a0e5a222ee214de32dab40f2406872ef22edb53b279219031de",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D019/CASE_STARTED.json": "637c55d1bf7ae9d13b2e86a21704fbbf5c5161cbf8cc770a729314f52fb2c73b",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D019/FINAL_STATES.json": "5936366c5a2eb6d81864ec33a050540ff581b03db1a83c4f15a574648311522e",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D019/IMPROVEMENTS.jsonl": "71d3f23593d4b29fe906a1b2a3e7e32e59cb4154d913a4abfc0cfd9ec38d24dc",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D019/PROGRESS.json": "392c38193726898dea950c95c02dc7742042187de70c149635148696501747a3",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D019/RESOURCES.json": "bd1e1dc22ee8dc7d9655e249555d322b4c5cd3d62f59bc63a0ab9a8bd50fb3d9",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D019/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D019/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D020/CASE_RESULT.json": "66e97d5ba6160477d495d9f5198942986d2d03a1119f97d12da0d41d1feb97f6",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D020/CASE_STARTED.json": "d62b70f7a2d089b0eb4f6a4523ea61e28c87394cd54fbdd8827c96d2d660ceb6",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D020/FINAL_STATES.json": "4f82e9fb9a4080b7435fff92d07cf5554d43e1c9da00b5041ad3e3308d8a37bf",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D020/IMPROVEMENTS.jsonl": "34cffa625e37b8f3e13f8c350c1b02e3e052b912d3339b6c298d115ea5d08a9c",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D020/PROGRESS.json": "f4f2b6e95706f6a593c83ac16272636eb9b2b0fc7992104cd0ac656153a2317d",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D020/RESOURCES.json": "6af019981b43f40a23a2fcac41012ab7bf2f59a86afcb085ab4bf0146f902be0",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D020/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D020/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D021/CASE_RESULT.json": "dca657e3086e2b89df21e55e0470f1e914bb7b42ab7bacf3a4cf5bac4b0cb32d",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D021/CASE_STARTED.json": "2bc08967920dc5a7844eee06c88286211d5d823b4081e9933892b828fd9ed26e",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D021/FINAL_STATES.json": "8a9fa146cc60b6a59e5aa23cf028193262bbaea3884cb2ef3b5bbf5c49f04d10",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D021/IMPROVEMENTS.jsonl": "7302ae971686b02fb770f827a999e75852124deb7b6ac5d727e6a0e7323dd1fd",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D021/PROGRESS.json": "7736132c7fcb01d879f88fbca55e8f51058f37c06e14a07c3ebe8027de546b56",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D021/RESOURCES.json": "2207187ebbc0703fdb6b3debd3adf3d48e79aa54225a42f457476e9cf3e6bda7",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D021/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D021/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D022/CASE_RESULT.json": "27f78cd40f937f9125c566f866d23ad512da9fce5b0ddfe2c905864181bed3a8",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D022/CASE_STARTED.json": "7b30488a3991b795f47784c9409fb8fcb12397470d6936aaa77f656e9d59c762",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D022/FINAL_STATES.json": "f1390eb2821c422ce61bf4302641e154f78e24735d997363a47288801857e281",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D022/IMPROVEMENTS.jsonl": "b69ea1596a5ec27a316554c9c93d36ab9795579802cff2da6a01bc2cdd20fa20",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D022/PROGRESS.json": "ffd986340603d739fb6ffe241a84a4395eee3516eaabcf174a960f24ee125305",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D022/RESOURCES.json": "ee2aa0ccf8192062ed6a5e0923f08aa6fccf9ddbe92f735212ba8c62a7d09396",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D022/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D022/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D023/CASE_RESULT.json": "0d128c0e59224dbf3cbefe81b2207567b131546099ade9eae314c70ea0cea131",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D023/CASE_STARTED.json": "ebebefa82eea8b1dcecaef39030e40f35cc0270d3de21fc2a0429de9d8fafc41",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D023/FINAL_STATES.json": "2efdd7ca4307a6a544a30a955070d3b429cbe329bb0ae18daccbe253df8e2ca6",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D023/IMPROVEMENTS.jsonl": "86c6ff2fa8928ac2020a9e06ee35223fc5ca701dbcfc2591660b64689e0f46b7",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D023/PROGRESS.json": "a34a76931d6ce1a4f1d9d3fad53b01dc211fbd18a2707a13a12b55b86ccaed85",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D023/RESOURCES.json": "75240bc6d707046dafecb1bf70f1b3973bd7cef21e29f854e97dc8cd891bd9b4",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D023/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D023/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D024/CASE_RESULT.json": "8f204a989853c827d34ad254a9489b838faf943087cea81e4cc8e153fa64f819",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D024/CASE_STARTED.json": "5f1b871215354793c37cf885e04043650f04a3b7fec5dd130fff14a5140da6a1",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D024/FINAL_STATES.json": "144ac5058d26e14d149640a115324226be34623f829d5f9831447981102a51be",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D024/IMPROVEMENTS.jsonl": "a70dc484e70e51d58f00836aa3ae6451dc191094d738dd800e6f73df2bb62a22",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D024/PROGRESS.json": "a8f765eda32dbcce9216a68d4b43cdc43ac11824ae61e5f62b84c379bc528c00",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D024/RESOURCES.json": "9c971a1ca9632c4598c6599ce0bb508b2c7802bd71db5376e206d90a67598a1d",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D024/STDERR.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/D024/STDOUT.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/JOB_RESULT.json": "d5552d787280dd99e350504e1d551ed0de53d1ac77dd669200855929ff3b550d",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/PROGRESS.json": "a1570b08a67d2077c87b1b5ed73a015553f057df0141a89c5e2bfbbc5d19368f",
+    "fddad6632497e399f877d6db99137586605b20e7:r106/phase2/joint_v1/STARTED.json": "329130deb4ac33761dfac4a93262a4c0a70f729c17486327d895ac5d95e62f3e"
+  }
+}
