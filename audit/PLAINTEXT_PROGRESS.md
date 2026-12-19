@@ -1,4 +1,4 @@
-# Plaintext progress — 5 December 2026
+# Plaintext progress — 19 December 2026
 
 This is the live, plain-language scorecard requested by Tyler: how much actual K4 plaintext recovery has been
 demonstrated, alongside the tests that make a recovery claim credible.
@@ -36,6 +36,18 @@ does not establish a rising trend.
 ## Capability on practice messages
 
 These figures describe synthetic ciphertexts with known test truth. They are not K4 letter counts.
+
+### 19 December independent acceptance
+
+P33 a1 passed its original frozen acceptance gates after the answers were merged before the seed reveal. Across 200 recoverable cases, the independent recount finds 174 correct confident family labels and 150 literal exact plaintexts. The registered scheduled-key alternative raises overall exact readings to 158; within correct-family identifications it is 157/174, not 158/174. All 250 negatives abstain. The original overlap check flags zero cases and independent scalar equations reproduce every retained witness.
+
+For the O3 autokey family, 33/40 are correctly identified, 23/40 recover the literal plaintext exactly, and one additional scheduled-key reading gives 24/33 registered exact within correct identifications. Exact recovery is 0/5 under the stronger Germanic mask and 0/4 under omissions. These small groups expose limitations, not exclusion of masked/error-bearing K4.
+
+P38 x2's 50 independent near-family cases produced two confidently wrong O3 readings. They match 65/97 and 68/97 synthetic letters, with convincing first 64/66-letter prefixes and broken endings. Both still re-encrypt exactly under their claimed method. This is direct evidence that a growing match count or plausible prefix is insufficient without one coherent complete text and the correct mechanism.
+
+See [the complete independent acceptance and risk review](reviews/CONTINUATION_AND_ACCEPTANCE_20261219.md). No new K4 candidate was generated; the latest actual target result and closed R127–R129 status above are unchanged. P35 is a prospective draft awaiting implementation and independent review.
+
+### Earlier conditional solver evidence
 
 | R114 task | At least 90/97 correct | At least 95/97 correct | Exactly 97/97 correct |
 |---|---:|---:|---:|
