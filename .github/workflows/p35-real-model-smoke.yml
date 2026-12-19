@@ -1,0 +1,71 @@
+name: P35 single public fixture - corrected runtime replay
+
+# One spent public C0051 input, full unchanged runner, exact model. No fresh
+# power claim, 201-input replay, target input, truth/seed read or retry.
+on:
+  push:
+    branches: ['chatgpt/p35-deployment-review-*']
+    paths:
+      - 'audit/p35/launcher/real_model_smoke.py'
+      - '.github/workflows/p35-real-model-smoke.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: p35-single-public-fixture-smoke
+  cancel-in-progress: false
+
+env:
+  OMP_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+
+jobs:
+  real-model-packaging:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Reuse only the registered model digest
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/lm/lm6.bin
+          key: r59-lm6-b1a2a3c777dafd6eadc277ee50eb988858253a7843fedfc6903700c61a92a85a
+      - name: Bounded model preparation or cache verification - no fixture input
+        run: |
+          python3 -B -I audit/run_bounded_agg.py \
+            --manifest audit/p35/launcher/MODEL_PREPARATION_BUDGET_DRAFT.json \
+            --log "$RUNNER_TEMP/p35-smoke-model-resources.json" \
+            -- bash audit/p35/launcher/build_model.sh "$RUNNER_TEMP/lm"
+      - name: Pull and record the base image before deriving a pinned build context
+        run: |
+          docker pull python:3.11-slim-bookworm
+          docker image inspect python:3.11-slim-bookworm > "$RUNNER_TEMP/p35-smoke-base-image.json"
+          python3 -B -I audit/p35/launcher/real_model_smoke.py prepare-image \
+            --base-inspect "$RUNNER_TEMP/p35-smoke-base-image.json" \
+            --out "$RUNNER_TEMP/p35-smoke-image-context"
+      - name: Build from the recorded immutable base digest
+        run: docker build --pull=false -t p35-runtime:single-smoke "$RUNNER_TEMP/p35-smoke-image-context"
+      - name: One bounded public C0051 replay, eight witnesses, old-answer comparison and saved-score recount
+        run: |
+          python3 -B -I audit/p35/launcher/real_model_smoke.py run \
+            --model "$RUNNER_TEMP/lm/lm6.bin" --image p35-runtime:single-smoke \
+            --image-context "$RUNNER_TEMP/p35-smoke-image-context" \
+            --model-resources "$RUNNER_TEMP/p35-smoke-model-resources.json" \
+            --out "$RUNNER_TEMP/p35-single-fixture-smoke"
+      - name: Preserve all replay and failure evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: p35-single-public-fixture-smoke
+          include-hidden-files: true
+          path: |
+            ${{ runner.temp }}/p35-smoke-model-resources.json
+            ${{ runner.temp }}/p35-smoke-base-image.json
+            ${{ runner.temp }}/p35-smoke-image-context
+            ${{ runner.temp }}/p35-single-fixture-smoke
+          retention-days: 30
