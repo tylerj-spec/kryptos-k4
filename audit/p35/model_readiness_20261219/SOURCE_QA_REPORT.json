@@ -1,0 +1,40 @@
+{
+  "declared_budget": {
+    "max_cpu_seconds": 60,
+    "max_ram_mb": 512,
+    "max_wall_seconds": 60
+  },
+  "limits": [
+    "Artificial tests do not establish hosted cache availability, actual model/runtime success or source adoption.",
+    "The unchanged monitor samples RSS; a very short suite may finish between samples. Per-process peak is retained separately."
+  ],
+  "local_python": "3.12.16",
+  "network_or_remote_operations_in_tests": false,
+  "observed_resources": {
+    "aggregate_peak_rss_mb": 0.6,
+    "cpu_seconds": 0.172,
+    "per_process_peak_rss_mb": 24.0,
+    "wall_seconds": 0.252
+  },
+  "real_model_prepared_or_read": false,
+  "resource_receipt_path": "audit/p35/model_readiness_20261219/ARTIFICIAL_QA_01.json",
+  "resource_receipt_sha256": "74a5cb9d4e475aefe42c940b2500acb112d702b48dbd643fdd978872e247622e",
+  "schema": "p35-model-readiness-source-qa-v1",
+  "scope": "PUBLIC_ARTIFICIAL_FIXTURES_ONLY",
+  "seed_or_claim_created": false,
+  "solver_executed": false,
+  "source_check_cli_deferred_reason": "Committed HEAD and clean-tree checks run on the published PR source; this shared worktree contains unpublished new files.",
+  "source_check_source_cli_executed": false,
+  "source_manifest_sha256": "8f685630b9f5911c0fd3cf9e8d87a1eac422761c913fffc91086fdc9139e6022",
+  "static_checks": [
+    "Python AST parse",
+    "YAML structure",
+    "JSON syntax",
+    "13-file manifest hashes",
+    "no trailing whitespace"
+  ],
+  "status": "SOURCE_ONLY_ARTIFICIAL_QA_COMPLETE",
+  "target_accessed": false,
+  "target_adoption_granted": false,
+  "test_methods_passed": 11
+}
