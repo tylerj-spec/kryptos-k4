@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETE",
+  "reason": null,
+  "exit_code": 0,
+  "wall_seconds": 14.039,
+  "max_rss_mb": 380.4,
+  "aggregate_peak_rss_mb": 380.4,
+  "per_process_peak_rss_mb": 350.4,
+  "cpu_seconds": 14.413,
+  "samples": 56,
+  "sample_interval_s": 0.25,
+  "budget": {
+    "max_wall_seconds": 180,
+    "max_ram_mb": 2048,
+    "max_cpu_seconds": 180
+  },
+  "semantics": "aggregate over the job's process group: sampled resident memory and CPU time; per-process RLIMIT_AS = max_ram_mb; wall clock of the whole job",
+  "wrapper": "audit/run_bounded_agg.py",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/jobs2.py",
+    "--run",
+    "baseline",
+    "--readiness",
+    "/workspace/scratch/77ab6d04d1ee/r106-phase2-exec/r106/phase2/RUN_READINESS.json",
+    "--readiness-commit",
+    "a5371f6142b573143a335b03df7f8f26c102d293",
+    "--joint-freeze",
+    "fddad6632497e399f877d6db99137586605b20e7"
+  ]
+}
