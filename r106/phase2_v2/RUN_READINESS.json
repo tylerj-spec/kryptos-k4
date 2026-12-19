@@ -1,0 +1,27 @@
+{
+  "schema": "r106-v2-readiness-v1",
+  "status": "APPROVED_FOR_ONE_FINAL_V2_JOB",
+  "registration_commit": "c79e17ae63d762952b50c797ea2c9fd124e10fe5",
+  "source_commit": "753404cfa7ccc5477c13e25ae66de768b9c4eceb",
+  "SOURCE.sha256": "d60706a816dd9d1058fc5cf02c4f23938353e6a3e7c0e0a11963719693326dac",
+  "INPUTS.sha256": "4986891986263a6cc090d939c6699c80ab797e5011968334ace9ce0c6e1b4aa8",
+  "TRUTH.sha256": "800907e874ee32dbbd110fdb5a04caed2f298a4a4b6004612bdd5fa7298c7ef6",
+  "review": {
+    "decision": "APPROVE_FINAL_V2_SOURCE",
+    "source_commit": "753404cfa7ccc5477c13e25ae66de768b9c4eceb",
+    "commit": "e234b65468aa27e40ca08fc6e0294fca5d7fb7d4",
+    "path": "r106/phase2_v2/SOURCE_REVIEW.md",
+    "sha256": "bdb934e9785c39dd27669d843ea4ff8e1296ec4e1054512076e9b53b6176ad16",
+    "reviewer": "ChatGPT root session",
+    "reviewer_model_or_person": "GPT-6 Astra Pro",
+    "independence": "SAME_MODEL_CODE_REVIEW"
+  },
+  "method_review": {
+    "commit": "c79e17ae63d762952b50c797ea2c9fd124e10fe5",
+    "path": "r106/phase2_v2/REGISTRATION_REVIEW.md",
+    "sha256": "cbfe2aad8d490f0b5f1484c35e67ac6f7641bf43da5a6fba9f9cb53e934eae74"
+  },
+  "scope": "EXPOSED_SYNTHETIC_DEVELOPMENT_ONLY_NO_K4_NO_CONCEALED_VALIDATION",
+  "retries": 0,
+  "note": "Final second development version. One joint attempt; post-freeze evaluation only after complete resource gate. A separate frozen independent code-path recount is required; no third version or target authority."
+}
