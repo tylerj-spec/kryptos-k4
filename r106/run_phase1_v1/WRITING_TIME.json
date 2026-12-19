@@ -1,0 +1,4 @@
+{
+  "note": "Includes atomic snapshots and JSONL writes/fsync; the cost of this final receipt is not included.",
+  "output_writing_seconds_before_this_receipt": 0.8293117089961015
+}
