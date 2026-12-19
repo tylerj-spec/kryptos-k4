@@ -1,0 +1,24 @@
+{
+  "schema": "r106-phase1-readiness-v1",
+  "status": "APPROVED_FOR_ONE_PHASE1_JOB",
+  "registration_commit": "20cd1d7e71b59b0e6953f9a919da7531a9cb46ab",
+  "source_commit": "ca848a6e534e90730969c255bc26fe3c1d8c0759",
+  "SOURCE.sha256": "814eca34e493f546ed567d6db98aadde9b3603c46484a1b536c38c6dbc7c97ce",
+  "INPUTS.sha256": "c2d942336feb63016a970eec6d14f0a8fd820e130248e57e5ed2c00d8316f874",
+  "review": {
+    "independence": "SAME_MODEL_CODE_REVIEW",
+    "decision": "APPROVE_PHASE1_SOURCE_AND_RUN",
+    "source_commit": "ca848a6e534e90730969c255bc26fe3c1d8c0759",
+    "reviewer": "ChatGPT primary coordinating agent",
+    "reviewer_model_or_person": "GPT-6 Astra Pro",
+    "path": "r106/reviews/ROOT_SOURCE_REVIEW_20261219.md",
+    "sha256": "028ab7c049731e5fb14b9c2f74e0fa9fbab028a050f51576600c297f140f2403",
+    "commit": "e51b8a298feca065bc8b7e88366cfc28bc240c1b",
+    "independent_reference_path": "r106/reference106.py",
+    "independent_reference_sha256": "24f5b2db2ecf09034bbbb9a64850d752e893244111d12928901bbf2a3027ad37",
+    "independent_reference_status": "REVIEWED_SEPARATE_CODE_PATH"
+  },
+  "scope": "SYNTHETIC_CORRECTNESS_AND_COST_ONLY",
+  "target_authorized": false,
+  "retries": 0
+}
