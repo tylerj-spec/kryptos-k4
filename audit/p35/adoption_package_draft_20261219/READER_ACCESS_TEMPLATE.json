@@ -1,0 +1,20 @@
+{
+ "browser_or_network_tools": false,
+ "ciphertext_features_scores_keys_access": false,
+ "context_mode": "fresh_no_history",
+ "custody_seed_or_map_access": false,
+ "delivery_configuration_sha256": "sha256 of the exact settings text recorded with the screenshot",
+ "identity": {
+  "identity": "exact model name shown in the chat",
+  "kind": "model",
+  "version": "as shown"
+ },
+ "known_letter_access": false,
+ "operational_evidence": "{path, commit, sha256} of the committed screenshot",
+ "prior_exposure_disclosure": "Model training includes public Kryptos material, including the published K4 clue words; no project history, memory, repository or target access.",
+ "provider_or_delivery_mechanism": "claude.ai incognito chat / ChatGPT Temporary Chat, pasted by Tyler",
+ "reader_id": "READER_1 or READER_2",
+ "repository_access": false,
+ "schema": "p35-reader-access-v1",
+ "tools_attached": []
+}

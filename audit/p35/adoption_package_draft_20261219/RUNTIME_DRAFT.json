@@ -1,0 +1,31 @@
+{
+ "admission_checks": {
+  "faults": true,
+  "materialization": true,
+  "preservation": true,
+  "smoke": true
+ },
+ "runtime": {
+  "base_repository_digest": "python@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254",
+  "fault_probe_evidence": {
+   "commit": "79f0d9c4e9afbbc5b93f5973de1be7c269051089",
+   "path": "audit/p35/launcher/evidence_50515110023/p35-deployment-controls/ENGINEERING_RESULT.json",
+   "sha256": "75841c673247b231e4d58b66bbdfa29db4de31a5e9b0ef544e66f0e8dc55d515"
+  },
+  "image_id": "sha256:dd9f369d31ca23a87091d1132c951b675a747a81fd5c6096ce730cf2daa486ac",
+  "image_materialization_evidence": {
+   "commit": "79f0d9c4e9afbbc5b93f5973de1be7c269051089",
+   "path": "audit/p35/launcher/runtime_50516852099/STORAGE_RECEIPT.json",
+   "sha256": "31a025790923aad93d5886aad5e8f13fd309db6e472dad6a6d81b66540c785e3"
+  },
+  "model_sha256": "b1a2a3c777dafd6eadc277ee50eb988858253a7843fedfc6903700c61a92a85a",
+  "numpy_version": "2.2.6",
+  "python_version": "3.11.18",
+  "smoke_evidence": {
+   "commit": "79f0d9c4e9afbbc5b93f5973de1be7c269051089",
+   "path": "audit/p35/launcher/runtime_50516852099/p35-runtime-public-replay/SMOKE_RECEIPT.json",
+   "sha256": "1abce4764fe25e147af14fd5a353e137340e9f12f7501592191a9d6c614cce05"
+  },
+  "workers": 4
+ }
+}
