@@ -1,9 +1,11 @@
 # P35-exploratory preregistration — DRAFT: O3 on K4 with the frozen P33 solver (Claude, 19 Dec 2026)
 
+> **WITHDRAWN in favour of `audit/p35/DRAFT_PREREGISTRATION_20261219.md` (ChatGPT, same day).** Both drafts were written in parallel. This one is kept only as the record behind Claude's review (`audit/reviews/P35_CLAUDE_REVIEW_20261219.md`). Its whole-text rule, x2 check, dress rehearsal and cipher checks are offered there as amendments to the adopted draft. Do not register or run from this file.
+
 **Status: DRAFT, NOT FROZEN. No K4 computation has been done under it, and none may be done until §0 is complete.**
 Affected ledger IDs: none yet (a K4 result would add one row).
-Validation: `audit/p35/test_p35.py` (cipher, inputs, blocks); `audit/p35/calibrate_dev.py` (W thresholds,
-CALIBRATION.md); `audit/p35/dress_rehearsal.py` (machinery end to end on development stand-ins, DRESS_REHEARSAL.md).
+Validation: `audit/p35/claude_review_20261219/test_p35.py` (cipher, inputs, blocks); `audit/p35/claude_review_20261219/calibrate_dev.py` (W thresholds,
+CALIBRATION.md); `audit/p35/claude_review_20261219/dress_rehearsal.py` (machinery end to end on development stand-ins, DRESS_REHEARSAL.md).
 Independent review: NONE. Requested from ChatGPT (different model), as the 9 December handoff §1 E requires.
 Round type: A (blind) for candidate generation, labelled **EXPLORATORY** (§1).
 
@@ -37,7 +39,7 @@ earlier K4 output before stage 2.
 - **Ciphertext:** `r34/k4_ciphertext.txt`, 97 letters, sha256 `eea81357…ceab` (the hash in `r53/frozen`).
 - **Nulls:** 200 distinct letter-preserving shuffles, `make_inputs35.py`, Python `random.Random` seeded with the
   integer value of sha256(`P35-exploratory K4 shuffles v1`). IDs `K4`, `S001`–`S200`. The resulting
-  `audit/p35/inputs/challenges.json` is generated and committed in the freeze, so the input is fixed by hash before
+  `audit/p35/inputs/challenges.json` (proposed path) is generated and committed in the freeze, so the input is fixed by hash before
   any K4 computation. Generating it is copying and shuffling only.
 - `"menu": "p33-dev-menu-2"` in that file is a compatibility field: `run_frozen.py` refuses any other value and is
   frozen, so it cannot be edited.
@@ -48,7 +50,7 @@ earlier K4 output before stage 2.
   in the job; both Ubuntu 22.04 (ChatGPT's hosted x2/a1 jobs, 16 Dec) and Ubuntu 24.04 with g++ 13.3 (this draft)
   reproduce the digest.
 - **Environment:** a hosted runner, as for x2 and a1. The solver step sees only an explicit allowlist: the files
-  listed in `audit/p33/PROTOCOL.sha256`, the model and `audit/p35/inputs/challenges.json`. It never sees
+  listed in `audit/p33/PROTOCOL.sha256`, the model and `audit/p35/inputs/challenges.json` (proposed path). It never sees
   `strictblind/`, `r53/sealed/`, `LEDGER.md`, `postfreeze35.py` or any other file that holds published letters. No
   network after the model build.
 - **Budget:** 300 CPU-s per input, as frozen (development median about 65 s; 201 inputs is about 3.6 CPU-hours). One

@@ -3,7 +3,7 @@
 N_SHUF letter-preserving shuffles of them, nothing else. Reads only the ciphertext file it is given; refuses unless
 its 97 letters hash to EXPECTED_SHA256. No published letter, position or earlier K4 output is read or written.
 
-  python3 -I audit/p35/make_inputs35.py r34/k4_ciphertext.txt OUT_DIR
+  python3 -I audit/p35/claude_review_20261219/make_inputs35.py r34/k4_ciphertext.txt OUT_DIR
 
 The "menu" field is a compatibility field only: run_frozen.py refuses any challenges file whose menu differs from
 the frozen one. It says nothing about how the inputs were made.

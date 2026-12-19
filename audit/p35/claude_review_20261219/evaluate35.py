@@ -2,7 +2,7 @@
 """P35 stage-1 evaluator (draft). Runs after the frozen solver's outputs are committed and BEFORE any published
 letter is read. It reads no published K4 letter or position.
 
-  python3 -I audit/p35/evaluate35.py RUN_DIR LM6.bin OUT.json
+  python3 -I audit/p35/claude_review_20261219/evaluate35.py RUN_DIR LM6.bin OUT.json
 
 It checks every output's forward-encryption witness with its own cipher code (no import from the solver), computes
 the three registered blind conditions for K4's primary O3 output, and writes the stage-1 outcome.
@@ -101,5 +101,5 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.path.insert(0, str(HERE.parent / "p33" / "solver"))
+    sys.path.insert(0, str(HERE.parents[1] / "p33" / "solver"))
     main()

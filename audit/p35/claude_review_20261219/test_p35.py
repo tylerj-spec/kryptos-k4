@@ -6,7 +6,7 @@
    valid witness, and rejects a one-letter change.
 3. make_inputs35 refuses a wrong hash and builds 1 + 200 distinct letter-preserving inputs from a dummy text.
 4. wholetext.blocks merges a short final block.
-   python3 -I audit/p35/test_p35.py
+   python3 -I audit/p35/claude_review_20261219/test_p35.py
 """
 import json
 import sys
@@ -14,7 +14,7 @@ from collections import Counter
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
+ROOT = HERE.parents[2]
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(ROOT / "audit" / "p33"))
 sys.path.insert(0, str(ROOT / "audit" / "p33" / "solver"))

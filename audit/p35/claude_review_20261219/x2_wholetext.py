@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Apply the already-committed rule W (T_BLOCK in evaluate35.py) to every confident O3 answer in P38-ext x2's merged
 answers.json. Reads no truth file (x2's truth is unrevealed) and no K4 data.
-  python3 -I audit/p35/x2_wholetext.py LM6.bin
+  python3 -I audit/p35/claude_review_20261219/x2_wholetext.py LM6.bin
 """
 import json
 import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
+ROOT = HERE.parents[2]
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(ROOT / "audit/p33/solver"))
 import evaluate35 as E  # noqa: E402

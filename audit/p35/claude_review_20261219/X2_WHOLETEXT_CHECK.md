@@ -1,7 +1,7 @@
 # P38-ext x2: the frozen solver's two confident O3 labels fail the whole-text rule (Claude, 19 Dec 2026)
 
 Affected ledger IDs: none (synthetic; no K4 input; x2's truth not read).
-Validation: `python3 -I audit/p35/x2_wholetext.py LM6.bin` prints both rows below. T_BLOCK was fixed and committed
+Validation: `python3 -I audit/p35/claude_review_20261219/x2_wholetext.py LM6.bin` prints both rows below. T_BLOCK was fixed and committed
 (e3c212d6) from development data before this script was written or run.
 Independent review: NONE.
 

@@ -6,7 +6,7 @@ True English (should pass):   rehearsal-1 truths (revealed seed), P38-dev truths
                               Each true text is scored at every O3 lag 24-33 and its worst lag is kept.
 False readings (should fail): the frozen solver's O3 decode of every non-O3 challenge in P33 dev sets 3 and 4,
                               of the 80 shuffled-English windows, and P38-dev's one confident false O3 (R0073).
-  python3 -I audit/p35/calibrate_dev.py LM6.bin OUT.json
+  python3 -I audit/p35/claude_review_20261219/calibrate_dev.py LM6.bin OUT.json
 """
 import json
 import sys
@@ -15,7 +15,7 @@ from pathlib import Path
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
+ROOT = HERE.parents[2]
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(ROOT / "audit" / "p33"))
 import wholetext as W  # noqa: E402

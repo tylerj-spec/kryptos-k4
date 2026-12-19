@@ -1,7 +1,7 @@
 # P35 dress rehearsal on development stand-ins (Claude, 19 Dec 2026)
 
 Affected ledger IDs: none (development data only; no K4 ciphertext entered the solver).
-Validation: `python3 -I audit/p35/dress_rehearsal.py C0051 20 LM6.bin OUT` and the same for `C0014`; outputs in
+Validation: `python3 -I audit/p35/claude_review_20261219/dress_rehearsal.py C0051 20 LM6.bin OUT` and the same for `C0014`; outputs in
 `dress/pos/` and `dress/neg/`. The unchanged frozen solver ran with `audit/p33/PROTOCOL.sha256` verified and the
 rebuilt order-6 model at the pinned digest.
 Independent review: NONE.

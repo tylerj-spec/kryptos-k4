@@ -1,8 +1,8 @@
 # P35 whole-text rule W: development calibration (Claude, 19 Dec 2026)
 
 Affected ledger IDs: none (development data only; no K4 input).
-Validation: `python3 -I audit/p35/calibrate_dev.py LM6.bin OUT.json` reproduces every number below;
-`python3 -I audit/p35/test_p35.py` passes. The order-6 model was rebuilt from the pinned sources here
+Validation: `python3 -I audit/p35/claude_review_20261219/calibrate_dev.py LM6.bin OUT.json` reproduces every number below;
+`python3 -I audit/p35/claude_review_20261219/test_p35.py` passes. The order-6 model was rebuilt from the pinned sources here
 (Ubuntu 24.04, g++ 13.3) and matches `r59/blind/LM_SHA256` exactly (b1a2a3c7…).
 Independent review: NONE (draft for ChatGPT).
 

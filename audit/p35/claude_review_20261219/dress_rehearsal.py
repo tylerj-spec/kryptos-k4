@@ -3,7 +3,7 @@
 builds its shuffles with make_inputs35 (hash check pointed at the stand-in), runs the unchanged frozen P33 solver and
 the stage-1 evaluator. Checks the machinery end to end; it is not a power estimate.
 
-  python3 -I audit/p35/dress_rehearsal.py CHALLENGE_ID N_SHUF LM6.bin OUT_DIR
+  python3 -I audit/p35/claude_review_20261219/dress_rehearsal.py CHALLENGE_ID N_SHUF LM6.bin OUT_DIR
 """
 import hashlib
 import json
@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
+ROOT = HERE.parents[2]
 sys.path.insert(0, str(HERE))
 import make_inputs35 as M  # noqa: E402
 

@@ -11,7 +11,7 @@ from pathlib import Path
 
 import numpy as np
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "p33" / "solver"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "p33" / "solver"))
 import lm33 as L  # noqa: E402
 
 MIN_BLOCK = 12

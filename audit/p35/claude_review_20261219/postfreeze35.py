@@ -3,7 +3,7 @@
 step. Refuses unless the frozen outputs and STAGE1.json are already committed in an ancestor of HEAD, so the
 comparison cannot precede the freeze.
 
-  python3 -I audit/p35/postfreeze35.py RUN_DIR OUT.json
+  python3 -I audit/p35/claude_review_20261219/postfreeze35.py RUN_DIR OUT.json
 
 Reports X/24 for K4's primary O3 reading and, as a matched null, for each shuffle's O3 reading at the same positions
 (add-one p). Writes the raw 97 letters, key and witness flag unedited. Changes nothing upstream.
@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
+ROOT = HERE.parents[2]
 sys.path.insert(0, str(ROOT / "strictblind" / "sealed"))
 from common import CLUES  # noqa: E402  0-based: 21-33 EASTNORTHEAST, 63-73 BERLINCLOCK
 
