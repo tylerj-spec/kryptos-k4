@@ -14,12 +14,16 @@ Searches that use the known words to fill in unknown alphabets are labelled **cr
 is never evidence.
 
 ## Where things are
-- **`docs/`:** the reviewed Claude Code reference library, updated through R57. It covers cipher types tested on K4 and what is untested, Kryptos facts,
+
+[Documentation index](docs/README.md) · [Sculpture history](docs/repository/history.md) · [Bibliography](docs/repository/sources.md) · [Contributor record](docs/repository/contributions.md) · [Pull request audit](docs/repository/pull-requests.md)
+
+For current activity, see [recent commits](https://github.com/tylerj-spec/kryptos-k4/commits/main/) and [open pull requests](https://github.com/tylerj-spec/kryptos-k4/pulls). Round numbers below identify individual records. The [October handoff](HANDOFF.md) describes the project as it stood on 28–29 October 2026.
+
+- **[Documentation](docs/README.md)** — the Claude Code reference library through R57. It covers cipher types tested on K4 and what is untested, Kryptos facts,
   cryptography, cryptanalysis and steganography references, a tools index and a research log with sources. Start
   with `docs/CIPHER_TYPES_TESTED.md`.
-- **`LEDGER.md`:** the cumulative model register (L01–L146), including explicitly flagged archival/crib-assisted tests.
-- **`HANDOFF.md`:** the latest handoff (R40–R42, Claude Code). ChatGPT's R33 handoff and audit notes are in `r33/`;
-  `AUDIT_NOTES.md` at the root is R33's copy.
+- **[Root ledger](LEDGER.md)** — the cumulative model register (L01–L146), including explicitly flagged archival/crib-assisted tests.
+- **[Handoffs and audit notes](docs/repository/pull-requests.md#october-handoff)** — [Claude Code, R40–R42](HANDOFF.md) is an October snapshot. The [R33 handoff](r33/HANDOFF.md) and [audit notes](r33/AUDIT_NOTES.md) are in `r33/`. The [root audit notes](AUDIT_NOTES.md) are a copy of R33’s.
 - **`k4kit/`:** the toolkit.
   - `CLAUDE.md`: the working rules.
   - `tools/`: oracle, solvers, validation.
@@ -39,7 +43,7 @@ is never evidence.
 - **`strictblind/`:** the shared strict-blind harness (one scanner, route makers, key sources, plants, freeze,
   reveal) that new rounds should use instead of copying code (from R34).
 - **`archive/`:** ChatGPT packets and sources, kept unchanged for audit.
-  - `archive/sources/`: the Carter & Mace 1923 vol. I OCR text.
+  - [Source archive](archive/sources/README.md) documents the Carter and Mace volume, its edition and the origin of the OCR text.
 - **`R32_handoff_original.zip`, `R33_DELIVERY_MANIFEST.sha256`:** R33's verbatim copy of the R32 zip, and R33's
   checksum snapshot of the files as delivered. Some of those files, such as `README.md` and `LEDGER.md`, have since
   been edited on purpose.
