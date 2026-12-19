@@ -2,6 +2,7 @@
 """Compare the original R105 replay with frozen results, exempting clock measurements only."""
 import hashlib
 import json
+import subprocess
 from collections import Counter
 from pathlib import Path
 
@@ -87,8 +88,17 @@ def main():
     source = read(HERE / "INPUT_SOURCE_MANIFEST.json")
     runtime = Path(source["runtime"])
     verified_runtime = []
+    frozen_read_methods = {}
     for item in source["checked_files"]:
-        assert hashlib.sha256((ROOT / item["file"]).read_bytes()).hexdigest() == item["sha256"], item["file"]
+        repository_file = ROOT / item["file"]
+        if repository_file.is_file():
+            original_bytes = repository_file.read_bytes()
+            frozen_read_methods[item["file"]] = "checkout"
+        else:
+            original_bytes = subprocess.run(["git", "show", "HEAD:" + item["file"]], cwd=ROOT,
+                                            check=True, stdout=subprocess.PIPE).stdout
+            frozen_read_methods[item["file"]] = "tracked HEAD blob (file absent in checkout)"
+        assert hashlib.sha256(original_bytes).hexdigest() == item["sha256"], item["file"]
         p = runtime / item["file"]
         if item["file"] in RUNTIME_FILES:
             assert hashlib.sha256(p.read_bytes()).hexdigest() == item["sha256"], item["file"]
@@ -108,6 +118,7 @@ def main():
               "original": original_metrics, "replay": replay_metrics,
               "non_timing_differences": diff,
               "frozen_repository_files_reverified": len(source["checked_files"]),
+              "frozen_read_methods": frozen_read_methods,
               "runtime_files_reverified": sorted(verified_runtime),
               "resource_status": resource["status"],
               "cpu_seconds": resource["cpu_seconds"], "wall_seconds": resource["wall_seconds"],
