@@ -1,0 +1,88 @@
+{
+  "admission_sha256": "bbfa0a71e0c17399da8b23ee6d7078933caf35c45b0c4527e3433776224b96a9",
+  "automatic_retries": 0,
+  "errors": [],
+  "resource_log_sha256": "8c954dfbfab72778dfb92c38174956feb55cabcdc693e16503c9ce39409221d9",
+  "resources": {
+    "aggregate_peak_rss_mb": 2553.3,
+    "budget": {
+      "max_cpu_seconds": 7200,
+      "max_ram_mb": 8192,
+      "max_wall_seconds": 3600
+    },
+    "command": [
+      "python3",
+      "-B",
+      "-I",
+      "/home/runner/work/kryptos-k4/kryptos-k4/audit/p35/model_readiness_20261219/model_readiness.py",
+      "produce"
+    ],
+    "cpu_seconds": 19.914,
+    "exit_code": 0,
+    "max_rss_mb": 2553.3,
+    "per_process_peak_rss_mb": 2525.1,
+    "reason": null,
+    "sample_interval_s": 0.25,
+    "samples": 99,
+    "semantics": "aggregate over the job's process group: sampled resident memory and CPU time; per-process RLIMIT_AS = max_ram_mb; wall clock of the whole job",
+    "status": "COMPLETE",
+    "wall_seconds": 25.115,
+    "wrapper": "audit/run_bounded_agg.py"
+  },
+  "role": "producer",
+  "schema": "p35-model-readiness-phase-v1",
+  "scope": "TARGET_FREE_MODEL_AVAILABILITY",
+  "solver_executed": false,
+  "status": "COMPLETE",
+  "target_accessed": false,
+  "worker_result": {
+    "admission_sha256": "bbfa0a71e0c17399da8b23ee6d7078933caf35c45b0c4527e3433776224b96a9",
+    "automatic_retries": 0,
+    "host_instance_sha256": "d09ed52e428724d8118e938d098ab580dfca1a9d1664153a33bd62570765eca1",
+    "identity": {
+      "job_id": 155890928283,
+      "job_name": "Produce exact P35 model",
+      "jobs_metadata_sha256": "09004e9769515c6feebded4be1123f3db23d5c177b2a5bbba778ade754ef5886",
+      "main_run_history_sha256": "d2fe10c53d21d85a1a6812082ac9b6bc38ec1963711b1b638da3f0797879f117",
+      "producer_job_id": null,
+      "ref": "refs/heads/main",
+      "repository": "tylerj-spec/kryptos-k4",
+      "repository_id": 1430106958,
+      "run_attempt": 1,
+      "run_id": 50522555869,
+      "run_metadata_sha256": "d15878a4f21688f41d950b1abfef31083694da7f168410e9ac0eb2e12d802039",
+      "source_commit": "1b1e1b4ab842f2349ae7c055ff0abb9e2d114b4e",
+      "workflow_id": 460637727,
+      "workflow_path": ".github/workflows/p35-model-readiness.yml"
+    },
+    "model": {
+      "bytes": 1285089632,
+      "logical_path": "$RUNNER_TEMP/p35-model/lm6.bin",
+      "sha256": "b1a2a3c777dafd6eadc277ee50eb988858253a7843fedfc6903700c61a92a85a"
+    },
+    "model_build_invocations": 1,
+    "numpy": "2.2.6",
+    "operations": [
+      {
+        "exit_code": 0,
+        "operation": "pinned_numpy",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "ff5e5fdb52f5367c20e5db4191a6d5a3acb9e2251a2101e4e2c5f6333b379ae2"
+      },
+      {
+        "exit_code": 0,
+        "operation": "exact_model_build",
+        "stderr_sha256": "675863557adb5fc7957267adb336af984b6e8a6d34f0a366da0414ddfe3bd97f",
+        "stdout_sha256": "f1dca6a6b31e7dbb1ebeb2905bf34619791e117619ffb2d95aa5de67f6be8c00"
+      }
+    ],
+    "python": "3.11.18",
+    "schema": "p35-model-producer-result-v1",
+    "solver_executed": false,
+    "source_manifest_sha256": "8f685630b9f5911c0fd3cf9e8d87a1eac422761c913fffc91086fdc9139e6022",
+    "status": "COMPLETE",
+    "target_accessed": false
+  },
+  "worker_result_sha256": "d8ac5ef6c8e8c3b20404f6430d5150b5fbb5c64d8c197be39a8b6772af472c48",
+  "worker_started_sha256": "1cb9d56a47d57735e0ed74ae0d16e90f93c75097bc9a1b9fcb61fa6b16cc55ef"
+}

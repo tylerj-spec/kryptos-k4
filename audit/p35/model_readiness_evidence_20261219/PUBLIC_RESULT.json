@@ -1,0 +1,252 @@
+{
+  "accounting_caveats": [
+    "Producer measurement includes pinned NumPy installation, the one unchanged model-builder invocation and its children, and final model hashing.",
+    "Restorer measurement includes metadata, cached-model hashing, both artifact downloads and streamed ZIP/member verification.",
+    "Initial admission/source checks, finalization, storage-binding metadata, checkout, interpreter setup, cache-service save/restore including extraction, and artifact-service uploads occur outside the declared bounded worker groups. Their CPU/RAM are not included in the original worker resource receipts; later worker-internal source/authentication checks are included.",
+    "Separate transport step deadlines and outer job deadlines are retained in the frozen workflow. Aggregate RSS is sampled at 0.25 seconds and can miss shorter spikes; per-process address-space limits still apply.",
+    "GOMAXPROCS=1 and native numerical thread settings do not constitute a general OS process/thread-count limit.",
+    "The review independently validates small evidence archives and their receipt links. It relies on the original hosted restorer for the 1.285 GB binary download/member verification and does not claim another local binary rescore or execution.",
+    "Successful model availability does not grant P35 target admission or approve any K4 run. Future cache misses must fail closed; no automatic reconstruction after target preparation is authorized.",
+    "The once-only check relies on retained workflow history. It is not a durable remote reservation against privileged history deletion or workflow recreation."
+  ],
+  "actual_exact_cache_hit": true,
+  "actual_runtime": {
+    "distinct_host_instance_bindings_verified": true,
+    "numpy": "2.2.6",
+    "platform": "linux/amd64",
+    "python": "3.11.18"
+  },
+  "automatic_retries": 0,
+  "cache": {
+    "created_at": "2026-12-19T18:18:47.174450Z",
+    "id": 12416675975,
+    "key": "p35-lm6-b1a2a3c777dafd6eadc277ee50eb988858253a7843fedfc6903700c61a92a85a-v1",
+    "ref": "refs/heads/main",
+    "size_in_bytes": 583758265,
+    "version": "41fae243622c634e44d759c6498b8a79a6fe6f014be27756eff516faf26af37b"
+  },
+  "cache_matched_key": "p35-lm6-b1a2a3c777dafd6eadc277ee50eb988858253a7843fedfc6903700c61a92a85a-v1",
+  "cache_path": "$RUNNER_TEMP/p35-model/lm6.bin",
+  "cache_primary_key": "p35-lm6-b1a2a3c777dafd6eadc277ee50eb988858253a7843fedfc6903700c61a92a85a-v1",
+  "derived_summary_not_original_receipt": true,
+  "evidence_files": {
+    "original_receipt_hashes": {
+      "path": "audit/p35/model_readiness_evidence_20261219/ORIGINAL_RECEIPT_HASHES.json",
+      "sha256": "fbd715d2b3289c3c03d8f23540522fde3b525e5401c480c6a22b0805a2c7ccdb"
+    },
+    "storage_receipt": {
+      "path": "audit/p35/model_readiness_evidence_20261219/STORAGE_RECEIPT.json",
+      "sha256": "a87a58dfbc3e0e2abb4570b023a6036f794f9e843037a44a0d05dfacd2b97795"
+    }
+  },
+  "first_main_push_history": {
+    "read_mode": "Unauthenticated public HTTPS GET; connector does not support workflow history endpoint",
+    "response_sha256": "4c635401c1a10ae0ac414ff33f8b94befb2742707a39a0975d46d5f644536191",
+    "runs": [
+      {
+        "conclusion": "success",
+        "event": "push",
+        "head_branch": "main",
+        "head_sha": "1b1e1b4ab842f2349ae7c055ff0abb9e2d114b4e",
+        "id": 50522555869,
+        "run_attempt": 1,
+        "status": "completed",
+        "workflow_id": 460637727
+      }
+    ],
+    "source_url": "https://api.github.com/repos/tylerj-spec/kryptos-k4/actions/workflows/460637727/runs?branch=main&event=push&per_page=100",
+    "total_count": 1
+  },
+  "jobs": [
+    {
+      "completed_at": "2026-12-19T18:18:51Z",
+      "conclusion": "success",
+      "head_sha": "1b1e1b4ab842f2349ae7c055ff0abb9e2d114b4e",
+      "html_url": "https://github.com/tylerj-spec/kryptos-k4/actions/runs/50522555869/job/155890928283",
+      "id": 155890928283,
+      "name": "Produce exact P35 model",
+      "run_attempt": 1,
+      "run_id": 50522555869,
+      "started_at": "2026-12-19T18:17:53Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-19T18:17:47Z",
+      "conclusion": "skipped",
+      "head_sha": "1b1e1b4ab842f2349ae7c055ff0abb9e2d114b4e",
+      "html_url": "https://github.com/tylerj-spec/kryptos-k4/actions/runs/50522555869/job/155890929990",
+      "id": 155890929990,
+      "name": "artificial-source-tests",
+      "run_attempt": 1,
+      "run_id": 50522555869,
+      "started_at": "2026-12-19T18:17:47Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-19T18:20:18Z",
+      "conclusion": "success",
+      "head_sha": "1b1e1b4ab842f2349ae7c055ff0abb9e2d114b4e",
+      "html_url": "https://github.com/tylerj-spec/kryptos-k4/actions/runs/50522555869/job/155891284696",
+      "id": 155891284696,
+      "name": "Restore exact P35 model on fresh host",
+      "run_attempt": 1,
+      "run_id": 50522555869,
+      "started_at": "2026-12-19T18:18:58Z",
+      "status": "completed"
+    }
+  ],
+  "model": {
+    "bytes": 1285089632,
+    "logical_path": "$RUNNER_TEMP/p35-model/lm6.bin",
+    "sha256": "b1a2a3c777dafd6eadc277ee50eb988858253a7843fedfc6903700c61a92a85a"
+  },
+  "model_build_invocations_on_producer": 1,
+  "model_build_invocations_on_restorer": 0,
+  "original_json_receipts_retained_byte_for_byte": 11,
+  "original_resources": {
+    "producer": {
+      "aggregate_peak_rss_mb": 2553.3,
+      "budget": {
+        "max_cpu_seconds": 7200,
+        "max_ram_mb": 8192,
+        "max_wall_seconds": 3600
+      },
+      "cpu_seconds": 19.914,
+      "exit_code": 0,
+      "max_rss_mb": 2553.3,
+      "original_final_phase_sha256": "677bf16ee1b09b92422a06a1f56cc32c4c520743386db4259a0406d7a71df669",
+      "original_resource_receipt_sha256": "8c954dfbfab72778dfb92c38174956feb55cabcdc693e16503c9ce39409221d9",
+      "per_process_peak_rss_mb": 2525.1,
+      "reason": null,
+      "sample_interval_s": 0.25,
+      "samples": 99,
+      "semantics": "aggregate over the job's process group: sampled resident memory and CPU time; per-process RLIMIT_AS = max_ram_mb; wall clock of the whole job",
+      "status": "COMPLETE",
+      "wall_seconds": 25.115,
+      "wrapper": "audit/run_bounded_agg.py"
+    },
+    "restorer": {
+      "aggregate_peak_rss_mb": 67.9,
+      "budget": {
+        "max_cpu_seconds": 600,
+        "max_ram_mb": 2048,
+        "max_wall_seconds": 600
+      },
+      "cpu_seconds": 6.706,
+      "exit_code": 0,
+      "max_rss_mb": 67.9,
+      "original_final_phase_sha256": "a70816f578b5e3c7f2b0b79717b3dda9110f6b582c1b529c2943313016c11c5b",
+      "original_resource_receipt_sha256": "6b76cbc317b8cc45c540bea9b72491f3afb278d764c595e9ea4b081e62406315",
+      "per_process_peak_rss_mb": 43.2,
+      "reason": null,
+      "sample_interval_s": 0.25,
+      "samples": 199,
+      "semantics": "aggregate over the job's process group: sampled resident memory and CPU time; per-process RLIMIT_AS = max_ram_mb; wall clock of the whole job",
+      "status": "COMPLETE",
+      "wall_seconds": 50.692,
+      "wrapper": "audit/run_bounded_agg.py"
+    }
+  },
+  "preserved_binary": {
+    "artifact": {
+      "artifact_id": 17323841588,
+      "artifact_name": "p35-exact-model-50522555869-attempt-1",
+      "metadata_sha256": "daff2a80b19690fc8e99b51545b910aa5a5b266c7b19e35ed686d2f9d35c04c6",
+      "run_id": 50522555869,
+      "source_commit": "1b1e1b4ab842f2349ae7c055ff0abb9e2d114b4e",
+      "zip_bytes": 1285089760,
+      "zip_sha256": "3c86ef91eb1e54be86e17e37a9ad5f748267103850861cc5e83058833fe68d40"
+    },
+    "downloaded_again_in_this_review": false,
+    "member": {
+      "archive_member": "lm6.bin",
+      "model_bytes": 1285089632,
+      "model_sha256": "b1a2a3c777dafd6eadc277ee50eb988858253a7843fedfc6903700c61a92a85a"
+    },
+    "verification_by_hosted_restorer_complete": true
+  },
+  "producer_final_phase_sha256": "677bf16ee1b09b92422a06a1f56cc32c4c520743386db4259a0406d7a71df669",
+  "producer_model_absent_before_build": true,
+  "restorer_final_phase_sha256": "a70816f578b5e3c7f2b0b79717b3dda9110f6b582c1b529c2943313016c11c5b",
+  "restorer_model_absent_before_cache_action": true,
+  "retrospective_source_review": {
+    "actual_model_cache_artifact_or_target_data_read_by_reviewer": false,
+    "different_model_approval_claimed": false,
+    "model": "GPT-6 Astra Pro",
+    "passing_path_blocker_found": false,
+    "prospective_approval_claimed": false,
+    "reviewer": "/root/lm6_recount",
+    "source_hashes_checked": {
+      "SOURCE_MANIFEST.json": "8f685630b9f5911c0fd3cf9e8d87a1eac422761c913fffc91086fdc9139e6022",
+      "model_readiness.py": "3c0fb2fcdefe6794a4dbb06ca21e25b1934b1dddda1612739720f80d07120253",
+      "p35-model-readiness.yml": "6ee8245ee7620507f9178d9730ac3856c1284797ca75866b4a4a83d157179bb4"
+    },
+    "type": "SAME_MODEL_RETROSPECTIVE_SOURCE_ONLY_ENGINEERING_REVIEW"
+  },
+  "review_actions": {
+    "cache_modified_or_evicted": false,
+    "claims_created": false,
+    "downloaded_binary_artifact": false,
+    "downloaded_small_evidence_artifacts": 2,
+    "model_read_or_executed": false,
+    "raw_host_pip_http_token_logs_republished": false,
+    "reruns_requested": false,
+    "seed_generated": false,
+    "solver_executed": false,
+    "source_modified": false,
+    "target_accessed": false
+  },
+  "review_checks": {
+    "actual_commit_source_manifest_bytes_and_13_file_pin_set_match_receipts": true,
+    "all_11_original_receipt_schemas_and_hash_links_checked": true,
+    "all_measured_resources_within_exact_budgets": true,
+    "both_final_phases_complete_without_errors": true,
+    "cache_identity_unchanged_between_roles": true,
+    "exact_safe_archive_inventories_match_6_and_5_members": true,
+    "first_main_push_and_attempt1_confirmed": true,
+    "host_instance_bindings_differ": true,
+    "model_hash_size_and_preserved_member_join_match": true,
+    "phase_resources_and_workers_equal_their_original_member_documents": true,
+    "producer_and_restorer_static_identities_match_final_actions_api": true,
+    "producer_receipt_transfer_hash_matches_both_storage_and_restorer": true,
+    "two_small_zip_digests_and_sizes_match_api": true
+  },
+  "run": {
+    "conclusion": "success",
+    "created_at": "2026-12-19T18:17:47Z",
+    "event": "push",
+    "head_branch": "main",
+    "head_sha": "1b1e1b4ab842f2349ae7c055ff0abb9e2d114b4e",
+    "html_url": "https://github.com/tylerj-spec/kryptos-k4/actions/runs/50522555869",
+    "id": 50522555869,
+    "path": ".github/workflows/p35-model-readiness.yml",
+    "run_attempt": 1,
+    "run_number": 2,
+    "status": "completed",
+    "updated_at": "2026-12-19T18:20:19Z",
+    "workflow_id": 460637727
+  },
+  "schema": "p35-main-model-readiness-review-v1",
+  "scope": "TARGET_FREE_MODEL_AVAILABILITY",
+  "source": {
+    "files_sha256": {
+      ".github/workflows/p35-model-readiness.yml": "6ee8245ee7620507f9178d9730ac3856c1284797ca75866b4a4a83d157179bb4",
+      "audit/p35/launcher/build_model.sh": "71456fa99cde18ce08b5464fff683fd7608121551184e7f64f0b9ec8ad3332a4",
+      "audit/p35/launcher/requirements.txt": "e77f49a16f8d4ac0422bca1d0192d657561c16083925ae7579e533bc04145848",
+      "audit/p35/model_readiness_20261219/ARTIFICIAL_TEST_BUDGET.json": "c2dc56accc2bf082367c5e55732469e7d213332efa19584ffd3cccb0cc13f0cd",
+      "audit/p35/model_readiness_20261219/PRODUCER_BUDGET.json": "889eebf37b0830a95123c2c8f092f1e5affed0f66021b0e91e9fd0ef239009a1",
+      "audit/p35/model_readiness_20261219/RESTORER_BUDGET.json": "1c003cf3694ae7cf8f83c114d4890bddf3270df28030ac1fe2a8aa7c26e9288c",
+      "audit/p35/model_readiness_20261219/model_readiness.py": "3c0fb2fcdefe6794a4dbb06ca21e25b1934b1dddda1612739720f80d07120253",
+      "audit/p35/model_readiness_20261219/test_model_readiness.py": "6666641b6d7b1f107a6ae3944cc6d8295d5c893cb3f09a9369168659f563a751",
+      "audit/run_bounded_agg.py": "95f08289573427e1927336854eaac664931bcf5aeadd518d0bbd2e171cf5b2e7",
+      "r34/carter_az.txt": "6761a5075869325f708e1d81f8bd0efeeab5aaaad43206e1551ed53243f13ee0",
+      "r59/blind/LM_SHA256": "4ec351d6b885e2cedb72850f50eaba2f87f8507e15a733997103e672a66a2ed6",
+      "r59/blind/lm_build.cpp": "87b521d7654c07ead5b3bdbaa1da24c5ff60f10ae95b8f9aa8cf83673e2fc915",
+      "r59/corpus/build_corpus.py": "dc4ed1e16ddcdf2e8397f71f4a7706a865b25fdc4d38a62674a20817ab97b1ed"
+    },
+    "source_commit": "1b1e1b4ab842f2349ae7c055ff0abb9e2d114b4e",
+    "source_manifest_sha256": "8f685630b9f5911c0fd3cf9e8d87a1eac422761c913fffc91086fdc9139e6022"
+  },
+  "status": "COMPLETE",
+  "target_adoption_granted": false
+}

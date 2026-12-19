@@ -1,0 +1,87 @@
+{
+  "artifacts": {
+    "producer": {
+      "artifact_id": 17323562379,
+      "members": {
+        "ADMISSION.json": {
+          "bytes": 2853,
+          "retained_path": "audit/p35/model_readiness_evidence_20261219/original/producer/ADMISSION.json",
+          "sha256": "bbfa0a71e0c17399da8b23ee6d7078933caf35c45b0c4527e3433776224b96a9"
+        },
+        "PHASE_RECEIPT.json": {
+          "bytes": 3458,
+          "retained_path": "audit/p35/model_readiness_evidence_20261219/original/producer/PHASE_RECEIPT.json",
+          "sha256": "677bf16ee1b09b92422a06a1f56cc32c4c520743386db4259a0406d7a71df669"
+        },
+        "RESOURCES.json": {
+          "bytes": 728,
+          "retained_path": "audit/p35/model_readiness_evidence_20261219/original/producer/RESOURCES.json",
+          "sha256": "8c954dfbfab72778dfb92c38174956feb55cabcdc693e16503c9ce39409221d9"
+        },
+        "STORAGE_RECEIPT.json": {
+          "bytes": 1241,
+          "retained_path": "audit/p35/model_readiness_evidence_20261219/original/producer/STORAGE_RECEIPT.json",
+          "sha256": "fa591dec2ed019618123bfa963c3e002e24660272a1ec98b0a5cbdbf80c7b814"
+        },
+        "WORKER_RESULT.json": {
+          "bytes": 1942,
+          "retained_path": "audit/p35/model_readiness_evidence_20261219/original/producer/WORKER_RESULT.json",
+          "sha256": "d8ac5ef6c8e8c3b20404f6430d5150b5fbb5c64d8c197be39a8b6772af472c48"
+        },
+        "WORKER_STARTED.json": {
+          "bytes": 168,
+          "retained_path": "audit/p35/model_readiness_evidence_20261219/original/producer/WORKER_STARTED.json",
+          "sha256": "1cb9d56a47d57735e0ed74ae0d16e90f93c75097bc9a1b9fcb61fa6b16cc55ef"
+        }
+      },
+      "zip_bytes": 6037,
+      "zip_sha256": "90818409836a4e3092b769fa475295acf195884cbf2b7f18ad0e55ea2f99164d"
+    },
+    "restorer": {
+      "artifact_id": 17323651660,
+      "members": {
+        "ADMISSION.json": {
+          "bytes": 2875,
+          "retained_path": "audit/p35/model_readiness_evidence_20261219/original/restorer/ADMISSION.json",
+          "sha256": "e0c0fe093c8137a1e88d1e00937d9a5fc82acfc137828eab2e2046adb4db8e89"
+        },
+        "PHASE_RECEIPT.json": {
+          "bytes": 7635,
+          "retained_path": "audit/p35/model_readiness_evidence_20261219/original/restorer/PHASE_RECEIPT.json",
+          "sha256": "a70816f578b5e3c7f2b0b79717b3dda9110f6b582c1b529c2943313016c11c5b"
+        },
+        "RESOURCES.json": {
+          "bytes": 1120,
+          "retained_path": "audit/p35/model_readiness_evidence_20261219/original/restorer/RESOURCES.json",
+          "sha256": "6b76cbc317b8cc45c540bea9b72491f3afb278d764c595e9ea4b081e62406315"
+        },
+        "WORKER_RESULT.json": {
+          "bytes": 5591,
+          "retained_path": "audit/p35/model_readiness_evidence_20261219/original/restorer/WORKER_RESULT.json",
+          "sha256": "736d139b254b09c2317f4e9ee6ac24922f40d2023abccc19511e43a34e55590c"
+        },
+        "WORKER_STARTED.json": {
+          "bytes": 168,
+          "retained_path": "audit/p35/model_readiness_evidence_20261219/original/restorer/WORKER_STARTED.json",
+          "sha256": "60cf4de107cd90c6226609be1fba9ec4cd01ea2ba0281cea2a121b06585864e4"
+        }
+      },
+      "zip_bytes": 7855,
+      "zip_sha256": "cdb8fc449f871ae1b29b046ce5d0d00e4cc373b8993a3b89fc91d7bece653be4"
+    }
+  },
+  "original_bytes_modified": false,
+  "original_json_count": 11,
+  "original_json_republished": true,
+  "original_small_archives_downloaded_and_verified": true,
+  "privacy_inspection": {
+    "host_instance_evidence": "Only a SHA-256 binding; no raw hostname or boot ID",
+    "no_raw_pip_compiler_http_or_docker_logs": true,
+    "no_token_secret_signed_url_or_raw_environment_fields": true,
+    "resource_commands": "Reviewed ordinary interpreter/repository paths and public artifact IDs/digests; no credentials or private custody paths",
+    "strict_identity_and_source_key_allowlists_checked": true
+  },
+  "run_id": 50522555869,
+  "schema": "p35-model-readiness-original-receipt-hashes-v1",
+  "source_commit": "1b1e1b4ab842f2349ae7c055ff0abb9e2d114b4e"
+}

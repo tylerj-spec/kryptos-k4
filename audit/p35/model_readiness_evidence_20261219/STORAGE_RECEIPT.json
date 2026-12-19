@@ -1,0 +1,73 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": 17323562379,
+      "created_at": "2026-12-19T18:18:49Z",
+      "expired_at_review": false,
+      "expires_at": "2027-03-19T18:17:47Z",
+      "metadata_url": "https://api.github.com/repos/tylerj-spec/kryptos-k4/actions/artifacts/17323562379",
+      "name": "p35-model-producer-evidence-50522555869-attempt-1",
+      "workflow_run": {
+        "head_branch": "main",
+        "head_repository_id": 1430106958,
+        "head_sha": "1b1e1b4ab842f2349ae7c055ff0abb9e2d114b4e",
+        "id": 50522555869,
+        "repository_id": 1430106958
+      },
+      "zip_bytes": 6037,
+      "zip_sha256": "90818409836a4e3092b769fa475295acf195884cbf2b7f18ad0e55ea2f99164d"
+    },
+    {
+      "artifact_id": 17323651660,
+      "created_at": "2026-12-19T18:20:15Z",
+      "expired_at_review": false,
+      "expires_at": "2027-03-19T18:17:47Z",
+      "metadata_url": "https://api.github.com/repos/tylerj-spec/kryptos-k4/actions/artifacts/17323651660",
+      "name": "p35-model-readiness-evidence-50522555869-attempt-1",
+      "workflow_run": {
+        "head_branch": "main",
+        "head_repository_id": 1430106958,
+        "head_sha": "1b1e1b4ab842f2349ae7c055ff0abb9e2d114b4e",
+        "id": 50522555869,
+        "repository_id": 1430106958
+      },
+      "zip_bytes": 7855,
+      "zip_sha256": "cdb8fc449f871ae1b29b046ce5d0d00e4cc373b8993a3b89fc91d7bece653be4"
+    },
+    {
+      "artifact_id": 17323841588,
+      "created_at": "2026-12-19T18:18:42Z",
+      "expired_at_review": false,
+      "expires_at": "2027-03-19T18:17:47Z",
+      "metadata_url": "https://api.github.com/repos/tylerj-spec/kryptos-k4/actions/artifacts/17323841588",
+      "name": "p35-exact-model-50522555869-attempt-1",
+      "workflow_run": {
+        "head_branch": "main",
+        "head_repository_id": 1430106958,
+        "head_sha": "1b1e1b4ab842f2349ae7c055ff0abb9e2d114b4e",
+        "id": 50522555869,
+        "repository_id": 1430106958
+      },
+      "zip_bytes": 1285089760,
+      "zip_sha256": "3c86ef91eb1e54be86e17e37a9ad5f748267103850861cc5e83058833fe68d40"
+    }
+  ],
+  "binary_artifact": {
+    "archive_downloaded_by_this_review": false,
+    "archive_validation_performed_by": "Hosted fresh-restorer job 155891284696",
+    "artifact_id": 17323841588,
+    "member": "lm6.bin",
+    "model_bytes": 1285089632,
+    "model_sha256": "b1a2a3c777dafd6eadc277ee50eb988858253a7843fedfc6903700c61a92a85a",
+    "supporting_original_restorer_phase_sha256": "a70816f578b5e3c7f2b0b79717b3dda9110f6b582c1b529c2943313016c11c5b",
+    "supporting_original_restorer_worker_sha256": "736d139b254b09c2317f4e9ee6ac24922f40d2023abccc19511e43a34e55590c"
+  },
+  "original_receipt_catalog_sha256": "fbd715d2b3289c3c03d8f23540522fde3b525e5401c480c6a22b0805a2c7ccdb",
+  "repository": "tylerj-spec/kryptos-k4",
+  "retention_caveat": "Artifact expiry and possible cache eviction remain relevant; this receipt does not promise perpetual storage or future cache hits.",
+  "run_attempt": 1,
+  "run_id": 50522555869,
+  "schema": "p35-model-readiness-evidence-storage-v1",
+  "scope": "Actual artifact identities observed after successful upload",
+  "source_commit": "1b1e1b4ab842f2349ae7c055ff0abb9e2d114b4e"
+}
