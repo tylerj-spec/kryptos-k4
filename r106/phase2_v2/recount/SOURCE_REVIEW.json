@@ -1,0 +1,13 @@
+{
+  "schema": "r106-v2-recount-source-review-v1",
+  "decision": "APPROVE_POST_FREEZE_RECOUNT",
+  "audit_source_commit": "151911a3c3d3a8d8246a59e34b86d2198637e1f7",
+  "audit_source_manifest_sha256": "595b5f3c7738bb33d2fdfc365024071018de7f5815661cae8ad305272fa2c1fd",
+  "reviewer": "/root/r106_review",
+  "reviewer_model_or_person": "ChatGPT / GPT-6 Astra Pro",
+  "independence": "SAME_MODEL_CODE_REVIEW",
+  "coordinator": "ChatGPT root session",
+  "scope": "Source-only review of exact stopped independent stdlib recount; all nine hashes checked and five Python ASTs parsed without execution or registered artifact reads.",
+  "findings": "No blocker found in literal cipher/score, 814 streams per case, immediate B states and 400 outer decisions, earlier state/reference chains, accepted-current rollback, 1218 mandatory roles, 1270 writes, self-inclusive output counts, post-resource-write 60-second completion, complete 283/6 file inventories, provenance or primary-only evaluation copies.",
+  "conditions": "Publish this actual review after the source; use immutable complete joint and evaluation freezes and the fixed 300-wall/300-CPU/2048-MiB wrapper. No transient-proposal replay, different-model promotion, concealed power or K4 conclusion is claimed. Internal PASS requires subsequently COMPLETE original wrapper resources."
+}
