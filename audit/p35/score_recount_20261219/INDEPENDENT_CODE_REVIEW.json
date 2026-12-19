@@ -1,0 +1,21 @@
+{
+  "additional_tests_run_for_review": false,
+  "auditor_sha256": "f060d42c4311fdecc253839249cec3c9bcd50b5ad30cd843af0b4854128e0258",
+  "blocking_issues": [],
+  "findings": [
+    "gamma_n safely covers the binary32 tail reduction",
+    "gamma_8 covers the longest binary64 path, with A+E32 accounting for perturbed tails",
+    "Exact Fraction reference error and comparison plus outward display rounding are sound",
+    "Plaintext and primer contexts reset separately",
+    "Malformed, nonfinite, duplicate and count-invalid records fail closed",
+    "Existing report paths are rejected before input access",
+    "No bit-exact or rank-stability certification is claimed"
+  ],
+  "optional_gap": "An explicit symlink-output test was not added; lexists plus exclusive create appears correct on inspection.",
+  "production_model_or_saved_features_read": false,
+  "readme_sha256": "32a7a634817cbd645e45568a53c2a21795acfd9aae0b5c14c63f5ecee87dd940",
+  "recorded_utc": "2026-12-19T17:08:24.732745+00:00",
+  "reviewer": "/root/p35_review",
+  "scope": "Read-only internal code and mathematics review; not different-model signoff",
+  "tests_sha256": "aa8ac4d827ec6fda6bc568ca5c0911e5bbabd5fe0b390b6b401efadcfc6f5f31"
+}
