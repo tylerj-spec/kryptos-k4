@@ -1,0 +1,26 @@
+{
+  "observed_at": "2026-12-19T18:14:41Z",
+  "scope": "Read-only coordination observation, not an execution or experiment result",
+  "remote_main": "3769ead08e0e74ab570878822882151f5065588a",
+  "original_synthetic_run": {
+    "id": 50514041085,
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "11dd7d7030707b319b0e06d0584e57593d571d1c",
+    "updated_at": "2026-12-19T18:11:12Z",
+    "artifact_review": "not yet independently inspected at observation"
+  },
+  "continuation_task": {
+    "title": "Kryptos Research Continuation",
+    "is_enabled": false,
+    "schedule_status": "paused",
+    "configured_cadence": "hourly",
+    "pause_reason": "not available in lookup; no inference",
+    "mutation_performed": false
+  },
+  "foreground_owners": {
+    "r106_phase2_v2": "r106_review; recount: lm6_recount",
+    "p35_model_readiness": "p35_review"
+  },
+  "actual_k4_run_started": false
+}
