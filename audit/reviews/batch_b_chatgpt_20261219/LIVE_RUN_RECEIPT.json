@@ -1,5 +1,5 @@
 {
-  "status": "RUNNING",
+  "status": "COMPLETE",
   "environment": "connected ChatGPT workspace; not the user personal laptop and not GitHub Actions",
   "workspace": "/workspace/scratch/4194bdfcd7f4/kryptos-continuation-20261219",
   "runtime": "/workspace/scratch/4194bdfcd7f4/r105_independent_runtime_20261219",
@@ -18,5 +18,7 @@
   "solver_sha256": "ba31ac473b072280c198b326690fb242591aed25681a673f676dad77a13368c0",
   "model_sha256": "d2a64e70154725a0c0d1901690df47c73086e0bfc112ad419aad2eb069f89a43",
   "answers_frozen": false,
-  "truth_access_after_launch": false
+  "truth_access_after_launch": false,
+  "exit_code": 0,
+  "finished_utc": "2026-12-19T16:15:20.696424+00:00"
 }
