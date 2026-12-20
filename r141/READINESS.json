@@ -1,0 +1,35 @@
+{
+ "budget": {
+  "max_cpu_seconds": 7200,
+  "max_ram_mb": 2048,
+  "max_retries": 0,
+  "max_wall_seconds": 3600
+ },
+ "error_model": "E0; DROP (one published letter set aside); X+-1 one carved-ciphertext slip strictly between the runs; X+-2 two slips of one kind (separate mode); Y+-1 one key-stream slip (F13); SLIP(e) one slip at each e 34-63 (F17). Never combined.",
+ "families": "F13 progressive keyword key; F14 any decimal key stream; F17 ciphertext autokey (rank a: free cipher alphabet, b: plain alphabet)",
+ "gate": {
+  "G1": "300/300 per family",
+  "G2": "0 disagreements in 17,931 compared items; 69 UNKNOWN (0.4%)",
+  "resource": "COMPLETE 1,574 s wall, 2,919 CPU-s",
+  "verdict": "GO"
+ },
+ "pins": {
+  "audit/crib_gate.py": "a99cc6d2f7deafc603f140c92fe50350b21733b49b7d89bf921c9e9c9eeedfd3",
+  "r141/AMENDMENT_1.md": "b7d72239fcc867748279d14366180c7bece7f9fa440ed12a58b4cd12dac41e49",
+  "r141/PREREGISTRATION.md": "2355bae5880fbdde25377762f61f9e0235e322c2231b1dcffed116fcb9693cd5",
+  "r141/budgets/TARGET_BUDGET.json": "8b8699a06c4cc515243dbd789bb228d40460d390332a6c76c393397ea3c7735b",
+  "r141/evaluate141.py": "bc7ad464393b8c6058413fe039c6478a6dfc379c155a07fc38fcfcbbae9968c9",
+  "r141/exact141.py": "daa5fdaba34c0dadda0138caa88c6a36dd2a12344852f4608c0ce005bd9a8479",
+  "r141/gate/GATE.json": "dd90c7c21a5c2e7144df366d84ef4c079da5baadb92eb66a49ef54f626950977",
+  "r141/gate/GATE_FROZEN.sha256": "a300b4971d4b80669a12425dd94aea9ab062cd03217028271f8ddca211e74048",
+  "r141/gate141.py": "c2a408e4a515ef689b12f5ae16018f7dfc92b1896891efdd337e63cace60e443",
+  "r141/run_target141.py": "eaaec79501c9563b763efa877776dcab2f127b28ac123a7b14db9b7dd6e6832d",
+  "r39/ic_gate/k4_ciphertext.txt": "2797de1451ab97118211735dcef370fc5acd70829f164aa043c47cbf40f0a5a3",
+  "r42/sealed/reveal.py": "40668b05508a6311db6f170bb000dd14cf790fc4942a7c982fac3308a2181d1a"
+ },
+ "round": "r141",
+ "schema": "r141-readiness-v1",
+ "target": "K4 + 200 letter-preserving shuffles (seed 141200); published letters via audit/crib_gate.published_positions (pinned r42/sealed/reveal.py); output r141/k4/TARGET.json counts only, frozen in r141/k4/FROZEN.sha256 before evaluation",
+ "type": "B (exact, crib-assisted, counts only)",
+ "verdicts": "EXCLUSION_STANDS / EXCLUSION_WEAKENED / ABOVE_CHANCE per family, mode, check band (F13 3+), lag with >=3 equations (F17); none registers a family"
+}

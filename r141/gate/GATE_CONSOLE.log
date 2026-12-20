@@ -1,0 +1,30 @@
+{
+ "verdict": "GO",
+ "G1": {
+  "F13": [
+   300,
+   300,
+   300
+  ],
+  "F14": [
+   300,
+   300,
+   300
+  ],
+  "F17": [
+   300,
+   300,
+   300
+  ]
+ },
+ "G2": {
+  "plant_settings_disagree": 0,
+  "plant_true_main_vs_brute_disagree": 0,
+  "random_checked": 17931,
+  "random_unknown": 69,
+  "random_disagree": 0,
+  "random_main_true": 2898
+ },
+ "wall": 1573.7
+}
+COMPLETE: 1573.97 s wall, 2918.874 s CPU, aggregate peak 115.8 MB
