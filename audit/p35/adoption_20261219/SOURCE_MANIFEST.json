@@ -1,12 +1,12 @@
 {
  "adapter_files": {
   ".github/workflows/p35-evidence-transport.yml": "3c79cc0464aef4346d8cbb2dec00d03c413a7b4b5fb9cd89db4736cbe8b48539",
-  ".github/workflows/p35-production.yml": "c14912d3c916d988da7c01c90a635ca7e91b857c795f6407688bc83435689a96",
-  "audit/p35/adoption_20261219/PRODUCTION_PLAN.json": "4da00ece861a948d921ce903a719b9ff2d1521230b7c4190bdbf124da71052a8",
-  "audit/p35/adoption_20261219/admission.py": "9f59e787df6fa8e45ee70b4261be70cac337daee36a4c15b5e28f08c6c3f719a",
+  ".github/workflows/p35-production.yml": "b798a09fe3dec33d91d1f122b91e827c01f77b206fde6b28cd3fb78287c696ed",
+  "audit/p35/adoption_20261219/PRODUCTION_PLAN.json": "fb9605a1df395d445b9335e3385f9edc4e14de239a921196342c33bbff007228",
+  "audit/p35/adoption_20261219/admission.py": "a6dfc50bcd54da9812d54ac113d69db4fc0ad7a0ef184fb01e0157acc2d81406",
   "audit/p35/adoption_20261219/postfreeze.py": "ce5ccff13a3dd5ead0d31c558fb3f36957b25f94677dc33cadf1890eac66c765",
   "audit/p35/adoption_20261219/production.py": "fac47d3e62284faaeac203bd826e51221d7cf88d8001b65d8ab2cd3296dd8a03",
-  "audit/p35/adoption_20261219/production_contract.py": "ca8201d123fae8afd2ca0884ef087fb52467b091453ff88c57eb827edea20e9d",
+  "audit/p35/adoption_20261219/production_contract.py": "62fcde54f99c0bda32a2a3e719506efe2517f1ffc75460022fa2b91c35d78883",
   "audit/p35/adoption_20261219/w_diagnostic.py": "fb21231b1990c9d5ece61c9cae0a5cedbb20e9b75fd101b302cdf3ca0b614f66",
   "audit/p35/adoption_20261219/workflow_entry.py": "0771c4b81e16a31f640a881328a872bb30814cb9422423d58e010dbf0f25875b",
   "audit/p35/draft_implementation/p35_pipeline.py": "3e9e9b6213cfcb1c58aa32ba71330d8a695b750d1052592c91e4be1eb4a0e262",
