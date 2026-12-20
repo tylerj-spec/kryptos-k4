@@ -1,0 +1,69 @@
+{
+  "allocation": {
+    "adapter": "audit/p35/adoption_20261219/postfreeze.py",
+    "receipt_path": "r137/phases/clue_evaluation/PHASE_RESULT.json",
+    "resource_budget": {
+      "max_cpu_seconds": 300,
+      "max_ram_mb": 2048,
+      "max_wall_seconds": 300
+    },
+    "retries": 0,
+    "workers": 1
+  },
+  "claimed_utc": "2026-12-20T16:31:54.604835+00:00",
+  "job": {
+    "provider": "github_actions",
+    "repository": "tylerj-spec/kryptos-k4",
+    "run_attempt": 1,
+    "run_id": "50650692372",
+    "source_commit": "2119b99e53ebeded04dba9a51dda4ab43637ba95"
+  },
+  "main_checked": "2119b99e53ebeded04dba9a51dda4ab43637ba95",
+  "phase": "clue_evaluation",
+  "plan_ref": {
+    "commit": "f39d98251dd93ef34c33ee373d319792fbab29d4",
+    "path": "audit/p35/adoption_20261219/PRODUCTION_PLAN.json",
+    "sha256": "fb9605a1df395d445b9335e3385f9edc4e14de239a921196342c33bbff007228"
+  },
+  "predecessors": [
+    {
+      "commit": "421418ca500176ca76a688cf631f03b1b8ea1874",
+      "path": "r137/phases/prepare/PHASE_RESULT.json",
+      "sha256": "e444281018e69eb610e898b2daf87cd7813ca1e6c527bf17a7b75c0d233fa405"
+    },
+    {
+      "commit": "b4db4ccfcdad6b56761b2f52da612a5285ad233c",
+      "path": "r137/phases/preflight/PHASE_RESULT.json",
+      "sha256": "f1af24a5e35756cdbc9a048c87118c060015d85c216d93469f8e51aa28e9b4e4"
+    },
+    {
+      "commit": "42e61f57d0400ce8c2c5bda8f542d6c7002f181b",
+      "path": "r137/phases/verify/PHASE_RESULT.json",
+      "sha256": "c87b3986eca9255147716014e6e5c2d699bda6751dbbe5b46921fdc867c79bf9"
+    },
+    {
+      "commit": "a2d1de0369a21dca8ffa3c2410b550420128df81",
+      "path": "r137/phases/whole_text_packet/PHASE_RESULT.json",
+      "sha256": "109d701ddbdc5be76418dc088c0b361b03a2107ab28c9ab321b3ea7fc7bbcf05"
+    },
+    {
+      "commit": "f382ac4c96b736de17ba96a36a480ff6f3384c1a",
+      "path": "r137/phases/lag_block_packet/PHASE_RESULT.json",
+      "sha256": "b09b1f1d2b91fee4d0eaa12fdc746e56790e5eb7f9ef1f58bfcb924b44acbb0a"
+    },
+    {
+      "commit": "88af583c15270778eecf418b0af545487240d7d8",
+      "path": "r137/phases/blind_evaluation/PHASE_RESULT.json",
+      "sha256": "c868c7a5c3bc12ed44b9edf5cc4cb666d6f36b3e3e73dd8985013c3b8f2345de"
+    }
+  ],
+  "readiness_ref": {
+    "commit": "c3b94ef41d2402aa129065d86f6aea8a2bcc8758",
+    "path": "audit/p35/adoption_20261219/READINESS.json",
+    "sha256": "9401f22a0ebd3f78cf5ebdc47dd466819bda5cc810f7edbceae9ba5b292bfc19"
+  },
+  "request_sha256": "08e460dcaa4e1beed7cd73bb5f530f38e3948c41a63d5707b54c26dacbdbdae3",
+  "retry_allowed": false,
+  "round": "r137",
+  "schema": "p35-production-phase-claim-v1"
+}
