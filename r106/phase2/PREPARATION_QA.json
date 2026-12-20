@@ -1,9 +1,0 @@
-{
-  "schema": "r106-phase2-public-preparation-budget-v1",
-  "scope": "Fixed public-data generation authorized after registration publication and before source readiness",
-  "resource_budget": {"max_wall_seconds": 60, "max_cpu_seconds": 60, "max_ram_mb": 512, "max_retries": 0},
-  "registered_search_proposals": 0,
-  "registered_control_calls": 0,
-  "S105_calls": 0,
-  "notes": "No model scoring, selection, recovery or concealed material. This preparation receipt is separate from the once-only 1800-second registered joint job."
-}
