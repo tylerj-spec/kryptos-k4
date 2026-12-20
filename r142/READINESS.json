@@ -1,0 +1,39 @@
+{
+ "budget": {
+  "max_cpu_seconds": 7200,
+  "max_ram_mb": 2048,
+  "max_retries": 0,
+  "max_wall_seconds": 3600
+ },
+ "chance_estimate": "about 2.2e-8 per setting at E0 for 24 distinct pins (26!/(2*26^24)); ~0.004 per ciphertext; measured 0 in 200",
+ "completion_convention": "a feasible setting counts once regardless of completions of unpinned entries; same for K4 and shuffles",
+ "error_model": "E0; DROP (one published letter set aside); X-1/X+1 one carved-ciphertext slip strictly between the runs (original 34-63), rotor state with the original position. Never combined. Same for K4 and every shuffle.",
+ "family": "RX2-O (r94/reference.py, 16,640 labels) with one keyed wiring (KRY/PAL/ABS, + or -, on R1 or R2) and one free wiring: 199,680 labelled settings",
+ "gate": {
+  "G1": "300/300 (E0 103, DROP 57, X-1 66, X+1 74)",
+  "G2": "0 disagreements over 12,000 items",
+  "G3": "0 feasible settings on 200 random ciphertexts in every mode",
+  "resource": "COMPLETE 194 s wall, 381 CPU-s",
+  "verdict": "GO"
+ },
+ "historical_reason": "weakest accepted so far: K1/K2's KRYPTOS-keyed tableau as a stepping strip; no Sanborn document shows a rotor",
+ "pins": {
+  "audit/crib_gate.py": "a99cc6d2f7deafc603f140c92fe50350b21733b49b7d89bf921c9e9c9eeedfd3",
+  "r142/PREREGISTRATION.md": "0e83e9601b2fa5036c8a4a52f5cf37b6307b8ed951de5f3b1532f7f87b2cd1f5",
+  "r142/budgets/TARGET_BUDGET.json": "8b8699a06c4cc515243dbd789bb228d40460d390332a6c76c393397ea3c7735b",
+  "r142/evaluate142.py": "3861306285252656843e3738ec54cce4548c7b043dd3cc40247ac1153f8aa866",
+  "r142/exact142.py": "8afa7277c576c298fc0e8eda92a893b075d8343b424220f849b95a864b8f6150",
+  "r142/gate/GATE.json": "f56d0a096a9e9a5f66e82169e654b1984673c39112a0814a864024669e23a5fe",
+  "r142/gate/GATE_FROZEN.sha256": "90be278e6455ec9e48a75736fc23b6133fd4a017dec649539ab39d9070236542",
+  "r142/gate142.py": "f992dfd5e6c156dbff7348de0c2d846d9c6dc9b6a65e352cbbcc114b4a40b28e",
+  "r142/run_target142.py": "f34202577f5fc03aff76888da5165f12ede6d47bc518dc410671eb6a99b256cf",
+  "r39/ic_gate/k4_ciphertext.txt": "2797de1451ab97118211735dcef370fc5acd70829f164aa043c47cbf40f0a5a3",
+  "r42/sealed/reveal.py": "40668b05508a6311db6f170bb000dd14cf790fc4942a7c982fac3308a2181d1a",
+  "r94/reference.py": "502ae7ff0ed26547fef753251613393ac377fbde72c62dab24567a1756f24aac"
+ },
+ "round": "r142",
+ "schema": "r142-readiness-v1",
+ "target": "K4 + 200 letter-preserving shuffles (seed 142200); counts per variant and mode only; frozen in r142/k4/FROZEN.sha256 and pushed before evaluation",
+ "type": "B (exact, crib-assisted, counts only)",
+ "verdicts": "EXCLUSION_STANDS (K4 0) / EXCLUSION_WEAKENED (0 < K4 <= shuffle max) / ABOVE_CHANCE (K4 > every shuffle), each with permutation p = (1 + #shuffles >= K4)/201 and the shuffle histogram; ABOVE_CHANCE authorizes only a new readiness request; a count-1 survivor is weak by construction; survivors never seed a search; no setting, wiring or plaintext written"
+}
