@@ -1,18 +1,18 @@
 {
  "approval_record": {
-  "answer_verbatim": "sure",
-  "answered_local": "2026-12-19T19:37-06:00",
-  "question": "Do you approve running r136 exactly as registered, with the readiness-core fingerprint beginning 666b7044?",
+  "answer_verbatim": "yes",
+  "answered_local": "2026-12-20T08:49-06:00",
+  "question": "Do you approve running r137 exactly as registered, with the readiness-core fingerprint beginning 1e20e90b?",
   "recorded_by": "Claude Opus 5.5 (builder), transcribing the owner's answer; the builder does not review its own work",
-  "summary_reviewed": "audit/p35/adoption_package_draft_20261219/REVIEW_SUMMARY_r136.md"
+  "summary_reviewed": "audit/p35/adoption_package_draft_20261219/REVIEW_SUMMARY_r137.md"
  },
- "reviewed_readiness_core_sha256": "666b704419487139fcefd0414eb10a9a07a39683587ffb900256145404af5b0f",
+ "reviewed_readiness_core_sha256": "1e20e90b5536d719a0970740e39a7bcb33d4da16725919cde4e3a03cb729d0b8",
  "reviewer": {
   "identity": "Tyler McGovern",
   "kind": "person",
-  "version": "repository owner; approval given in chat, 19 Dec 2026 19:37 CST"
+  "version": "repository owner; approval given in chat, 20 Dec 2026 08:49 CST"
  },
  "schema": "p35-adoption-review-v1",
- "scope_and_amendment_disposition": "Scoped exploratory adoption of r136 only: one blind run of the frozen P33 v2 search for O3 on K4 with 200 shuffles under secret placement, fixed budgets and no retries, two Claude incognito readers (Opus 5.5, Sonnet 5.5), custody in the owner's computer folder. Amendments A1-A6 and F1-F5 adopted as stated in r136/PREREGISTRATION.md section 4; the QA budget-format fix (14dcd30) and the evidence-transport workflow are included. Disclosed limits accepted: exploratory (crib-conditioned family), heuristic search (a miss excludes nothing), one reader shares the builder's model, seven pinned solver files are outside the blind QA allowlist for incidental word matches. No claim, no external submission and no reading of a K4 plaintext is approved; any possible plaintext goes to the owner first.",
+ "scope_and_amendment_disposition": "Scoped exploratory adoption of r137 only (P35 attempt 2): the r136 science unchanged, one blind run of the frozen P33 v2 search for O3 on K4 with 200 shuffles under a fresh secret placement, no retries, the two Claude incognito readers of the r136 roster, custody in the owner's computer folder. Amendments A1-A6 and F1-F5 as in r136; new A7: solve budget 16,200 s wall / 64,800 aggregate CPU-s, attempt-2 claim names, 330-minute job ceiling, runtime binding of the pinned pipeline budget. r136 is recorded INCOMPLETE (CPU budget, no output). Disclosed limits accepted: exploratory, heuristic, one reader shares the builder's model, seven pinned solver files outside the blind QA allowlist. No claim, external submission or reading of a K4 plaintext is approved; any possible plaintext goes to the owner first.",
  "verdict": "APPROVE_SCOPED_ADOPTION"
 }
