@@ -1,0 +1,77 @@
+{
+  "files": {
+    "answers": {
+      "path": "r137/runs/solve/p35-production-preflight/solver_output/run/answers.json",
+      "sha256": "d483b61eafc33b4132206769913b6432ffdcb66ec6fd8e9c532d79c446ad7e36"
+    },
+    "container_stderr": {
+      "path": "r137/runs/solve/p35-production-preflight/container.stderr.txt",
+      "sha256": "d70c8db80f75621a7e7bb371c07b3d3771d7b56e0216b9fdcbfc4c6837d1f591"
+    },
+    "container_stdout": {
+      "path": "r137/runs/solve/p35-production-preflight/container.stdout.txt",
+      "sha256": "e7c32d1284ddbc883cdc7addc5d1404e89d8839902b9f8cec8fcb64adca9b150"
+    },
+    "custody_commitment": {
+      "path": "r137/custody/CUSTODY_COMMITMENT.json",
+      "sha256": "5409c83dc7bf7e4f2a17aae7166edfa6cb6ab4105f03d485a43673c224b71329"
+    },
+    "features": {
+      "path": "r137/runs/solve/p35-production-preflight/solver_output/run/features.jsonl",
+      "sha256": "0c93c855855f0acff333f19b37e24dcdb3564e324d61ee9a544001e6a67ec339"
+    },
+    "features_log": {
+      "path": "r137/runs/solve/p35-production-preflight/solver_output/run/features.log",
+      "sha256": "a9d7f276733cbfaa5eef31442453e4a0c378e628f906cf45d274b55a526b6eae"
+    },
+    "inputs": {
+      "path": "r137/prepared/solver_inputs/challenges.json",
+      "sha256": "06197c58f63b3c48f2e2d0782ac810aba6c1d26e8bb68adc1bf55e44b8f4bfc8"
+    },
+    "launch_receipt": {
+      "path": "r137/runs/solve/p35-production-preflight/LAUNCH_RECEIPT.json",
+      "sha256": "c671f9134d6391d8f1f740f13a05520026190cb37fc2f79669ddb4802e52a13b"
+    },
+    "prestart_claim": {
+      "path": "r137/evaluation/SINGLE_SOLVE_CLAIM.json",
+      "sha256": "1a043b3e68c642aa46a44c78e4f8ab7d48f3cec74951ce3e464b922c4c4b7fe3"
+    },
+    "resources": {
+      "path": "r137/runs/solve/p35-production-preflight/solver_output/resources.json",
+      "sha256": "0cd88d22a502af2862c4f598f804d9d34903eb7df89828cf8fc28daafdaecd47"
+    },
+    "review_roster": {
+      "path": "r137/readers/READER_ROSTER.json",
+      "sha256": "dffb382256500312ce46cf2e833ead2875554c1854f8eacf286b50bab727f627"
+    },
+    "score_recount": {
+      "path": "r137/evaluation/SCORE_RECOUNT.json",
+      "sha256": "a5a0ceda6b7efb81bf05d6b24c0db84b6d093eafb48c47e1abfda1c9a7b7c7a5"
+    },
+    "solver_log": {
+      "path": "r137/runs/solve/p35-production-preflight/solver_output/run/solver_log.txt",
+      "sha256": "e7c32d1284ddbc883cdc7addc5d1404e89d8839902b9f8cec8fcb64adca9b150"
+    },
+    "verified": {
+      "path": "r137/evaluation/VERIFIED.json",
+      "sha256": "aa857631014d901bbb14481c6bdc0a949946128490b4f6df0a033a6590cc5da8"
+    },
+    "w_diagnostic": {
+      "path": "r137/evaluation/W_DIAGNOSTIC.json",
+      "sha256": "81ed9774cb8ae69703121f16453b575d5cc9bd7c820288dd2c8b5e18b91575e7"
+    }
+  },
+  "plan_ref": {
+    "commit": "f39d98251dd93ef34c33ee373d319792fbab29d4",
+    "path": "audit/p35/adoption_20261219/PRODUCTION_PLAN.json",
+    "sha256": "fb9605a1df395d445b9335e3385f9edc4e14de239a921196342c33bbff007228"
+  },
+  "readiness_ref": {
+    "commit": "c3b94ef41d2402aa129065d86f6aea8a2bcc8758",
+    "path": "audit/p35/adoption_20261219/READINESS.json",
+    "sha256": "9401f22a0ebd3f78cf5ebdc47dd466819bda5cc810f7edbceae9ba5b292bfc19"
+  },
+  "schema": "p35-adopted-output-freeze-v1",
+  "scope": "P35_EXPLORATORY_ADOPTION",
+  "source_protocol_sha256": "800da4887114ec2e2b0cbaf694d8dd04d62f5acd5c5bf16bc56bde4ae05b6c50"
+}
