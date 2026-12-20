@@ -91,3 +91,22 @@ about power, and this probe is not evidence for or against V2.
 3. **Unused kernel helper.** `kernel106.accepted()` has T fixed at 3.5. V2 never calls it, so it has no effect.
 
 Nothing here authorizes, starts or alters the registered job, and nothing is K4 evidence.
+
+## 4. Addendum (03:10 UTC): search and recount agree on a real full-size case
+I ran the separately written recount (`recount/core.py` at `275f54b9`) over the complete evidence from the §2
+artificial case. That evidence was produced by the kernel and `search3.py`. No registered case, truth or result was
+used.
+- **Witnesses:** all 1,433 saved full states pass `core.witness`. That covers the literal forward encryption, inverse
+  decryption, all 97 ranks, chain starts, inverse B, primer and the pure-Python integer score.
+- **Immediate-B states:** all 400 rebuild exactly with `core.immediate_b_state` from the recorded pre-block state.
+- **Score:** the recount scores the true plaintext at −3,865,272, equal to the kernel's NumPy score.
+- **Streams:** `core.reproduce_streams` reproduces all 814 stream receipts exactly (words consumed, blocks generated,
+  buffer position).
+- **Outer rows:** all 400 outer swaps (u, v) and acceptance words match.
+- **Initial states:** all 4 paired initial states match.
+
+Scripts: `r106_v2_claude_20261220/cross_witness.py` and `cross_streams.py`. Each takes the V2 directory, the probe
+output directory and, for the witness check, the book and model paths.
+
+This shows the two code paths agree on a valid run, so the recount should not raise false failures in these checks.
+It does not test how the recount handles corrupted evidence.
