@@ -1,0 +1,31 @@
+{
+ "schema": "k4-qa-v2",
+ "mode": "crib_assisted",
+ "stage": "preregistered",
+ "hypothesis": "Type B, counts only: is any K3-style double rotation (5,000 routes, widths 4-28, both stage orders) combined with a K1/K2-style periodic keyword substitution (KRYPTOS / PALIMPSEST / ABSCISSA key, every phase; VIG/VARB/BEAU; one free alphabet, the other AZ/KRY/PAL/ABS; key rank in the fixed alphabet or AZ) consistent with K4's 24 published letters at E0 or with one published letter set aside?",
+ "not_excluded": "Other routes, grid sizes or transpositions; other keys (running, chain, autokey); two free alphabets (R140); carved-letter insertions or deletions; further layers. No outcome registers a blind round.",
+ "preregistration_path": "r143/PREREGISTRATION.md",
+ "preregistration_commit": "2f7bd56c66b206831c583e87d23edbab211fed82",
+ "preregistration_sha256": "5a1595b283c0a6810872a18315397dc7ae6ee1c5a50873af8a63b7230b1a52ba",
+ "gate_type": "EXACT_CHECKER_CORRECTNESS",
+ "blind_recovery_certified": false,
+ "solver_inputs": [
+  "r39/ic_gate/k4_ciphertext.txt"
+ ],
+ "resource_budget": {
+  "max_wall_seconds": 7200,
+  "max_cpu_seconds": 14400,
+  "max_ram_mb": 2048,
+  "max_candidates": 1,
+  "max_retries": 0
+ },
+ "resource_semantics": "audit/run_bounded_agg.py; two jobs (r143/budgets/GATE_BUDGET.json and TARGET_BUDGET.json, 3,600 s / 7,200 CPU-s / 2,048 MiB each); two worker processes; zero retries.",
+ "notes": "Exact and crib-assisted; counts only. Published letters loaded only in the target job via audit/crib_gate.published_positions. K4 contact waits for the gate's GO and Tyler's approval of a readiness core. The gate hash manifest is GATE_SHA256SUMS, committed with the target freeze.",
+ "independent_execution_review": "NONE",
+ "synthetic_gate_path": "r143/gate/GATE.json",
+ "gate_resource_log": "r143/gate/GATE_RESOURCE_LOG.json",
+ "gate_budget_path": "r143/budgets/GATE_BUDGET.json",
+ "resource_logs": [
+  "r143/gate/GATE_RESOURCE_LOG.json"
+ ]
+}
