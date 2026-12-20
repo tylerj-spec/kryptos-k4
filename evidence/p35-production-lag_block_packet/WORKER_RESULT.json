@@ -1,0 +1,14 @@
+{
+  "custody_mapping_loaded": false,
+  "known_letter_reference_loaded": false,
+  "n": 201,
+  "packet_sha256": "cf5335e0ad2bdcd77786cfdb4dc83d566f60d339261ccf0b5f38fcfe202590bb",
+  "phase": "lag_block_packet",
+  "planned_packet_path": "r137/evaluation/LAG_BLOCK_PACKET.json",
+  "status": "COMPLETE",
+  "whole_text_reviews_ref": {
+    "commit": "759619474d251e48aacf88a6f17d456babcdb015",
+    "path": "r137/evaluation/WHOLE_TEXT_REVIEWS.json",
+    "sha256": "d34315fa3301a0bb7c1b59e1340d9e508a7e633f6f9947e227f680c8431ee9ce"
+  }
+}
