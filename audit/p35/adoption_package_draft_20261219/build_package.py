@@ -48,7 +48,7 @@ ADAPTERS = ["audit/p35/adoption_20261219/admission.py", "audit/p35/adoption_2026
             "audit/p35/launcher/launch.py", "audit/p35/launcher/materialize_runtime.py",
             "audit/p35/launcher/requirements.txt", "audit/p35/draft_implementation/p35_pipeline.py",
             "audit/p35/draft_implementation/p35_reference.py", "audit/p35/score_recount_20261219/score_recount.py",
-            ".github/workflows/p35-production.yml"]
+            ".github/workflows/p35-production.yml", ".github/workflows/p35-evidence-transport.yml"]
 
 
 def main():

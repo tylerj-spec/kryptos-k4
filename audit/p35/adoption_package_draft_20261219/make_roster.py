@@ -18,8 +18,9 @@ import shutil
 import sys
 from pathlib import Path
 
+# Tyler, 19 Dec 2026: both readers are Claude models in claude.ai incognito chats (no ChatGPT role remains).
 PROVIDERS = {1: "claude.ai incognito chat, no project, tools off; packets pasted by Tyler",
-             2: "ChatGPT Temporary Chat, tools off; packets pasted by Tyler"}
+             2: "claude.ai incognito chat, no project, tools off; packets pasted by Tyler"}
 EXPOSURE = ("The model's training includes public Kryptos material, including the published K4 clue words. The chat had "
             "no project history, memory, tools, repository, ciphertext, scores, keys, custody or clue file.")
 
@@ -57,7 +58,10 @@ def roster(out, commit, builder, final=False):
             path.write_text(json.dumps(doc, indent=1, sort_keys=True) + "\n")
             continue
         reviewers.append({"reader_id": doc["reader_id"], "identity": doc["identity"],
-                          "independence_basis": "Fresh tool-less chat with no history; packets delivered by Tyler",
+                          "independence_basis": ("Fresh tool-less incognito chat with no history; packets delivered by Tyler"
+                                                 + ("; same model as the builder, but no shared context"
+                                                    if doc["identity"]["identity"].casefold() == builder["identity"].casefold()
+                                                    else "; a different model from the builder")),
                           "access_receipt": {"path": doc["operational_evidence"]["path"].rsplit("/", 1)[0] + "/" + path.name,
                                              "commit": commit, "sha256": sha(path)}})
     if final:
