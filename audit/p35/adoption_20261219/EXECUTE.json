@@ -5,14 +5,25 @@
       "path": "r137/custody/CUSTODY_COMMITMENT.json",
       "sha256": "5409c83dc7bf7e4f2a17aae7166edfa6cb6ab4105f03d485a43673c224b71329"
     },
-    "escrow_ref": {
-      "commit": "421418ca500176ca76a688cf631f03b1b8ea1874",
-      "path": "r137/custody/ESCROW_RECEIPT.json",
-      "sha256": "6583e1ff8a5e6bc1e3d660d0392144efee8e3246861bbb4207b0c0cd341f6f40"
+    "inputs_path": "r137/prepared/solver_inputs/challenges.json",
+    "launch_receipt_ref": {
+      "commit": "b4db4ccfcdad6b56761b2f52da612a5285ad233c",
+      "path": "r137/runs/solve/p35-production-preflight/LAUNCH_RECEIPT.json",
+      "sha256": "c671f9134d6391d8f1f740f13a05520026190cb37fc2f79669ddb4802e52a13b"
     },
-    "prepared_path": "r137/prepared"
+    "launch_stderr_ref": {
+      "commit": "b4db4ccfcdad6b56761b2f52da612a5285ad233c",
+      "path": "r137/runs/solve/p35-production-preflight/container.stderr.txt",
+      "sha256": "d70c8db80f75621a7e7bb371c07b3d3771d7b56e0216b9fdcbfc4c6837d1f591"
+    },
+    "launch_stdout_ref": {
+      "commit": "b4db4ccfcdad6b56761b2f52da612a5285ad233c",
+      "path": "r137/runs/solve/p35-production-preflight/container.stdout.txt",
+      "sha256": "e7c32d1284ddbc883cdc7addc5d1404e89d8839902b9f8cec8fcb64adca9b150"
+    },
+    "solver_output": "r137/runs/solve/p35-production-preflight/solver_output"
   },
-  "phase": "preflight",
+  "phase": "verify",
   "plan_ref": {
     "commit": "f39d98251dd93ef34c33ee373d319792fbab29d4",
     "path": "audit/p35/adoption_20261219/PRODUCTION_PLAN.json",
@@ -23,6 +34,11 @@
       "commit": "421418ca500176ca76a688cf631f03b1b8ea1874",
       "path": "r137/phases/prepare/PHASE_RESULT.json",
       "sha256": "e444281018e69eb610e898b2daf87cd7813ca1e6c527bf17a7b75c0d233fa405"
+    },
+    {
+      "commit": "b4db4ccfcdad6b56761b2f52da612a5285ad233c",
+      "path": "r137/phases/preflight/PHASE_RESULT.json",
+      "sha256": "f1af24a5e35756cdbc9a048c87118c060015d85c216d93469f8e51aa28e9b4e4"
     }
   ],
   "readiness_ref": {
