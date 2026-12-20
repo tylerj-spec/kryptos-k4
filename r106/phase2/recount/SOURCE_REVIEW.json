@@ -1,9 +1,0 @@
-{
-  "schema": "r106-phase2-recount-source-review-v1",
-  "decision": "APPROVE_POST_FREEZE_RECOUNT",
-  "audit_source_commit": "e4770ea4a5f3a1bab6c8964c2f826bc90118e947",
-  "audit_source_manifest_sha256": "614f66f71408bf004d3674f84db6f218db5c88834755df4158f8208abb1cfdbe",
-  "reviewer": "/root/r106_review",
-  "reviewer_model_or_person": "ChatGPT / GPT-6 Astra Pro",
-  "independence": "SAME_MODEL_CODE_REVIEW"
-}
