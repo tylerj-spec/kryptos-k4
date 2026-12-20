@@ -1,6 +1,6 @@
 # Current K4 research status — 20 December 2026
 
-**No verified K4 plaintext solution. The P35-exploratory O3 search ran on K4: r136 stopped INCOMPLETE at its CPU cap with no output, and r137 completed with NO_SIGNAL_WITH_THIS_SEARCH (L226). That result excludes nothing. Both one-time P35 attempts are spent. Development rounds R138–R140 (no K4) built a two-permutation solver that recovers one unknown alphabet when the other is known, and showed that searching both free alphabets at once has no funnel at 97 letters (L227–L229). R106 phase 2 V2 (development only, no K4 input) is registered (#192); its implementation and execution PR #197 is open and has not run. No K4 experiment is registered or running.**
+**No verified K4 plaintext solution. The P35-exploratory O3 search ran on K4: r136 stopped INCOMPLETE at its CPU cap with no output, and r137 completed with NO_SIGNAL_WITH_THIS_SEARCH (L226). That result excludes nothing. Both one-time P35 attempts are spent. Development rounds R138–R140 (no K4) built a two-permutation solver that recovers one unknown alphabet when the other is known, and showed that searching both free alphabets at once has no funnel at 97 letters (L227–L229). R106 phase 2 V2 (development only, no K4 input): its implementation PR #197 was merged at 17:07 UTC on 20 December; no V2 result is on main yet. No K4 experiment is registered or running.**
 
 The most recent K4 run is R137 (20 December). Its O3 primary (blind ID X067) had classifier confidence 0.0 and p_score 0.726, and both readers failed every one of the 201 texts. In the final comparison it matched 2/24 published letters, a chance-level score: 96 of the 200 shuffles matched at least as many. The earlier R127 primary matched **5/24**; R129 made that result **INCONCLUSIVE**, and the owner closed that lead on 5 December. Neither run recovered any K4 letters. See [audit/PLAINTEXT_PROGRESS.md](audit/PLAINTEXT_PROGRESS.md), [r137/RESULT.md](r137/RESULT.md) and [r136/RESULT.md](r136/RESULT.md).
 
@@ -14,7 +14,7 @@ The most recent K4 run is R137 (20 December). Its O3 primary (blind ID X067) had
 | Original R105 replay | COMPLETE: every non-timing result matches; 42/50 at least 90, 31/50 at least 95, 17/50 exact, original time guard unchanged | Retain provenance and original recording limitations |
 | R106 phase 1 | **FEASIBLE_FOR_DEVELOPMENT, merged #186 / L224.** All 10,000 proposed scores, stream/decision histories, 740 retained/final witnesses and 30 oracle records agree in the separate recount. Max projected 100,000-move case: 4.526 s versus the fixed 45 s bar | Preserve the complete result; this establishes correctness/cost, not unknown-alphabet recovery power |
 | R106 phase 2 V1 | **DEV_NO_POWER_V1, merged #189 / L225.** 2.5 million proposals; 0/10 positives at 90/97 or exact. All 5,565 retained witnesses and evaluation agree in the independent code-path recount | Preserve the verified negative; no method exclusion, concealed-panel consumption or K4 input |
-| R106 phase 2 V2 | Prospective registration #192 merged before implementation. Fixed conditional repair after each B swap versus an equal-work joint-walk diagnostic; 21,620,000 proposals total, unchanged 60 s/case and 1,800 s overall caps. Claude's source review found no blocking defect, and search and recount agreed on a full-size artificial case (#199, #200) | Implementation and execution are ChatGPT's open PR #197 (head `275f54b9`), not yet run. When its result posts, a different-model check of it follows. No third development version |
+| R106 phase 2 V2 | Prospective registration #192 merged before implementation. Fixed conditional repair after each B swap versus an equal-work joint-walk diagnostic; 21,620,000 proposals total, unchanged 60 s/case and 1,800 s overall caps. Claude's source review found no blocking defect, and search and recount agreed on a full-size artificial case (#199, #200) | PR #197 (head `275f54b9`) merged 17:07 UTC, 20 Dec. A relayed handoff says the one registered V2 attempt started at 18:28 UTC in the executor's environment; no result or freeze is on main as of 19:45 UTC. When it posts: check it against its registration, then a different-model recount. No third development version. R140 (L229) predicts no blind recovery for this joint core |
 | R138–R139 two-permutation solver (development, spent panels, no K4) | **L227, L228.** One word-model solver (`r138/wpt.cpp`) covers the RX2-O two-rotor and two free alphabets with a Gromark key. Objective check passes (1/48, 0/20 cases with a wrong one-swap neighbour at or above the truth). With one permutation supplied: true A 47/48 and 19/20; true B 45/48 (cell rule fails; the misses are 92–94/97 objective near-misses) and 20/20. Both unknown: 0/20, best 17/97 | The conditional stages are done; no third version. The joint stage is the open problem; see R140 |
 | R140 joint-search funnel diagnostic (development, spent panels, no K4) | **JOINT_NO_FUNNEL, L229.** Started from the true pair with 8–10 of 26 entries displaced per permutation (35–47% of letters right), the frozen solver returned in 4/136 runs and usually fell back to chance level; at k = 10, 0/68. The objective recognises the truth but does not reward partial correctness | Local search over two free permutations at 97 letters is closed as a route (`docs/CIPHER_TYPES_TESTED.md` §17 item 1, the RX2-O joint line, deferred S3). Families with one structured and one free alphabet stay searchable with the conditional solver. No exclusion |
 | P35 exploratory O3 | **EXECUTED; NO_SIGNAL_WITH_THIS_SEARCH, L226.** The adopted files are in `audit/p35/adoption_20261219/` (`PRODUCTION_PLAN.json`, `READINESS.json`, `production.py`, `workflow_entry.py`). Tyler approved each readiness core before any target access: r136 `666b7044…` and r137 `1e20e90b…`. r136 stopped INCOMPLETE at 21,600 CPU-s with no output. r137 completed: the solve took 3,398 s and 13,315 CPU-s, verify passed, the outputs were frozen, both readers judged all texts, the custody reveal was made and the clue check ran last | Both one-time claims are spent; do not rerun this search. A new K4 run needs its own registration, readiness-hash approval and the G3a reject check. Merge nothing to main during a phase window: a moved main spends the claim (`audit/reviews/R137_READINESS_CLAUDE_CHECK_20261220.md` §3) |
@@ -23,11 +23,11 @@ The most recent K4 run is R137 (20 December). Its O3 primary (blind ID X067) had
 | K5 intake | Approved filtered official-source check completed 19 Dec; no authenticated K5 ciphertext found | Keep R133 waiting for authenticated provenance; repeat only the approved intake procedure |
 | Historical batch B / R114 / S123 | Narrow R105 verification complete; broader claim/pipeline reviews remain open | Finish the remaining scoped audits; dependent K4 deployment is not cleared by the narrow R105 result |
 
-## Live work and completed jobs (checked 20 December, 17:00 UTC / 11:00 a.m. Central)
+## Live work and completed jobs (checked 20 December, 19:45 UTC / 1:45 p.m. Central)
 
 - No K4 target process is running. r137 is terminal, and its records and receipts are merged in `r137/`.
-- PR #197 (R106 V2) is open and has not been executed. Do not duplicate its implementation or launch it from a partial
-  tree.
+- PR #197 (R106 V2) is merged; its single registered execution belongs to the executor named in its readiness
+  record. Do not duplicate its implementation or launch a second attempt.
 - Do not rerun these completed jobs:
   - R106 phase 1 and its recount ([r106/PHASE1_REPORT.md](r106/PHASE1_REPORT.md));
   - R106 phase 2 V1 ([r106/phase2/PHASE2_V1_REPORT.md](r106/phase2/PHASE2_V1_REPORT.md));
@@ -59,7 +59,10 @@ Workspace processes do not appear as active GitHub Actions. This session used a 
 ## Next target milestone
 
 No K4 experiment is registered.
-- **Next development step:** run R106 V2 (#197) under its registration, then check it independently.
+- **Next development step:** when R106 V2's result posts, check it against its registration and recount it with a
+  different model.
+- **In preparation (Claude):** R141 (registration 650cf5a), a type B re-derivation of L13, L14 and L17 with one carving
+  slip allowed, counts only. Its synthetic gate runs first; K4 contact waits for Tyler's readiness approval.
 - **Any new K4 run** needs:
   - a new registration for a historically defensible construction;
   - planted controls;
