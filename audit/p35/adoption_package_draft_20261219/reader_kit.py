@@ -64,6 +64,10 @@ def collect(packet, reply, roster, reader_id):
     wanted = [r["id"] for r in packet["records"]]
     rows = {}
     for line in reply.splitlines():
+        # Tolerate a reply copied as a Markdown table ("| X000 | ... |") or inside a code fence.
+        line = line.strip().strip("`").strip()
+        if line.startswith("|") and line.endswith("|") and len(line) > 1:
+            line = line[1:-1]
         if not re.match(r"^\s*X\d{3}\s*\|", line):
             continue
         parts = [p.strip() for p in line.split("|")]
