@@ -40,3 +40,5 @@ jobs:
           fi
       - name: Existing strict blindness baseline
         run: python3 -I r53/tests/test_contract.py
+      - name: G3a quick early reject (published-letter gate) synthetic tests
+        run: python3 -I audit/tests/test_crib_gate.py

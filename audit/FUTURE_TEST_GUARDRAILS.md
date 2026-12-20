@@ -35,6 +35,15 @@
 - Freeze order must be verifiable by distinct Git commits: preregistration, frozen ciphertext-only outputs, and any subsequent known-letter check. A late bug fix is a separately named rerun/erratum, not an overwrite.
 - Crib-assisted experiments must not emit decoded plaintexts or complete missing key letters by combining published clues and candidate-generation methods.
 
+## G3a. Quick early reject of produced plaintexts (Tyler, 20 Dec 2026)
+
+- **First check after the freeze.** Every produced K4 plaintext candidate is checked with `audit/crib_gate.py` once the candidates are frozen and pushed (G3), and before readers, scoring reviews or any other post-freeze evaluation.
+- **The test.** All 24 published letters must sit at their 0-based positions (21–33, 63–73), read from the pinned canonical reference `r42/sealed/reveal.py` `CLUES`.
+- **Fewer than 24/24 means REJECT at once.** The candidate is a rejected configuration; no reader time or further evaluation is spent on it. A candidate with 20–23/24 is still rejected, and Tyler is told under D-3.
+- **Only 24/24 continues** to the registered readers, independent forward re-encryption and re-derivation. Agreement is necessary, never sufficient (R53 rules 4 and 6).
+- **Where it runs.** In secret-placement rounds the gate covers every opaque ID, so a 24/24 row identifies itself. Register the gate as the first post-freeze phase, and declare there whether reader packets are skipped when no row reaches 24/24.
+- **It never feeds back.** The gate's result never feeds candidate generation, selection, reruns or tuning (R53 rule 5). Its filename keeps it out of every blind solver allowlist.
+
 ## G4. Independent council, audit and ledger promotion
 
 - A BUILDER proposes and implements; an independent BREAKER tries counterexamples and equivalences; an AUDITOR verifies source, tests, allowed inputs, resource bounds and claims. Three roles run by one model **do not count** as independent-model review. Record names, commits and disagreements.
@@ -93,6 +102,7 @@ The checker runs on every pull request to `main` and on every push to `main`. CI
 - [ ] K4 candidate process isolated from published letters and positions?
 - [ ] CPU/RAM/time budget enforced, and failed jobs labeled INCOMPLETE?
 - [ ] Frozen outputs PUSHED before an independent post-freeze clue check?
+- [ ] G3a published-letter gate run first after the freeze, with every under-24/24 candidate rejected before readers?
 - [ ] Builder, breaker and auditor separately signed the actual conclusion?
 - [ ] Ledger entry narrowly scoped, reproducibly cited and independently checked?
 
