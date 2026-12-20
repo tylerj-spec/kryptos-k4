@@ -1,0 +1,19 @@
+{
+ "approved_at": "2026-12-20T14:19:00-06:00",
+ "approved_core_check": "b09743d315e06bba301264447847bc94968eb02f24b059f2afab80a6bb7ab6c0",
+ "approved_core_sha256": "b09743d315e06bba301264447847bc94968eb02f24b059f2afab80a6bb7ab6c0",
+ "approver": "Tyler McGovern (owner)",
+ "conditions_implemented_in": {
+  "r141/AMENDMENT_3.md": "0e88069c86ea9159d9fbc75d21e098222c3280636df139d618a4b04485fb479b",
+  "r141/evaluate141.py": "5f4316a4097b944840844e0956e228f8d4ecc9fcd796a3efba61caae8cc05cfb"
+ },
+ "conditions_source": "outside review relayed by Tyler in the same message: state the shuffle search-cap symmetry rule; report shuffle distributions; pre-state that a weakened row reopens nothing; mark 078fa754 superseded",
+ "k4_read_before_this_record": false,
+ "quote": "I approve with the following conditions.",
+ "schema": "r141-readiness-approval-v1",
+ "superseded_core": "078fa754e6d28c4dc3d60c942aeb5b4aadaeb9240820bed0a40ef09b906ab358",
+ "unchanged_by_conditions": {
+  "r141/exact141.py": "daa5fdaba34c0dadda0138caa88c6a36dd2a12344852f4608c0ce005bd9a8479",
+  "r141/run_target141.py": "eaaec79501c9563b763efa877776dcab2f127b28ac123a7b14db9b7dd6e6832d"
+ }
+}
