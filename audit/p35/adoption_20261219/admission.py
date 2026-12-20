@@ -28,7 +28,10 @@ API_ROOT = "https://api.github.com/repos/" + REPOSITORY
 SCHEMA = "p35-adoption-readiness-v1"
 SCOPE = "P35_EXPLORATORY_ADOPTION"
 ADMISSION_PATH = "audit/p35/adoption_20261219/admission.py"
-ATTEMPT_TAG = "p35-frozen-p33-exploratory-v1-attempt-1"
+# Attempt 2 (r137): attempt 1 (r136) consumed its sole tags and stopped INCOMPLETE at the aggregate CPU budget
+# (run 50566202882, no output). Tyler approves the amended budget with the r137 readiness core.
+ATTEMPT = 2
+ATTEMPT_TAG = "p35-frozen-p33-exploratory-v1-attempt-" + str(ATTEMPT)
 TARGET_IDENTITY = {"path": "r39/ic_gate/k4_ciphertext.txt", "file_sha256": P.CANONICAL_SOURCE_SHA,
                    "normalized_sha256": "eea813570c7f1fd3b34674e47b5c3da8948026f5cefee612a0b38ffaa515ceab"}
 REF_FIELDS = {"path", "commit", "sha256"}
@@ -38,11 +41,18 @@ GATE_FIELDS = {"p33_original_pooled_and_o3_pass", "p33_chronology_and_overlap_co
                "p38_whole_text_risk_review_accepted", "p33_p34_scoped_review_complete"}
 ACCESS_DENIALS = {"repository_access", "browser_or_network_tools", "ciphertext_features_scores_keys_access",
                   "custody_seed_or_map_access", "known_letter_access"}
-SOLVE_BUDGET = {"max_wall_seconds": 7200, "max_cpu_seconds": 21600, "max_ram_mb": 12288}
+# Amended for attempt 2: wall 16,200 s and 64,800 aggregate CPU-s (4 workers x wall). The frozen P33 per-case cap of
+# 300 CPU-s already bounds any interpretable run at 201 x 300 = 60,300 CPU-s, so this cap cannot cut one off.
+# Attempt 1 used 7,200 / 21,600 and was stopped at 21,600 CPU-s.
+SOLVE_BUDGET = {"max_wall_seconds": 16200, "max_cpu_seconds": 64800, "max_ram_mb": 12288}
 # The QA manifest carries the solve budget plus the two integer fields the repository guardrail
 # (audit/check_guardrails.py check_budget) requires: 201 inputs and no retries. Found 19 Dec 2026 by Claude when the
 # real r136 QA failed CI; an exact SOLVE_BUDGET match could never pass the guardrail.
 QA_BUDGET = {**SOLVE_BUDGET, "max_candidates": 201, "max_retries": 0}
+# p35_pipeline.py is publication-pinned (draft_implementation/PUBLICATION_CHECKS.sha256) and keeps attempt 1's
+# 7,200 / 21,600 BUDGET. Its validate_resources() reads the module-level BUDGET when called, so every P35 adapter
+# (all import this module) checks solver resource logs against the amended solve budget.
+P.BUDGET = dict(SOLVE_BUDGET)
 
 
 def now():

@@ -23,7 +23,7 @@ PHASES = ("prepare", "preflight", "verify", "whole_text_packet", "lag_block_pack
           "blind_evaluation", "clue_evaluation")
 COMBINED = {"max_wall_seconds": 1800, "max_cpu_seconds": 1800, "max_ram_mb": 2048}
 PREFIX = "p35-frozen-p33-exploratory-v1-"
-PREPARATION_BRANCH = "p35-input-preparation-v1-attempt-1"
+PREPARATION_BRANCH = "p35-input-preparation-v1-attempt-" + str(A.ATTEMPT)
 SOURCE_PATHS = {"audit/p35/adoption_20261219/production_contract.py",
                 "audit/p35/adoption_20261219/production.py", "audit/p35/adoption_20261219/postfreeze.py",
                 "audit/p35/adoption_20261219/workflow_entry.py",
@@ -47,7 +47,7 @@ class Github(A.Github):
     def request(self, method, suffix, body=None, allow_404=False):
         fixed = {"/git/ref/heads/main", "/git/ref/tags/" + A.ATTEMPT_TAG,
                  "/git/ref/heads/" + PREPARATION_BRANCH}
-        phase = re.fullmatch(r"/git/ref/tags/" + PREFIX + r"(" + "|".join(PHASES) + r")-attempt-1", suffix)
+        phase = re.fullmatch(r"/git/ref/tags/" + PREFIX + r"(" + "|".join(PHASES) + r")-attempt-" + str(A.ATTEMPT), suffix)
         objects = re.fullmatch(r"/git/(commits|trees|blobs)/[0-9a-f]{40}", suffix)
         actions = re.fullmatch(r"/actions/runs/[1-9][0-9]*/attempts/1(?:/jobs\?per_page=100&page=[1-9][0-9]*)?", suffix)
         require((method == "GET" and (suffix in fixed or phase or objects or actions))
@@ -271,7 +271,7 @@ def check_resources(log, budget):
 
 
 def phase_ref(phase):
-    return ("heads", PREPARATION_BRANCH) if phase == "prepare" else ("tags", PREFIX + phase + "-attempt-1")
+    return ("heads", PREPARATION_BRANCH) if phase == "prepare" else ("tags", PREFIX + phase + "-attempt-" + str(A.ATTEMPT))
 
 
 def read_claim(client, tag, kind="tags"):

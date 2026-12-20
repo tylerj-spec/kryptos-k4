@@ -59,7 +59,7 @@ jobs:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     name: P35 production
     runs-on: ubuntu-22.04
-    timeout-minutes: 180
+    timeout-minutes: 330
     concurrency:
       group: p35-production-attempt-one
       cancel-in-progress: false
