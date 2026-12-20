@@ -42,7 +42,10 @@ It does not approve any claim, any submission, or any reading of a K4 plaintext.
 - **Custody arrangement:** `r136/custody/STORAGE_ARRANGEMENT.json`. The folder is on your computer.
 - **Plan:** `audit/p35/adoption_20261219/PRODUCTION_PLAN.json`
 - **Source pins:** `audit/p35/adoption_20261219/SOURCE_MANIFEST.json`
-- **Readers:** `r136/readers/`
+- **Readers:** `r136/readers/`. These are setup captures of your two incognito chats, Opus 5.5 and Sonnet 5.5,
+  plus their receipts and the roster.
 
-The record you approve is bound to the readiness-core SHA-256 shown with this summary. Any later change needs a new
-approval.
+The record you approve is bound to the readiness-core SHA-256
+`666b704419487139fcefd0414eb10a9a07a39683587ffb900256145404af5b0f`
+(`CORE_r136.json` beside this file). Any later change needs a new approval. A dry run with this exact core passes
+admission and the plan checks.
