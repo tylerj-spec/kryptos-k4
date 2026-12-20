@@ -1,9 +1,0 @@
-{
-  "scope": "Independent synthetic R102 and R105 mathematical audit checks; no K4 input",
-  "resource_budget": {
-    "max_wall_seconds": 600,
-    "max_cpu_seconds": 600,
-    "max_ram_mb": 2048,
-    "max_retries": 0
-  }
-}
