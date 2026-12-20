@@ -1,0 +1,98 @@
+{
+  "claim_commit": "4dfa69886908dee6e8726ccbd0bb354484533416",
+  "claim_sha256": "1ce62f4f7cdee1ee6d491433515501e6c705efcc215c6a1e90fc9c3bd2982277",
+  "command": [
+    "/usr/local/bin/python3",
+    "-B",
+    "-I",
+    "/home/claude/kryptos-k4/audit/run_bounded_agg.py",
+    "--manifest",
+    "/root/p35_r137/prepare_control/PHASE_BUDGET.json",
+    "--log",
+    "/root/p35_r137/prepare_control/RESOURCES.json",
+    "--",
+    "/usr/local/bin/python3",
+    "-B",
+    "-I",
+    "/home/claude/kryptos-k4/audit/p35/adoption_20261219/production.py",
+    "phase-worker",
+    "--control",
+    "/root/p35_r137/prepare_control"
+  ],
+  "errors": [],
+  "finished_utc": "2026-12-20T14:50:29.664548+00:00",
+  "phase": "prepare",
+  "plan_ref": {
+    "commit": "f39d98251dd93ef34c33ee373d319792fbab29d4",
+    "path": "audit/p35/adoption_20261219/PRODUCTION_PLAN.json",
+    "sha256": "fb9605a1df395d445b9335e3385f9edc4e14de239a921196342c33bbff007228"
+  },
+  "predecessors": [],
+  "readiness_ref": {
+    "commit": "c3b94ef41d2402aa129065d86f6aea8a2bcc8758",
+    "path": "audit/p35/adoption_20261219/READINESS.json",
+    "sha256": "9401f22a0ebd3f78cf5ebdc47dd466819bda5cc810f7edbceae9ba5b292bfc19"
+  },
+  "request_sha256": "b5f1aabcc5ba61bf915b52231fec7733d871f6e0c0dbd1d5a14782011dab0cf8",
+  "resource_log_sha256": "f6b2c7ba939348ba5edab3ebf9f67fec2f06397c60f954c1cda418c4c479f36e",
+  "resources": {
+    "aggregate_peak_rss_mb": 90.5,
+    "budget": {
+      "max_cpu_seconds": 120,
+      "max_ram_mb": 2048,
+      "max_wall_seconds": 120
+    },
+    "command": [
+      "/usr/local/bin/python3",
+      "-B",
+      "-I",
+      "/home/claude/kryptos-k4/audit/p35/adoption_20261219/production.py",
+      "phase-worker",
+      "--control",
+      "/root/p35_r137/prepare_control"
+    ],
+    "cpu_seconds": 8.168,
+    "exit_code": 0,
+    "max_rss_mb": 90.5,
+    "per_process_peak_rss_mb": 45.4,
+    "reason": null,
+    "sample_interval_s": 0.25,
+    "samples": 45,
+    "semantics": "aggregate over the job's process group: sampled resident memory and CPU time; per-process RLIMIT_AS = max_ram_mb; wall clock of the whole job",
+    "status": "COMPLETE",
+    "wall_seconds": 11.318,
+    "wrapper": "audit/run_bounded_agg.py"
+  },
+  "result": {
+    "commitment_not_yet_merged": true,
+    "custody_commitment_sha256": "5409c83dc7bf7e4f2a17aae7166edfa6cb6ab4105f03d485a43673c224b71329",
+    "duplicate_ciphertext_count": 0,
+    "inputs_sha256": "06197c58f63b3c48f2e2d0782ac810aba6c1d26e8bb68adc1bf55e44b8f4bfc8",
+    "n": 201,
+    "next_required_action": "Custodian saves exact private bytes to the adopted private storage and verifies readback.",
+    "phase": "prepare",
+    "placement_seed_draws": 1,
+    "private_custody_bytes": 254829,
+    "private_custody_sha256": "02ea1161c801702e978f7742c988cc821850c434b3d341088f8f320a133310b1",
+    "private_escrow_complete": false,
+    "solver_started": false,
+    "status": "COMPLETE"
+  },
+  "retries": 0,
+  "schema": "p35-production-phase-result-v1",
+  "started_utc": "2026-12-20T14:50:18.302214+00:00",
+  "status": "COMPLETE",
+  "surviving_workers": [],
+  "worker_identity": {
+    "pgid": 23114,
+    "pid": 23114,
+    "start_ticks": "8182",
+    "utc": "2026-12-20T14:50:18.388490+00:00"
+  },
+  "wrapper_child_cleanup": {
+    "children": [],
+    "wrapper_running": false
+  },
+  "wrapper_pid": 23113,
+  "wrapper_stopped": true
+}
