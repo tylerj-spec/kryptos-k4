@@ -1,0 +1,40 @@
+{
+ "schema": "k4-qa-v2",
+ "mode": "crib_assisted",
+ "stage": "preregistered",
+ "hypothesis": "One frozen word-model parallel-tempering solver (r138/wpt.cpp) recovers one unknown permutation when the other is supplied, for both the RX2-O two-rotor odometer (48 spent R94 cases, structure supplied) and two-free-alphabet Quagmire IV with a supplied Gromark key (20 spent R30/L109-generator plants); the joint stage measures power with both unknown. No K4 hypothesis is tested.",
+ "not_excluded": "Every cipher family and every K4 hypothesis; other solvers, objectives, budgets and move sets; unknown structural labels or keys; fresh concealed texts; negatives and false-positive rates. A failure only records SOLVER_NO_POWER for this frozen design on spent panels.",
+ "preregistration_path": "r138/PREREGISTRATION.md",
+ "preregistration_commit": "3206f05ffb81098d9d8891b31b7524d9837c7b0e",
+ "preregistration_sha256": "81012efa5b3278244696a044204d80912dfc7b2c147e922d97be640eaaf30f98",
+ "solver_inputs": [
+  "r94/inputs/PANEL.tsv",
+  "k4kit/data/reference_messages.json",
+  "k4kit/data/quad_log10.f32",
+  "k4kit/data/word_model_orth.tsv"
+ ],
+ "diagnostic_inputs": [
+  "r94/inputs/PANEL_TRUTH.json"
+ ],
+ "gate_verdict": "NOT_A_GATE_DEVELOPMENT_ONLY",
+ "k4_run_authorized": false,
+ "new_holdout": false,
+ "resource_budget": {
+  "max_wall_seconds": 3600,
+  "max_cpu_seconds": 7200,
+  "max_ram_mb": 2048,
+  "max_candidates": 700,
+  "max_retries": 0
+ },
+ "phase_limits_wall_seconds": {
+  "objective": 300,
+  "conditional": 1800,
+  "joint": 1200
+ },
+ "resource_semantics": "One cumulative audit/run_bounded_agg.py invocation covers compile, both panels, all stages and scoring, two solver worker processes; aggregate sampled RSS/CPU; per-process RLIMIT_AS = max_ram_mb. Stage caps are inside the global allowance.",
+ "notes": "mode=crib_assisted because the conditional stage deliberately supplies one true permutation and every stage scores against public synthetic truth. The joint stage receives no truth columns and its outputs are hashed before truth is read. Solver settings were chosen in disclosed scratch exploration on these same spent panels. Ordinary filesystem execution in Claude's cloud workspace, not a sealed sandbox.",
+ "independent_execution_review": "NONE",
+ "resource_logs": [
+  "r138/RESOURCE_LOG.json"
+ ]
+}
