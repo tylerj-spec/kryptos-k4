@@ -1,0 +1,35 @@
+{
+  "allocation": {
+    "adapter": "audit/p35/adoption_20261219/production.py",
+    "receipt_path": "r136/phases/prepare/PHASE_RESULT.json",
+    "resource_budget": {
+      "max_cpu_seconds": 120,
+      "max_ram_mb": 2048,
+      "max_wall_seconds": 120
+    },
+    "retries": 0,
+    "workers": 1
+  },
+  "claimed_utc": "2026-12-20T01:38:37.326768+00:00",
+  "job": {
+    "provider": "custodian_workspace",
+    "workspace_binding_sha256": "fca5e9096d2e3fedd778ac2166cdc242d882cef3fb1fa78694a7681cf154b2ce"
+  },
+  "main_checked": "bcb62110632162c0dc7bcefd07224719839fb38b",
+  "phase": "prepare",
+  "plan_ref": {
+    "commit": "f3bd319250f0509b7bee6dd1a7ee7b15275289f8",
+    "path": "audit/p35/adoption_20261219/PRODUCTION_PLAN.json",
+    "sha256": "4da00ece861a948d921ce903a719b9ff2d1521230b7c4190bdbf124da71052a8"
+  },
+  "predecessors": [],
+  "readiness_ref": {
+    "commit": "bcb62110632162c0dc7bcefd07224719839fb38b",
+    "path": "audit/p35/adoption_20261219/READINESS.json",
+    "sha256": "8f0447d0e549c37e2df44ff2d372ce6f7bdd8964d7c6f151a885fb838f9b7502"
+  },
+  "request_sha256": "099c4c81601598bc4b4463cb133913a5ad7f5fedef6332478b507a04fe1e237f",
+  "retry_allowed": false,
+  "round": "r136",
+  "schema": "p35-production-phase-claim-v1"
+}
