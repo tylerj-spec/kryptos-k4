@@ -1,0 +1,37 @@
+{
+ "device": {
+  "connected_folder": "C:\\Users\\Tyler\\Documents",
+  "device_name": "desktop-th86jdg",
+  "platform": "win32"
+ },
+ "folder": "C:\\Users\\Tyler\\Documents\\Kryptos P35 custody",
+ "private_material_present": false,
+ "r136_custody_unchanged": {
+  "bytes": 254829,
+  "note": "hashed in place on the device, not opened or displayed; equals the r136 escrow receipt",
+  "sha256": "66a620748c4d07a551f4a53b17f652e874c8d30340358f2b511a07c8f0b5f621"
+ },
+ "raw_stdout": "checked_utc=2026-12-20T03:21:59Z\nfolder_mode=700\nlisting:\ndrwx------ 4096 2026-12-20T03:21:55 .\ndrwx------ 4096 2026-12-20T00:12:50 ..\n-rwx------ 155 2026-12-20T01:30:09 P35_SAVE_PROBE.txt\n-rwx------ 254829 2026-12-20T01:39:00 P35_r136_PRIVATE_CUSTODY.json\n-rwx------ 169 2026-12-20T03:21:55 P35_r137_SAVE_PROBE.txt\n-rwx------ 116 2026-12-20T00:12:50 READINESS_MARKER.txt\nreadback:\nbf518f9b7730ef1ada56b4bf972c137b4cc2ce42074c1831838d7d56fb2899fd  P35_r137_SAVE_PROBE.txt\n66a620748c4d07a551f4a53b17f652e874c8d30340358f2b511a07c8f0b5f621  P35_r136_PRIVATE_CUSTODY.json\nP35_r137_SAVE_PROBE.txt bytes=169 inode=60517119992792668 mtime=1797736915\nP35_r136_PRIVATE_CUSTODY.json bytes=254829 inode=50102545854589674 mtime=1797730740\n",
+ "raw_stdout_note": "Text of the device check as relayed by the bridge to the custodian session; hashed as UTF-8.",
+ "raw_stdout_sha256": "62428f819fd38a6ba34675846f9197bc9c3980264c899e6c27637706a5c7458c",
+ "reach": "Claude desktop-app link (device bridge), Linux shell mount $HOME/mnt/Documents/Kryptos P35 custody",
+ "recorded_by": "Claude Opus 5.5 (custodian session)",
+ "round": "r137",
+ "save_probe": {
+  "commit_result": {
+   "rejected": [],
+   "written": [
+    "C:\\Users\\Tyler\\Documents\\Kryptos P35 custody\\P35_r137_SAVE_PROBE.txt"
+   ]
+  },
+  "content": "public text, no secret",
+  "exact": true,
+  "method": "bridge file commit, then sha256sum on the device",
+  "path_in_folder": "P35_r137_SAVE_PROBE.txt",
+  "prepared_bytes": 169,
+  "prepared_sha256": "bf518f9b7730ef1ada56b4bf972c137b4cc2ce42074c1831838d7d56fb2899fd",
+  "readback_bytes": 169,
+  "readback_sha256": "bf518f9b7730ef1ada56b4bf972c137b4cc2ce42074c1831838d7d56fb2899fd"
+ },
+ "schema": "p35-device-folder-receipt-v1"
+}
