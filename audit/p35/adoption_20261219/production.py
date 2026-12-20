@@ -393,7 +393,7 @@ def prepare_worker(request, control, reader, plan):
             "custody_commitment_sha256": P.digest(P.encode(commitment)), "n": 201,
             "duplicate_ciphertext_count": 201 - len({row["ciphertext"] for row in inputs["challenges"]}),
             "private_escrow_complete": False, "commitment_not_yet_merged": True,
-            "next_required_action": "Custodian saves exact private bytes to the reviewed Library and verifies readback.",
+            "next_required_action": "Custodian saves exact private bytes to the adopted private storage and verifies readback.",
             "solver_started": False, "placement_seed_draws": 1}
 
 

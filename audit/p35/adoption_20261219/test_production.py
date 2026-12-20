@@ -312,6 +312,26 @@ class ProductionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "saved and verified"):
             C.check_escrow(self.reader, self.plan, custody, ref, prepared)
 
+    def test_device_folder_custody_needs_matching_provider_and_exact_readback(self):
+        storage = dict(self.storage, provider="owner_device_folder")
+        self.plan["custody_storage"] = self.reader.add("public_fixture/device_storage.json", storage)
+        prepared = {"private_custody_sha256": "b" * 64, "private_custody_bytes": 500}
+        custody = self.reader.add(self.plan["custody_commitment_path"], {"private_custody_sha256": "b" * 64}, CUSTODY)
+        escrow = {"schema": "p35-private-device-escrow-v1", "provider": "owner_device_folder",
+                  "storage_arrangement": self.plan["custody_storage"], "private_custody_sha256": "b" * 64,
+                  "saved_bytes": 500, "readback_sha256": "b" * 64, "private_save_receipt_sha256": "c" * 64,
+                  "file_identity_sha256": "d" * 64, "version_identity_sha256": "e" * 64,
+                  "custodian": storage["custodian"], "completed_utc": "PUBLIC_ARTIFICIAL_TIME"}
+        ref = self.reader.add(self.plan["escrow_receipt_path"], escrow, CUSTODY)
+        C.check_escrow(self.reader, self.plan, custody, ref, prepared)
+        for field, value in (("readback_sha256", "f" * 64), ("saved_bytes", 499),
+                             ("schema", "p35-private-library-escrow-v1"), ("provider", "owner_chatgpt_library")):
+            with self.subTest(field=field):
+                bad = dict(escrow, **{field: value})
+                ref = self.reader.add(self.plan["escrow_receipt_path"], bad, CUSTODY)
+                with self.assertRaises(ValueError):
+                    C.check_escrow(self.reader, self.plan, custody, ref, prepared)
+
     def test_direct_worker_call_requires_actual_bounded_parent(self):
         control = self.root / "control"
         control.mkdir()

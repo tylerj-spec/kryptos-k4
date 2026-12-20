@@ -28,6 +28,11 @@ SOURCE_PATHS = {"audit/p35/adoption_20261219/production_contract.py",
                 "audit/p35/adoption_20261219/production.py", "audit/p35/adoption_20261219/postfreeze.py",
                 "audit/p35/adoption_20261219/workflow_entry.py",
                 "audit/p35/launcher/materialize_runtime.py"}
+# Private custody providers and their escrow schemas. Tyler, 19 Dec 2026 18:09 CST, chose a folder on his own
+# computer (reached through the Claude desktop-app link) instead of ChatGPT's Library. Both need the same exact-bytes
+# save, readback digest, file/version identity and custodian evidence.
+STORAGE_PROVIDERS = {"owner_chatgpt_library": "p35-private-library-escrow-v1",
+                     "owner_device_folder": "p35-private-device-escrow-v1"}
 EVALUATION_PATHS = {"verified", "score_recount", "output_freeze", "whole_text_packet", "whole_text_reviews",
                     "lag_block_packet", "lag_block_reviews", "custody_reveal", "blind_evaluation", "clue_evaluation"}
 
@@ -168,9 +173,9 @@ def check_plan(reader, readiness_ref, plan_ref):
     for key in ("custody_commitment_path", "escrow_receipt_path"):
         require(A.relative_path(plan[key]).startswith(plan["round"] + "/"), "round-specific custody evidence required")
     storage = A.merged_json(reader, plan["custody_storage"])
-    require(storage.get("schema") == "p35-private-storage-arrangement-v1" and storage.get("provider") == "owner_chatgpt_library"
+    require(storage.get("schema") == "p35-private-storage-arrangement-v1" and storage.get("provider") in STORAGE_PROVIDERS
             and storage.get("retention_rule") == "THROUGH_BOTH_REVIEW_FREEZES_AND_LATER_REVEAL",
-            "actual reviewed private Library arrangement required")
+            "actual reviewed private storage arrangement required")
     A.hex_value(storage.get("private_folder_receipt_sha256"), 64)
     A.identity(storage["custodian"])
     A.merged_blob(reader, storage["operational_evidence"])
@@ -358,14 +363,15 @@ def check_escrow(reader, plan, custody_ref, escrow_ref, prepared_result):
                             "saved_bytes", "readback_sha256", "private_save_receipt_sha256", "custodian",
                             "file_identity_sha256", "version_identity_sha256",
                             "completed_utc"}
-            and escrow["schema"] == "p35-private-library-escrow-v1" and escrow["provider"] == "owner_chatgpt_library"
+            and escrow["provider"] in STORAGE_PROVIDERS and escrow["schema"] == STORAGE_PROVIDERS[escrow["provider"]]
             and escrow["storage_arrangement"] == plan["custody_storage"]
             and escrow["private_custody_sha256"] == commitment.get("private_custody_sha256")
             and escrow["readback_sha256"] == escrow["private_custody_sha256"]
             and escrow["private_custody_sha256"] == prepared_result.get("private_custody_sha256")
             and type(escrow["saved_bytes"]) is int and escrow["saved_bytes"] == prepared_result.get("private_custody_bytes"),
-            "private custody has not been saved and verified through the actual Library workflow")
+            "private custody has not been saved and verified through the actual storage workflow")
     storage = A.merged_json(reader, plan["custody_storage"])
+    require(storage.get("provider") == escrow["provider"], "escrow provider differs from the adopted storage arrangement")
     require(escrow["custodian"] == storage["custodian"], "wrong escrow custodian")
     A.hex_value(escrow["private_save_receipt_sha256"], 64)
     A.hex_value(escrow["file_identity_sha256"], 64)
