@@ -1,0 +1,29 @@
+{
+  "claim_nonce": "9feeaff26425be95dd378de87e81796cd8bceeea3e57e5466269c40c1b66e610",
+  "claimed_utc": "2026-12-20T01:42:05.676010+00:00",
+  "custody_ref": {
+    "commit": "cb5127fe3fdfd73bdedbc1e0fbc688df68e04ad4",
+    "path": "r136/custody/CUSTODY_COMMITMENT.json",
+    "sha256": "a3eb5377986d95684863b7e6b98c9d05a989ef9d9a75dd4b005ad6bf4a6ee559"
+  },
+  "image_id": "sha256:dd9f369d31ca23a87091d1132c951b675a747a81fd5c6096ce730cf2daa486ac",
+  "inputs_sha256": "e655d6bd43b2e68d2b77f8ba3963de0e081ec4453d388cb63b0cb9d30450e7c0",
+  "job": {
+    "provider": "github_actions",
+    "repository": "tylerj-spec/kryptos-k4",
+    "run_attempt": 1,
+    "run_id": "50566202882",
+    "source_commit": "709319d4c4dc03a7b1eb30afcfa283b009b610b0"
+  },
+  "main_checked": "709319d4c4dc03a7b1eb30afcfa283b009b610b0",
+  "readiness_core_sha256": "666b704419487139fcefd0414eb10a9a07a39683587ffb900256145404af5b0f",
+  "readiness_ref": {
+    "commit": "bcb62110632162c0dc7bcefd07224719839fb38b",
+    "path": "audit/p35/adoption_20261219/READINESS.json",
+    "sha256": "8f0447d0e549c37e2df44ff2d372ce6f7bdd8964d7c6f151a885fb838f9b7502"
+  },
+  "retry_allowed": false,
+  "round": "r136",
+  "schema": "p35-attempt-claim-v1",
+  "solver_started": false
+}
