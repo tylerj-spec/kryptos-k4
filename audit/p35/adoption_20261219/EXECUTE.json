@@ -1,5 +1,10 @@
 {
   "parameters": {
+    "blind_evaluation_ref": {
+      "commit": "88af583c15270778eecf418b0af545487240d7d8",
+      "path": "r137/evaluation/BLIND_EVALUATION.json",
+      "sha256": "18ca6f9ff3444e7e9d02a9e07b25fbfd5cde4cf72923cb5f35d6ba960e2d449b"
+    },
     "custody_reveal_ref": {
       "commit": "507ce7affcd20888d833caeb595e539c489974ad",
       "path": "r137/evaluation/CUSTODY_REVEAL.json",
@@ -21,7 +26,7 @@
       "sha256": "d34315fa3301a0bb7c1b59e1340d9e508a7e633f6f9947e227f680c8431ee9ce"
     }
   },
-  "phase": "blind_evaluation",
+  "phase": "clue_evaluation",
   "plan_ref": {
     "commit": "f39d98251dd93ef34c33ee373d319792fbab29d4",
     "path": "audit/p35/adoption_20261219/PRODUCTION_PLAN.json",
@@ -52,6 +57,11 @@
       "commit": "f382ac4c96b736de17ba96a36a480ff6f3384c1a",
       "path": "r137/phases/lag_block_packet/PHASE_RESULT.json",
       "sha256": "b09b1f1d2b91fee4d0eaa12fdc746e56790e5eb7f9ef1f58bfcb924b44acbb0a"
+    },
+    {
+      "commit": "88af583c15270778eecf418b0af545487240d7d8",
+      "path": "r137/phases/blind_evaluation/PHASE_RESULT.json",
+      "sha256": "c868c7a5c3bc12ed44b9edf5cc4cb666d6f36b3e3e73dd8985013c3b8f2345de"
     }
   ],
   "readiness_ref": {
