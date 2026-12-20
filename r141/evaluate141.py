@@ -19,8 +19,11 @@ def verdict(k4, shuf):
 
 def row(k4, shuf):
     s = sorted(shuf)
-    return {"k4": k4, "shuffle_max": s[-1], "shuffle_p99": s[int(0.99 * (len(s) - 1))],
-            "shuffles_ge_k4": sum(x >= k4 for x in s), "verdict": verdict(k4, s)}
+    hist = {}
+    for x in s:
+        hist[str(x)] = hist.get(str(x), 0) + 1
+    return {"k4": k4, "shuffles_used": len(s), "shuffle_max": s[-1], "shuffle_p99": s[int(0.99 * (len(s) - 1))],
+            "shuffles_ge_k4": sum(x >= k4 for x in s), "shuffle_hist": hist, "verdict": verdict(k4, s)}
 
 
 def main():
@@ -36,14 +39,17 @@ def main():
         ev["rows"][f"F13/{md}/3+"] = row(k4["F13"][md]["3+"], [s["F13"][md]["3+"] for s in sh])
     for md in ("E0", "DROP", "X-1", "X+1", "X-2", "X+2"):
         ev["rows"][f"F14/{md}"] = row(k4["F14"][md], [s["F14"][md] for s in sh])
+    ev["shuffles_with_autokey_cap_hits"] = {}
     for var in ("F17a", "F17b"):
         eqs = k4[var]["equations_by_lag"]
+        clean = [s for s in sh if s[var]["UNKNOWN"] == 0]     # Amendment 3: capped shuffles leave the null
+        ev["shuffles_with_autokey_cap_hits"][var] = len(sh) - len(clean)
         for md in ("E0", "DROP", "SLIP_drop", "SLIP_insert"):
             for L in range(1, 97):
                 if eqs[L] >= 3:
-                    r_ = row(k4[var]["by_lag"][md][L], [s[var]["by_lag"][md][L] for s in sh])
-                    if k4[var]["UNKNOWN"] > 0 and r_["verdict"] == "EXCLUSION_STANDS":
-                        r_["verdict"] = "UNDECIDED_UNKNOWN"   # Amendment 2: a capped search is never an exclusion
+                    r_ = row(k4[var]["by_lag"][md][L], [s[var]["by_lag"][md][L] for s in clean])
+                    if (k4[var]["UNKNOWN"] > 0 and r_["verdict"] == "EXCLUSION_STANDS") or len(sh) - len(clean) > 10:
+                        r_["verdict"] = "UNDECIDED_UNKNOWN"   # Amendments 2-3: a capped search decides nothing
                     ev["rows"][f"{var}/{md}/L{L}"] = r_
     # comparison with the old rows (A1.5): F13 E0 3+ by m, F14 E0, F17 E0 by lag
     ev["old_rows"] = {
