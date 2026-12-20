@@ -66,6 +66,14 @@ No K4 experiment is registered.
     and anything under 24/24 is rejected (`audit/FUTURE_TEST_GUARDRAILS.md`).
 - **Published letters and positions stay out of all search and selection inputs.**
 
+External K4 hypotheses received on 20 Dec (period-29 constraints, rotor-turnover multi-key, cylinder and strip claims, a
+K2 tail check) are logged with dispositions in
+[audit/reviews/EXTERNAL_HYPOTHESES_INTAKE_20261220.md](audit/reviews/EXTERNAL_HYPOTHESES_INTAKE_20261220.md):
+- Period 29 is one of the periods the 24 published letters cannot test (L03).
+- The cylinder and strip families are already EXCLUDED (M-94), structurally incompatible (Bazeries), or untestable
+  (M-138-A and unknown disks).
+- None of these hypotheses is registered.
+
 A candidate must account coherently for all 97 letters under one derived method/key, meet the frozen evidence requirements, agree with the published positions only in the separate post-freeze check, and be independently reproduced. No plaintext is nominated for external submission. A finite public-claim check found no authenticated public solution in the sources inspected; see [docs/K4_PUBLIC_RELEASE_CHECK_20261219.md](docs/K4_PUBLIC_RELEASE_CHECK_20261219.md).
 
 Older status snapshots remain in Git history; this file replaces their obsolete active-work descriptions.
