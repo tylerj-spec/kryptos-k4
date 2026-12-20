@@ -1,0 +1,7 @@
+{
+  "resource_budget": {
+    "max_cpu_seconds": 180,
+    "max_ram_mb": 2048,
+    "max_wall_seconds": 180
+  }
+}

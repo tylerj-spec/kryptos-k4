@@ -1,0 +1,119 @@
+{
+  "claim_commit": "b96927372426e458fd66c87a51bc8fc348497cf4",
+  "claim_sha256": "ee682ef1085223075c7202427f6a7ebbc181fb0e7f9541c5cd3d75ff2899064d",
+  "command": [
+    "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
+    "-B",
+    "-I",
+    "/home/runner/work/kryptos-k4/kryptos-k4/audit/run_bounded_agg.py",
+    "--manifest",
+    "/home/runner/work/_temp/p35-production-blind_evaluation/PHASE_BUDGET.json",
+    "--log",
+    "/home/runner/work/_temp/p35-production-blind_evaluation/RESOURCES.json",
+    "--",
+    "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
+    "-B",
+    "-I",
+    "/home/runner/work/kryptos-k4/kryptos-k4/audit/p35/adoption_20261219/production.py",
+    "phase-worker",
+    "--control",
+    "/home/runner/work/_temp/p35-production-blind_evaluation"
+  ],
+  "errors": [],
+  "finished_utc": "2026-12-20T16:28:49.338779+00:00",
+  "phase": "blind_evaluation",
+  "plan_ref": {
+    "commit": "f39d98251dd93ef34c33ee373d319792fbab29d4",
+    "path": "audit/p35/adoption_20261219/PRODUCTION_PLAN.json",
+    "sha256": "fb9605a1df395d445b9335e3385f9edc4e14de239a921196342c33bbff007228"
+  },
+  "predecessors": [
+    {
+      "commit": "421418ca500176ca76a688cf631f03b1b8ea1874",
+      "path": "r137/phases/prepare/PHASE_RESULT.json",
+      "sha256": "e444281018e69eb610e898b2daf87cd7813ca1e6c527bf17a7b75c0d233fa405"
+    },
+    {
+      "commit": "b4db4ccfcdad6b56761b2f52da612a5285ad233c",
+      "path": "r137/phases/preflight/PHASE_RESULT.json",
+      "sha256": "f1af24a5e35756cdbc9a048c87118c060015d85c216d93469f8e51aa28e9b4e4"
+    },
+    {
+      "commit": "42e61f57d0400ce8c2c5bda8f542d6c7002f181b",
+      "path": "r137/phases/verify/PHASE_RESULT.json",
+      "sha256": "c87b3986eca9255147716014e6e5c2d699bda6751dbbe5b46921fdc867c79bf9"
+    },
+    {
+      "commit": "a2d1de0369a21dca8ffa3c2410b550420128df81",
+      "path": "r137/phases/whole_text_packet/PHASE_RESULT.json",
+      "sha256": "109d701ddbdc5be76418dc088c0b361b03a2107ab28c9ab321b3ea7fc7bbcf05"
+    },
+    {
+      "commit": "f382ac4c96b736de17ba96a36a480ff6f3384c1a",
+      "path": "r137/phases/lag_block_packet/PHASE_RESULT.json",
+      "sha256": "b09b1f1d2b91fee4d0eaa12fdc746e56790e5eb7f9ef1f58bfcb924b44acbb0a"
+    }
+  ],
+  "readiness_ref": {
+    "commit": "c3b94ef41d2402aa129065d86f6aea8a2bcc8758",
+    "path": "audit/p35/adoption_20261219/READINESS.json",
+    "sha256": "9401f22a0ebd3f78cf5ebdc47dd466819bda5cc810f7edbceae9ba5b292bfc19"
+  },
+  "request_sha256": "560a30abc910d5dbfbbe06a8feb2b7376db6224db2f5cc719bb47d0e59c3672b",
+  "resource_log_sha256": "b69b57e78302bef554ea260cd5f973bd517300d62cfe392c77a199e6bbe4ed52",
+  "resources": {
+    "aggregate_peak_rss_mb": 97.8,
+    "budget": {
+      "max_cpu_seconds": 180,
+      "max_ram_mb": 2048,
+      "max_wall_seconds": 180
+    },
+    "command": [
+      "/opt/hostedtoolcache/Python/3.11.18/x64/bin/python3",
+      "-B",
+      "-I",
+      "/home/runner/work/kryptos-k4/kryptos-k4/audit/p35/adoption_20261219/production.py",
+      "phase-worker",
+      "--control",
+      "/home/runner/work/_temp/p35-production-blind_evaluation"
+    ],
+    "cpu_seconds": 3.314,
+    "exit_code": 0,
+    "max_rss_mb": 97.8,
+    "per_process_peak_rss_mb": 108.7,
+    "reason": null,
+    "sample_interval_s": 0.25,
+    "samples": 36,
+    "semantics": "aggregate over the job's process group: sampled resident memory and CPU time; per-process RLIMIT_AS = max_ram_mb; wall clock of the whole job",
+    "status": "COMPLETE",
+    "wall_seconds": 9.092,
+    "wrapper": "audit/run_bounded_agg.py"
+  },
+  "result": {
+    "disposition": "NO_SIGNAL_WITH_THIS_SEARCH",
+    "known_letter_reference_loaded": false,
+    "p_score": 0.7263681592039801,
+    "phase": "blind_evaluation",
+    "planned_report_path": "r137/evaluation/BLIND_EVALUATION.json",
+    "report_sha256": "18ca6f9ff3444e7e9d02a9e07b25fbfd5cde4cf72923cb5f35d6ba960e2d449b",
+    "source_id": "X067",
+    "status": "COMPLETE"
+  },
+  "retries": 0,
+  "schema": "p35-production-phase-result-v1",
+  "started_utc": "2026-12-20T16:28:40.196749+00:00",
+  "status": "COMPLETE",
+  "surviving_workers": [],
+  "worker_identity": {
+    "pgid": 2738,
+    "pid": 2738,
+    "start_ticks": "15671",
+    "utc": "2026-12-20T16:28:40.307227+00:00"
+  },
+  "wrapper_child_cleanup": {
+    "children": [],
+    "wrapper_running": false
+  },
+  "wrapper_pid": 2737,
+  "wrapper_stopped": true
+}
