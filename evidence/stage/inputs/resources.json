@@ -1,0 +1,8 @@
+{
+  "resource_budget": {
+    "max_cpu_seconds": 21600,
+    "max_ram_mb": 12288,
+    "max_wall_seconds": 7200
+  },
+  "scope": "SYNTHETIC_ONLY_DRAFT"
+}

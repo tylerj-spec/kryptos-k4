@@ -1,0 +1,30 @@
+{
+  "status": "COMPLETE",
+  "reason": null,
+  "exit_code": 0,
+  "wall_seconds": 4405.209,
+  "max_rss_mb": 6404.1,
+  "aggregate_peak_rss_mb": 6404.1,
+  "per_process_peak_rss_mb": 1698.3,
+  "cpu_seconds": 17177.329,
+  "samples": 17512,
+  "sample_interval_s": 0.25,
+  "budget": {
+    "max_wall_seconds": 7200,
+    "max_ram_mb": 12288,
+    "max_cpu_seconds": 21600
+  },
+  "semantics": "aggregate over the job's process group: sampled resident memory and CPU time; per-process RLIMIT_AS = max_ram_mb; wall clock of the whole job",
+  "wrapper": "audit/run_bounded_agg.py",
+  "command": [
+    "python3",
+    "-I",
+    "/w/audit/p33/solver/run_frozen.py",
+    "/in/challenges.json",
+    "/out/run",
+    "--lm6",
+    "/model/lm6.bin",
+    "--procs",
+    "4"
+  ]
+}
