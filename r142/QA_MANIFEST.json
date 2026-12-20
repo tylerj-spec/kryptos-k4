@@ -1,0 +1,31 @@
+{
+ "schema": "k4-qa-v2",
+ "mode": "crib_assisted",
+ "stage": "preregistered",
+ "hypothesis": "Type B, counts only: is any RX2-O setting (16,640 labels) with one keyed wiring (KRYPTOS, PALIMPSEST or ABSCISSA, map or inverse, on the fast or slow rotor) and one free wiring consistent with K4's 24 published letters, at E0, with one published letter set aside, or with one carving slip strictly between the runs? Verdicts per variant and mode: EXCLUSION_STANDS / EXCLUSION_WEAKENED / ABOVE_CHANCE with permutation p over 200 shuffles.",
+ "not_excluded": "Other keyed alphabets or wiring constructions; AZ wiring (R87/R92/R93); two free wirings (R140); other stepping schedules (RX2-D, multi-notch, more rotors); reflecting machines; slips outside the gap between runs, in the plaintext, or combined with a wrong letter; transposition or further layers. No outcome registers a blind round.",
+ "preregistration_path": "r142/PREREGISTRATION.md",
+ "preregistration_commit": "8e314a56b00b043167a3fe2d866952b028aec9fd",
+ "preregistration_sha256": "0e83e9601b2fa5036c8a4a52f5cf37b6307b8ed951de5f3b1532f7f87b2cd1f5",
+ "gate_type": "EXACT_CHECKER_CORRECTNESS",
+ "blind_recovery_certified": false,
+ "solver_inputs": [
+  "r39/ic_gate/k4_ciphertext.txt"
+ ],
+ "resource_budget": {
+  "max_wall_seconds": 7200,
+  "max_cpu_seconds": 14400,
+  "max_ram_mb": 2048,
+  "max_candidates": 1,
+  "max_retries": 0
+ },
+ "resource_semantics": "audit/run_bounded_agg.py; two jobs (r142/budgets/GATE_BUDGET.json and TARGET_BUDGET.json, 3,600 s / 7,200 CPU-s / 2,048 MiB each); two worker processes; zero retries.",
+ "notes": "Exact and crib-assisted; counts only; no plaintext, wiring, key or K4 setting is written. Published letters loaded only in the target job via audit/crib_gate.published_positions. K4 contact waits for the gate's GO and Tyler's approval of a readiness core.",
+ "independent_execution_review": "NONE",
+ "synthetic_gate_path": "r142/gate/GATE.json",
+ "gate_resource_log": "r142/gate/GATE_RESOURCE_LOG.json",
+ "gate_budget_path": "r142/budgets/GATE_BUDGET.json",
+ "resource_logs": [
+  "r142/gate/GATE_RESOURCE_LOG.json"
+ ]
+}
