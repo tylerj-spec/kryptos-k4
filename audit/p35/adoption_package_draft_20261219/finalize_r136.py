@@ -13,6 +13,7 @@ Each step reads only merged Git evidence and writes one record. Commit each resu
 Reads no K4 ciphertext, candidate, private custody or clue-reference content.
 """
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -20,16 +21,16 @@ import build_package as B
 
 A, C, P = B.A, B.C, B.P
 ROOT = B.ROOT
-RND = "r136"
+RND = os.environ.get("P35_ROUND", "r136")  # r137 = attempt 2
 EVIDENCE = f"{RND}/custody/DEVICE_FOLDER_RECEIPT.json"
 STORAGE = f"{RND}/custody/STORAGE_ARRANGEMENT.json"
 PLAN = "audit/p35/adoption_20261219/PRODUCTION_PLAN.json"
 SOURCE = "audit/p35/adoption_20261219/SOURCE_MANIFEST.json"
 READINESS = "audit/p35/adoption_20261219/READINESS.json"
-ROSTER = f"{RND}/readers/READER_ROSTER.json"
+ROSTER = os.environ.get("P35_ROSTER", f"{RND}/readers/READER_ROSTER.json")  # r137 reuses r136's roster
 REVIEW = "audit/p35/adoption_20261219/ADOPTION_REVIEW.json"
 BUILDER = {"kind": "model", "identity": "Claude Opus 5.5", "version": "claude-opus-5-5 (Claude Code session, 19 Dec 2026)"}
-CORE_FILE = Path(__file__).resolve().parent / "CORE_r136.json"
+CORE_FILE = Path(__file__).resolve().parent / f"CORE_{RND}.json"
 
 
 def head():
@@ -65,7 +66,7 @@ def storage(evidence_commit):
 
 def plan(storage_commit):
     reader = B.LocalReader(head())
-    draft = json.loads((Path(__file__).resolve().parent / "PRODUCTION_PLAN_DRAFT.json").read_text())
+    draft = json.loads((Path(__file__).resolve().parent / "PRODUCTION_PLAN_DRAFT.json").read_text().replace("r136", RND))
     adapters = {path: P.file_sha(ROOT / path) for path in B.ADAPTERS}
     draft["custody_storage"] = B.ref(reader, storage_commit, STORAGE)
     draft["evaluation"]["score_recount_source"]["sha256"] = adapters["audit/p35/score_recount_20261219/score_recount.py"]
