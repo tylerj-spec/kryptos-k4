@@ -2,7 +2,8 @@
 """R141 evaluation (Amendment 1 verdicts). Reads r141/k4/TARGET.json after its freeze; writes r141/eval/EVALUATION.json.
 Rows: family x mode (x check band 3+ for F13; x lag with >= 3 usable equations for F17; F14 total over 12 settings).
 EXCLUSION_STANDS: K4 count 0. EXCLUSION_WEAKENED: K4 > 0 and <= the maximum over the 200 shuffles.
-ABOVE_CHANCE: K4 above every shuffle. Counts only."""
+ABOVE_CHANCE: K4 strictly above the maximum of the 200 shuffles. Amendment 2: if the main autokey search hit its node
+cap on K4 (UNKNOWN > 0), no F17 row of that variant may be EXCLUSION_STANDS (UNDECIDED_UNKNOWN instead). Counts only."""
 import hashlib
 import json
 from pathlib import Path
@@ -40,7 +41,10 @@ def main():
         for md in ("E0", "DROP", "SLIP_drop", "SLIP_insert"):
             for L in range(1, 97):
                 if eqs[L] >= 3:
-                    ev["rows"][f"{var}/{md}/L{L}"] = row(k4[var]["by_lag"][md][L], [s[var]["by_lag"][md][L] for s in sh])
+                    r_ = row(k4[var]["by_lag"][md][L], [s[var]["by_lag"][md][L] for s in sh])
+                    if k4[var]["UNKNOWN"] > 0 and r_["verdict"] == "EXCLUSION_STANDS":
+                        r_["verdict"] = "UNDECIDED_UNKNOWN"   # Amendment 2: a capped search is never an exclusion
+                    ev["rows"][f"{var}/{md}/L{L}"] = r_
     # comparison with the old rows (A1.5): F13 E0 3+ by m, F14 E0, F17 E0 by lag
     ev["old_rows"] = {
         "L13_F13_E0_3plus_feasible_by_m": k4["F13"]["E0_3plus_by_m"],

@@ -16,9 +16,11 @@
  "pins": {
   "audit/crib_gate.py": "a99cc6d2f7deafc603f140c92fe50350b21733b49b7d89bf921c9e9c9eeedfd3",
   "r141/AMENDMENT_1.md": "b7d72239fcc867748279d14366180c7bece7f9fa440ed12a58b4cd12dac41e49",
+  "r141/AMENDMENT_2.md": "2f684e996c3bc5828dd3a2c6f7b5b35ac1e941cd09c5b19e518757b06dd2058d",
+  "r141/DEVIATION_1.md": "6a8eb2a8be57ab258a13e060b06b43bd8a8f5cbf15f6a04914f4c3448db5fc13",
   "r141/PREREGISTRATION.md": "2355bae5880fbdde25377762f61f9e0235e322c2231b1dcffed116fcb9693cd5",
   "r141/budgets/TARGET_BUDGET.json": "8b8699a06c4cc515243dbd789bb228d40460d390332a6c76c393397ea3c7735b",
-  "r141/evaluate141.py": "bc7ad464393b8c6058413fe039c6478a6dfc379c155a07fc38fcfcbbae9968c9",
+  "r141/evaluate141.py": "54e508a17b769497628abdd0d66241ca7ae5efb7b42e06b6b339b5d1b8abb23a",
   "r141/exact141.py": "daa5fdaba34c0dadda0138caa88c6a36dd2a12344852f4608c0ce005bd9a8479",
   "r141/gate/GATE.json": "dd90c7c21a5c2e7144df366d84ef4c079da5baadb92eb66a49ef54f626950977",
   "r141/gate/GATE_FROZEN.sha256": "a300b4971d4b80669a12425dd94aea9ab062cd03217028271f8ddca211e74048",
@@ -31,5 +33,5 @@
  "schema": "r141-readiness-v1",
  "target": "K4 + 200 letter-preserving shuffles (seed 141200); published letters via audit/crib_gate.published_positions (pinned r42/sealed/reveal.py); output r141/k4/TARGET.json counts only, frozen in r141/k4/FROZEN.sha256 before evaluation",
  "type": "B (exact, crib-assisted, counts only)",
- "verdicts": "EXCLUSION_STANDS / EXCLUSION_WEAKENED / ABOVE_CHANCE per family, mode, check band (F13 3+), lag with >=3 equations (F17); none registers a family"
+ "verdicts": "EXCLUSION_STANDS / EXCLUSION_WEAKENED / ABOVE_CHANCE (strictly above the 200-shuffle maximum) per family, mode, check band (F13 3+), lag with >=3 equations (F17); UNDECIDED_UNKNOWN if the autokey search hit its cap on K4; none registers a family"
 }
