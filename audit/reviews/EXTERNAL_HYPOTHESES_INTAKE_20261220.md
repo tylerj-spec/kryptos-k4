@@ -39,3 +39,27 @@ No K4 experiment is registered. Any new K4 run still needs:
 - planted controls;
 - a readiness core approved by Tyler;
 - the G3a reject check after the freeze.
+
+## Addendum (about 17:10 UTC): second paste, a "handoff" plan for R138–R142
+The handoff quoted a claimed K4 text. That exposure is logged in `audit/reviews/EXPOSURE_LOG_20261220.md`. Its family
+table conflicts with the ledger in five places:
+- **"Periodic Vigenère closed".** L03 leaves m 27–29 and 53–97 OPEN with no checks. P35/O3 is plaintext autokey, not
+  periodic Vigenère.
+- **"Autokey closed".** L17 (ciphertext autokey, free alphabet) is OPEN at lags 73–96. O3 is not excluded, since r137
+  excludes nothing.
+- **"Jefferson/M-138-A blocked only on alphabet tables".** See the table above:
+  - M-94 is EXCLUDED;
+  - the unchanged Bazeries cylinder cannot produce K4's ciphertext;
+  - M-138-A and wheels with unknown disks are untestable;
+  - Jefferson's own disks are unsourced.
+- **"Running key OPEN".** This is partly right:
+  - K1–K3 running keys are EXCL (L16, L19).
+  - World Clock texts are covered by L37.
+  - An unknown English running key is STAT only, not EXCL (L31).
+  - A declared-corpus test would still need a historical reason for its corpus before registration.
+- **Claim thresholds.** Its "≤ 60 bits" and "≥ 85 % word coverage" are not this project's standard. The project
+  requires one derived method for all 97 letters, frozen evidence, the post-freeze G3a 24/24 check and independent
+  reproduction.
+
+Its R138 harness repeats the predetermined design noted above, so it is not run. Its R139–R141 harnesses are skeletons
+(`NotImplementedError`), and the R139 cylinder encryptor does not model a cylinder. No item is registered.
