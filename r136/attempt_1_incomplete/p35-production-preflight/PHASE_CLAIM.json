@@ -1,0 +1,49 @@
+{
+  "claim": {
+    "allocation": {
+      "adapter": "audit/p35/adoption_20261219/production.py",
+      "receipt_path": "r136/phases/preflight/PHASE_RESULT.json",
+      "resource_budget": {
+        "max_cpu_seconds": 480,
+        "max_ram_mb": 2048,
+        "max_wall_seconds": 480
+      },
+      "retries": 0,
+      "workers": 1
+    },
+    "claimed_utc": "2026-12-20T01:41:52.112694+00:00",
+    "job": {
+      "provider": "github_actions",
+      "repository": "tylerj-spec/kryptos-k4",
+      "run_attempt": 1,
+      "run_id": "50566202882",
+      "source_commit": "709319d4c4dc03a7b1eb30afcfa283b009b610b0"
+    },
+    "main_checked": "709319d4c4dc03a7b1eb30afcfa283b009b610b0",
+    "phase": "preflight",
+    "plan_ref": {
+      "commit": "f3bd319250f0509b7bee6dd1a7ee7b15275289f8",
+      "path": "audit/p35/adoption_20261219/PRODUCTION_PLAN.json",
+      "sha256": "4da00ece861a948d921ce903a719b9ff2d1521230b7c4190bdbf124da71052a8"
+    },
+    "predecessors": [
+      {
+        "commit": "68f64c7066d11857e6aabaf44d4f4edf047e19eb",
+        "path": "r136/phases/prepare/PHASE_RESULT.json",
+        "sha256": "743f7082beec877881311d5133ee4e195bfbc526c662b182ff0a969e2ae476b9"
+      }
+    ],
+    "readiness_ref": {
+      "commit": "bcb62110632162c0dc7bcefd07224719839fb38b",
+      "path": "audit/p35/adoption_20261219/READINESS.json",
+      "sha256": "8f0447d0e549c37e2df44ff2d372ce6f7bdd8964d7c6f151a885fb838f9b7502"
+    },
+    "request_sha256": "0aa91894ea6cbb1b16d2f23ea857eb94d2011de8ff1a04c09c41ecd29fc0ce06",
+    "retry_allowed": false,
+    "round": "r136",
+    "schema": "p35-production-phase-claim-v1"
+  },
+  "claim_commit": "857371fab3d6dbba063b5f1e73415bc5ac5165c7",
+  "claim_ref": "refs/tags/p35-frozen-p33-exploratory-v1-preflight-attempt-1",
+  "claim_sha256": "0571f4e4661511689b4c1f9a45beb7ac43832d2dbb3b05dd28cf07363ec4c81e"
+}
