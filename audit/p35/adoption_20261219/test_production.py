@@ -186,7 +186,7 @@ class ProductionTests(unittest.TestCase):
         registration = self.reader.add("r999/PREREGISTRATION.md", b"PUBLIC ARTIFICIAL REGISTRATION", EVIDENCE)
         qa = {"schema": "k4-qa-v2", "mode": "blind", "stage": "gate", "preregistration_path": registration["path"],
               "preregistration_sha256": registration["sha256"], "preregistration_commit": registration["commit"],
-              "resource_budget": A.SOLVE_BUDGET, "gate_verdict": "GO"}
+              "resource_budget": A.QA_BUDGET, "gate_verdict": "GO"}
         ready = {"registration": registration, "qa": self.reader.add("r999/QA_MANIFEST.json", qa, EVIDENCE),
                  "source_manifest": self.reader.add("public_fixture/sources.json", {}),
                  "reader_roster": self.reader.add("public_fixture/roster.json", {}),

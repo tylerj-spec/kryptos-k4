@@ -248,7 +248,7 @@ def check_plan_after_solve(reader, readiness_ref, plan_ref):
             and current_qa.get("preregistration_path") == ready["registration"]["path"]
             and current_qa.get("preregistration_sha256") == ready["registration"]["sha256"]
             and current_qa.get("preregistration_commit") == ready["registration"]["commit"]
-            and current_qa.get("resource_budget") == A.SOLVE_BUDGET and current_qa.get("gate_verdict") == "GO",
+            and current_qa.get("resource_budget") == A.QA_BUDGET and current_qa.get("gate_verdict") == "GO",
             "current QA changed original registration/scope/budget")
     checked["adoption_snapshot_commit"] = snapshot.main
     checked["adoption_snapshot_main_checked"] = checked["main_checked"]

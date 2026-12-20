@@ -118,7 +118,7 @@ class Fixture:
         gate_ref = add("public_fixture/gates.json", gate)
         self.qa = {"schema": "k4-qa-v2", "mode": "blind", "stage": "preregistered",
                    "preregistration_path": registration["path"], "preregistration_commit": registration["commit"],
-                   "preregistration_sha256": registration["sha256"], "resource_budget": A.SOLVE_BUDGET,
+                   "preregistration_sha256": registration["sha256"], "resource_budget": A.QA_BUDGET,
                    "gate_verdict": "GO", "solver_inputs": ["public_fixture/placeholder_free_input_contract.json"],
                    "hypothesis": "Public artificial hypothesis for code checks only.",
                    "not_excluded": "This artificial fixture excludes no real hypothesis.",
@@ -305,12 +305,12 @@ class AdmissionTests(unittest.TestCase):
             self.check()
 
     def test_qa_link_budget_and_commit_order_fail(self):
-        self.f.qa["resource_budget"] = {**A.SOLVE_BUDGET, "max_cpu_seconds": 21601}
+        self.f.qa["resource_budget"] = {**A.QA_BUDGET, "max_cpu_seconds": 21601}
         self.f.ready["qa"] = self.f.reader.add("r999/QA_MANIFEST.json", self.f.qa, QA)
         self.f.seal()
         with self.assertRaisesRegex(ValueError, "budget"):
             self.check()
-        self.f.qa["resource_budget"] = A.SOLVE_BUDGET
+        self.f.qa["resource_budget"] = A.QA_BUDGET
         self.f.ready["qa"] = self.f.reader.add("r999/QA_MANIFEST.json", self.f.qa, REG)
         self.f.seal()
         with self.assertRaisesRegex(ValueError, "earlier registration"):

@@ -39,6 +39,10 @@ GATE_FIELDS = {"p33_original_pooled_and_o3_pass", "p33_chronology_and_overlap_co
 ACCESS_DENIALS = {"repository_access", "browser_or_network_tools", "ciphertext_features_scores_keys_access",
                   "custody_seed_or_map_access", "known_letter_access"}
 SOLVE_BUDGET = {"max_wall_seconds": 7200, "max_cpu_seconds": 21600, "max_ram_mb": 12288}
+# The QA manifest carries the solve budget plus the two integer fields the repository guardrail
+# (audit/check_guardrails.py check_budget) requires: 201 inputs and no retries. Found 19 Dec 2026 by Claude when the
+# real r136 QA failed CI; an exact SOLVE_BUDGET match could never pass the guardrail.
+QA_BUDGET = {**SOLVE_BUDGET, "max_candidates": 201, "max_retries": 0}
 
 
 def now():
@@ -230,7 +234,7 @@ def check_readiness(reader, readiness_ref):
     require(qa.get("preregistration_path") == ready["registration"]["path"]
             and qa.get("preregistration_commit") == ready["registration"]["commit"]
             and qa.get("preregistration_sha256") == ready["registration"]["sha256"], "QA registration linkage mismatch")
-    require(qa.get("resource_budget") == SOLVE_BUDGET and qa.get("gate_verdict") == "GO", "QA budget or gate not ready")
+    require(qa.get("resource_budget") == QA_BUDGET and qa.get("gate_verdict") == "GO", "QA budget or gate not ready")
     require(qa.get("solver_inputs") and isinstance(qa["solver_inputs"], list), "QA input allowlist missing")
     require(len(qa["solver_inputs"]) == len(set(qa["solver_inputs"])), "duplicate QA input allowlist entry")
     for path in qa["solver_inputs"]:
