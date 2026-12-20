@@ -1,29 +1,12 @@
 {
   "parameters": {
-    "custody_ref": {
-      "commit": "3185af4a62ae35dc598a6679349ec550829df186",
-      "path": "r137/custody/CUSTODY_COMMITMENT.json",
-      "sha256": "5409c83dc7bf7e4f2a17aae7166edfa6cb6ab4105f03d485a43673c224b71329"
-    },
-    "inputs_path": "r137/prepared/solver_inputs/challenges.json",
-    "launch_receipt_ref": {
-      "commit": "b4db4ccfcdad6b56761b2f52da612a5285ad233c",
-      "path": "r137/runs/solve/p35-production-preflight/LAUNCH_RECEIPT.json",
-      "sha256": "c671f9134d6391d8f1f740f13a05520026190cb37fc2f79669ddb4802e52a13b"
-    },
-    "launch_stderr_ref": {
-      "commit": "b4db4ccfcdad6b56761b2f52da612a5285ad233c",
-      "path": "r137/runs/solve/p35-production-preflight/container.stderr.txt",
-      "sha256": "d70c8db80f75621a7e7bb371c07b3d3771d7b56e0216b9fdcbfc4c6837d1f591"
-    },
-    "launch_stdout_ref": {
-      "commit": "b4db4ccfcdad6b56761b2f52da612a5285ad233c",
-      "path": "r137/runs/solve/p35-production-preflight/container.stdout.txt",
-      "sha256": "e7c32d1284ddbc883cdc7addc5d1404e89d8839902b9f8cec8fcb64adca9b150"
-    },
-    "solver_output": "r137/runs/solve/p35-production-preflight/solver_output"
+    "output_freeze_ref": {
+      "commit": "cc2aabb3423caa4ae1fe859665d037befa046428",
+      "path": "r137/evaluation/OUTPUT_FREEZE.json",
+      "sha256": "2c5849c8149516579e2a9d44ad2db73b910f3426488b31d1b15307e4179a46f8"
+    }
   },
-  "phase": "verify",
+  "phase": "whole_text_packet",
   "plan_ref": {
     "commit": "f39d98251dd93ef34c33ee373d319792fbab29d4",
     "path": "audit/p35/adoption_20261219/PRODUCTION_PLAN.json",
@@ -39,6 +22,11 @@
       "commit": "b4db4ccfcdad6b56761b2f52da612a5285ad233c",
       "path": "r137/phases/preflight/PHASE_RESULT.json",
       "sha256": "f1af24a5e35756cdbc9a048c87118c060015d85c216d93469f8e51aa28e9b4e4"
+    },
+    {
+      "commit": "42e61f57d0400ce8c2c5bda8f542d6c7002f181b",
+      "path": "r137/phases/verify/PHASE_RESULT.json",
+      "sha256": "c87b3986eca9255147716014e6e5c2d699bda6751dbbe5b46921fdc867c79bf9"
     }
   ],
   "readiness_ref": {
