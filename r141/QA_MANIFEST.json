@@ -1,0 +1,38 @@
+{
+ "schema": "k4-qa-v2",
+ "mode": "crib_assisted",
+ "stage": "preregistered",
+ "hypothesis": "Type B re-derivation, counts only: are L13 (progressive keyword key, 16 sculpture-alphabet pairs x VIG/VARB/BEAU, m 1-26), L14 (any decimal key stream incl. Gromark, free cipher alphabet) and L17 (ciphertext autokey, free cipher alphabet, key rank in the cipher or plain alphabet, lags 1-96) still excluded for K4 at E0, with one published letter set aside, and with one (or, separately, two) carving slips in the ciphertext strictly between the published runs (or one key-stream slip, F13)? Verdicts per family, mode and check band: EXCLUSION_STANDS / EXCLUSION_WEAKENED / ABOVE_CHANCE (Amendment 1).",
+ "not_excluded": "Other alphabets, operations or key rules; slips outside the gap between the published runs, in the plaintext, or more than declared; combinations of a slip with a wrong published letter; transpositions or further layers; settings with fewer than 3 checks (F13) or lags with fewer than 3 usable equations (F17). No outcome registers a family or says what K4's method is.",
+ "preregistration_path": "r141/PREREGISTRATION.md",
+ "preregistration_commit": "650cf5a23befa89d98d84992751ea236f0cf4627",
+ "preregistration_sha256": "2355bae5880fbdde25377762f61f9e0235e322c2231b1dcffed116fcb9693cd5",
+ "amendments": [
+  {
+   "path": "r141/AMENDMENT_1.md",
+   "commit": "37ab8a7",
+   "sha256": "b7d72239fcc867748279d14366180c7bece7f9fa440ed12a58b4cd12dac41e49"
+  }
+ ],
+ "gate_type": "EXACT_CHECKER_CORRECTNESS",
+ "blind_recovery_certified": false,
+ "solver_inputs": [
+  "r39/ic_gate/k4_ciphertext.txt"
+ ],
+ "resource_budget": {
+  "max_wall_seconds": 7200,
+  "max_cpu_seconds": 14400,
+  "max_ram_mb": 2048,
+  "max_candidates": 1,
+  "max_retries": 0
+ },
+ "resource_semantics": "audit/run_bounded_agg.py; two jobs (r141/budgets/GATE_BUDGET.json and TARGET_BUDGET.json, 3,600 s / 7,200 CPU-s / 2,048 MiB each) whose budgets sum to this manifest's; two worker processes per job; zero retries.",
+ "notes": "Tyler, 20 Dec 2026: 'Do both & keep running items until we solve k4'; charter Phase 3 error tolerance; audit/ERROR_TOLERANCE_MAP.md. Exact and crib-assisted; counts only; no plaintext, key letter or K4 setting list is written. The published letters are loaded from r42/sealed/reveal.py CLUES only in the target job. K4 contact waits for the gate's GO and Tyler's approval of the readiness summary.",
+ "independent_execution_review": "NONE",
+ "synthetic_gate_path": "r141/gate/GATE.json",
+ "gate_resource_log": "r141/gate/GATE_RESOURCE_LOG.json",
+ "gate_budget_path": "r141/budgets/GATE_BUDGET.json",
+ "resource_logs": [
+  "r141/gate/GATE_RESOURCE_LOG.json"
+ ]
+}
