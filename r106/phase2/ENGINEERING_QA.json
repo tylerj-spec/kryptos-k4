@@ -1,8 +1,0 @@
-{
-  "schema": "r106-phase2-artificial-engineering-budget-v1",
-  "scope": "ARTIFICIAL_ONLY_ADAPTER_TESTS_NO_REGISTERED_CASES_OR_BASELINES",
-  "resource_budget": {"max_wall_seconds": 60, "max_cpu_seconds": 60, "max_ram_mb": 512, "max_retries": 0},
-  "registered_case_calls": 0,
-  "S105_calls": 0,
-  "note": "Written before artificial tests. A short deliberate subprocess timeout tests cleanup; it is not a registered experiment attempt. Failures are retained."
-}

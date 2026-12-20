@@ -1,9 +1,0 @@
-{
-  "scope": "Synthetic sparse order-six model and exact frozen NumPy LM6 parity, with small tests",
-  "address_space_reason": "The test constructs one NumPy payload map for the 1,285,089,632-byte synthetic file and invokes the unmodified frozen LM6.score method. The frozen constructor itself uses two simultaneous full-file mappings and is not exercised. The unchanged wrapper couples resident and RLIMIT_AS budgets; 2048 MiB is required for one payload mapping. The independent production reader uses 64 KiB mmap windows. Report actual aggregate RSS separately.",
-  "resource_budget": {
-    "max_wall_seconds": 60,
-    "max_cpu_seconds": 60,
-    "max_ram_mb": 2048
-  }
-}
