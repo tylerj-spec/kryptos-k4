@@ -1,7 +1,7 @@
 {
  "schema": "k4-qa-v2",
  "mode": "crib_assisted",
- "stage": "gate",
+ "stage": "frozen",
  "hypothesis": "Type B re-derivation, counts only: are L13 (progressive keyword key, 16 sculpture-alphabet pairs x VIG/VARB/BEAU, m 1-26), L14 (any decimal key stream incl. Gromark, free cipher alphabet) and L17 (ciphertext autokey, free cipher alphabet, key rank in the cipher or plain alphabet, lags 1-96) still excluded for K4 at E0, with one published letter set aside, and with one (or, separately, two) carving slips in the ciphertext strictly between the published runs (or one key-stream slip, F13)? Verdicts per family, mode and check band: EXCLUSION_STANDS / EXCLUSION_WEAKENED / ABOVE_CHANCE (Amendment 1).",
  "not_excluded": "Other alphabets, operations or key rules; slips outside the gap between the published runs, in the plaintext, or more than declared; combinations of a slip with a wrong published letter; transpositions or further layers; settings with fewer than 3 checks (F13) or lags with fewer than 3 usable equations (F17). No outcome registers a family or says what K4's method is.",
  "preregistration_path": "r141/PREREGISTRATION.md",
@@ -12,6 +12,14 @@
    "path": "r141/AMENDMENT_1.md",
    "commit": "37ab8a7",
    "sha256": "b7d72239fcc867748279d14366180c7bece7f9fa440ed12a58b4cd12dac41e49"
+  },
+  {
+   "path": "r141/AMENDMENT_2.md",
+   "commit": "83a04cc"
+  },
+  {
+   "path": "r141/AMENDMENT_3.md",
+   "commit": "58497ad"
   }
  ],
  "gate_type": "EXACT_CHECKER_CORRECTNESS",
@@ -33,10 +41,14 @@
  "gate_resource_log": "r141/gate/GATE_RESOURCE_LOG.json",
  "gate_budget_path": "r141/budgets/GATE_BUDGET.json",
  "resource_logs": [
-  "r141/gate/GATE_RESOURCE_LOG.json"
+  "r141/gate/GATE_RESOURCE_LOG.json",
+  "r141/TARGET_RESOURCE_LOG.json"
  ],
  "gate_verdict": "GO",
  "gate_freeze_path": "r141/gate/GATE_FROZEN.sha256",
  "readiness_path": "r141/READINESS.json",
- "verdict": "Gate GO (G1 300/300 per family including every declared error mode; G2 0 disagreements in 17,931 compared items, 69 UNKNOWN; G3 chance counts on 200 uniform random ciphertexts recorded). K4 not yet read; waits for Tyler's approval of r141/READINESS.json."
+ "verdict": "Gate GO (G1 300/300 per family including every declared error mode; G2 0 disagreements in 17,931 compared items, 69 UNKNOWN; G3 chance counts on 200 uniform random ciphertexts recorded). Tyler approved readiness core b09743d3 with conditions (Amendment 3). K4 target COMPLETE (248 s wall, 478 CPU-s) and frozen (r141/k4/FROZEN.sha256) before evaluation; counts only.",
+ "freeze_manifest_path": "r141/k4/FROZEN.sha256",
+ "target_budget_path": "r141/budgets/TARGET_BUDGET.json",
+ "readiness_approval_path": "r141/READINESS_APPROVAL.json"
 }
