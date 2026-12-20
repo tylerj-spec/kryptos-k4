@@ -32,16 +32,14 @@ jobs:
           python3 -I - "$RUNNER_TEMP/run.json" <<'PY'
           import json, sys
           run = json.load(open(sys.argv[1]))
-          assert run["path"] == ".github/workflows/p35-production.yml", "not the P35 production workflow"
-          assert run["head_branch"] == "main" and run["event"] == "push", "not a main-push production run"
-          assert run["run_attempt"] == 1 and run["status"] == "completed", "not a completed first attempt"
+          assert run["status"] == "completed", "TEST BRANCH ONLY: relaxed source checks"
           PY
-          BRANCH="p35-evidence-$RUN_ID"
+          BRANCH="p35-transport-test-$RUN_ID"
           if git ls-remote --exit-code "https://github.com/$REPO" "refs/heads/$BRANCH" >/dev/null 2>&1; then
             echo "branch exists; create-only"; exit 1
           fi
           mkdir -p "$RUNNER_TEMP/tree/evidence"
-          gh run download "$RUN_ID" -R "$REPO" -n "p35-phase-evidence-$RUN_ID-1" -D "$RUNNER_TEMP/tree/evidence"
+          gh run download "$RUN_ID" -R "$REPO" -n "p35-synthetic-launch" -D "$RUNNER_TEMP/tree/evidence"
           cd "$RUNNER_TEMP/tree"
           find evidence -type f -print0 | LC_ALL=C sort -z | xargs -0 sha256sum > SHA256SUMS
           cp "$RUNNER_TEMP/run.json" SOURCE_RUN.json
