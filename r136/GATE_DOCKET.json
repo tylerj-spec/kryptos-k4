@@ -1,0 +1,44 @@
+{
+ "evidence": [
+  {
+   "commit": "79f0d9c4e9afbbc5b93f5973de1be7c269051089",
+   "path": "audit/reviews/p33_chatgpt_20261219/post_reveal/AGGREGATE_REVIEW.md",
+   "sha256": "eeaf7a04ff6026c7eaad1a6b917637536015987242e0e9f54c9873687d3abe71"
+  },
+  {
+   "commit": "79f0d9c4e9afbbc5b93f5973de1be7c269051089",
+   "path": "audit/reviews/p33_chatgpt_20261219/post_reveal/frozen_a1_evaluation.json",
+   "sha256": "80e5ef609ca1b335076a5e253145d3cf750f606e8452c238b3aefbca27cb56b7"
+  },
+  {
+   "commit": "79f0d9c4e9afbbc5b93f5973de1be7c269051089",
+   "path": "audit/reviews/p33_chatgpt_20261219/post_reveal/a1_overlap.json",
+   "sha256": "bce3a8692837a28843e56b1686e633bcf70ab64652d5cff14ce2191266e07c3e"
+  },
+  {
+   "commit": "79f0d9c4e9afbbc5b93f5973de1be7c269051089",
+   "path": "audit/reviews/p33_chatgpt_20261219/post_reveal/frozen_x2_score.json",
+   "sha256": "464bae407a543243a90b61d6f78171e353663e3c938e95686616d43da8b5fdfe"
+  },
+  {
+   "commit": "79f0d9c4e9afbbc5b93f5973de1be7c269051089",
+   "path": "audit/p35/claude_review_20261219/X2_WHOLETEXT_CHECK.md",
+   "sha256": "68aa60ecdfa8d5c83bfc79d49fa80e7a32ed229337100ff2c52fe89b352cfbee"
+  },
+  {
+   "commit": "79f0d9c4e9afbbc5b93f5973de1be7c269051089",
+   "path": "audit/reviews/P35_CHATGPT_DEPLOYMENT_REVIEW_20261219.md",
+   "sha256": "a896d39904cd7a973c2c6127e016d095d7b61919b13f7ad9fd37bd498212e8d5"
+  },
+  {
+   "commit": "79f0d9c4e9afbbc5b93f5973de1be7c269051089",
+   "path": "audit/reviews/P35_CLAUDE_REVIEW_20261219.md",
+   "sha256": "ec4142cc092be9ac44a73b459d1d7fd90efe185e99a961205c520d3ac9c89f18"
+  }
+ ],
+ "p33_chronology_and_overlap_complete": true,
+ "p33_original_pooled_and_o3_pass": true,
+ "p33_p34_scoped_review_complete": true,
+ "p38_whole_text_risk_review_accepted": true,
+ "schema": "p35-existing-gates-v1"
+}

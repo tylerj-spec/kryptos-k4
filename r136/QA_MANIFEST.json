@@ -1,0 +1,37 @@
+{
+ "gate_verdict": "GO",
+ "hypothesis": "Exploratory: the unchanged P33 v2 search reads K4 as plaintext autokey (O3: AZ or KRYPTOS tableau, VIG/VARB/BEAU, lag 24-33, free primer) with one confident, whole-text-readable primary that beats all but at most one of 200 identical-search shuffles.",
+ "mode": "blind",
+ "not_excluded": "A negative excludes nothing: not O3, not its keys, lags, alphabets, feedback laws or error-bearing variants; the search is heuristic and the family choice is crib-conditioned (P37).",
+ "preregistration_commit": "4f62a7d7400460db401bd19a0c2c796d26d49e3d",
+ "preregistration_path": "r136/PREREGISTRATION.md",
+ "preregistration_sha256": "680a9dfe50fcbdb56df7e8c9066ebb1a54c2058878b53cf26e87c581bc104c8c",
+ "resource_budget": {
+  "max_candidates": 201,
+  "max_cpu_seconds": 21600,
+  "max_ram_mb": 12288,
+  "max_retries": 0,
+  "max_wall_seconds": 7200
+ },
+ "schema": "k4-qa-v2",
+ "solver_inputs": [
+  "audit/p33/BUILDER_STEPS.md",
+  "audit/p33/FROZEN.json",
+  "audit/p33/PREREGISTRATION.md",
+  "audit/p33/PROTOCOL.sha256",
+  "audit/p33/fetch_pool.py",
+  "audit/p33/overlap_check.py",
+  "audit/p33/sealing.py",
+  "audit/p33/solver/CAL.json",
+  "audit/p33/solver/classify33.py",
+  "audit/p33/solver/lm33.py",
+  "audit/p33/solver/pilot33.py",
+  "audit/p33/solver/run_frozen.py",
+  "k4kit/data/quad_log10.f32",
+  "r118/masks118.py",
+  "r39/ic_gate/k4_ciphertext.txt",
+  "r59/blind/LM_SHA256"
+ ],
+ "stage": "preregistered",
+ "synthetic_gate_path": "r136/GATE_DOCKET.json"
+}
