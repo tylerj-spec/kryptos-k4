@@ -1,0 +1,13 @@
+{
+  "job": {
+    "provider": "github_actions",
+    "repository": "tylerj-spec/kryptos-k4",
+    "run_attempt": 1,
+    "run_id": "50639947465",
+    "source_commit": "34ec2b8924115096437b77b34efd96d519607822"
+  },
+  "materialization_receipt_sha256": "00b0511114ebdf3ebda549e61755251ef2249df94eca5ea85bf424b4805429f2",
+  "solver_started": false,
+  "status": "COMPLETE",
+  "target_opened": false
+}

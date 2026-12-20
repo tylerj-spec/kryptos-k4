@@ -1,4 +1,5 @@
 {
+ "freeze_manifest_path": "r137/runs/FROZEN.sha256",
  "gate_verdict": "GO",
  "hypothesis": "Exploratory: the unchanged P33 v2 search reads K4 as plaintext autokey (O3: AZ or KRYPTOS tableau, VIG/VARB/BEAU, lag 24-33, free primer) with one confident, whole-text-readable primary that beats all but at most one of 200 identical-search shuffles.",
  "mode": "blind",
@@ -13,6 +14,9 @@
   "max_retries": 0,
   "max_wall_seconds": 16200
  },
+ "resource_logs": [
+  "r137/runs/solve/p35-production-preflight/solver_output/resources.json"
+ ],
  "schema": "k4-qa-v2",
  "solver_inputs": [
   "audit/p33/BUILDER_STEPS.md",
@@ -32,6 +36,6 @@
   "r39/ic_gate/k4_ciphertext.txt",
   "r59/blind/LM_SHA256"
  ],
- "stage": "preregistered",
+ "stage": "frozen",
  "synthetic_gate_path": "r137/GATE_DOCKET.json"
 }
