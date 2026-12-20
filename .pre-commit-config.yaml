@@ -1,0 +1,10 @@
+# Source-pinned upstream secret scanner; install separately in each clone.
+# This hook inspects staged changes and does not execute project code.
+minimum_pre_commit_version: "3.2.0"
+default_install_hook_types: [pre-commit]
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: 83d9cd684c87d95d656c1458ef04895a7f1cbd8e # v8.30.1
+    hooks:
+      - id: gitleaks
+        stages: [pre-commit]
