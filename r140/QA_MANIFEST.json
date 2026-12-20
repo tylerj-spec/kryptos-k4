@@ -1,0 +1,35 @@
+{
+ "schema": "k4-qa-v2",
+ "mode": "crib_assisted",
+ "stage": "preregistered",
+ "hypothesis": "Started from the true permutation pair with k entries of each permutation displaced, the frozen R138 solver (R139 settings, 12,000 sweeps, both permutations free) returns to >=95/97 only for small k: recovery at k=8 is at most half and at k>=10 near zero, with the end below the start (no funnel). No K4 hypothesis is tested.",
+ "not_excluded": "Every cipher family and every K4 hypothesis; other objectives, move sets, solvers and exact methods; structured (for example keyword-built) alphabets; fresh concealed texts. A no-funnel result only describes this objective and local search on spent panels.",
+ "preregistration_path": "r140/PREREGISTRATION.md",
+ "preregistration_commit": "382fbf15df9834aa0c97011900702e34763986b9",
+ "preregistration_sha256": "ce796e2b8139c132ce98883553c8bad451a92819385ee181d639d5bf2d948c09",
+ "solver_inputs": [
+  "r94/inputs/PANEL_TRUTH.json",
+  "k4kit/data/reference_messages.json",
+  "k4kit/data/quad_log10.f32",
+  "k4kit/data/word_model_orth.tsv"
+ ],
+ "diagnostic_inputs": [
+  "r138/RESULTS.json"
+ ],
+ "gate_verdict": "NOT_A_GATE_DEVELOPMENT_ONLY",
+ "k4_run_authorized": false,
+ "new_holdout": false,
+ "resource_budget": {
+  "max_wall_seconds": 5400,
+  "max_cpu_seconds": 10800,
+  "max_ram_mb": 2048,
+  "max_candidates": 408,
+  "max_retries": 0
+ },
+ "resource_semantics": "One cumulative audit/run_bounded_agg.py invocation covers compile, both panels, all 408 solver runs and scoring, with two solver worker processes; aggregate sampled RSS/CPU; per-process RLIMIT_AS = max_ram_mb. The runner's solver deadline is 5,100 s inside the 5,400 s cap.",
+ "notes": "mode=crib_assisted because every start is derived from the true permutations and every run is scored against public synthetic truth. Spent R94/R138/R139 panels; development only. A disclosed scratch run on line B at 3,000 sweeps and a 20-sweep plumbing smoke test of this runner (scratch directory, discarded) preceded the run. Ordinary filesystem execution in Claude's cloud workspace, not a sealed sandbox.",
+ "independent_execution_review": "NONE",
+ "resource_logs": [
+  "r140/RESOURCE_LOG.json"
+ ]
+}
