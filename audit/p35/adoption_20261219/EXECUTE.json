@@ -1,34 +1,34 @@
 {
   "parameters": {
     "custody_ref": {
-      "commit": "cb5127fe3fdfd73bdedbc1e0fbc688df68e04ad4",
-      "path": "r136/custody/CUSTODY_COMMITMENT.json",
-      "sha256": "a3eb5377986d95684863b7e6b98c9d05a989ef9d9a75dd4b005ad6bf4a6ee559"
+      "commit": "3185af4a62ae35dc598a6679349ec550829df186",
+      "path": "r137/custody/CUSTODY_COMMITMENT.json",
+      "sha256": "5409c83dc7bf7e4f2a17aae7166edfa6cb6ab4105f03d485a43673c224b71329"
     },
     "escrow_ref": {
-      "commit": "68f64c7066d11857e6aabaf44d4f4edf047e19eb",
-      "path": "r136/custody/ESCROW_RECEIPT.json",
-      "sha256": "adac20f9e980824ad624077aab83ff40d3e5df340d657f43aee5b5f99968f92a"
+      "commit": "421418ca500176ca76a688cf631f03b1b8ea1874",
+      "path": "r137/custody/ESCROW_RECEIPT.json",
+      "sha256": "6583e1ff8a5e6bc1e3d660d0392144efee8e3246861bbb4207b0c0cd341f6f40"
     },
-    "prepared_path": "r136/prepared"
+    "prepared_path": "r137/prepared"
   },
   "phase": "preflight",
   "plan_ref": {
-    "commit": "f3bd319250f0509b7bee6dd1a7ee7b15275289f8",
+    "commit": "f39d98251dd93ef34c33ee373d319792fbab29d4",
     "path": "audit/p35/adoption_20261219/PRODUCTION_PLAN.json",
-    "sha256": "4da00ece861a948d921ce903a719b9ff2d1521230b7c4190bdbf124da71052a8"
+    "sha256": "fb9605a1df395d445b9335e3385f9edc4e14de239a921196342c33bbff007228"
   },
   "predecessors": [
     {
-      "commit": "68f64c7066d11857e6aabaf44d4f4edf047e19eb",
-      "path": "r136/phases/prepare/PHASE_RESULT.json",
-      "sha256": "743f7082beec877881311d5133ee4e195bfbc526c662b182ff0a969e2ae476b9"
+      "commit": "421418ca500176ca76a688cf631f03b1b8ea1874",
+      "path": "r137/phases/prepare/PHASE_RESULT.json",
+      "sha256": "e444281018e69eb610e898b2daf87cd7813ca1e6c527bf17a7b75c0d233fa405"
     }
   ],
   "readiness_ref": {
-    "commit": "bcb62110632162c0dc7bcefd07224719839fb38b",
+    "commit": "c3b94ef41d2402aa129065d86f6aea8a2bcc8758",
     "path": "audit/p35/adoption_20261219/READINESS.json",
-    "sha256": "8f0447d0e549c37e2df44ff2d372ce6f7bdd8964d7c6f151a885fb838f9b7502"
+    "sha256": "9401f22a0ebd3f78cf5ebdc47dd466819bda5cc810f7edbceae9ba5b292bfc19"
   },
   "schema": "p35-main-phase-dispatch-v1"
 }
