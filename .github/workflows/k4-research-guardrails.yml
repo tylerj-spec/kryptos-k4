@@ -42,3 +42,7 @@ jobs:
         run: python3 -I r53/tests/test_contract.py
       - name: G3a quick early reject (published-letter gate) synthetic tests
         run: python3 -I audit/tests/test_crib_gate.py
+      - name: Pinning framework regression tests (R141/R142 parity, SAT backend)
+        run: |
+          python3 -m pip install --quiet numpy==2.2.6 python-sat==1.9.dev27
+          python3 -I tools/tests/test_pinning_solver.py
