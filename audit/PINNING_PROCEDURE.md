@@ -29,7 +29,9 @@ addresses, and the value it forces there.
 - **Pinning invariant.** The free parameter's evolution must be driven by the structured half or by position, never
   by its own output. A family that breaks the invariant is not a pin family; it is the R140 case.
 - **Design-time requirements:**
-  - at least 20 distinct pinned entries out of 24 for the typical setting;
+  - a small expected chance rate. At least 20 distinct pinned entries out of 24 is a sufficient guide, not a required
+    one: a repeated pin is an exact consistency check (1/26) and makes the check stronger. Report distinct pins, repeated
+    pins and the implied chance rate (clarified 20 Dec for R143);
   - the completion count recorded;
   - the expected chance survivors (`expected_chance`) small against a 200-shuffle null.
 - **Solver selection:**
@@ -70,7 +72,7 @@ any result that closes a family or produces a survivor.
 |---|---|---|
 | 1 | Pinning framework and SAT backend | Done: `k4kit/pinning/pinning_solver.py`, tests pass |
 | 2 | Periodic m 27–29 | Not run (§4) |
-| 3 | K3 double rotation + keyed substitution | Fixed-alphabet versions are covered (L115, L124, L126, L127, L135, L150). Double rotation with a free alphabet at other grid sizes is OPEN (`docs/CIPHER_TYPES_TESTED.md` §17 item 9). **Next registration after R142**, if the pinning filter passes |
+| 3 | K3 double rotation + keyed substitution | Fixed-alphabet versions are covered (L115, L124, L126, L127, L135, L150). Registered as **R143**: double rotation with a periodic sculpture-keyword key and one free alphabet |
 | 4 | Rotor machine without reflector + plugboard ≤ 6 pairs (SAT) | Queued after 3. Historical note: the reflectorless Enigma A/B had no plugboard and unpublished wirings, so a plugboard with published (military) wirings and no reflector is a constructed combination. It gets a weak rating, stated in its registration |
 | 5 | Keyword-derived masking + keyed substitution | Queued; check R135 and L26 first |
 | 6 | Homophonic + transposition | Queued; check R66 first |
