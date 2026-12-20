@@ -1,0 +1,39 @@
+{
+ "schema": "k4-qa-v2",
+ "mode": "crib_assisted",
+ "stage": "preregistered",
+ "hypothesis": "With search effort doubled (8 restarts x 12,000 sweeps) and the R138 frozen solver unchanged, the true-B conditional recovers >=44/48 RX2-O (>=5/6 per cell) and >=18/20 two-free-alphabet cases; the registered joint stage then measures both-unknown power. No K4 hypothesis is tested.",
+ "not_excluded": "Every cipher family and every K4 hypothesis; other solvers, objectives, budgets and move sets; unknown structural labels or keys; fresh concealed texts; negatives and false-positive rates. A failure only records SOLVER_NO_POWER for this frozen design on spent panels.",
+ "preregistration_path": "r139/PREREGISTRATION.md",
+ "preregistration_commit": "24f95875ef2d8b1455808c83410f7dfa36e3e7f8",
+ "preregistration_sha256": "7234c769a2d677aba15323bc75649f03cb5e93566c7631359938487a759feced",
+ "solver_inputs": [
+  "r94/inputs/PANEL.tsv",
+  "k4kit/data/reference_messages.json",
+  "k4kit/data/quad_log10.f32",
+  "k4kit/data/word_model_orth.tsv"
+ ],
+ "diagnostic_inputs": [
+  "r94/inputs/PANEL_TRUTH.json"
+ ],
+ "gate_verdict": "NOT_A_GATE_DEVELOPMENT_ONLY",
+ "k4_run_authorized": false,
+ "new_holdout": false,
+ "resource_budget": {
+  "max_wall_seconds": 7200,
+  "max_cpu_seconds": 14400,
+  "max_ram_mb": 2048,
+  "max_candidates": 900,
+  "max_retries": 0
+ },
+ "phase_limits_wall_seconds": {
+  "conditional": 3600,
+  "joint": 3000
+ },
+ "resource_semantics": "One cumulative audit/run_bounded_agg.py invocation covers compile, both panels, all stages and scoring, two solver worker processes; aggregate sampled RSS/CPU; per-process RLIMIT_AS = max_ram_mb. Stage caps are inside the global allowance.",
+ "notes": "mode=crib_assisted because the conditional stage deliberately supplies one true permutation and every stage scores against public synthetic truth. The joint stage receives no truth columns and its outputs are hashed before truth is read. Solver settings were chosen in disclosed scratch exploration on these same spent panels. Ordinary filesystem execution in Claude's cloud workspace, not a sealed sandbox.",
+ "independent_execution_review": "NONE",
+ "resource_logs": [
+  "r139/RESOURCE_LOG.json"
+ ]
+}
