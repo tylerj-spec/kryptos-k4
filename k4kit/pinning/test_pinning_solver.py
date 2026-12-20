@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regression tests for tools/pinning_solver.py against R141 and R142 (synthetic only; no K4)."""
+"""Regression tests for k4kit/pinning/pinning_solver.py against R141 and R142 (synthetic only; no K4)."""
 import random
 import sys
 from pathlib import Path
@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "tools"))
+sys.path.insert(0, str(ROOT / "k4kit/pinning"))
 sys.path.insert(0, str(ROOT / "r142"))
 sys.path.insert(0, str(ROOT / "r141"))
 import pinning_solver as PS  # noqa: E402

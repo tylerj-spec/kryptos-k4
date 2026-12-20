@@ -45,4 +45,4 @@ jobs:
       - name: Pinning framework regression tests (R141/R142 parity, SAT backend)
         run: |
           python3 -m pip install --quiet numpy==2.2.6 python-sat==1.9.dev27
-          python3 -I tools/tests/test_pinning_solver.py
+          python3 -I k4kit/pinning/test_pinning_solver.py

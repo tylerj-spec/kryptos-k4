@@ -6,7 +6,7 @@ how they are applied. It adds to the charter, `r53/BLIND_RULES.md`, G3 and G3a, 
 
 ## 1. Entropy budget filter (before any readiness is written)
 The 24 published letters carry about 113 bits of direct constraint. Estimate a family's effective free-key entropy
-with `tools/pinning_solver.entropy_bits` (structural labels plus the free parameter; one free alphabet = 88.4 bits).
+with `k4kit/pinning/pinning_solver.entropy_bits` (structural labels plus the free parameter; one free alphabet = 88.4 bits).
 
 | Zone | Bits | Rule |
 |---|---|---|
@@ -19,12 +19,12 @@ Examples:
 - Two free alphabets are 176 bits; R140 showed them not blind-recoverable, and SAT does not rescue them.
 - Long-lag autokey and periodic keys with m 53–96 are not registered.
 
-## 2. Pinning framework (`tools/pinning_solver.py`)
+## 2. Pinning framework (`k4kit/pinning/pinning_solver.py`)
 A family is declared as a pin function: per setting, which entry of the free parameter each published letter
 addresses, and the value it forces there.
 - **Feasibility.** A setting is feasible iff its pins are consistent and injective. DROP and the carving-slip modes
   are shared helpers.
-- **Regression tests.** `tools/tests/test_pinning_solver.py` reproduces R142's check and R141's plain-rank autokey
+- **Regression tests.** `k4kit/pinning/test_pinning_solver.py` reproduces R142's check and R141's plain-rank autokey
   check.
 - **Pinning invariant.** The free parameter's evolution must be driven by the structured half or by position, never
   by its own output. A family that breaks the invariant is not a pin family; it is the R140 case.
@@ -68,7 +68,7 @@ any result that closes a family or produces a survivor.
 ## 5. Priority list (as relayed) and current disposition
 | # | Item | Disposition |
 |---|---|---|
-| 1 | Pinning framework and SAT backend | Done: `tools/pinning_solver.py`, tests pass |
+| 1 | Pinning framework and SAT backend | Done: `k4kit/pinning/pinning_solver.py`, tests pass |
 | 2 | Periodic m 27–29 | Not run (§4) |
 | 3 | K3 double rotation + keyed substitution | Fixed-alphabet versions are covered (L115, L124, L126, L127, L135, L150). Double rotation with a free alphabet at other grid sizes is OPEN (`docs/CIPHER_TYPES_TESTED.md` §17 item 9). **Next registration after R142**, if the pinning filter passes |
 | 4 | Rotor machine without reflector + plugboard ≤ 6 pairs (SAT) | Queued after 3. Historical note: the reflectorless Enigma A/B had no plugboard and unpublished wirings, so a plugboard with published (military) wirings and no reflector is a constructed combination. It gets a weak rating, stated in its registration |
