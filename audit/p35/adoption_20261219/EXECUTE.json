@@ -4,9 +4,14 @@
       "commit": "cc2aabb3423caa4ae1fe859665d037befa046428",
       "path": "r137/evaluation/OUTPUT_FREEZE.json",
       "sha256": "2c5849c8149516579e2a9d44ad2db73b910f3426488b31d1b15307e4179a46f8"
+    },
+    "whole_text_reviews_ref": {
+      "commit": "759619474d251e48aacf88a6f17d456babcdb015",
+      "path": "r137/evaluation/WHOLE_TEXT_REVIEWS.json",
+      "sha256": "d34315fa3301a0bb7c1b59e1340d9e508a7e633f6f9947e227f680c8431ee9ce"
     }
   },
-  "phase": "whole_text_packet",
+  "phase": "lag_block_packet",
   "plan_ref": {
     "commit": "f39d98251dd93ef34c33ee373d319792fbab29d4",
     "path": "audit/p35/adoption_20261219/PRODUCTION_PLAN.json",
@@ -27,6 +32,11 @@
       "commit": "42e61f57d0400ce8c2c5bda8f542d6c7002f181b",
       "path": "r137/phases/verify/PHASE_RESULT.json",
       "sha256": "c87b3986eca9255147716014e6e5c2d699bda6751dbbe5b46921fdc867c79bf9"
+    },
+    {
+      "commit": "a2d1de0369a21dca8ffa3c2410b550420128df81",
+      "path": "r137/phases/whole_text_packet/PHASE_RESULT.json",
+      "sha256": "109d701ddbdc5be76418dc088c0b361b03a2107ab28c9ab321b3ea7fc7bbcf05"
     }
   ],
   "readiness_ref": {
