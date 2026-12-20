@@ -70,3 +70,23 @@ coordination. Nothing in the P35 documents freezes merges from other sessions or
 ## 4. Verdict
 No defect found in r137's readiness records. The approval digest, references, pins, budget binding and unchanged
 science all reproduce. The one operational risk is §3, which is coordination rather than code.
+
+## 5. Addendum (20 Dec 2026, 16:20 UTC): r137 solve cost vs r136
+This section reads only committed resource records and the solver's per-input CPU line. It reads no packet,
+candidate, review or custody content.
+- **r137 solve completed.** Run 50639947465 finished in 3,398 s of wall time and 13,315 CPU-s, with exit 0. Its
+  `solver_log.txt` gives per-input CPU of max 68.9 s and median 66.2 s against the 300 s cap. This matches every earlier
+  frozen-solver run (62–90 s per input).
+- **r136 did the same work.** Both rounds solved the same 201 inputs: K4 plus 200 shuffles from the same public null
+  seed (§2 is unchanged). The frozen solver's restarts use fixed seeds (`solve33.multi_climb`, `seed=p`), so its work
+  depends only on the inputs. r136 still used 21,600 CPU-s over 5,556 s without finishing.
+- **Explanation.** For the same computation, r136's runner spent at least 1.62× the CPU time. The likeliest cause is a
+  slower hosted runner, or CPU time lost to the host. Neither the r136 nor the r137 record states the CPU model, so the
+  cause cannot be proved from the records.
+- **Effect on r137: none.** r137 has its own COMPLETE solve, verify receipt and output freeze.
+- **Effect on r136's record.**
+  - `r136/RESULT.md` says that "this 201-input batch needs more than 21,600 aggregate CPU-s on the 4-vCPU runner". That
+    was true of r136's runner only.
+  - r137's result record may want to say so, additively.
+  - Future budgets should allow for at least a 1.6× spread between hosted runners. A7's 16,200 s still covers that
+    spread with a wide margin, since this batch takes about 5,500 s even at r136's speed.
