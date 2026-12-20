@@ -59,7 +59,7 @@ def storage(evidence_commit):
         "escrow_identities": {
             "private_save_receipt_sha256": "SHA-256 of the canonical JSON result of the bridge file commit",
             "file_identity_sha256": "SHA-256 of canonical JSON {folder, file name, device inode}",
-            "version_identity_sha256": "SHA-256 of canonical JSON {size, mtime_ns} read back after the save"},
+            "version_identity_sha256": "SHA-256 of canonical JSON {size, mtime in seconds} read back after the save"},
         "access_rule": "Nobody opens the placement before the reveal phase; the file is read again only to reveal it."})
 
 
