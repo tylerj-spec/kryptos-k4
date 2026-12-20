@@ -1,7 +1,7 @@
 {
  "schema": "k4-qa-v2",
  "mode": "crib_assisted",
- "stage": "gate",
+ "stage": "frozen",
  "hypothesis": "Type B, counts only: is any RX2-O setting (16,640 labels) with one keyed wiring (KRYPTOS, PALIMPSEST or ABSCISSA, map or inverse, on the fast or slow rotor) and one free wiring consistent with K4's 24 published letters, at E0, with one published letter set aside, or with one carving slip strictly between the runs? Verdicts per variant and mode: EXCLUSION_STANDS / EXCLUSION_WEAKENED / ABOVE_CHANCE with permutation p over 200 shuffles.",
  "not_excluded": "Other keyed alphabets or wiring constructions; AZ wiring (R87/R92/R93); two free wirings (R140); other stepping schedules (RX2-D, multi-notch, more rotors); reflecting machines; slips outside the gap between runs, in the plaintext, or combined with a wrong letter; transposition or further layers. No outcome registers a blind round.",
  "preregistration_path": "r142/PREREGISTRATION.md",
@@ -26,10 +26,15 @@
  "gate_resource_log": "r142/gate/GATE_RESOURCE_LOG.json",
  "gate_budget_path": "r142/budgets/GATE_BUDGET.json",
  "resource_logs": [
-  "r142/gate/GATE_RESOURCE_LOG.json"
+  "r142/gate/GATE_RESOURCE_LOG.json",
+  "r142/TARGET_RESOURCE_LOG.json"
  ],
  "gate_verdict": "GO",
  "gate_freeze_path": "r142/gate/GATE_FROZEN.sha256",
  "readiness_path": "r142/READINESS.json",
- "verdict": "Gate GO (committed ed5a9fb, before this freeze). K4 not yet read; waits for Tyler's approval of r142/READINESS.json."
+ "verdict": "Gate GO (ed5a9fb). Tyler approved readiness core 92fa5f6f (c24e4c0). K4 target COMPLETE (175 s wall, 337 CPU-s) and frozen (r142/k4/FROZEN.sha256) before evaluation; counts only.",
+ "freeze_manifest_path": "r142/k4/FROZEN.sha256",
+ "target_budget_path": "r142/budgets/TARGET_BUDGET.json",
+ "readiness_approval_path": "r142/READINESS_APPROVAL.json",
+ "amendments": []
 }
