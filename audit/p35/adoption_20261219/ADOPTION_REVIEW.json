@@ -1,0 +1,18 @@
+{
+ "approval_record": {
+  "answer_verbatim": "sure",
+  "answered_local": "2026-12-19T19:37-06:00",
+  "question": "Do you approve running r136 exactly as registered, with the readiness-core fingerprint beginning 666b7044?",
+  "recorded_by": "Claude Opus 5.5 (builder), transcribing the owner's answer; the builder does not review its own work",
+  "summary_reviewed": "audit/p35/adoption_package_draft_20261219/REVIEW_SUMMARY_r136.md"
+ },
+ "reviewed_readiness_core_sha256": "666b704419487139fcefd0414eb10a9a07a39683587ffb900256145404af5b0f",
+ "reviewer": {
+  "identity": "Tyler McGovern",
+  "kind": "person",
+  "version": "repository owner; approval given in chat, 19 Dec 2026 19:37 CST"
+ },
+ "schema": "p35-adoption-review-v1",
+ "scope_and_amendment_disposition": "Scoped exploratory adoption of r136 only: one blind run of the frozen P33 v2 search for O3 on K4 with 200 shuffles under secret placement, fixed budgets and no retries, two Claude incognito readers (Opus 5.5, Sonnet 5.5), custody in the owner's computer folder. Amendments A1-A6 and F1-F5 adopted as stated in r136/PREREGISTRATION.md section 4; the QA budget-format fix (14dcd30) and the evidence-transport workflow are included. Disclosed limits accepted: exploratory (crib-conditioned family), heuristic search (a miss excludes nothing), one reader shares the builder's model, seven pinned solver files are outside the blind QA allowlist for incidental word matches. No claim, no external submission and no reading of a K4 plaintext is approved; any possible plaintext goes to the owner first.",
+ "verdict": "APPROVE_SCOPED_ADOPTION"
+}
