@@ -6,19 +6,19 @@
   "version": "claude-opus-5-5 (Claude Code session, 19 Dec 2026)"
  },
  "gate_docket": {
-  "commit": "caaf1fe34efb78dc5ae7c2a2b3cdef27b7548763",
-  "path": "r136/GATE_DOCKET.json",
-  "sha256": "8c050cf76772257a5886b472e2a33f85b0813e1803111af4f8f38bd08bdfa0a1"
+  "commit": "295a65e89028ae3ab5a628b0e621087c5978e48a",
+  "path": "r137/GATE_DOCKET.json",
+  "sha256": "5212edd0f805bd290a811451cefaad8b953ad57d1adb1f097bd095e5f2ef6318"
  },
  "independent_review": {
-  "commit": "10e53851e738b7484c40fdb3319b7bbd73deab40",
+  "commit": "383ac5be5a3b553280da5fe3a70395cb685c3e79",
   "path": "audit/p35/adoption_20261219/ADOPTION_REVIEW.json",
-  "sha256": "66d840beae6a03291581dd1665eef1dd7acb81b04c6d787b3c9a076a0b90a7b5"
+  "sha256": "138e24f1c0958aab2d8697e5f0ae055a06f329398af64d1c7b5a9d0276356547"
  },
  "qa": {
-  "commit": "caaf1fe34efb78dc5ae7c2a2b3cdef27b7548763",
-  "path": "r136/QA_MANIFEST.json",
-  "sha256": "cedb56416050f8adcf2ba0a0e6978169c34e865aece4045a117d21af90d04f00"
+  "commit": "295a65e89028ae3ab5a628b0e621087c5978e48a",
+  "path": "r137/QA_MANIFEST.json",
+  "sha256": "9614ec1401083560063e99b87e489d072483e56c6cdca458c1dd7d1b1fe07aad"
  },
  "reader_roster": {
   "commit": "7963acb65a8230daea9e1b1940b8d23160f70ac3",
@@ -26,11 +26,11 @@
   "sha256": "dffb382256500312ce46cf2e833ead2875554c1854f8eacf286b50bab727f627"
  },
  "registration": {
-  "commit": "4f62a7d7400460db401bd19a0c2c796d26d49e3d",
-  "path": "r136/PREREGISTRATION.md",
-  "sha256": "680a9dfe50fcbdb56df7e8c9066ebb1a54c2058878b53cf26e87c581bc104c8c"
+  "commit": "27414e2f1b936988359abc64f85c6323aaeb531e",
+  "path": "r137/PREREGISTRATION.md",
+  "sha256": "e0251f9ad2f852f118e91e2d62db137d7927f051adf1a0e00e928ba4341d9df6"
  },
- "round": "r136",
+ "round": "r137",
  "runtime": {
   "base_repository_digest": "python@sha256:239247b4474bd06f64928957080b8b3f0e6b889288c1d1c9cbe77ad489628254",
   "fault_probe_evidence": {
@@ -56,9 +56,9 @@
  },
  "schema": "p35-adoption-readiness-v1",
  "source_manifest": {
-  "commit": "934998f64c3b040d19d0008382b97012d6aea517",
+  "commit": "23b9d4b2b5d82fe08755b2e0ef0e5e0acb50f290",
   "path": "audit/p35/adoption_20261219/SOURCE_MANIFEST.json",
-  "sha256": "2a2f024972c5a8951eab9b24255a3daeae3d2e4a5b4de25d61c88422c4733467"
+  "sha256": "9f9d2f637b2842fa97ed130a3b78a9355e42f8b87fb9069b5c51851fdcf5882b"
  },
  "state": "ADOPTED"
 }
