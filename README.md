@@ -13,6 +13,16 @@
 Searches that use the known words to fill in unknown alphabets are labelled **crib-assisted**. Their fitted text
 is never evidence.
 
+## How to read status updates
+
+**No verified solution** describes what this repository has confirmed. It leaves open whether anyone has proposed a candidate or published a result elsewhere.
+
+| What the record shows | How to report it |
+| --- | --- |
+| A review passed or a pull request merged | Name the review or change and link to it. Completion alone does not establish a research finding. |
+| A result was inconclusive | Say what remains unresolved. An inconclusive result neither confirms nor rules out the claim. |
+| Someone proposed a next step | Credit the proposer and label it a proposal. Reserve “most promising” for a comparison supported by cited evidence. |
+
 ## Where things are
 
 [Documentation index](docs/README.md) · [Sculpture history](docs/repository/history.md) · [Bibliography](docs/repository/sources.md) · [Contributor record](docs/repository/contributions.md) · [Pull request audit](docs/repository/pull-requests.md)
