@@ -1,8 +1,8 @@
-# Current K4 research status — 19 December 2026
+# Current K4 research status — 20 December 2026
 
-**No verified K4 plaintext solution. R106 phase 2 V1 finished with DEV_NO_POWER_V1 and an independent code-path recount; the second and final development version is registered and being implemented. P35 cross-host runtime proof, production adapters and guarded workflow are merged. Exact-model transfer proof, scoped different-model adoption and actual restricted readers remain required before target access.**
+**No verified K4 plaintext solution. The P35-exploratory O3 search ran on K4: r136 stopped INCOMPLETE at its CPU cap with no output, and r137 completed with NO_SIGNAL_WITH_THIS_SEARCH (L226). That result excludes nothing. Both one-time P35 attempts are spent. R106 phase 2 V2 (development only, no K4 input) is registered (#192); its implementation and execution PR #197 is open and has not run. No K4 experiment is registered or running.**
 
-The last actual K4 recovery attempt remains R127: the primary chosen before evaluation matched **5/24** known positions. R129 made that match-count result **INCONCLUSIVE**, and the owner closed that lead on 5 December. It has not been reopened. The new synthetic results do not increase the number of recovered K4 letters. See [audit/PLAINTEXT_PROGRESS.md](audit/PLAINTEXT_PROGRESS.md).
+The most recent K4 run is R137 (20 December). Its O3 primary (blind ID X067) had classifier confidence 0.0 and p_score 0.726, and both readers failed every one of the 201 texts. In the final comparison it matched 2/24 published letters, a chance-level score: 96 of the 200 shuffles matched at least as many. The earlier R127 primary matched **5/24**; R129 made that result **INCONCLUSIVE**, and the owner closed that lead on 5 December. Neither run recovered any K4 letters. See [audit/PLAINTEXT_PROGRESS.md](audit/PLAINTEXT_PROGRESS.md), [r137/RESULT.md](r137/RESULT.md) and [r136/RESULT.md](r136/RESULT.md).
 
 ## Current evidence and work
 
@@ -14,26 +14,27 @@ The last actual K4 recovery attempt remains R127: the primary chosen before eval
 | Original R105 replay | COMPLETE: every non-timing result matches; 42/50 at least 90, 31/50 at least 95, 17/50 exact, original time guard unchanged | Retain provenance and original recording limitations |
 | R106 phase 1 | **FEASIBLE_FOR_DEVELOPMENT, merged #186 / L224.** All 10,000 proposed scores, stream/decision histories, 740 retained/final witnesses and 30 oracle records agree in the separate recount. Max projected 100,000-move case: 4.526 s versus the fixed 45 s bar | Preserve the complete result; this establishes correctness/cost, not unknown-alphabet recovery power |
 | R106 phase 2 V1 | **DEV_NO_POWER_V1, merged #189 / L225.** 2.5 million proposals; 0/10 positives at 90/97 or exact. All 5,565 retained witnesses and evaluation agree in the independent code-path recount | Preserve the verified negative; no method exclusion, concealed-panel consumption or K4 input |
-| R106 phase 2 V2 | Prospective registration #192 merged before implementation. Fixed conditional repair after each B swap versus an equal-work joint-walk diagnostic; 21,620,000 proposals total, unchanged 60 s/case and 1,800 s overall caps | Current author/recount agents own source work; review and remotely freeze before the one actual job. No third development version |
-| P35 exploratory O3 | Core #185, exact cross-host materialization #190, admission/custody/production/evaluation adapters #191 and guarded production workflow #193 merged. Actual target plan/readiness/execute files are absent | Finish one exact-model producer/fresh-host restore proof, final registration/pins, actual scoped different-model review and restricted readers before target access |
+| R106 phase 2 V2 | Prospective registration #192 merged before implementation. Fixed conditional repair after each B swap versus an equal-work joint-walk diagnostic; 21,620,000 proposals total, unchanged 60 s/case and 1,800 s overall caps. Claude's source review found no blocking defect, and search and recount agreed on a full-size artificial case (#199, #200) | Implementation and execution are ChatGPT's open PR #197 (head `275f54b9`), not yet run. When its result posts, a different-model check of it follows. No third development version |
+| P35 exploratory O3 | **EXECUTED; NO_SIGNAL_WITH_THIS_SEARCH, L226.** The adopted files are in `audit/p35/adoption_20261219/` (`PRODUCTION_PLAN.json`, `READINESS.json`, `production.py`, `workflow_entry.py`). Tyler approved each readiness core before any target access: r136 `666b7044…` and r137 `1e20e90b…`. r136 stopped INCOMPLETE at 21,600 CPU-s with no output. r137 completed: the solve took 3,398 s and 13,315 CPU-s, verify passed, the outputs were frozen, both readers judged all texts, the custody reveal was made and the clue check ran last | Both one-time claims are spent; do not rerun this search. A new K4 run needs its own registration, readiness-hash approval and the G3a reject check. Merge nothing to main during a phase window: a moved main spends the claim (`audit/reviews/R137_READINESS_CLAUDE_CHECK_20261220.md` §3) |
 | P39 historical operations | K1/K2 worksheet reproductions and CP procedure reviewed; no distinct new K4 construction established | Preserve qualified source/error-channel evidence; no unsupported cipher sweep |
+| Historical devices (F4) | M-94 with its 25 documented disks was EXCLUDED under its registered settings by R130 (L218). The M-138-A strip cipher and wheel ciphers with unknown disks are recorded as untestable at 97 letters, because free alphabets absorb the cribs (`audit/reviews/F4_HISTORICAL_DEVICES_CATALOGUE_20261205.md`) | Do not repeat; ranks 2–3 of the catalogue remain for later |
 | K5 intake | Approved filtered official-source check completed 19 Dec; no authenticated K5 ciphertext found | Keep R133 waiting for authenticated provenance; repeat only the approved intake procedure |
 | Historical batch B / R114 / S123 | Narrow R105 verification complete; broader claim/pipeline reviews remain open | Finish the remaining scoped audits; dependent K4 deployment is not cleared by the narrow R105 result |
 
-## Live work and completed jobs (checked 19 December, 18:14 UTC / 12:14 p.m. Central)
+## Live work and completed jobs (checked 20 December, 17:00 UTC / 11:00 a.m. Central)
 
-- [Claude's original 201-input synthetic deployment](https://github.com/tylerj-spec/kryptos-k4/actions/runs/50514041085) completed successfully at 18:11 UTC. Its detailed artifact result has not yet been independently inspected at this update. It uses a public stand-in plus shuffles, not K4. Do not duplicate or reinterpret it as production-boundary evidence for the corrected launcher.
-- [Corrected one-fixture replay](https://github.com/tylerj-spec/kryptos-k4/actions/runs/50516035706) and [preserved-runtime replay](https://github.com/tylerj-spec/kryptos-k4/actions/runs/50516852099) are COMPLETE. Every full eight-family witness and original per-case answer agreed; the scalar score bound passed. Do not rerun them.
-- The preserved runtime is tied to artifact `17321690344`, exact outer/inner digests, Linux/amd64 image ID and its replay. Its GitHub retention ends 19 March 2027; absence/expiry cannot be replaced by rebuilding a different image. See `audit/p35/launcher/runtime_50516852099/STORAGE_RECEIPT.json`.
-- R106 phase 1 and its recount are finished: 6.266 wall / 5.593 CPU seconds, 69.7 MiB; recount 2.257 wall / 2.122 CPU seconds, 61.1 MiB. Both are COMPLETE. Source/outputs and interpretation are in [r106/PHASE1_REPORT.md](r106/PHASE1_REPORT.md).
-- R106 phase 2 V1 joint search, separate conditional baseline, evaluation and independent recount are COMPLETE, zero retries. Joint search: 45.154 wall / 41.545 CPU seconds, 79.0 MiB. The recount independently validates saved states and evaluation; it does not replay all 2.5 million transient proposals. See [r106/phase2/PHASE2_V1_REPORT.md](r106/phase2/PHASE2_V1_REPORT.md). Do not rerun.
-- R106 V2 source is actively owned by the current session: `/root/r106_review` authors `r106/phase2_v2/`, and `/root/lm6_recount` independently authors its `recount/` subtree. Only artificial engineering tests have run. The registered 25-case V2 job and evaluation have not started. Do not duplicate implementation or launch from a partial local tree.
-- P35 exact runtime cross-host materialization run 50519021398 completed with the required cleanup controls; the first failed attempt 50518462616 is retained. The current `/root/p35_review` agent owns `audit/p35/model_readiness_20261219/` and its new workflow. This source is still under review; no model producer/restorer pair or target phase has started.
-- No K4 target process is running from this session. Future coordinators must inspect actual later commits/processes before acting.
-
-The current workspace has a verified public GitHub API read and connected executor. The local Claude CLI and Claude connector are absent, and the connected-browser tool reports no originating browser context. No fresh different-model reader session is established here. The request for Claude's scoped delta review is recorded in #185; same-model reviews are labeled honestly. The private Library custody destination exists, but no target placement seed, identity map or target input bundle has been created.
-
-The completed workspace runs used zero retries. The fresh panel took 574.537 wall / 573.882 CPU seconds and 357.6 MiB; the original replay took 713.021 wall / 711.788 CPU seconds and 447.7 MiB. Both stayed within their separate 1,800-second/2,048-MiB caps. These two solver processes have finished; do not launch duplicates.
+- No K4 target process is running. r137 is terminal, and its records and receipts are merged in `r137/`.
+- PR #197 (R106 V2) is open and has not been executed. Do not duplicate its implementation or launch it from a partial
+  tree.
+- Do not rerun these completed jobs:
+  - R106 phase 1 and its recount ([r106/PHASE1_REPORT.md](r106/PHASE1_REPORT.md));
+  - R106 phase 2 V1 ([r106/phase2/PHASE2_V1_REPORT.md](r106/phase2/PHASE2_V1_REPORT.md));
+  - the P35 synthetic deployment and replays (runs 50514041085, 50516035706 and 50516852099).
+- The preserved P35 runtime is tied to artifact `17321690344`. Its GitHub retention ends 19 March 2027, and an expired
+  artifact cannot be replaced by rebuilding a different image (`audit/p35/launcher/runtime_50516852099/STORAGE_RECEIPT.json`).
+- On identical, deterministic work, r136's hosted runner used at least 1.62× r137's CPU time. Future budgets should allow
+  for that spread between runners.
+- Future coordinators must inspect actual later commits and processes before acting.
 
 - [R105 scoped disposition and full evidence](audit/reviews/R105_SCOPED_DISPOSITION_20261219.md)
 - [Acceptance, risks and continuation report](audit/reviews/CONTINUATION_AND_ACCEPTANCE_20261219.md)
@@ -55,9 +56,23 @@ Workspace processes do not appear as active GitHub Actions. This session used a 
 
 ## Next target milestone
 
-The [P35 draft](audit/p35/DRAFT_PREREGISTRATION_20261219.md) fixes one O3 primary, 200 identical-search shuffles, frozen P33 v2, exact keys and 97-position witnesses, whole-message review and a separate post-freeze published-letter check. It is exploratory because of the historical family/lag selection.
+No K4 experiment is registered.
+- **Next development step:** run R106 V2 (#197) under its registration, then check it independently.
+- **Any new K4 run** needs:
+  - a new registration for a historically defensible construction;
+  - planted controls;
+  - a readiness core approved by Tyler before any target access;
+  - the G3a reject check: every produced plaintext is compared with the 24 published letters right after the freeze,
+    and anything under 24/24 is rejected (`audit/FUTURE_TEST_GUARDRAILS.md`).
+- **Published letters and positions stay out of all search and selection inputs.**
 
-The [draft implementation](audit/p35/draft_implementation/), [reviewed launcher](audit/p35/launcher/) and [independent score auditor](audit/p35/score_recount_20261219/) now have concrete synthetic deployment evidence. The preserved runtime is available, but its successful replay does not adopt the complete production pipeline. The production integration is now merged; exact-model transfer proof, final round/QA/source pins, restricted-reader access and the scoped different-model review remain required. D-8 already supplies owner authorization once those validity gates hold; no new per-run owner sign-off is required.
+External K4 hypotheses received on 20 Dec (period-29 constraints, rotor-turnover multi-key, cylinder and strip claims, a
+K2 tail check) are logged with dispositions in
+[audit/reviews/EXTERNAL_HYPOTHESES_INTAKE_20261220.md](audit/reviews/EXTERNAL_HYPOTHESES_INTAKE_20261220.md):
+- Period 29 is one of the periods the 24 published letters cannot test (L03).
+- The cylinder and strip families are already EXCLUDED (M-94), structurally incompatible (Bazeries), or untestable
+  (M-138-A and unknown disks).
+- None of these hypotheses is registered.
 
 A candidate must account coherently for all 97 letters under one derived method/key, meet the frozen evidence requirements, agree with the published positions only in the separate post-freeze check, and be independently reproduced. No plaintext is nominated for external submission. A finite public-claim check found no authenticated public solution in the sources inspected; see [docs/K4_PUBLIC_RELEASE_CHECK_20261219.md](docs/K4_PUBLIC_RELEASE_CHECK_20261219.md).
 
