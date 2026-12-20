@@ -1,0 +1,77 @@
+{
+ "arms": {
+  "diagnostic": {
+   "agreements_to_winner": [
+    97,
+    7
+   ],
+   "best_integer_score": -5099023,
+   "nominated": false,
+   "winner_start": 0
+  },
+  "primary": {
+   "agreements_to_winner": [
+    3,
+    97
+   ],
+   "best_integer_score": -5050166,
+   "nominated": false,
+   "winner_start": 1
+  }
+ },
+ "case_counts": {
+  "acceptance_words": 864800,
+  "accepted_types": [
+   140738,
+   6209,
+   1947,
+   3832
+  ],
+  "global_improvements": 215,
+  "kernel_proposals": 864800,
+  "outer_accepted": 87,
+  "outer_decisions": 400,
+  "proposal_types": [
+   729920,
+   43640,
+   45620,
+   45620
+  ]
+ },
+ "input": "ARTIFICIAL: 97 letters from r124/data/The-Scarlet-Letter_33.33.txt (seeded offset), S3b encryption L=4 s1=1 s2=-1, random A/B/c; not a registered case",
+ "output_accounting": {
+  "full_state_rows": 1433,
+  "worker_serialized_bytes": 3900621,
+  "write_calls": 3104,
+  "writes_by_file": {
+   "CASE_RESULT.json": 1,
+   "FINAL_STATES.jsonl": 10,
+   "GLOBAL_IMPROVEMENTS.jsonl": 215,
+   "INITIAL_STATES.jsonl": 4,
+   "OUTER_BLOCKS.jsonl": 400,
+   "PRIMARY_STAGES.jsonl": 1204,
+   "PROGRESS.json": 1270
+  }
+ },
+ "runtime": {
+  "cpus": 4,
+  "filesystem": "ext4 nobarrier",
+  "note": "not the pinned 3.12.16/2.3.5 runtime",
+  "numpy": "2.5.3",
+  "python": "3.13.18"
+ },
+ "schema": "r106-v2-claude-timing-probe-v1",
+ "source": {
+  "branch": "chatgpt/r106-final-v2-20261219",
+  "commit": "275f54b9b49151af128fffceae664b31dec5d32e"
+ },
+ "supervised_worker": {
+  "aggregate_peak_rss_mb": 56.64453125,
+  "cpu_seconds_before_receipt_write": 20.496736485,
+  "reason": null,
+  "samples": 893,
+  "status": "COMPLETE",
+  "wall_seconds_before_receipt_write": 19.918906857000025
+ },
+ "true_plaintext_integer_score": -3865272
+}
