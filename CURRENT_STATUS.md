@@ -65,6 +65,11 @@ No K4 experiment is registered.
   stream incl. Gromark (L14) stay excluded with one wrong published letter or one or two carving slips between the runs;
   ciphertext autokey (L17) stays excluded at short and middle lags; nothing above chance. L17's lag range is narrower than
   recorded (see `r141/RESULT.md`).
+- **R142 done (L231):** type B, counts only, approved by Tyler (core 92fa5f6f). The two-rotor odometer with one
+  sculpture-keyed wiring and one free wiring has no feasible setting on K4 in any mode (one wrong letter or one carving
+  slip allowed); independent recount agrees. EXCLUSION_STANDS.
+- **Standing procedure (Tyler, 20 Dec):** `audit/PINNING_PROCEDURE.md` (entropy budget, pinning framework
+  `k4kit/pinning/`, SAT backend, outcome semantics).
 - **Any new K4 run** needs:
   - a new registration for a historically defensible construction;
   - planted controls;

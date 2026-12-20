@@ -75,3 +75,4 @@ any result that closes a family or produces a survivor.
 | 5 | Keyword-derived masking + keyed substitution | Queued; check R135 and L26 first |
 | 6 | Homophonic + transposition | Queued; check R66 first |
 | 7 | Carving-slip re-runs over `audit/ERROR_TOLERANCE_MAP.md` | Continuing (R141 done) |
+| — | R142 (keyed + free two-rotor) | Done: EXCLUSION_STANDS in every mode (L231) |
