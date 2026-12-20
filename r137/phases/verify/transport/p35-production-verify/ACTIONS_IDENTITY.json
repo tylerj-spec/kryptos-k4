@@ -1,0 +1,17 @@
+{
+  "checked_utc": "2026-12-20T15:55:35.135641+00:00",
+  "job": {
+    "provider": "github_actions",
+    "repository": "tylerj-spec/kryptos-k4",
+    "run_attempt": 1,
+    "run_id": "50646790418",
+    "source_commit": "3e7b3fb57bb43421539c5d45d1a018e991028efe"
+  },
+  "jobs_response_sha256": "f107f33589ef02dd66b1cbfd27484f3f8528bab481e5f5c1ea6316e9e9e6d5e5",
+  "main_checked": "3e7b3fb57bb43421539c5d45d1a018e991028efe",
+  "numeric_job_id": 156279107381,
+  "run_response_sha256": "7373ffaa8555e8c0205af6a75cd5e0479ea623de070041f91bd099787308b533",
+  "schema": "p35-actions-identity-v1",
+  "workflow_id": 460627468,
+  "workflow_path": ".github/workflows/p35-production.yml"
+}
