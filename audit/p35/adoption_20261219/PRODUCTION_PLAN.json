@@ -1,11 +1,11 @@
 {
- "custody_commitment_path": "r136/custody/CUSTODY_COMMITMENT.json",
+ "custody_commitment_path": "r137/custody/CUSTODY_COMMITMENT.json",
  "custody_storage": {
-  "commit": "d484ac729a9c6bfef25c27e153bf05b195e6fc40",
-  "path": "r136/custody/STORAGE_ARRANGEMENT.json",
-  "sha256": "47d560a70028c61dacae2bceff29f7dc2859bbabb71f70b3554fc14b6fb1deb9"
+  "commit": "4416e6a2cbda16bf9e078c0b52929569aa5dfa2d",
+  "path": "r137/custody/STORAGE_ARRANGEMENT.json",
+  "sha256": "93c6b9df9ae3e1687ac65973d2a5deddceac3fe98de72d2a324797739d360a66"
  },
- "escrow_receipt_path": "r136/custody/ESCROW_RECEIPT.json",
+ "escrow_receipt_path": "r137/custody/ESCROW_RECEIPT.json",
  "evaluation": {
   "clue_reference": {
    "commit": "79f0d9c4e9afbbc5b93f5973de1be7c269051089",
@@ -16,16 +16,16 @@
    "symbol": "CLUES"
   },
   "paths": {
-   "blind_evaluation": "r136/evaluation/BLIND_EVALUATION.json",
-   "clue_evaluation": "r136/evaluation/CLUE_EVALUATION.json",
-   "custody_reveal": "r136/evaluation/CUSTODY_REVEAL.json",
-   "lag_block_packet": "r136/evaluation/LAG_BLOCK_PACKET.json",
-   "lag_block_reviews": "r136/evaluation/LAG_BLOCK_REVIEWS.json",
-   "output_freeze": "r136/evaluation/OUTPUT_FREEZE.json",
-   "score_recount": "r136/evaluation/SCORE_RECOUNT.json",
-   "verified": "r136/evaluation/VERIFIED.json",
-   "whole_text_packet": "r136/evaluation/WHOLE_TEXT_PACKET.json",
-   "whole_text_reviews": "r136/evaluation/WHOLE_TEXT_REVIEWS.json"
+   "blind_evaluation": "r137/evaluation/BLIND_EVALUATION.json",
+   "clue_evaluation": "r137/evaluation/CLUE_EVALUATION.json",
+   "custody_reveal": "r137/evaluation/CUSTODY_REVEAL.json",
+   "lag_block_packet": "r137/evaluation/LAG_BLOCK_PACKET.json",
+   "lag_block_reviews": "r137/evaluation/LAG_BLOCK_REVIEWS.json",
+   "output_freeze": "r137/evaluation/OUTPUT_FREEZE.json",
+   "score_recount": "r137/evaluation/SCORE_RECOUNT.json",
+   "verified": "r137/evaluation/VERIFIED.json",
+   "whole_text_packet": "r137/evaluation/WHOLE_TEXT_PACKET.json",
+   "whole_text_reviews": "r137/evaluation/WHOLE_TEXT_REVIEWS.json"
   },
   "schema": "p35-postfreeze-contract-v1",
   "score_recount_source": {
@@ -40,7 +40,7 @@
  "phases": {
   "blind_evaluation": {
    "adapter": "audit/p35/adoption_20261219/postfreeze.py",
-   "receipt_path": "r136/phases/blind_evaluation/PHASE_RESULT.json",
+   "receipt_path": "r137/phases/blind_evaluation/PHASE_RESULT.json",
    "resource_budget": {
     "max_cpu_seconds": 180,
     "max_ram_mb": 2048,
@@ -51,7 +51,7 @@
   },
   "clue_evaluation": {
    "adapter": "audit/p35/adoption_20261219/postfreeze.py",
-   "receipt_path": "r136/phases/clue_evaluation/PHASE_RESULT.json",
+   "receipt_path": "r137/phases/clue_evaluation/PHASE_RESULT.json",
    "resource_budget": {
     "max_cpu_seconds": 300,
     "max_ram_mb": 2048,
@@ -62,7 +62,7 @@
   },
   "lag_block_packet": {
    "adapter": "audit/p35/adoption_20261219/postfreeze.py",
-   "receipt_path": "r136/phases/lag_block_packet/PHASE_RESULT.json",
+   "receipt_path": "r137/phases/lag_block_packet/PHASE_RESULT.json",
    "resource_budget": {
     "max_cpu_seconds": 60,
     "max_ram_mb": 2048,
@@ -73,7 +73,7 @@
   },
   "preflight": {
    "adapter": "audit/p35/adoption_20261219/production.py",
-   "receipt_path": "r136/phases/preflight/PHASE_RESULT.json",
+   "receipt_path": "r137/phases/preflight/PHASE_RESULT.json",
    "resource_budget": {
     "max_cpu_seconds": 480,
     "max_ram_mb": 2048,
@@ -84,7 +84,7 @@
   },
   "prepare": {
    "adapter": "audit/p35/adoption_20261219/production.py",
-   "receipt_path": "r136/phases/prepare/PHASE_RESULT.json",
+   "receipt_path": "r137/phases/prepare/PHASE_RESULT.json",
    "resource_budget": {
     "max_cpu_seconds": 120,
     "max_ram_mb": 2048,
@@ -95,7 +95,7 @@
   },
   "verify": {
    "adapter": "audit/p35/adoption_20261219/postfreeze.py",
-   "receipt_path": "r136/phases/verify/PHASE_RESULT.json",
+   "receipt_path": "r137/phases/verify/PHASE_RESULT.json",
    "resource_budget": {
     "max_cpu_seconds": 600,
     "max_ram_mb": 2048,
@@ -106,7 +106,7 @@
   },
   "whole_text_packet": {
    "adapter": "audit/p35/adoption_20261219/postfreeze.py",
-   "receipt_path": "r136/phases/whole_text_packet/PHASE_RESULT.json",
+   "receipt_path": "r137/phases/whole_text_packet/PHASE_RESULT.json",
    "resource_budget": {
     "max_cpu_seconds": 60,
     "max_ram_mb": 2048,
@@ -116,7 +116,7 @@
    "workers": 1
   }
  },
- "round": "r136",
+ "round": "r137",
  "schema": "p35-production-plan-v1",
  "scope": "P35_EXPLORATORY_ADOPTION",
  "workflow": {
