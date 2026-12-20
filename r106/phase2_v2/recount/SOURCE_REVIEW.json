@@ -1,0 +1,19 @@
+{
+  "schema": "r106-v2-recount-source-review-v1",
+  "decision": "APPROVE_POST_FREEZE_RECOUNT",
+  "audit_source_commit": "69dd36132bf76da03439729123a04675f979212d",
+  "audit_source_manifest_sha256": "e618edcf7cddabd384c9166e72730e2b0e25934c1da9755c56c9c4a81c9aa123",
+  "reviewer": "/root/r106_review",
+  "reviewer_model_or_person": "ChatGPT / GPT-6 Astra Pro",
+  "independence": "SAME_MODEL_CODE_REVIEW",
+  "coordinator": "ChatGPT root session",
+  "scope": "Source-only peer review of corrected module naming plus all exact nine source hashes and five ASTs. No imports, execution or registered data reads.",
+  "findings": "No blocker found in literal cipher/score, 814 streams per case, immediate B states and 400 outer decisions, earlier state/reference chains, accepted-current rollback, 1218 mandatory roles, 1270 writes, self-inclusive output counts, post-resource-write 60-second completion, complete 283/6 file inventories, provenance or primary-only evaluation copies.",
+  "conditions": "Publish this actual review after the source; use immutable complete joint and evaluation freezes and the fixed 300-wall/300-CPU/2048-MiB wrapper. No transient-proposal replay, different-model promotion, concealed power or K4 conclusion is claimed. Internal PASS requires subsequently COMPLETE original wrapper resources.",
+  "correction": "The original pure source filename frozen.py matched the unchanged guardrail's K4-output basename heuristic. Renamed to git_records.py with exactly its AUDIT_FILES entry and two imports updated. Reversing those substitutions reproduces the prior approved Python files byte-for-byte. No checker, gate, mathematical, resource or outcome-rule change.",
+  "previous_audit_source_commit": "151911a3c3d3a8d8246a59e34b86d2198637e1f7",
+  "previous_review_commit": "5cdd3d64d34f90bc5b4269f6f20b8d02ab7db24f",
+  "preserved_failed_ci_run": 50523166095,
+  "correction_note_sha256": "14e7122db8c38d5ec4105473e44f850ff2c70ce62917c43b932a22d0a72b8dc2",
+  "module_resolution_resource_sha256": "a75ee85bbd49635b46d8be2c8666989157843eea258286183f113776745df485"
+}

@@ -1,0 +1,61 @@
+{
+  "actual_registered_execution": false,
+  "attempts": [
+    {
+      "aggregate_peak_rss_mb": 58.0,
+      "cpu_seconds": 0.484,
+      "resource_path": "engineering_resources_v1.json",
+      "resource_sha256": "5e7538722a2605c92b9802d9a8c256e6e1f8485433b47f21288089ffdb6004d0",
+      "status": "INCOMPLETE",
+      "transcript_path": "engineering_v1.txt",
+      "transcript_sha256": "2112a85e29fc2ab7bb26f7586e1fa39872602232f5d2c655a697e51b94e8aae7",
+      "version": 1,
+      "wall_seconds": 0.753
+    },
+    {
+      "aggregate_peak_rss_mb": 53.1,
+      "cpu_seconds": 1.867,
+      "resource_path": "engineering_resources_v2.json",
+      "resource_sha256": "5c6276f65ebf0229d8513575d8ce9e4503d3f18b72ad40457e88e9f78490a71e",
+      "status": "COMPLETE",
+      "transcript_path": "engineering_v2.txt",
+      "transcript_sha256": "2f276c27c7f744daff2c9f4793b5c60e95930be3b18058f5024dd7f9f1d60a6b",
+      "version": 2,
+      "wall_seconds": 2.009
+    },
+    {
+      "aggregate_peak_rss_mb": 0.2,
+      "cpu_seconds": 0.239,
+      "per_process_peak_rss_mb": 34.6,
+      "resource_path": "engineering_resources_v3.json",
+      "resource_sha256": "6dd8dfcc726d07068ae4f3683ac985e22d2044a9368ecb2ac25a559651cd23b4",
+      "status": "COMPLETE",
+      "tests": 2,
+      "transcript_path": "engineering_v3.txt",
+      "transcript_sha256": "97c0ae16d16aa663963cd2a208d5a984510a568bb7f32c08f25debd4e3c9b206",
+      "version": 3,
+      "wall_seconds": 0.252
+    }
+  ],
+  "correction": "The unchanged literal witness raises AssertionError for a corrupt primer; the first artificial test incorrectly expected ValueError. Only that expected exception changed before the successful second artificial run.",
+  "final_source_note": "Production executable source is unchanged since the16-test v2 PASS. Only two artificial test methods plus their saved-original-reader helper were added before the narrow v3 PASS. Documentation was finalized with these observed receipts. No registered test/profile was run.",
+  "initial_source_manifest": {
+    "path": "ENGINEERING_SOURCE_V1.sha256",
+    "sha256": "d2520624fe7c6488f6cf89cfe6cf2f3a93c04fbdf62b29a21a3c8011f449de05"
+  },
+  "previous_source_manifest": {
+    "path": "ENGINEERING_SOURCE_V2.sha256",
+    "sha256": "1c4fed77c74c2b747594f2350a8c4111ab1f13a813d7d8c6c54a4979d43b38c1"
+  },
+  "readiness_created": false,
+  "registered_retries": 0,
+  "registration_commit": "c79e17ae63d762952b50c797ea2c9fd124e10fe5",
+  "registration_sha256": "1fd9c5050c6b63cd2eedacd19719072e8e4c25cc79dfed7d0275e84c72930ced",
+  "schema": "r106-v2-engineering-evidence-v2",
+  "scope": "ARTIFICIAL_ONLY_NO_REGISTERED_INPUT_MODEL_TRUTH_RESULT_READS",
+  "source_manifest_files": 19,
+  "source_manifest_sha256": "d60706a816dd9d1058fc5cf02c4f23938353e6a3e7c0e0a11963719693326dac",
+  "status": "PASS_ARTIFICIAL_ENGINEERING_ONLY",
+  "test_execution": "16 existing tests passed in v2; only the two added source/input refusal tests ran and passed in v3. No full18 rerun.",
+  "tests_passed": 18
+}

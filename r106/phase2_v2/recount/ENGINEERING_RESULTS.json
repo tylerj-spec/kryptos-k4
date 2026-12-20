@@ -1,0 +1,38 @@
+{
+  "latest_tested_source_sha256": {
+    "ENGINEERING_QA.json": "0cca1aab1cc4ed5c8d9df84b26b9c96a4506eb5f273db54e8630eeab6ac99b54",
+    "core.py": "01c22cd00a18ea37eae78aaa7689deae1cc29de659fcf5a853b5ab33bea0b896",
+    "frozen.py": "d40a18a6e97aeba48231d70a2e49b50880a2e42a080bce2e21c07dc4c3ba21cf",
+    "records.py": "cdfb14d4e69c810f6585840afab7fd884cc8df17772951e8e56643e9a2058bc8",
+    "recount.py": "b633dbe1ff9dde8e7c496410242d641ffed4ccce17431eaaa378f27a0e4748d8",
+    "test_recount.py": "f223ef00a02f907e09de1aed8f4add1c7e33688d63eddc65ee2ade59d6e4a84d"
+  },
+  "note": "Both bounded executions passed. The first covered core mechanics; the second added full schema/resource/accounting and outcome checks. No actual registered recount was executed. Actual published author commit pins remain an admission-metadata requirement.",
+  "receipts": [
+    {
+      "aggregate_peak_rss_mb": 25.6,
+      "cpu_seconds": 2.98,
+      "file": "r106/phase2_v2/recount/engineering_resources_v1.json",
+      "scope": "CORE_AND_STATE_REFERENCE_CHECKS",
+      "sha256": "eb2fb315f6e0964a7e2c41539cadd7c2b845069a745914166644a90f39179389",
+      "status": "COMPLETE",
+      "tests_passed": 11,
+      "wall_seconds": 3.006
+    },
+    {
+      "aggregate_peak_rss_mb": 33.8,
+      "cpu_seconds": 4.645,
+      "file": "r106/phase2_v2/recount/engineering_resources_v2.json",
+      "scope": "COMPLETE_ARTIFICIAL_CASE_SCHEMAS_ACCOUNTING_RESOURCES_AND_OUTCOMES",
+      "sha256": "3335ffe161fe23df55ddf21b6e303cbd8cd0cee5a5bf15fa71f46e74916ea273",
+      "status": "COMPLETE",
+      "tests_passed": 16,
+      "wall_seconds": 4.761
+    }
+  ],
+  "registered_artifact_reads": 0,
+  "registered_solver_calls": 0,
+  "schema": "r106-v2-recount-engineering-results-v1",
+  "scope": "ARTIFICIAL_ONLY_NO_REGISTERED_DATA_MODEL_TRUTH_RESULTS_OR_SOLVER_CALLS",
+  "status": "PASS"
+}
