@@ -1,0 +1,15 @@
+{
+ "approved_at": "2026-12-20T17:28:00-06:00",
+ "approved_core_sha256": "92fa5f6f6e42b49a9c1f8d2082ed546bc6f7061827487bd4451758b4c5e4a480",
+ "approver": "Tyler McGovern (owner)",
+ "context": "Tyler's reply to Claude's request 'Do you approve readiness core 92fa5f6f so I can run R142's counts-only check on K4 and the 200 shuffles?'. Read as approval to run R142 once his procedure changes were made; they were (43312e5, d388f38, CI green). The procedure changes do not touch any file pinned by this core.",
+ "k4_read_before_this_record": false,
+ "quote": "Here are some changes I want you to make going forward. After you make these, please proceed with the next rounds until you solve k4",
+ "schema": "r142-readiness-approval-v1",
+ "unchanged_pins_check": {
+  "r142/evaluate142.py": "3861306285252656843e3738ec54cce4548c7b043dd3cc40247ac1153f8aa866",
+  "r142/exact142.py": "8afa7277c576c298fc0e8eda92a893b075d8343b424220f849b95a864b8f6150",
+  "r142/gate/GATE.json": "f56d0a096a9e9a5f66e82169e654b1984673c39112a0814a864024669e23a5fe",
+  "r142/run_target142.py": "f34202577f5fc03aff76888da5165f12ede6d47bc518dc410671eb6a99b256cf"
+ }
+}
