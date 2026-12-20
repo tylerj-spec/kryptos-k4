@@ -1,0 +1,9261 @@
+{
+ "old_rows": {
+  "L13_F13_E0_3plus_feasible_by_m": {
+   "1": 0,
+   "10": 0,
+   "11": 0,
+   "12": 0,
+   "13": 0,
+   "14": 0,
+   "15": 0,
+   "16": 0,
+   "17": 0,
+   "18": 0,
+   "19": 0,
+   "2": 0,
+   "20": 0,
+   "21": 0,
+   "22": 0,
+   "23": 0,
+   "24": 0,
+   "25": 0,
+   "26": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0
+  },
+  "L14_F14_E0_feasible_settings": 0,
+  "L17_F17a_E0_feasible_lags_1_67": [
+   32,
+   34,
+   37,
+   38,
+   39,
+   40,
+   43,
+   45,
+   46,
+   47,
+   48,
+   51,
+   52,
+   54,
+   56,
+   57,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   66,
+   67
+  ],
+  "L17_F17b_E0_feasible_lags_1_67": [
+   66
+  ]
+ },
+ "rows": {
+  "F13/DROP/3+": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 199,
+    "96": 1
+   },
+   "shuffle_max": 96,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F13/E0/3+": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 198,
+    "100": 2
+   },
+   "shuffle_max": 100,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F13/X+1/3+": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 197,
+    "100": 3
+   },
+   "shuffle_max": 100,
+   "shuffle_p99": 100,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F13/X+2/3+": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 196,
+    "100": 1,
+    "50": 3
+   },
+   "shuffle_max": 100,
+   "shuffle_p99": 50,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F13/X-1/3+": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 195,
+    "100": 2,
+    "25": 1,
+    "50": 2
+   },
+   "shuffle_max": 100,
+   "shuffle_p99": 50,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F13/X-2/3+": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 197,
+    "100": 1,
+    "50": 2
+   },
+   "shuffle_max": 100,
+   "shuffle_p99": 50,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F13/Y+1/3+": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F13/Y-1/3+": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F14/DROP": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 65,
+    "12": 11,
+    "3": 65,
+    "6": 31,
+    "9": 28
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F14/E0": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 162,
+    "12": 1,
+    "3": 24,
+    "6": 13
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F14/X+1": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 167,
+    "12": 1,
+    "3": 26,
+    "6": 5,
+    "9": 1
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F14/X+2": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 162,
+    "3": 27,
+    "6": 10,
+    "9": 1
+   },
+   "shuffle_max": 9,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F14/X-1": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 158,
+    "3": 30,
+    "6": 9,
+    "9": 3
+   },
+   "shuffle_max": 9,
+   "shuffle_p99": 9,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F14/X-2": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 162,
+    "12": 1,
+    "3": 32,
+    "6": 4,
+    "9": 1
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L1": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L10": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L11": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L12": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L13": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L14": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L15": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L16": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L17": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L18": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L19": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L2": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L20": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L21": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L22": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L23": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L24": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 199,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L25": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 186,
+    "1": 11,
+    "2": 1,
+    "3": 2
+   },
+   "shuffle_max": 3,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L26": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 155,
+    "1": 20,
+    "2": 13,
+    "3": 4,
+    "4": 3,
+    "5": 2,
+    "6": 3
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L27": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 123,
+    "1": 29,
+    "10": 1,
+    "2": 15,
+    "3": 9,
+    "4": 6,
+    "5": 2,
+    "6": 9,
+    "7": 2,
+    "8": 4
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L28": {
+   "k4": 3,
+   "shuffle_hist": {
+    "0": 87,
+    "1": 27,
+    "10": 2,
+    "2": 18,
+    "3": 18,
+    "4": 24,
+    "5": 5,
+    "6": 13,
+    "7": 1,
+    "8": 5
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 68,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L29": {
+   "k4": 4,
+   "shuffle_hist": {
+    "0": 55,
+    "1": 28,
+    "10": 1,
+    "2": 22,
+    "3": 19,
+    "4": 25,
+    "5": 9,
+    "6": 28,
+    "7": 1,
+    "8": 11,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 76,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L3": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L30": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 51,
+    "1": 27,
+    "10": 9,
+    "12": 6,
+    "2": 28,
+    "3": 12,
+    "4": 24,
+    "5": 5,
+    "6": 25,
+    "7": 3,
+    "8": 10
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L31": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 37,
+    "1": 22,
+    "10": 15,
+    "12": 5,
+    "2": 19,
+    "3": 17,
+    "4": 23,
+    "5": 12,
+    "6": 29,
+    "7": 2,
+    "8": 17,
+    "9": 2
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L32": {
+   "k4": 4,
+   "shuffle_hist": {
+    "0": 27,
+    "1": 15,
+    "10": 28,
+    "11": 1,
+    "12": 5,
+    "2": 26,
+    "3": 13,
+    "4": 16,
+    "5": 11,
+    "6": 19,
+    "7": 7,
+    "8": 31,
+    "9": 1
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 119,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L33": {
+   "k4": 1,
+   "shuffle_hist": {
+    "0": 15,
+    "1": 12,
+    "10": 53,
+    "12": 39,
+    "2": 12,
+    "3": 8,
+    "4": 6,
+    "5": 7,
+    "6": 18,
+    "7": 6,
+    "8": 23,
+    "9": 1
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 185,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L34": {
+   "k4": 6,
+   "shuffle_hist": {
+    "0": 14,
+    "1": 9,
+    "10": 45,
+    "12": 53,
+    "2": 17,
+    "3": 4,
+    "4": 5,
+    "5": 4,
+    "6": 10,
+    "7": 4,
+    "8": 32,
+    "9": 3
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 147,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L35": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 4,
+    "1": 8,
+    "10": 68,
+    "12": 51,
+    "2": 8,
+    "3": 4,
+    "4": 9,
+    "5": 3,
+    "6": 11,
+    "7": 5,
+    "8": 27,
+    "9": 2
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 148,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L36": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 6,
+    "1": 6,
+    "10": 54,
+    "11": 1,
+    "12": 50,
+    "2": 7,
+    "3": 3,
+    "4": 6,
+    "5": 6,
+    "6": 20,
+    "7": 6,
+    "8": 28,
+    "9": 7
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L37": {
+   "k4": 12,
+   "shuffle_hist": {
+    "0": 7,
+    "1": 12,
+    "10": 74,
+    "12": 43,
+    "2": 11,
+    "3": 6,
+    "4": 3,
+    "5": 2,
+    "6": 10,
+    "7": 1,
+    "8": 29,
+    "9": 2
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 43,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L38": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 12,
+    "1": 7,
+    "10": 59,
+    "11": 1,
+    "12": 53,
+    "2": 10,
+    "3": 6,
+    "4": 7,
+    "5": 4,
+    "6": 7,
+    "8": 30,
+    "9": 4
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 147,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L39": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 11,
+    "1": 10,
+    "10": 62,
+    "11": 1,
+    "12": 51,
+    "2": 13,
+    "3": 6,
+    "4": 7,
+    "5": 2,
+    "6": 7,
+    "7": 2,
+    "8": 26,
+    "9": 2
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 114,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L4": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L40": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 4,
+    "1": 4,
+    "10": 78,
+    "11": 1,
+    "12": 48,
+    "2": 13,
+    "3": 4,
+    "4": 5,
+    "5": 3,
+    "6": 11,
+    "7": 5,
+    "8": 21,
+    "9": 3
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 151,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L41": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 11,
+    "1": 9,
+    "10": 51,
+    "12": 58,
+    "2": 8,
+    "3": 2,
+    "4": 6,
+    "5": 7,
+    "6": 12,
+    "7": 3,
+    "8": 31,
+    "9": 2
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 109,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L42": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 10,
+    "1": 4,
+    "10": 76,
+    "12": 52,
+    "2": 4,
+    "3": 7,
+    "4": 7,
+    "5": 2,
+    "6": 11,
+    "7": 1,
+    "8": 25,
+    "9": 1
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L43": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 8,
+    "1": 7,
+    "10": 60,
+    "11": 1,
+    "12": 61,
+    "2": 14,
+    "3": 6,
+    "4": 3,
+    "5": 5,
+    "6": 8,
+    "7": 2,
+    "8": 22,
+    "9": 3
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 122,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L44": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 6,
+    "1": 5,
+    "10": 61,
+    "11": 5,
+    "12": 50,
+    "2": 15,
+    "3": 7,
+    "4": 5,
+    "5": 5,
+    "6": 16,
+    "7": 1,
+    "8": 21,
+    "9": 3
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 140,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L45": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 3,
+    "1": 6,
+    "10": 73,
+    "12": 48,
+    "2": 14,
+    "3": 5,
+    "4": 5,
+    "5": 2,
+    "6": 8,
+    "7": 4,
+    "8": 30,
+    "9": 2
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 153,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L46": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 4,
+    "1": 6,
+    "10": 67,
+    "12": 54,
+    "2": 10,
+    "3": 6,
+    "4": 2,
+    "6": 10,
+    "7": 8,
+    "8": 30,
+    "9": 3
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 121,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L47": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 11,
+    "1": 8,
+    "10": 68,
+    "12": 42,
+    "2": 7,
+    "3": 4,
+    "4": 10,
+    "5": 3,
+    "6": 10,
+    "7": 6,
+    "8": 29,
+    "9": 2
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 110,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L48": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 5,
+    "1": 4,
+    "10": 68,
+    "12": 57,
+    "2": 8,
+    "3": 4,
+    "4": 9,
+    "5": 2,
+    "6": 14,
+    "7": 3,
+    "8": 25,
+    "9": 1
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 125,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L49": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 4,
+    "1": 6,
+    "10": 73,
+    "12": 54,
+    "2": 10,
+    "3": 7,
+    "4": 6,
+    "5": 1,
+    "6": 5,
+    "7": 7,
+    "8": 24,
+    "9": 3
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L5": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L50": {
+   "k4": 1,
+   "shuffle_hist": {
+    "0": 10,
+    "1": 12,
+    "10": 63,
+    "12": 44,
+    "2": 11,
+    "3": 8,
+    "4": 7,
+    "5": 3,
+    "6": 12,
+    "7": 7,
+    "8": 22,
+    "9": 1
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 190,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L51": {
+   "k4": 12,
+   "shuffle_hist": {
+    "0": 7,
+    "1": 7,
+    "10": 64,
+    "12": 57,
+    "2": 12,
+    "3": 6,
+    "4": 8,
+    "5": 4,
+    "6": 11,
+    "7": 3,
+    "8": 21
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 57,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L52": {
+   "k4": 12,
+   "shuffle_hist": {
+    "0": 2,
+    "1": 9,
+    "10": 60,
+    "12": 45,
+    "2": 13,
+    "3": 2,
+    "4": 10,
+    "5": 1,
+    "6": 18,
+    "7": 3,
+    "8": 33,
+    "9": 4
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 45,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L53": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 11,
+    "1": 6,
+    "10": 70,
+    "12": 47,
+    "2": 9,
+    "3": 8,
+    "4": 5,
+    "6": 10,
+    "7": 3,
+    "8": 25,
+    "9": 6
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 117,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L54": {
+   "k4": 5,
+   "shuffle_hist": {
+    "0": 5,
+    "1": 11,
+    "10": 66,
+    "11": 2,
+    "12": 57,
+    "2": 12,
+    "3": 3,
+    "4": 2,
+    "5": 4,
+    "6": 12,
+    "7": 2,
+    "8": 22,
+    "9": 2
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 167,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L55": {
+   "k4": 6,
+   "shuffle_hist": {
+    "0": 7,
+    "1": 3,
+    "10": 64,
+    "11": 1,
+    "12": 44,
+    "2": 14,
+    "3": 7,
+    "4": 10,
+    "5": 6,
+    "6": 14,
+    "7": 3,
+    "8": 25,
+    "9": 2
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 153,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L56": {
+   "k4": 12,
+   "shuffle_hist": {
+    "0": 7,
+    "1": 10,
+    "10": 74,
+    "11": 1,
+    "12": 50,
+    "2": 9,
+    "3": 4,
+    "4": 9,
+    "5": 1,
+    "6": 11,
+    "7": 6,
+    "8": 17,
+    "9": 1
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 50,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L57": {
+   "k4": 12,
+   "shuffle_hist": {
+    "0": 4,
+    "1": 6,
+    "10": 66,
+    "12": 56,
+    "2": 8,
+    "3": 9,
+    "4": 8,
+    "5": 2,
+    "6": 11,
+    "7": 2,
+    "8": 28
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 56,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L58": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 2,
+    "1": 7,
+    "10": 80,
+    "11": 2,
+    "12": 38,
+    "2": 12,
+    "3": 8,
+    "4": 6,
+    "5": 2,
+    "6": 14,
+    "7": 1,
+    "8": 25,
+    "9": 3
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 120,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L59": {
+   "k4": 12,
+   "shuffle_hist": {
+    "0": 11,
+    "1": 9,
+    "10": 64,
+    "12": 54,
+    "2": 10,
+    "3": 7,
+    "4": 5,
+    "5": 1,
+    "6": 12,
+    "7": 5,
+    "8": 18,
+    "9": 4
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 54,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L6": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L60": {
+   "k4": 12,
+   "shuffle_hist": {
+    "0": 7,
+    "1": 11,
+    "10": 68,
+    "12": 49,
+    "2": 11,
+    "3": 4,
+    "4": 7,
+    "5": 2,
+    "6": 11,
+    "7": 5,
+    "8": 21,
+    "9": 4
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 49,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L61": {
+   "k4": 12,
+   "shuffle_hist": {
+    "0": 6,
+    "1": 3,
+    "10": 72,
+    "11": 1,
+    "12": 54,
+    "2": 9,
+    "3": 10,
+    "4": 6,
+    "5": 1,
+    "6": 8,
+    "7": 5,
+    "8": 22,
+    "9": 3
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 54,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L62": {
+   "k4": 12,
+   "shuffle_hist": {
+    "0": 5,
+    "1": 9,
+    "10": 73,
+    "11": 1,
+    "12": 48,
+    "2": 12,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 9,
+    "7": 4,
+    "8": 26,
+    "9": 1
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 48,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L63": {
+   "k4": 12,
+   "shuffle_hist": {
+    "0": 4,
+    "1": 9,
+    "10": 68,
+    "11": 1,
+    "12": 58,
+    "2": 14,
+    "3": 6,
+    "4": 3,
+    "5": 4,
+    "6": 12,
+    "7": 4,
+    "8": 16,
+    "9": 1
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 58,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L64": {
+   "k4": 12,
+   "shuffle_hist": {
+    "0": 7,
+    "1": 9,
+    "10": 82,
+    "12": 53,
+    "2": 7,
+    "3": 1,
+    "4": 6,
+    "6": 10,
+    "7": 2,
+    "8": 19,
+    "9": 4
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 53,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L65": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 8,
+    "10": 71,
+    "11": 2,
+    "12": 78,
+    "2": 3,
+    "3": 2,
+    "4": 1,
+    "6": 6,
+    "7": 3,
+    "8": 24,
+    "9": 2
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 151,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L66": {
+   "k4": 12,
+   "shuffle_hist": {
+    "0": 2,
+    "1": 4,
+    "10": 84,
+    "12": 83,
+    "2": 7,
+    "3": 1,
+    "5": 1,
+    "6": 9,
+    "8": 9
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 83,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L67": {
+   "k4": 12,
+   "shuffle_hist": {
+    "0": 2,
+    "1": 2,
+    "10": 60,
+    "12": 109,
+    "2": 7,
+    "3": 5,
+    "4": 3,
+    "6": 4,
+    "8": 8
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 109,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L68": {
+   "k4": 12,
+   "shuffle_hist": {
+    "1": 1,
+    "10": 68,
+    "12": 115,
+    "2": 2,
+    "6": 2,
+    "8": 12
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 115,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L69": {
+   "k4": 12,
+   "shuffle_hist": {
+    "1": 2,
+    "10": 68,
+    "12": 117,
+    "2": 1,
+    "4": 1,
+    "6": 1,
+    "8": 10
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 117,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L7": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L70": {
+   "k4": 12,
+   "shuffle_hist": {
+    "10": 37,
+    "12": 160,
+    "8": 3
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 160,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L71": {
+   "k4": 12,
+   "shuffle_hist": {
+    "10": 9,
+    "12": 190,
+    "8": 1
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 190,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/DROP/L8": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/DROP/L9": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L1": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L10": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L11": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L12": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L13": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L14": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L15": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L16": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L17": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L18": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L19": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L2": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L20": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L21": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L22": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L23": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L24": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L25": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L26": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L27": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 191,
+    "1": 4,
+    "2": 3,
+    "3": 1,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L28": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 177,
+    "1": 7,
+    "2": 11,
+    "3": 1,
+    "4": 2,
+    "5": 1,
+    "6": 1
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 4,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L29": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 157,
+    "1": 19,
+    "2": 14,
+    "3": 3,
+    "4": 3,
+    "5": 1,
+    "6": 3
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L3": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L30": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 145,
+    "1": 14,
+    "2": 22,
+    "3": 9,
+    "4": 6,
+    "5": 2,
+    "6": 2
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 5,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L31": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 135,
+    "1": 12,
+    "2": 13,
+    "3": 17,
+    "4": 11,
+    "5": 4,
+    "6": 8
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L32": {
+   "k4": 2,
+   "shuffle_hist": {
+    "0": 117,
+    "1": 24,
+    "2": 24,
+    "3": 6,
+    "4": 9,
+    "5": 3,
+    "6": 7,
+    "7": 4,
+    "8": 6
+   },
+   "shuffle_max": 8,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 59,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L33": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 94,
+    "1": 21,
+    "10": 12,
+    "2": 20,
+    "3": 8,
+    "4": 7,
+    "5": 6,
+    "6": 8,
+    "7": 1,
+    "8": 19,
+    "9": 4
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L34": {
+   "k4": 2,
+   "shuffle_hist": {
+    "0": 75,
+    "1": 19,
+    "10": 25,
+    "2": 18,
+    "3": 2,
+    "4": 11,
+    "5": 4,
+    "6": 15,
+    "7": 4,
+    "8": 21,
+    "9": 6
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 106,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L35": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 77,
+    "1": 17,
+    "10": 17,
+    "2": 25,
+    "3": 7,
+    "4": 10,
+    "5": 6,
+    "6": 11,
+    "7": 6,
+    "8": 21,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L36": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 79,
+    "1": 17,
+    "10": 23,
+    "2": 29,
+    "3": 3,
+    "4": 12,
+    "5": 4,
+    "6": 14,
+    "7": 4,
+    "8": 12,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L37": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 72,
+    "1": 25,
+    "10": 19,
+    "2": 21,
+    "3": 8,
+    "4": 9,
+    "5": 2,
+    "6": 13,
+    "7": 5,
+    "8": 24,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 19,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L38": {
+   "k4": 1,
+   "shuffle_hist": {
+    "0": 68,
+    "1": 20,
+    "10": 16,
+    "2": 17,
+    "3": 5,
+    "4": 18,
+    "5": 5,
+    "6": 26,
+    "7": 3,
+    "8": 19,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 132,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L39": {
+   "k4": 4,
+   "shuffle_hist": {
+    "0": 87,
+    "1": 17,
+    "10": 25,
+    "2": 20,
+    "3": 5,
+    "4": 4,
+    "5": 3,
+    "6": 14,
+    "7": 7,
+    "8": 17,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 71,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L4": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L40": {
+   "k4": 6,
+   "shuffle_hist": {
+    "0": 66,
+    "1": 19,
+    "10": 33,
+    "2": 22,
+    "3": 9,
+    "4": 10,
+    "5": 4,
+    "6": 14,
+    "7": 4,
+    "8": 18,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 70,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L41": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 86,
+    "1": 16,
+    "10": 22,
+    "2": 12,
+    "3": 6,
+    "4": 10,
+    "5": 3,
+    "6": 17,
+    "7": 5,
+    "8": 21,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L42": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 61,
+    "1": 14,
+    "10": 28,
+    "2": 26,
+    "3": 7,
+    "4": 9,
+    "5": 7,
+    "6": 16,
+    "7": 6,
+    "8": 23,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L43": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 62,
+    "1": 21,
+    "10": 23,
+    "2": 25,
+    "3": 1,
+    "4": 12,
+    "5": 6,
+    "6": 20,
+    "7": 5,
+    "8": 19,
+    "9": 6
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 23,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L44": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 69,
+    "1": 20,
+    "10": 25,
+    "2": 24,
+    "3": 9,
+    "4": 9,
+    "5": 6,
+    "6": 17,
+    "7": 1,
+    "8": 17,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L45": {
+   "k4": 1,
+   "shuffle_hist": {
+    "0": 73,
+    "1": 22,
+    "10": 23,
+    "2": 21,
+    "3": 2,
+    "4": 10,
+    "5": 5,
+    "6": 18,
+    "7": 4,
+    "8": 20,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 127,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L46": {
+   "k4": 4,
+   "shuffle_hist": {
+    "0": 69,
+    "1": 19,
+    "10": 17,
+    "2": 22,
+    "3": 5,
+    "4": 18,
+    "5": 5,
+    "6": 13,
+    "7": 1,
+    "8": 31
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 85,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L47": {
+   "k4": 4,
+   "shuffle_hist": {
+    "0": 74,
+    "1": 25,
+    "10": 21,
+    "2": 31,
+    "3": 3,
+    "4": 12,
+    "5": 4,
+    "6": 8,
+    "7": 4,
+    "8": 16,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 67,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L48": {
+   "k4": 3,
+   "shuffle_hist": {
+    "0": 77,
+    "1": 16,
+    "10": 23,
+    "2": 21,
+    "3": 4,
+    "4": 11,
+    "5": 5,
+    "6": 22,
+    "7": 4,
+    "8": 17
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 86,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L49": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 75,
+    "1": 24,
+    "10": 21,
+    "2": 20,
+    "3": 3,
+    "4": 11,
+    "5": 6,
+    "6": 16,
+    "7": 3,
+    "8": 19,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L5": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L50": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 83,
+    "1": 21,
+    "10": 24,
+    "2": 21,
+    "3": 3,
+    "4": 15,
+    "5": 5,
+    "6": 9,
+    "7": 4,
+    "8": 10,
+    "9": 5
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L51": {
+   "k4": 6,
+   "shuffle_hist": {
+    "0": 74,
+    "1": 20,
+    "10": 26,
+    "2": 18,
+    "3": 6,
+    "4": 15,
+    "5": 2,
+    "6": 11,
+    "7": 4,
+    "8": 21,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 65,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L52": {
+   "k4": 6,
+   "shuffle_hist": {
+    "0": 75,
+    "1": 23,
+    "10": 24,
+    "2": 29,
+    "3": 2,
+    "4": 9,
+    "5": 3,
+    "6": 14,
+    "7": 3,
+    "8": 17,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 59,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L53": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 75,
+    "1": 18,
+    "10": 27,
+    "2": 21,
+    "3": 2,
+    "4": 9,
+    "5": 4,
+    "6": 14,
+    "7": 8,
+    "8": 19,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L54": {
+   "k4": 1,
+   "shuffle_hist": {
+    "0": 67,
+    "1": 18,
+    "10": 24,
+    "2": 28,
+    "3": 7,
+    "4": 5,
+    "5": 4,
+    "6": 19,
+    "7": 2,
+    "8": 24,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 133,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L55": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 79,
+    "1": 24,
+    "10": 28,
+    "2": 14,
+    "3": 3,
+    "4": 9,
+    "5": 5,
+    "6": 15,
+    "7": 5,
+    "8": 16,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L56": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 80,
+    "1": 17,
+    "10": 31,
+    "2": 20,
+    "3": 3,
+    "4": 14,
+    "5": 3,
+    "6": 10,
+    "7": 2,
+    "8": 19,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 51,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L57": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 60,
+    "1": 21,
+    "10": 25,
+    "2": 16,
+    "3": 6,
+    "4": 16,
+    "5": 7,
+    "6": 20,
+    "7": 4,
+    "8": 21,
+    "9": 4
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 50,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L58": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 71,
+    "1": 20,
+    "10": 21,
+    "2": 31,
+    "3": 3,
+    "4": 11,
+    "5": 8,
+    "6": 13,
+    "7": 3,
+    "8": 17,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L59": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 74,
+    "1": 21,
+    "10": 31,
+    "2": 17,
+    "3": 5,
+    "4": 6,
+    "5": 4,
+    "6": 17,
+    "7": 8,
+    "8": 15,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 31,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L6": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L60": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 72,
+    "1": 16,
+    "10": 25,
+    "2": 25,
+    "3": 5,
+    "4": 9,
+    "5": 2,
+    "6": 17,
+    "7": 6,
+    "8": 19,
+    "9": 4
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 25,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L61": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 62,
+    "1": 17,
+    "10": 25,
+    "2": 31,
+    "3": 11,
+    "4": 13,
+    "5": 3,
+    "6": 13,
+    "7": 2,
+    "8": 22,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 48,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L62": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 64,
+    "1": 21,
+    "10": 21,
+    "2": 22,
+    "3": 10,
+    "4": 14,
+    "5": 6,
+    "6": 11,
+    "7": 5,
+    "8": 23,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 47,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L63": {
+   "k4": 5,
+   "shuffle_hist": {
+    "0": 72,
+    "1": 17,
+    "10": 21,
+    "2": 18,
+    "3": 3,
+    "4": 16,
+    "5": 4,
+    "6": 19,
+    "7": 6,
+    "8": 22,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 74,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L64": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 55,
+    "1": 18,
+    "10": 36,
+    "2": 22,
+    "3": 13,
+    "4": 11,
+    "5": 9,
+    "6": 12,
+    "7": 2,
+    "8": 19,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 36,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L65": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 52,
+    "1": 13,
+    "10": 45,
+    "2": 23,
+    "3": 1,
+    "4": 17,
+    "5": 2,
+    "6": 21,
+    "7": 2,
+    "8": 23,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L66": {
+   "k4": 7,
+   "shuffle_hist": {
+    "0": 46,
+    "1": 12,
+    "10": 63,
+    "2": 26,
+    "4": 4,
+    "6": 18,
+    "7": 4,
+    "8": 26,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 94,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L67": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 36,
+    "1": 23,
+    "10": 63,
+    "2": 17,
+    "4": 8,
+    "5": 2,
+    "6": 11,
+    "7": 2,
+    "8": 38
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 63,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L68": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 18,
+    "1": 27,
+    "10": 84,
+    "2": 11,
+    "4": 5,
+    "6": 23,
+    "8": 32
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 84,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L69": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 16,
+    "1": 30,
+    "10": 99,
+    "2": 11,
+    "4": 6,
+    "6": 15,
+    "8": 23
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 122,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L7": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L70": {
+   "k4": 10,
+   "shuffle_hist": {
+    "1": 17,
+    "10": 141,
+    "2": 8,
+    "4": 8,
+    "6": 3,
+    "8": 23
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 141,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L71": {
+   "k4": 4,
+   "shuffle_hist": {
+    "0": 3,
+    "1": 8,
+    "10": 146,
+    "2": 3,
+    "4": 6,
+    "6": 2,
+    "8": 32
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 186,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/E0/L8": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/E0/L9": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L1": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L10": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L11": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L12": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L13": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L14": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L15": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L16": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L17": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L18": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L19": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L2": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L20": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L21": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L22": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L23": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L24": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 199,
+    "1": 1
+   },
+   "shuffle_max": 1,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L25": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 192,
+    "1": 5,
+    "2": 3
+   },
+   "shuffle_max": 2,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L26": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 157,
+    "1": 23,
+    "2": 11,
+    "3": 5,
+    "4": 2,
+    "5": 1,
+    "7": 1
+   },
+   "shuffle_max": 7,
+   "shuffle_p99": 4,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L27": {
+   "k4": 1,
+   "shuffle_hist": {
+    "0": 137,
+    "1": 23,
+    "2": 17,
+    "3": 13,
+    "4": 5,
+    "6": 4,
+    "8": 1
+   },
+   "shuffle_max": 8,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 63,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L28": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 100,
+    "1": 24,
+    "2": 24,
+    "3": 8,
+    "4": 14,
+    "5": 5,
+    "6": 22,
+    "7": 1,
+    "8": 2
+   },
+   "shuffle_max": 8,
+   "shuffle_p99": 7,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L29": {
+   "k4": 2,
+   "shuffle_hist": {
+    "0": 58,
+    "1": 33,
+    "2": 17,
+    "3": 23,
+    "4": 25,
+    "5": 7,
+    "6": 31,
+    "8": 6
+   },
+   "shuffle_max": 8,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 109,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L3": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L30": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 53,
+    "1": 23,
+    "2": 24,
+    "3": 21,
+    "4": 22,
+    "5": 10,
+    "6": 37,
+    "8": 10
+   },
+   "shuffle_max": 8,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L31": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 38,
+    "1": 19,
+    "2": 20,
+    "3": 23,
+    "4": 28,
+    "5": 8,
+    "6": 49,
+    "7": 1,
+    "8": 14
+   },
+   "shuffle_max": 8,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L32": {
+   "k4": 6,
+   "shuffle_hist": {
+    "0": 36,
+    "1": 28,
+    "10": 15,
+    "2": 18,
+    "3": 14,
+    "4": 14,
+    "5": 12,
+    "6": 22,
+    "7": 5,
+    "8": 36
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 78,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L33": {
+   "k4": 2,
+   "shuffle_hist": {
+    "0": 18,
+    "1": 17,
+    "10": 40,
+    "12": 30,
+    "2": 16,
+    "3": 10,
+    "4": 8,
+    "5": 6,
+    "6": 17,
+    "7": 3,
+    "8": 33,
+    "9": 2
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 165,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L34": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 5,
+    "1": 10,
+    "10": 65,
+    "11": 1,
+    "12": 40,
+    "2": 26,
+    "3": 9,
+    "4": 8,
+    "5": 3,
+    "6": 10,
+    "7": 6,
+    "8": 14,
+    "9": 3
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 106,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L35": {
+   "k4": 2,
+   "shuffle_hist": {
+    "0": 13,
+    "1": 7,
+    "10": 62,
+    "12": 42,
+    "2": 28,
+    "3": 11,
+    "4": 6,
+    "5": 2,
+    "6": 8,
+    "7": 1,
+    "8": 17,
+    "9": 3
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 180,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L36": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 21,
+    "1": 15,
+    "10": 50,
+    "11": 2,
+    "12": 41,
+    "2": 14,
+    "3": 12,
+    "4": 3,
+    "5": 3,
+    "6": 10,
+    "7": 1,
+    "8": 23,
+    "9": 5
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L37": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 30,
+    "1": 17,
+    "10": 48,
+    "11": 1,
+    "12": 33,
+    "2": 24,
+    "3": 7,
+    "4": 4,
+    "5": 3,
+    "6": 8,
+    "7": 5,
+    "8": 18,
+    "9": 2
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L38": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 34,
+    "1": 21,
+    "10": 34,
+    "11": 2,
+    "12": 35,
+    "2": 29,
+    "3": 5,
+    "4": 3,
+    "6": 8,
+    "7": 1,
+    "8": 23,
+    "9": 5
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 71,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L39": {
+   "k4": 2,
+   "shuffle_hist": {
+    "0": 62,
+    "1": 16,
+    "10": 37,
+    "11": 4,
+    "12": 23,
+    "2": 17,
+    "3": 4,
+    "4": 6,
+    "5": 2,
+    "6": 7,
+    "7": 2,
+    "8": 18,
+    "9": 2
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 122,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L4": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L40": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 66,
+    "1": 23,
+    "10": 31,
+    "2": 15,
+    "3": 4,
+    "4": 7,
+    "5": 1,
+    "6": 15,
+    "7": 6,
+    "8": 28,
+    "9": 4
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 31,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L41": {
+   "k4": 6,
+   "shuffle_hist": {
+    "0": 55,
+    "1": 17,
+    "10": 36,
+    "2": 21,
+    "3": 6,
+    "4": 8,
+    "5": 5,
+    "6": 17,
+    "7": 4,
+    "8": 28,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 88,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L42": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 55,
+    "1": 20,
+    "10": 36,
+    "2": 18,
+    "3": 3,
+    "4": 17,
+    "5": 3,
+    "6": 15,
+    "7": 5,
+    "8": 25,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L43": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 56,
+    "1": 10,
+    "10": 44,
+    "2": 19,
+    "3": 10,
+    "4": 10,
+    "5": 4,
+    "6": 20,
+    "7": 3,
+    "8": 22,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L44": {
+   "k4": 6,
+   "shuffle_hist": {
+    "0": 57,
+    "1": 19,
+    "10": 42,
+    "2": 24,
+    "3": 5,
+    "4": 9,
+    "5": 4,
+    "6": 16,
+    "7": 2,
+    "8": 22
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 82,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L45": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 62,
+    "1": 21,
+    "10": 47,
+    "2": 20,
+    "3": 5,
+    "4": 7,
+    "5": 3,
+    "6": 15,
+    "7": 1,
+    "8": 17,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L46": {
+   "k4": 4,
+   "shuffle_hist": {
+    "0": 54,
+    "1": 25,
+    "10": 32,
+    "2": 24,
+    "3": 9,
+    "4": 10,
+    "5": 4,
+    "6": 14,
+    "7": 4,
+    "8": 20,
+    "9": 4
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 88,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L47": {
+   "k4": 6,
+   "shuffle_hist": {
+    "0": 60,
+    "1": 18,
+    "10": 35,
+    "2": 21,
+    "3": 5,
+    "4": 5,
+    "5": 6,
+    "6": 20,
+    "7": 2,
+    "8": 25,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 85,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L48": {
+   "k4": 2,
+   "shuffle_hist": {
+    "0": 65,
+    "1": 13,
+    "10": 33,
+    "2": 17,
+    "3": 12,
+    "4": 10,
+    "5": 5,
+    "6": 21,
+    "7": 3,
+    "8": 20,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 122,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L49": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 53,
+    "1": 22,
+    "10": 32,
+    "2": 22,
+    "3": 3,
+    "4": 11,
+    "5": 1,
+    "6": 17,
+    "7": 4,
+    "8": 32,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L5": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L50": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 65,
+    "1": 15,
+    "10": 33,
+    "2": 18,
+    "3": 4,
+    "4": 13,
+    "5": 2,
+    "6": 16,
+    "7": 4,
+    "8": 27,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L51": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 60,
+    "1": 22,
+    "10": 36,
+    "2": 24,
+    "3": 5,
+    "4": 12,
+    "5": 4,
+    "6": 7,
+    "7": 3,
+    "8": 25,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L52": {
+   "k4": 6,
+   "shuffle_hist": {
+    "0": 65,
+    "1": 23,
+    "10": 42,
+    "2": 22,
+    "3": 5,
+    "4": 8,
+    "5": 2,
+    "6": 12,
+    "7": 2,
+    "8": 17,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 75,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L53": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 66,
+    "1": 15,
+    "10": 29,
+    "2": 25,
+    "3": 5,
+    "4": 15,
+    "5": 1,
+    "6": 17,
+    "7": 4,
+    "8": 23
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 52,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L54": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 59,
+    "1": 19,
+    "10": 34,
+    "2": 21,
+    "3": 4,
+    "4": 8,
+    "5": 2,
+    "6": 20,
+    "7": 5,
+    "8": 24,
+    "9": 4
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L55": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 56,
+    "1": 16,
+    "10": 33,
+    "2": 16,
+    "3": 8,
+    "4": 11,
+    "5": 6,
+    "6": 23,
+    "7": 7,
+    "8": 23,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L56": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 73,
+    "1": 19,
+    "10": 29,
+    "2": 21,
+    "3": 5,
+    "4": 11,
+    "5": 2,
+    "6": 16,
+    "7": 2,
+    "8": 19,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 29,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L57": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 52,
+    "1": 22,
+    "10": 39,
+    "2": 24,
+    "3": 6,
+    "4": 8,
+    "5": 5,
+    "6": 14,
+    "7": 6,
+    "8": 22,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 39,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L58": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 65,
+    "1": 16,
+    "10": 39,
+    "2": 18,
+    "3": 5,
+    "4": 6,
+    "5": 4,
+    "6": 16,
+    "7": 6,
+    "8": 24,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 39,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L59": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 62,
+    "1": 23,
+    "10": 30,
+    "2": 24,
+    "3": 2,
+    "4": 14,
+    "5": 1,
+    "6": 17,
+    "7": 2,
+    "8": 24,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L6": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L60": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 65,
+    "1": 20,
+    "10": 38,
+    "2": 20,
+    "3": 6,
+    "4": 9,
+    "5": 3,
+    "6": 12,
+    "7": 7,
+    "8": 15,
+    "9": 5
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 38,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L61": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 57,
+    "1": 21,
+    "10": 33,
+    "2": 20,
+    "3": 9,
+    "4": 12,
+    "5": 6,
+    "6": 14,
+    "7": 1,
+    "8": 25,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 60,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L62": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 49,
+    "1": 19,
+    "10": 36,
+    "2": 27,
+    "3": 2,
+    "4": 12,
+    "5": 2,
+    "6": 18,
+    "7": 4,
+    "8": 29,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 36,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L63": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 56,
+    "1": 24,
+    "10": 37,
+    "2": 24,
+    "3": 6,
+    "4": 8,
+    "5": 1,
+    "6": 14,
+    "7": 4,
+    "8": 23,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 63,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L64": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 60,
+    "1": 11,
+    "10": 40,
+    "2": 21,
+    "3": 7,
+    "4": 9,
+    "5": 2,
+    "6": 16,
+    "7": 5,
+    "8": 27,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 69,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L65": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 50,
+    "1": 20,
+    "10": 50,
+    "2": 12,
+    "4": 9,
+    "5": 3,
+    "6": 28,
+    "7": 3,
+    "8": 23,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 50,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L66": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 52,
+    "1": 11,
+    "10": 55,
+    "2": 18,
+    "3": 1,
+    "4": 12,
+    "6": 19,
+    "7": 2,
+    "8": 29,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L67": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 32,
+    "1": 17,
+    "10": 71,
+    "2": 18,
+    "3": 1,
+    "4": 6,
+    "6": 12,
+    "8": 41,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 71,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L68": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 29,
+    "1": 17,
+    "10": 74,
+    "2": 16,
+    "3": 1,
+    "4": 15,
+    "6": 12,
+    "8": 36
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 110,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L69": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 21,
+    "1": 13,
+    "10": 99,
+    "2": 14,
+    "4": 10,
+    "6": 14,
+    "8": 29
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 99,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L7": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L70": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 2,
+    "1": 21,
+    "10": 124,
+    "2": 11,
+    "4": 11,
+    "6": 4,
+    "8": 27
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 124,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L71": {
+   "k4": 10,
+   "shuffle_hist": {
+    "1": 18,
+    "10": 150,
+    "2": 1,
+    "4": 7,
+    "8": 24
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 150,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_drop/L8": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_drop/L9": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L1": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L10": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L11": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L12": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L13": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L14": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L15": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L16": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L17": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L18": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L19": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L2": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L20": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L21": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L22": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L23": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L24": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L25": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 197,
+    "1": 3
+   },
+   "shuffle_max": 1,
+   "shuffle_p99": 1,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L26": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 191,
+    "1": 8,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 1,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L27": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 174,
+    "1": 11,
+    "2": 8,
+    "3": 4,
+    "4": 2,
+    "6": 1
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 4,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L28": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 127,
+    "1": 31,
+    "2": 11,
+    "3": 7,
+    "4": 11,
+    "5": 5,
+    "6": 8
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L29": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 96,
+    "1": 31,
+    "2": 19,
+    "3": 16,
+    "4": 10,
+    "5": 6,
+    "6": 22
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L3": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L30": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 79,
+    "1": 26,
+    "2": 27,
+    "3": 18,
+    "4": 18,
+    "5": 5,
+    "6": 27
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L31": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 67,
+    "1": 24,
+    "2": 25,
+    "3": 15,
+    "4": 19,
+    "5": 12,
+    "6": 38
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L32": {
+   "k4": 1,
+   "shuffle_hist": {
+    "0": 50,
+    "1": 25,
+    "10": 1,
+    "2": 23,
+    "3": 22,
+    "4": 14,
+    "5": 6,
+    "6": 19,
+    "7": 6,
+    "8": 34
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 150,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L33": {
+   "k4": 2,
+   "shuffle_hist": {
+    "0": 38,
+    "1": 19,
+    "10": 43,
+    "2": 15,
+    "3": 7,
+    "4": 9,
+    "5": 7,
+    "6": 22,
+    "7": 5,
+    "8": 33,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 143,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L34": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 17,
+    "1": 11,
+    "10": 68,
+    "12": 1,
+    "2": 15,
+    "3": 7,
+    "4": 7,
+    "5": 8,
+    "6": 22,
+    "7": 9,
+    "8": 32,
+    "9": 3
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L35": {
+   "k4": 9,
+   "shuffle_hist": {
+    "0": 21,
+    "1": 10,
+    "10": 65,
+    "2": 25,
+    "3": 9,
+    "4": 8,
+    "5": 2,
+    "6": 23,
+    "7": 3,
+    "8": 28,
+    "9": 6
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 71,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L36": {
+   "k4": 5,
+   "shuffle_hist": {
+    "0": 30,
+    "1": 18,
+    "10": 52,
+    "2": 24,
+    "3": 10,
+    "4": 7,
+    "5": 5,
+    "6": 18,
+    "7": 3,
+    "8": 28,
+    "9": 5
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 111,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L37": {
+   "k4": 3,
+   "shuffle_hist": {
+    "0": 42,
+    "1": 13,
+    "10": 57,
+    "12": 2,
+    "2": 18,
+    "3": 5,
+    "4": 2,
+    "5": 9,
+    "6": 22,
+    "7": 2,
+    "8": 22,
+    "9": 6
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 127,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L38": {
+   "k4": 6,
+   "shuffle_hist": {
+    "0": 44,
+    "1": 29,
+    "10": 30,
+    "12": 3,
+    "2": 25,
+    "3": 2,
+    "4": 10,
+    "5": 4,
+    "6": 18,
+    "7": 2,
+    "8": 30,
+    "9": 3
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 86,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L39": {
+   "k4": 2,
+   "shuffle_hist": {
+    "0": 51,
+    "1": 14,
+    "10": 32,
+    "12": 2,
+    "2": 23,
+    "3": 4,
+    "4": 14,
+    "5": 9,
+    "6": 14,
+    "7": 2,
+    "8": 31,
+    "9": 4
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 135,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L4": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L40": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 67,
+    "1": 8,
+    "10": 23,
+    "2": 22,
+    "3": 4,
+    "4": 13,
+    "5": 4,
+    "6": 21,
+    "7": 6,
+    "8": 31,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L41": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 73,
+    "1": 15,
+    "10": 28,
+    "2": 21,
+    "3": 3,
+    "4": 11,
+    "5": 5,
+    "6": 16,
+    "7": 3,
+    "8": 23,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L42": {
+   "k4": 6,
+   "shuffle_hist": {
+    "0": 62,
+    "1": 18,
+    "10": 26,
+    "2": 24,
+    "3": 5,
+    "4": 14,
+    "5": 6,
+    "6": 15,
+    "7": 8,
+    "8": 22
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 71,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L43": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 58,
+    "1": 24,
+    "10": 27,
+    "2": 29,
+    "3": 7,
+    "4": 9,
+    "5": 7,
+    "6": 15,
+    "7": 7,
+    "8": 12,
+    "9": 5
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L44": {
+   "k4": 1,
+   "shuffle_hist": {
+    "0": 60,
+    "1": 31,
+    "10": 27,
+    "2": 28,
+    "3": 2,
+    "4": 10,
+    "6": 19,
+    "7": 4,
+    "8": 19
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 140,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L45": {
+   "k4": 2,
+   "shuffle_hist": {
+    "0": 66,
+    "1": 13,
+    "10": 24,
+    "2": 25,
+    "3": 9,
+    "4": 12,
+    "5": 7,
+    "6": 17,
+    "7": 6,
+    "8": 17,
+    "9": 4
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 121,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L46": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 71,
+    "1": 20,
+    "10": 24,
+    "2": 19,
+    "3": 4,
+    "4": 12,
+    "5": 8,
+    "6": 11,
+    "7": 5,
+    "8": 20,
+    "9": 6
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L47": {
+   "k4": 5,
+   "shuffle_hist": {
+    "0": 67,
+    "1": 21,
+    "10": 24,
+    "2": 19,
+    "3": 8,
+    "4": 14,
+    "5": 5,
+    "6": 14,
+    "7": 6,
+    "8": 21,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 71,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L48": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 57,
+    "1": 20,
+    "10": 20,
+    "2": 22,
+    "3": 14,
+    "4": 11,
+    "5": 7,
+    "6": 26,
+    "7": 5,
+    "8": 16,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L49": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 50,
+    "1": 39,
+    "10": 19,
+    "2": 27,
+    "3": 6,
+    "4": 11,
+    "5": 5,
+    "6": 18,
+    "7": 8,
+    "8": 16,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L5": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L50": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 61,
+    "1": 30,
+    "10": 30,
+    "2": 13,
+    "3": 4,
+    "4": 9,
+    "5": 7,
+    "6": 17,
+    "7": 1,
+    "8": 25,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 30,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L51": {
+   "k4": 6,
+   "shuffle_hist": {
+    "0": 65,
+    "1": 17,
+    "10": 22,
+    "2": 23,
+    "3": 5,
+    "4": 15,
+    "5": 6,
+    "6": 16,
+    "7": 8,
+    "8": 22,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 69,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L52": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 57,
+    "1": 20,
+    "10": 31,
+    "2": 19,
+    "3": 9,
+    "4": 10,
+    "5": 6,
+    "6": 17,
+    "7": 6,
+    "8": 20,
+    "9": 5
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L53": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 63,
+    "1": 22,
+    "10": 25,
+    "2": 25,
+    "3": 7,
+    "4": 9,
+    "5": 5,
+    "6": 21,
+    "7": 2,
+    "8": 21
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L54": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 68,
+    "1": 18,
+    "10": 33,
+    "2": 19,
+    "3": 9,
+    "4": 12,
+    "5": 3,
+    "6": 18,
+    "7": 2,
+    "8": 15,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 33,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L55": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 65,
+    "1": 17,
+    "10": 27,
+    "2": 26,
+    "3": 8,
+    "4": 11,
+    "5": 4,
+    "6": 18,
+    "7": 3,
+    "8": 16,
+    "9": 5
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L56": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 66,
+    "1": 15,
+    "10": 37,
+    "2": 26,
+    "3": 6,
+    "4": 9,
+    "5": 3,
+    "6": 11,
+    "7": 2,
+    "8": 21,
+    "9": 4
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 37,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L57": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 71,
+    "1": 26,
+    "10": 20,
+    "2": 25,
+    "3": 5,
+    "4": 11,
+    "5": 4,
+    "6": 17,
+    "7": 4,
+    "8": 15,
+    "9": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L58": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 68,
+    "1": 25,
+    "10": 30,
+    "2": 20,
+    "3": 5,
+    "4": 9,
+    "5": 5,
+    "6": 15,
+    "7": 2,
+    "8": 21
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 30,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L59": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 65,
+    "1": 27,
+    "10": 24,
+    "2": 18,
+    "3": 5,
+    "4": 14,
+    "5": 3,
+    "6": 15,
+    "7": 5,
+    "8": 23,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 48,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L6": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L60": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 59,
+    "1": 31,
+    "10": 24,
+    "2": 25,
+    "3": 3,
+    "4": 8,
+    "5": 6,
+    "6": 13,
+    "7": 8,
+    "8": 20,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 47,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L61": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 59,
+    "1": 19,
+    "10": 29,
+    "2": 22,
+    "3": 12,
+    "4": 11,
+    "5": 3,
+    "6": 19,
+    "7": 4,
+    "8": 19,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 29,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L62": {
+   "k4": 9,
+   "shuffle_hist": {
+    "0": 57,
+    "1": 17,
+    "10": 31,
+    "2": 19,
+    "3": 11,
+    "4": 16,
+    "5": 4,
+    "6": 18,
+    "7": 1,
+    "8": 20,
+    "9": 6
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 37,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L63": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 68,
+    "1": 15,
+    "10": 30,
+    "2": 20,
+    "3": 5,
+    "4": 10,
+    "5": 5,
+    "6": 24,
+    "7": 3,
+    "8": 14,
+    "9": 6
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 30,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L64": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 50,
+    "1": 23,
+    "10": 35,
+    "2": 17,
+    "3": 3,
+    "4": 14,
+    "5": 7,
+    "6": 21,
+    "7": 3,
+    "8": 23,
+    "9": 4
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L65": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 51,
+    "1": 17,
+    "10": 43,
+    "2": 25,
+    "3": 2,
+    "4": 5,
+    "5": 1,
+    "6": 19,
+    "7": 3,
+    "8": 30,
+    "9": 4
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 43,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L66": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 37,
+    "1": 22,
+    "10": 55,
+    "2": 25,
+    "3": 3,
+    "4": 5,
+    "5": 1,
+    "6": 21,
+    "7": 2,
+    "8": 28,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 55,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L67": {
+   "k4": 6,
+   "shuffle_hist": {
+    "0": 21,
+    "1": 16,
+    "10": 88,
+    "2": 18,
+    "3": 1,
+    "4": 8,
+    "5": 1,
+    "6": 17,
+    "7": 1,
+    "8": 28,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 135,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L68": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 17,
+    "1": 24,
+    "10": 76,
+    "2": 20,
+    "4": 6,
+    "6": 20,
+    "8": 37
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 76,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L69": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 10,
+    "1": 19,
+    "10": 100,
+    "2": 12,
+    "4": 7,
+    "6": 17,
+    "8": 35
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 135,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L7": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L70": {
+   "k4": 1,
+   "shuffle_hist": {
+    "0": 8,
+    "1": 12,
+    "10": 138,
+    "2": 1,
+    "4": 8,
+    "6": 3,
+    "8": 30
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 192,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L71": {
+   "k4": 10,
+   "shuffle_hist": {
+    "0": 1,
+    "1": 19,
+    "10": 153,
+    "2": 1,
+    "4": 5,
+    "6": 1,
+    "8": 20
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 153,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17a/SLIP_insert/L8": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17a/SLIP_insert/L9": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L1": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L10": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L11": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L12": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L13": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L14": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L15": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L16": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L17": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L18": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L19": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L2": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L20": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L21": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L22": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L23": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L24": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L25": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L26": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L27": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L28": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L29": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 198,
+    "2": 2
+   },
+   "shuffle_max": 2,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L3": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L30": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 198,
+    "1": 1,
+    "2": 1
+   },
+   "shuffle_max": 2,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L31": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 193,
+    "1": 3,
+    "2": 3,
+    "3": 1
+   },
+   "shuffle_max": 3,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L32": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 184,
+    "1": 4,
+    "2": 7,
+    "3": 2,
+    "4": 3
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 4,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L33": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 153,
+    "1": 13,
+    "2": 17,
+    "3": 4,
+    "4": 9,
+    "5": 2,
+    "6": 2
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 5,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L34": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 122,
+    "1": 13,
+    "2": 18,
+    "3": 13,
+    "4": 11,
+    "5": 9,
+    "6": 11,
+    "7": 3
+   },
+   "shuffle_max": 7,
+   "shuffle_p99": 7,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L35": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 123,
+    "1": 21,
+    "2": 18,
+    "3": 11,
+    "4": 7,
+    "5": 9,
+    "6": 4,
+    "7": 6,
+    "9": 1
+   },
+   "shuffle_max": 9,
+   "shuffle_p99": 7,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L36": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 127,
+    "1": 18,
+    "2": 20,
+    "3": 10,
+    "4": 9,
+    "5": 6,
+    "6": 6,
+    "7": 3,
+    "9": 1
+   },
+   "shuffle_max": 9,
+   "shuffle_p99": 7,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L37": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 126,
+    "1": 14,
+    "10": 1,
+    "2": 23,
+    "3": 9,
+    "4": 12,
+    "5": 4,
+    "6": 3,
+    "7": 6,
+    "8": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L38": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 123,
+    "1": 17,
+    "11": 1,
+    "2": 27,
+    "3": 7,
+    "4": 9,
+    "5": 5,
+    "6": 6,
+    "7": 4,
+    "8": 1
+   },
+   "shuffle_max": 11,
+   "shuffle_p99": 7,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L39": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 135,
+    "1": 16,
+    "10": 1,
+    "2": 14,
+    "3": 9,
+    "4": 12,
+    "5": 3,
+    "6": 4,
+    "7": 3,
+    "8": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L4": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L40": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 130,
+    "1": 27,
+    "10": 1,
+    "2": 17,
+    "3": 10,
+    "4": 6,
+    "5": 4,
+    "6": 4,
+    "7": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L41": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 122,
+    "1": 17,
+    "10": 1,
+    "2": 23,
+    "3": 14,
+    "4": 9,
+    "5": 3,
+    "6": 6,
+    "7": 3,
+    "8": 1,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L42": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 129,
+    "1": 20,
+    "2": 15,
+    "3": 8,
+    "4": 9,
+    "5": 8,
+    "6": 5,
+    "7": 1,
+    "8": 4,
+    "9": 1
+   },
+   "shuffle_max": 9,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L43": {
+   "k4": 1,
+   "shuffle_hist": {
+    "0": 117,
+    "1": 17,
+    "2": 25,
+    "3": 16,
+    "4": 10,
+    "5": 6,
+    "6": 3,
+    "7": 3,
+    "8": 2,
+    "9": 1
+   },
+   "shuffle_max": 9,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 83,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/DROP/L44": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 132,
+    "1": 13,
+    "2": 21,
+    "3": 10,
+    "4": 10,
+    "5": 4,
+    "6": 7,
+    "7": 2,
+    "8": 1
+   },
+   "shuffle_max": 8,
+   "shuffle_p99": 7,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L45": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 122,
+    "1": 14,
+    "12": 1,
+    "2": 15,
+    "3": 11,
+    "4": 13,
+    "5": 9,
+    "6": 7,
+    "7": 5,
+    "8": 3
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L46": {
+   "k4": 1,
+   "shuffle_hist": {
+    "0": 117,
+    "1": 24,
+    "11": 1,
+    "2": 29,
+    "3": 10,
+    "4": 10,
+    "6": 5,
+    "7": 4
+   },
+   "shuffle_max": 11,
+   "shuffle_p99": 7,
+   "shuffles_ge_k4": 83,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/DROP/L47": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 129,
+    "1": 18,
+    "2": 29,
+    "3": 8,
+    "4": 7,
+    "5": 4,
+    "6": 2,
+    "7": 2,
+    "8": 1
+   },
+   "shuffle_max": 8,
+   "shuffle_p99": 7,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L48": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 126,
+    "1": 16,
+    "10": 1,
+    "2": 20,
+    "3": 12,
+    "4": 10,
+    "5": 9,
+    "6": 5,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L49": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 132,
+    "1": 11,
+    "10": 1,
+    "11": 1,
+    "2": 22,
+    "3": 14,
+    "4": 8,
+    "5": 6,
+    "6": 2,
+    "7": 2,
+    "8": 1
+   },
+   "shuffle_max": 11,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L5": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L50": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 126,
+    "1": 13,
+    "2": 21,
+    "3": 12,
+    "4": 9,
+    "5": 9,
+    "6": 7,
+    "7": 2,
+    "8": 1
+   },
+   "shuffle_max": 8,
+   "shuffle_p99": 7,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L51": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 124,
+    "1": 19,
+    "2": 20,
+    "3": 12,
+    "4": 12,
+    "5": 6,
+    "6": 5,
+    "7": 2
+   },
+   "shuffle_max": 7,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L52": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 128,
+    "1": 14,
+    "2": 23,
+    "3": 13,
+    "4": 10,
+    "5": 4,
+    "6": 4,
+    "7": 3,
+    "8": 1
+   },
+   "shuffle_max": 8,
+   "shuffle_p99": 7,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L53": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 124,
+    "1": 21,
+    "2": 23,
+    "3": 12,
+    "4": 5,
+    "5": 8,
+    "6": 5,
+    "7": 2
+   },
+   "shuffle_max": 7,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L54": {
+   "k4": 1,
+   "shuffle_hist": {
+    "0": 119,
+    "1": 19,
+    "10": 1,
+    "2": 27,
+    "3": 11,
+    "4": 6,
+    "5": 12,
+    "6": 4,
+    "7": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 81,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/DROP/L55": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 123,
+    "1": 14,
+    "10": 1,
+    "2": 27,
+    "3": 11,
+    "4": 8,
+    "5": 8,
+    "6": 5,
+    "7": 1,
+    "8": 1,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L56": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 113,
+    "1": 24,
+    "2": 30,
+    "3": 9,
+    "4": 8,
+    "5": 10,
+    "6": 1,
+    "7": 2,
+    "8": 3
+   },
+   "shuffle_max": 8,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L57": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 127,
+    "1": 21,
+    "2": 19,
+    "3": 7,
+    "4": 9,
+    "5": 7,
+    "6": 5,
+    "7": 1,
+    "8": 4
+   },
+   "shuffle_max": 8,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L58": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 128,
+    "1": 12,
+    "10": 1,
+    "2": 13,
+    "3": 15,
+    "4": 10,
+    "5": 13,
+    "6": 3,
+    "7": 3,
+    "8": 2
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L59": {
+   "k4": 2,
+   "shuffle_hist": {
+    "0": 125,
+    "1": 7,
+    "2": 29,
+    "3": 16,
+    "4": 5,
+    "5": 9,
+    "6": 7,
+    "7": 1,
+    "9": 1
+   },
+   "shuffle_max": 9,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 68,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/DROP/L6": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L60": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 125,
+    "1": 19,
+    "2": 22,
+    "3": 10,
+    "4": 9,
+    "5": 5,
+    "6": 5,
+    "7": 4,
+    "9": 1
+   },
+   "shuffle_max": 9,
+   "shuffle_p99": 7,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L61": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 132,
+    "1": 14,
+    "2": 15,
+    "3": 14,
+    "4": 11,
+    "5": 5,
+    "6": 5,
+    "8": 2,
+    "9": 2
+   },
+   "shuffle_max": 9,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L62": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 115,
+    "1": 23,
+    "10": 1,
+    "2": 18,
+    "3": 17,
+    "4": 18,
+    "5": 3,
+    "6": 3,
+    "7": 1,
+    "8": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 7,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L63": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 125,
+    "1": 17,
+    "11": 1,
+    "2": 26,
+    "3": 7,
+    "4": 10,
+    "5": 11,
+    "7": 1,
+    "8": 1,
+    "9": 1
+   },
+   "shuffle_max": 11,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L64": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 99,
+    "1": 16,
+    "10": 1,
+    "2": 14,
+    "3": 17,
+    "4": 14,
+    "5": 13,
+    "6": 14,
+    "7": 6,
+    "8": 5,
+    "9": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L65": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 62,
+    "1": 8,
+    "10": 11,
+    "11": 3,
+    "12": 1,
+    "2": 17,
+    "3": 12,
+    "4": 12,
+    "5": 17,
+    "6": 13,
+    "7": 22,
+    "8": 14,
+    "9": 8
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 11,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L66": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 35,
+    "1": 6,
+    "10": 19,
+    "11": 13,
+    "12": 9,
+    "2": 10,
+    "3": 5,
+    "4": 9,
+    "5": 14,
+    "6": 14,
+    "7": 19,
+    "8": 28,
+    "9": 19
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 88,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/DROP/L67": {
+   "k4": 6,
+   "shuffle_hist": {
+    "0": 23,
+    "1": 3,
+    "10": 35,
+    "11": 17,
+    "12": 31,
+    "2": 5,
+    "3": 2,
+    "4": 3,
+    "5": 9,
+    "6": 11,
+    "7": 15,
+    "8": 27,
+    "9": 19
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 155,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/DROP/L68": {
+   "k4": 12,
+   "shuffle_hist": {
+    "0": 9,
+    "10": 44,
+    "11": 26,
+    "12": 80,
+    "2": 4,
+    "3": 1,
+    "4": 4,
+    "5": 1,
+    "7": 6,
+    "8": 11,
+    "9": 14
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 80,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/DROP/L69": {
+   "k4": 12,
+   "shuffle_hist": {
+    "0": 3,
+    "1": 3,
+    "10": 18,
+    "11": 17,
+    "12": 141,
+    "3": 1,
+    "6": 3,
+    "7": 3,
+    "8": 4,
+    "9": 7
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 141,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/DROP/L7": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L70": {
+   "k4": 12,
+   "shuffle_hist": {
+    "10": 12,
+    "11": 14,
+    "12": 169,
+    "3": 1,
+    "6": 1,
+    "9": 3
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 169,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/DROP/L71": {
+   "k4": 12,
+   "shuffle_hist": {
+    "1": 1,
+    "10": 1,
+    "11": 1,
+    "12": 197
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 197,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/DROP/L8": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/DROP/L9": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L1": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L10": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L11": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L12": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L13": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L14": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L15": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L16": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L17": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L18": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L19": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L2": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L20": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L21": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L22": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L23": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L24": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L25": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L26": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L27": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L28": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L29": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L3": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L30": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L31": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 199,
+    "1": 1
+   },
+   "shuffle_max": 1,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L32": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 198,
+    "2": 2
+   },
+   "shuffle_max": 2,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L33": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 198,
+    "1": 1,
+    "2": 1
+   },
+   "shuffle_max": 2,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L34": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 196,
+    "1": 1,
+    "2": 3
+   },
+   "shuffle_max": 2,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L35": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 193,
+    "1": 2,
+    "2": 4,
+    "3": 1
+   },
+   "shuffle_max": 3,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L36": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 190,
+    "1": 5,
+    "2": 4,
+    "5": 1
+   },
+   "shuffle_max": 5,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L37": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 192,
+    "1": 3,
+    "2": 3,
+    "4": 1,
+    "5": 1
+   },
+   "shuffle_max": 5,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L38": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 189,
+    "1": 6,
+    "2": 3,
+    "4": 2
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L39": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 190,
+    "1": 7,
+    "2": 2,
+    "3": 1
+   },
+   "shuffle_max": 3,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L4": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L40": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 192,
+    "1": 6,
+    "2": 2
+   },
+   "shuffle_max": 2,
+   "shuffle_p99": 1,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L41": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 194,
+    "2": 4,
+    "4": 1,
+    "6": 1
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L42": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 189,
+    "1": 4,
+    "2": 6,
+    "3": 1
+   },
+   "shuffle_max": 3,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L43": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 188,
+    "1": 4,
+    "2": 7,
+    "3": 1
+   },
+   "shuffle_max": 3,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L44": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 187,
+    "1": 4,
+    "2": 6,
+    "3": 3
+   },
+   "shuffle_max": 3,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L45": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 191,
+    "1": 3,
+    "2": 3,
+    "3": 1,
+    "4": 2
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L46": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 192,
+    "1": 5,
+    "2": 2,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L47": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 192,
+    "1": 4,
+    "2": 3,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L48": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 191,
+    "1": 3,
+    "2": 5,
+    "5": 1
+   },
+   "shuffle_max": 5,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L49": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 191,
+    "1": 5,
+    "2": 2,
+    "4": 1,
+    "7": 1
+   },
+   "shuffle_max": 7,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L5": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L50": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 192,
+    "1": 3,
+    "2": 4,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L51": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 194,
+    "1": 1,
+    "2": 4,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L52": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 192,
+    "1": 6,
+    "3": 1,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 1,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L53": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 191,
+    "1": 5,
+    "2": 4
+   },
+   "shuffle_max": 2,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L54": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 194,
+    "1": 3,
+    "2": 2,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L55": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 191,
+    "1": 6,
+    "2": 3
+   },
+   "shuffle_max": 2,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L56": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 192,
+    "1": 6,
+    "2": 2
+   },
+   "shuffle_max": 2,
+   "shuffle_p99": 1,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L57": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 194,
+    "1": 4,
+    "2": 1,
+    "6": 1
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 1,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L58": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 189,
+    "1": 6,
+    "2": 3,
+    "3": 2
+   },
+   "shuffle_max": 3,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L59": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 192,
+    "1": 2,
+    "2": 2,
+    "3": 1,
+    "4": 3
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 4,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L6": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L60": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 193,
+    "1": 1,
+    "2": 4,
+    "3": 1,
+    "5": 1
+   },
+   "shuffle_max": 5,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L61": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 192,
+    "1": 3,
+    "2": 5
+   },
+   "shuffle_max": 2,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L62": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 195,
+    "1": 2,
+    "2": 1,
+    "3": 1,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L63": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 192,
+    "1": 2,
+    "2": 3,
+    "3": 3
+   },
+   "shuffle_max": 3,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L64": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 183,
+    "1": 6,
+    "2": 5,
+    "3": 5,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L65": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 167,
+    "1": 4,
+    "2": 11,
+    "3": 5,
+    "4": 4,
+    "5": 2,
+    "6": 3,
+    "7": 2,
+    "8": 2
+   },
+   "shuffle_max": 8,
+   "shuffle_p99": 7,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L66": {
+   "k4": 2,
+   "shuffle_hist": {
+    "0": 133,
+    "1": 10,
+    "11": 1,
+    "2": 12,
+    "3": 6,
+    "4": 12,
+    "5": 12,
+    "6": 9,
+    "7": 4,
+    "8": 1
+   },
+   "shuffle_max": 11,
+   "shuffle_p99": 7,
+   "shuffles_ge_k4": 57,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/E0/L67": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 111,
+    "1": 10,
+    "10": 1,
+    "12": 1,
+    "2": 18,
+    "3": 4,
+    "4": 15,
+    "5": 15,
+    "6": 13,
+    "7": 7,
+    "8": 3,
+    "9": 2
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 9,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L68": {
+   "k4": 3,
+   "shuffle_hist": {
+    "0": 79,
+    "1": 8,
+    "10": 8,
+    "11": 5,
+    "12": 2,
+    "2": 7,
+    "3": 3,
+    "4": 13,
+    "5": 7,
+    "6": 25,
+    "7": 18,
+    "8": 11,
+    "9": 14
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 11,
+   "shuffles_ge_k4": 106,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/E0/L69": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 51,
+    "1": 4,
+    "10": 17,
+    "11": 23,
+    "12": 7,
+    "2": 6,
+    "3": 6,
+    "4": 8,
+    "5": 7,
+    "6": 13,
+    "7": 16,
+    "8": 23,
+    "9": 19
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 89,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/E0/L7": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L70": {
+   "k4": 12,
+   "shuffle_hist": {
+    "0": 30,
+    "1": 4,
+    "10": 36,
+    "11": 20,
+    "12": 33,
+    "2": 6,
+    "3": 1,
+    "4": 6,
+    "5": 2,
+    "6": 10,
+    "7": 7,
+    "8": 30,
+    "9": 15
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 33,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/E0/L71": {
+   "k4": 3,
+   "shuffle_hist": {
+    "0": 21,
+    "10": 57,
+    "11": 33,
+    "12": 60,
+    "2": 2,
+    "4": 1,
+    "5": 1,
+    "6": 6,
+    "7": 2,
+    "8": 11,
+    "9": 6
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 177,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/E0/L8": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/E0/L9": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L1": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L10": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L11": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L12": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L13": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L14": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L15": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L16": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L17": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L18": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L19": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L2": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L20": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L21": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L22": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L23": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L24": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L25": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L26": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L27": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L28": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 199,
+    "2": 1
+   },
+   "shuffle_max": 2,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L29": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 199,
+    "2": 1
+   },
+   "shuffle_max": 2,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L3": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L30": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 195,
+    "1": 2,
+    "2": 3
+   },
+   "shuffle_max": 2,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L31": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 192,
+    "1": 2,
+    "2": 5,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L32": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 177,
+    "1": 9,
+    "2": 11,
+    "3": 1,
+    "6": 2
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L33": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 163,
+    "1": 11,
+    "2": 13,
+    "3": 7,
+    "4": 3,
+    "5": 1,
+    "6": 1,
+    "7": 1
+   },
+   "shuffle_max": 7,
+   "shuffle_p99": 5,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L34": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 134,
+    "1": 21,
+    "2": 13,
+    "3": 6,
+    "4": 8,
+    "5": 5,
+    "6": 4,
+    "7": 5,
+    "8": 3,
+    "9": 1
+   },
+   "shuffle_max": 9,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L35": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 138,
+    "1": 12,
+    "2": 20,
+    "3": 9,
+    "4": 8,
+    "5": 7,
+    "6": 4,
+    "7": 2
+   },
+   "shuffle_max": 7,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L36": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 150,
+    "1": 13,
+    "2": 17,
+    "3": 5,
+    "4": 6,
+    "5": 6,
+    "7": 1,
+    "9": 2
+   },
+   "shuffle_max": 9,
+   "shuffle_p99": 7,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L37": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 157,
+    "1": 4,
+    "2": 16,
+    "3": 6,
+    "4": 11,
+    "5": 3,
+    "6": 3
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L38": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 170,
+    "1": 10,
+    "2": 6,
+    "3": 4,
+    "4": 6,
+    "5": 1,
+    "6": 2,
+    "9": 1
+   },
+   "shuffle_max": 9,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L39": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 176,
+    "1": 7,
+    "2": 7,
+    "3": 3,
+    "4": 5,
+    "5": 1,
+    "7": 1
+   },
+   "shuffle_max": 7,
+   "shuffle_p99": 4,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L4": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L40": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 183,
+    "1": 5,
+    "2": 8,
+    "3": 2,
+    "5": 1,
+    "6": 1
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L41": {
+   "k4": 2,
+   "shuffle_hist": {
+    "0": 178,
+    "1": 5,
+    "2": 9,
+    "3": 6,
+    "6": 1,
+    "7": 1
+   },
+   "shuffle_max": 7,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 17,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/SLIP_drop/L42": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 177,
+    "1": 9,
+    "2": 7,
+    "3": 5,
+    "4": 1,
+    "7": 1
+   },
+   "shuffle_max": 7,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L43": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 177,
+    "1": 8,
+    "2": 9,
+    "3": 3,
+    "4": 1,
+    "5": 2
+   },
+   "shuffle_max": 5,
+   "shuffle_p99": 4,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L44": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 178,
+    "1": 8,
+    "2": 9,
+    "3": 4,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L45": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 175,
+    "1": 7,
+    "2": 9,
+    "3": 4,
+    "4": 4,
+    "5": 1
+   },
+   "shuffle_max": 5,
+   "shuffle_p99": 4,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L46": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 181,
+    "1": 11,
+    "2": 3,
+    "3": 3,
+    "4": 1,
+    "6": 1
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L47": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 185,
+    "1": 7,
+    "2": 5,
+    "3": 1,
+    "4": 1,
+    "6": 1
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L48": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 179,
+    "1": 8,
+    "2": 10,
+    "3": 2,
+    "5": 1
+   },
+   "shuffle_max": 5,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L49": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 182,
+    "1": 7,
+    "2": 3,
+    "3": 2,
+    "4": 3,
+    "5": 1,
+    "6": 1,
+    "8": 1
+   },
+   "shuffle_max": 8,
+   "shuffle_p99": 5,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L5": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L50": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 175,
+    "1": 8,
+    "2": 11,
+    "3": 4,
+    "4": 2
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L51": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 180,
+    "1": 4,
+    "2": 11,
+    "3": 3,
+    "4": 2
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L52": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 185,
+    "1": 4,
+    "2": 6,
+    "3": 2,
+    "4": 1,
+    "5": 2
+   },
+   "shuffle_max": 5,
+   "shuffle_p99": 4,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L53": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 178,
+    "1": 7,
+    "2": 11,
+    "3": 1,
+    "4": 2,
+    "6": 1
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 4,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L54": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 178,
+    "1": 6,
+    "2": 11,
+    "3": 3,
+    "4": 2
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L55": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 183,
+    "1": 7,
+    "2": 6,
+    "3": 3,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L56": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 187,
+    "1": 8,
+    "2": 3,
+    "3": 2
+   },
+   "shuffle_max": 3,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L57": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 186,
+    "1": 5,
+    "2": 3,
+    "3": 2,
+    "4": 3,
+    "6": 1
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 4,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L58": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 179,
+    "1": 8,
+    "2": 6,
+    "3": 6,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L59": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 181,
+    "1": 6,
+    "2": 6,
+    "3": 1,
+    "4": 6
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 4,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L6": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L60": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 181,
+    "1": 5,
+    "2": 9,
+    "3": 2,
+    "5": 1,
+    "6": 2
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 5,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L61": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 185,
+    "1": 6,
+    "2": 7,
+    "3": 1,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L62": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 178,
+    "1": 7,
+    "2": 6,
+    "3": 5,
+    "4": 3,
+    "6": 1
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 4,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L63": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 177,
+    "1": 6,
+    "2": 12,
+    "3": 4,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L64": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 186,
+    "1": 4,
+    "2": 7,
+    "3": 1,
+    "4": 1,
+    "5": 1
+   },
+   "shuffle_max": 5,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L65": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 162,
+    "1": 6,
+    "2": 12,
+    "3": 8,
+    "4": 5,
+    "5": 3,
+    "6": 3,
+    "8": 1
+   },
+   "shuffle_max": 8,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L66": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 131,
+    "1": 8,
+    "2": 17,
+    "3": 6,
+    "4": 13,
+    "5": 9,
+    "6": 8,
+    "7": 6,
+    "8": 1,
+    "9": 1
+   },
+   "shuffle_max": 9,
+   "shuffle_p99": 7,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L67": {
+   "k4": 1,
+   "shuffle_hist": {
+    "0": 110,
+    "1": 6,
+    "10": 2,
+    "2": 16,
+    "3": 6,
+    "4": 15,
+    "5": 18,
+    "6": 12,
+    "7": 7,
+    "8": 5,
+    "9": 3
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 9,
+   "shuffles_ge_k4": 90,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/SLIP_drop/L68": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 88,
+    "1": 6,
+    "10": 11,
+    "11": 6,
+    "12": 2,
+    "2": 6,
+    "3": 1,
+    "4": 13,
+    "5": 7,
+    "6": 22,
+    "7": 16,
+    "8": 8,
+    "9": 14
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 11,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L69": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 58,
+    "1": 6,
+    "10": 16,
+    "11": 18,
+    "12": 8,
+    "2": 6,
+    "3": 6,
+    "4": 4,
+    "5": 4,
+    "6": 14,
+    "7": 14,
+    "8": 24,
+    "9": 22
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 88,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/SLIP_drop/L7": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L70": {
+   "k4": 12,
+   "shuffle_hist": {
+    "0": 34,
+    "1": 3,
+    "10": 37,
+    "11": 18,
+    "12": 28,
+    "2": 5,
+    "3": 1,
+    "4": 5,
+    "5": 2,
+    "6": 9,
+    "7": 7,
+    "8": 32,
+    "9": 19
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 28,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/SLIP_drop/L71": {
+   "k4": 3,
+   "shuffle_hist": {
+    "0": 12,
+    "1": 5,
+    "10": 56,
+    "11": 33,
+    "12": 61,
+    "2": 1,
+    "4": 3,
+    "5": 1,
+    "6": 6,
+    "7": 2,
+    "8": 13,
+    "9": 7
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 182,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/SLIP_drop/L8": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_drop/L9": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L1": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L10": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L11": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L12": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L13": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L14": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L15": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L16": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L17": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L18": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L19": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L2": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L20": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L21": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L22": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L23": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L24": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L25": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L26": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L27": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L28": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L29": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L3": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L30": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 199,
+    "1": 1
+   },
+   "shuffle_max": 1,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L31": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 199,
+    "2": 1
+   },
+   "shuffle_max": 2,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L32": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 195,
+    "2": 2,
+    "3": 3
+   },
+   "shuffle_max": 3,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L33": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 186,
+    "1": 3,
+    "2": 5,
+    "3": 3,
+    "4": 2,
+    "5": 1
+   },
+   "shuffle_max": 5,
+   "shuffle_p99": 4,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L34": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 174,
+    "1": 5,
+    "2": 7,
+    "3": 4,
+    "4": 6,
+    "5": 1,
+    "6": 2,
+    "7": 1
+   },
+   "shuffle_max": 7,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L35": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 182,
+    "1": 4,
+    "10": 1,
+    "2": 3,
+    "3": 4,
+    "4": 2,
+    "5": 2,
+    "6": 1,
+    "8": 1
+   },
+   "shuffle_max": 10,
+   "shuffle_p99": 6,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L36": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 181,
+    "1": 4,
+    "2": 10,
+    "3": 3,
+    "4": 2
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L37": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 184,
+    "1": 7,
+    "2": 5,
+    "3": 1,
+    "4": 3
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 4,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L38": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 188,
+    "1": 2,
+    "2": 5,
+    "3": 3,
+    "4": 1,
+    "6": 1
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L39": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 186,
+    "1": 5,
+    "2": 6,
+    "3": 2,
+    "7": 1
+   },
+   "shuffle_max": 7,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L4": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L40": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 193,
+    "1": 5,
+    "2": 2
+   },
+   "shuffle_max": 2,
+   "shuffle_p99": 1,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L41": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 192,
+    "2": 6,
+    "3": 1,
+    "7": 1
+   },
+   "shuffle_max": 7,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L42": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 190,
+    "1": 4,
+    "2": 2,
+    "3": 2,
+    "5": 2
+   },
+   "shuffle_max": 5,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L43": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 188,
+    "1": 4,
+    "2": 8
+   },
+   "shuffle_max": 2,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L44": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 187,
+    "1": 6,
+    "2": 3,
+    "3": 4
+   },
+   "shuffle_max": 3,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L45": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 194,
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 3
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 4,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L46": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 195,
+    "1": 2,
+    "2": 2,
+    "3": 1
+   },
+   "shuffle_max": 3,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L47": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 190,
+    "1": 6,
+    "2": 2,
+    "4": 2
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L48": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 186,
+    "1": 8,
+    "2": 4,
+    "3": 1,
+    "5": 1
+   },
+   "shuffle_max": 5,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L49": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 189,
+    "1": 5,
+    "2": 2,
+    "3": 1,
+    "4": 1,
+    "5": 2
+   },
+   "shuffle_max": 5,
+   "shuffle_p99": 4,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L5": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L50": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 190,
+    "1": 4,
+    "2": 5,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L51": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 185,
+    "1": 9,
+    "2": 5,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L52": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 187,
+    "1": 6,
+    "2": 5,
+    "3": 2
+   },
+   "shuffle_max": 3,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L53": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 193,
+    "1": 2,
+    "2": 3,
+    "3": 1,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L54": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 189,
+    "1": 7,
+    "2": 2,
+    "4": 1,
+    "6": 1
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L55": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 192,
+    "1": 5,
+    "2": 3
+   },
+   "shuffle_max": 2,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L56": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 190,
+    "1": 5,
+    "2": 2,
+    "3": 1,
+    "5": 2
+   },
+   "shuffle_max": 5,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L57": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 195,
+    "1": 4,
+    "2": 1
+   },
+   "shuffle_max": 2,
+   "shuffle_p99": 1,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L58": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 191,
+    "1": 6,
+    "2": 2,
+    "3": 1
+   },
+   "shuffle_max": 3,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L59": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 192,
+    "1": 3,
+    "2": 2,
+    "4": 2,
+    "5": 1
+   },
+   "shuffle_max": 5,
+   "shuffle_p99": 4,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L6": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L60": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 188,
+    "1": 6,
+    "2": 3,
+    "3": 2,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 3,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L61": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 190,
+    "1": 3,
+    "2": 5,
+    "3": 1,
+    "4": 1
+   },
+   "shuffle_max": 4,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L62": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 191,
+    "1": 5,
+    "2": 2,
+    "3": 2
+   },
+   "shuffle_max": 3,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L63": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 193,
+    "1": 3,
+    "2": 2,
+    "3": 1,
+    "5": 1
+   },
+   "shuffle_max": 5,
+   "shuffle_p99": 2,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L64": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 180,
+    "1": 7,
+    "2": 4,
+    "3": 6,
+    "4": 1,
+    "6": 2
+   },
+   "shuffle_max": 6,
+   "shuffle_p99": 4,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L65": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 163,
+    "1": 6,
+    "2": 10,
+    "3": 6,
+    "4": 7,
+    "5": 1,
+    "6": 2,
+    "7": 3,
+    "8": 2
+   },
+   "shuffle_max": 8,
+   "shuffle_p99": 7,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L66": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 131,
+    "1": 11,
+    "10": 1,
+    "11": 1,
+    "2": 15,
+    "3": 6,
+    "4": 12,
+    "5": 10,
+    "6": 8,
+    "7": 4,
+    "8": 1
+   },
+   "shuffle_max": 11,
+   "shuffle_p99": 8,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L67": {
+   "k4": 3,
+   "shuffle_hist": {
+    "0": 110,
+    "1": 10,
+    "10": 4,
+    "12": 1,
+    "2": 17,
+    "3": 6,
+    "4": 18,
+    "5": 12,
+    "6": 12,
+    "7": 5,
+    "8": 4,
+    "9": 1
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 10,
+   "shuffles_ge_k4": 63,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/SLIP_insert/L68": {
+   "k4": 3,
+   "shuffle_hist": {
+    "0": 79,
+    "1": 5,
+    "10": 11,
+    "11": 4,
+    "12": 2,
+    "2": 7,
+    "3": 6,
+    "4": 11,
+    "5": 4,
+    "6": 24,
+    "7": 21,
+    "8": 11,
+    "9": 15
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 11,
+   "shuffles_ge_k4": 109,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/SLIP_insert/L69": {
+   "k4": 8,
+   "shuffle_hist": {
+    "0": 53,
+    "1": 6,
+    "10": 21,
+    "11": 22,
+    "12": 8,
+    "2": 7,
+    "3": 6,
+    "4": 8,
+    "5": 6,
+    "6": 14,
+    "7": 14,
+    "8": 19,
+    "9": 16
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 86,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/SLIP_insert/L7": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L70": {
+   "k4": 12,
+   "shuffle_hist": {
+    "0": 26,
+    "1": 7,
+    "10": 36,
+    "11": 20,
+    "12": 33,
+    "2": 6,
+    "3": 1,
+    "4": 6,
+    "5": 2,
+    "6": 11,
+    "7": 6,
+    "8": 29,
+    "9": 17
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 33,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/SLIP_insert/L71": {
+   "k4": 3,
+   "shuffle_hist": {
+    "0": 13,
+    "1": 3,
+    "10": 56,
+    "11": 34,
+    "12": 62,
+    "2": 1,
+    "4": 1,
+    "5": 2,
+    "6": 5,
+    "7": 2,
+    "8": 15,
+    "9": 6
+   },
+   "shuffle_max": 12,
+   "shuffle_p99": 12,
+   "shuffles_ge_k4": 183,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_WEAKENED"
+  },
+  "F17b/SLIP_insert/L8": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "F17b/SLIP_insert/L9": {
+   "k4": 0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffle_p99": 0,
+   "shuffles_ge_k4": 200,
+   "shuffles_used": 200,
+   "verdict": "EXCLUSION_STANDS"
+  }
+ },
+ "schema": "r141-eval-v1",
+ "shuffles_with_autokey_cap_hits": {
+  "F17a": 0,
+  "F17b": 0
+ },
+ "summary": {
+  "F13/DROP": {
+   "EXCLUSION_STANDS": 1
+  },
+  "F13/E0": {
+   "EXCLUSION_STANDS": 1
+  },
+  "F13/X+1": {
+   "EXCLUSION_STANDS": 1
+  },
+  "F13/X+2": {
+   "EXCLUSION_STANDS": 1
+  },
+  "F13/X-1": {
+   "EXCLUSION_STANDS": 1
+  },
+  "F13/X-2": {
+   "EXCLUSION_STANDS": 1
+  },
+  "F13/Y+1": {
+   "EXCLUSION_STANDS": 1
+  },
+  "F13/Y-1": {
+   "EXCLUSION_STANDS": 1
+  },
+  "F14/DROP": {
+   "EXCLUSION_STANDS": 1
+  },
+  "F14/E0": {
+   "EXCLUSION_STANDS": 1
+  },
+  "F14/X+1": {
+   "EXCLUSION_STANDS": 1
+  },
+  "F14/X+2": {
+   "EXCLUSION_STANDS": 1
+  },
+  "F14/X-1": {
+   "EXCLUSION_STANDS": 1
+  },
+  "F14/X-2": {
+   "EXCLUSION_STANDS": 1
+  },
+  "F17a/DROP": {
+   "EXCLUSION_STANDS": 32,
+   "EXCLUSION_WEAKENED": 39
+  },
+  "F17a/E0": {
+   "EXCLUSION_STANDS": 43,
+   "EXCLUSION_WEAKENED": 28
+  },
+  "F17a/SLIP_drop": {
+   "EXCLUSION_STANDS": 41,
+   "EXCLUSION_WEAKENED": 30
+  },
+  "F17a/SLIP_insert": {
+   "EXCLUSION_STANDS": 43,
+   "EXCLUSION_WEAKENED": 28
+  },
+  "F17b/DROP": {
+   "EXCLUSION_STANDS": 61,
+   "EXCLUSION_WEAKENED": 10
+  },
+  "F17b/E0": {
+   "EXCLUSION_STANDS": 66,
+   "EXCLUSION_WEAKENED": 5
+  },
+  "F17b/SLIP_drop": {
+   "EXCLUSION_STANDS": 66,
+   "EXCLUSION_WEAKENED": 5
+  },
+  "F17b/SLIP_insert": {
+   "EXCLUSION_STANDS": 66,
+   "EXCLUSION_WEAKENED": 5
+  }
+ },
+ "target_sha256": "22f04acafedc1df768116352f98dbc0d78e4a50148c3cdd785a509aa3e098c8a"
+}

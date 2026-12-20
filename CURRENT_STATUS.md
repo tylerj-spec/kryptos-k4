@@ -1,6 +1,6 @@
 # Current K4 research status — 20 December 2026
 
-**No verified K4 plaintext solution. The P35-exploratory O3 search ran on K4: r136 stopped INCOMPLETE at its CPU cap with no output, and r137 completed with NO_SIGNAL_WITH_THIS_SEARCH (L226). That result excludes nothing. Both one-time P35 attempts are spent. Development rounds R138–R140 (no K4) built a two-permutation solver that recovers one unknown alphabet when the other is known, and showed that searching both free alphabets at once has no funnel at 97 letters (L227–L229). R106 phase 2 V2 (development only, no K4 input): its implementation PR #197 was merged at 17:07 UTC on 20 December; no V2 result is on main yet. No K4 experiment is registered or running.**
+**No verified K4 plaintext solution. The P35-exploratory O3 search ran on K4: r136 stopped INCOMPLETE at its CPU cap with no output, and r137 completed with NO_SIGNAL_WITH_THIS_SEARCH (L226). That result excludes nothing. Both one-time P35 attempts are spent. Development rounds R138–R140 (no K4) built a two-permutation solver that recovers one unknown alphabet when the other is known, and showed that searching both free alphabets at once has no funnel at 97 letters (L227–L229). R106 phase 2 V2 (development only, no K4 input): its implementation PR #197 was merged at 17:07 UTC on 20 December; no V2 result is on main yet. No K4 experiment is running; R141 (type B, counts only) completed on 20 Dec (L230).**
 
 The most recent K4 run is R137 (20 December). Its O3 primary (blind ID X067) had classifier confidence 0.0 and p_score 0.726, and both readers failed every one of the 201 texts. In the final comparison it matched 2/24 published letters, a chance-level score: 96 of the 200 shuffles matched at least as many. The earlier R127 primary matched **5/24**; R129 made that result **INCONCLUSIVE**, and the owner closed that lead on 5 December. Neither run recovered any K4 letters. See [audit/PLAINTEXT_PROGRESS.md](audit/PLAINTEXT_PROGRESS.md), [r137/RESULT.md](r137/RESULT.md) and [r136/RESULT.md](r136/RESULT.md).
 
@@ -61,8 +61,10 @@ Workspace processes do not appear as active GitHub Actions. This session used a 
 No K4 experiment is registered.
 - **Next development step:** when R106 V2's result posts, check it against its registration and recount it with a
   different model.
-- **In preparation (Claude):** R141 (registration 650cf5a), a type B re-derivation of L13, L14 and L17 with one carving
-  slip allowed, counts only. Its synthetic gate runs first; K4 contact waits for Tyler's readiness approval.
+- **R141 done (L230):** type B, counts only, approved by Tyler (core b09743d3). Progressive key (L13) and any decimal
+  stream incl. Gromark (L14) stay excluded with one wrong published letter or one or two carving slips between the runs;
+  ciphertext autokey (L17) stays excluded at short and middle lags; nothing above chance. L17's lag range is narrower than
+  recorded (see `r141/RESULT.md`).
 - **Any new K4 run** needs:
   - a new registration for a historically defensible construction;
   - planted controls;

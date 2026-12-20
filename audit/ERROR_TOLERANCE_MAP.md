@@ -29,10 +29,10 @@ weaken it.
 | Family (rows) | E1-crib | E1-shift / indel | Crib-free evidence | Re-check priority |
 |---|---|---|---|---|
 | Periodic in place, any alphabets (L03, L04, L21, L89) | Yes: L35 keeps m 1–25 with any one letter wrong, m 1–24 with two; per-slot bijections reopen only m 10 and 25 | Untested | **Yes:** L89's same-column repeat statistic disfavours m 1–9, 11–19, 22–24, 26… whatever the published letters | Low |
-| Progressive key (L13) | Yes, m 1–24 (L35) | Untested | Partial (blind rounds of related keys) | **High:** a simple hand method, a cheap and strong exact check |
-| Gromark / any decimal stream (L14, L141) | Proof unaffected by one wrong letter (L35) | Untested | Yes: several strict-blind Gromark runs (L111, L122, L129–L131), no signal | **High:** the most-tested family, still never shifted |
+| Progressive key (L13) | Yes (L35; R141) | **Yes (R141, L230):** ±1, ±2 slips and a key-stream slip, settings with ≥3 checks | Partial (blind rounds of related keys) | Done |
+| Gromark / any decimal stream (L14, L141) | Yes (L35; R141) | **Yes for L14 (R141, L230):** ±1, ±2 slips; L141 untested | Yes: several strict-blind Gromark runs (L111, L122, L129–L131), no signal | Done for L14 |
 | Linear recurrences (L15, L49, L203–L209) | Yes for R115–R121 (DROP) | Untested | Partial | Medium |
-| Ciphertext autokey (L17) | Not recorded | Untested; an indel also changes the key stream (E1-state) | No | **High** |
+| Ciphertext autokey (L17) | Yes (R141) | **Yes (R141, L230):** one slip at every position 34–63; stands at short and middle lags only (plain-alphabet rank 1–40 and most of 42–65; cipher-alphabet rank 1–26) | No | Done; long lags undecidable |
 | Plaintext autoclave (L27, L58) | Not recorded | Untested | Partial (L144 affine feedback, blind) | Medium |
 | Given running keys and dates, two free alphabets (L16, L19, L90) | Not recorded | Untested | No | Medium: L90's chance pass rate (4.7e-4) limits power at scale |
 | Unknown English running key (L31) | n/a (STAT only) | Untested | No | Low: not an exclusion |
@@ -42,7 +42,7 @@ weaken it.
 | Stepping rotor and stepped Quagmire (L176, L177, L181, L182) | Yes | Omission tested in R93 only | Yes (blind, R87/R88) | Medium for L176–L177 |
 | Construction-lane checks (L187–L190, L196–L197, L216–L223) | Yes | Mostly untested | Some | Medium |
 
-## Recommended first re-check (needs a registration and Tyler's readiness approval)
+## First re-check (done: R141, L230)
 Progressive key, decimal Gromark and ciphertext autokey, in place, under E1-shift (±1, ±2, both sub-cases) and
 E1-indel (one dropped or inserted ciphertext letter at every position between the runs). These are the simplest hand
 methods with strong exact checks that have never been tested against a carving slip.
