@@ -130,3 +130,34 @@ class PermSAT:
     def read(x, model):
         on = set(model)
         return [next(j for j in range(len(row)) if row[j] in on) for row in x]
+
+# ------------------------------------------------------------------ fast C backend (same semantics as feasible)
+_FAST = None
+
+
+def _fast_lib():
+    global _FAST
+    if _FAST is None:
+        import ctypes
+        import subprocess
+        import tempfile
+        from pathlib import Path
+        src = Path(__file__).resolve().parent / "pins.c"
+        import hashlib
+        so = Path(tempfile.gettempdir()) / f"k4pins_{hashlib.sha256(src.read_bytes()).hexdigest()[:16]}.so"
+        if not so.exists():
+            subprocess.run(["gcc", "-O3", "-shared", "-fPIC", str(src), "-o", str(so)], check=True)
+        _FAST = ctypes.CDLL(str(so))
+        P = np.ctypeslib.ndpointer
+        _FAST.check.argtypes = [ctypes.c_long, ctypes.c_int, P(np.int32), P(np.int32), P(np.uint8), P(np.uint8)]
+    return _FAST
+
+
+def fast_feasible(node, val):
+    """(e0, drop) boolean arrays (S,), identical in meaning to feasible(node, val) and feasible(node, val, drop=True)."""
+    node = np.ascontiguousarray(node, dtype=np.int32)
+    val = np.ascontiguousarray(val, dtype=np.int32)
+    S, k = node.shape
+    e0, dr = np.zeros(S, dtype=np.uint8), np.zeros(S, dtype=np.uint8)
+    _fast_lib().check(S, k, node, val, e0, dr)
+    return e0.astype(bool), dr.astype(bool)

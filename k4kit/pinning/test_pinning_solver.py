@@ -29,6 +29,21 @@ def test_feasible_matches_r142():
         assert (PS.feasible(node, val, drop) == X2.feasible(node, val, drop)).all()
 
 
+def test_fast_backend_matches():
+    rng = np.random.default_rng(9)
+    node = rng.integers(0, 26, size=(20000, 24))
+    val = rng.integers(0, 26, size=(20000, 24))
+    for r in range(0, 20000, 3):
+        perm = rng.permutation(26)
+        val[r] = perm[node[r]]
+        if r % 2:
+            val[r, rng.integers(24)] = rng.integers(26)
+    node[::7, 5] = -1
+    val[::7, 5] = -1
+    e0, dr = PS.fast_feasible(node, val)
+    assert (e0 == PS.feasible(node, val)).all() and (dr == PS.feasible(node, val, drop=True)).all()
+
+
 def test_r142_planted_true_settings():
     rng = random.Random(7)
     for _ in range(25):
