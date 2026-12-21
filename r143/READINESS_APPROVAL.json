@@ -1,0 +1,9 @@
+{
+ "approved_at": "2026-12-20T18:59:00-06:00",
+ "approved_core_sha256": "18be52e8bb3e80183845c3ea27f39ae3ea99a2cf0310e1143a66c32826b54d32",
+ "approver": "Tyler McGovern (owner)",
+ "context": "Reply to 'Do you approve readiness core 18be52e8 so I can run R143's counts-only check on K4 and the 200 shuffles?'",
+ "k4_read_before_this_record": false,
+ "quote": "Yes, I approve everything",
+ "schema": "r143-readiness-approval-v1"
+}
