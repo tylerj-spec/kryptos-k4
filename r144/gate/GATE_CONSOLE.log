@@ -1,0 +1,97 @@
+{
+ "verdict": "GO",
+ "G1": {
+  "plants": 300,
+  "main_true": 300,
+  "orig_true": 300,
+  "by_mode": {
+   "E0": [
+    113,
+    113
+   ],
+   "Y-1": [
+    29,
+    29
+   ],
+   "DROP": [
+    27,
+    27
+   ],
+   "X+2": [
+    29,
+    29
+   ],
+   "X-2": [
+    27,
+    27
+   ],
+   "X+1": [
+    27,
+    27
+   ],
+   "Y+1": [
+    27,
+    27
+   ],
+   "X-1": [
+    21,
+    21
+   ]
+  },
+  "by_family": {
+   "RQ_CA": 116,
+   "RQ_PA": 103,
+   "RX": 81
+  }
+ },
+ "G2": {
+  "plant_items_disagree": 0,
+  "plant_true_disagree": 0,
+  "random_items": 6000,
+  "random_disagree": 0
+ },
+ "G3": {
+  "E0": {
+   "total_feasible": 0,
+   "ciphertexts_with_any": 0,
+   "max": 0
+  },
+  "DROP": {
+   "total_feasible": 0,
+   "ciphertexts_with_any": 0,
+   "max": 0
+  },
+  "X-1": {
+   "total_feasible": 0,
+   "ciphertexts_with_any": 0,
+   "max": 0
+  },
+  "X+1": {
+   "total_feasible": 0,
+   "ciphertexts_with_any": 0,
+   "max": 0
+  },
+  "X-2": {
+   "total_feasible": 0,
+   "ciphertexts_with_any": 0,
+   "max": 0
+  },
+  "X+2": {
+   "total_feasible": 0,
+   "ciphertexts_with_any": 0,
+   "max": 0
+  },
+  "Y-1": {
+   "total_feasible": 0,
+   "ciphertexts_with_any": 0,
+   "max": 0
+  },
+  "Y+1": {
+   "total_feasible": 0,
+   "ciphertexts_with_any": 0,
+   "max": 0
+  }
+ },
+ "wall": 229.9
+}
+COMPLETE: 230.197 s wall, 453.554 s CPU, aggregate peak 113.2 MB
