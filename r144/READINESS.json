@@ -1,0 +1,42 @@
+{
+ "budget": {
+  "max_cpu_seconds": 7200,
+  "max_ram_mb": 2048,
+  "max_retries": 0,
+  "max_wall_seconds": 3600
+ },
+ "cross_implementation": "recount_k4_original.py: R87/R88's original exact_check functions over every setting and mode on K4",
+ "error_model": "E0; DROP; X-1/X+1 one carving slip and X-2/X+2 two slips strictly between the runs; Y-1/Y+1 one stepping slip between the runs. Never combined. Same for K4 and every shuffle.",
+ "family": "Alberti-style stepped alphabets with one free alphabet: RQ (R88's stepped progressive Quagmire, AZ/KRY/PAL/ABS, CA or PA free, d 1-25, n 1-96, every phase r) 931,200 + RX (single stepping rotor, any wiring, 16 contact pairs, d +-1, n 1-96, every phase) 148,992 = 1,080,192 labelled settings (~108 bits)",
+ "gate": {
+  "G1": "300/300 in all 8 modes",
+  "G2": "R87/R88 original checkers agree on 12,000 items",
+  "G3": "0 feasible on 200 random ciphertexts in every mode",
+  "resource": "COMPLETE 230 s wall, 454 CPU-s",
+  "verdict": "GO"
+ },
+ "pins": {
+  "audit/crib_gate.py": "a99cc6d2f7deafc603f140c92fe50350b21733b49b7d89bf921c9e9c9eeedfd3",
+  "k4kit/pinning/pinning_solver.py": "1113d80e853281e872fef66078be646e54ae33dc9a2a4a68ebc836c9277311f0",
+  "k4kit/pinning/pins.c": "88f4d6b73cb6ebe0ba28d29b81caa11dbc996207d840d7556af1f53cb10b95a2",
+  "r144/PREREGISTRATION.md": "d72bfd0c75dae3e982857678a0ac4a7d91d645cc851f1bec86751bd4a485d556",
+  "r144/budgets/TARGET_BUDGET.json": "8b8699a06c4cc515243dbd789bb228d40460d390332a6c76c393397ea3c7735b",
+  "r144/evaluate144.py": "fe1f22f4534998d3f30c846c1ada642469aaed7eecee238ff31743f2f58dc58d",
+  "r144/exact144.py": "9bf3cb5c61b1eccab75a7de0ea3d8f7f68b9184572995f9e0c4c8ea70aabe928",
+  "r144/gate/GATE.json": "a13f0d63afc5852956bf875b569f62dacf7f93a15b43516c59a586e05726bbff",
+  "r144/gate/GATE_CONSOLE.log": "72b9000e9bdfe2902d1bf2bcd8164fd230fb27c8976b178a16567f6b5a5ed476",
+  "r144/gate/GATE_RESOURCE_LOG.json": "635274862784cd358fb7123472a6a791206092f7a6c221965291a2ef0fe10f8e",
+  "r144/gate144.py": "5c0862d9ad17fc4830972cedd75619a1c7f3e1b74047edd6a5692e327ce4c080",
+  "r144/recount_k4_original.py": "489e692a3e36228047e00132f3cfbb97c8e7408f1d2a28cd70f44c720262af37",
+  "r144/run_target144.py": "9143778cfdb709c774efcbe1e5ffec799caa1c148a98993148c77288421fd965",
+  "r39/ic_gate/k4_ciphertext.txt": "2797de1451ab97118211735dcef370fc5acd70829f164aa043c47cbf40f0a5a3",
+  "r42/sealed/reveal.py": "40668b05508a6311db6f170bb000dd14cf790fc4942a7c982fac3308a2181d1a",
+  "r87/rotor87.py": "2a586c5e62533fc158cc30fdc4c7be2c6ed378cba26899788c1b547eb8644571",
+  "r88/rq88.py": "95af7d068ddecd81e7f244d67c727d9e0de3b5e69ade032a8f1c38ba0d8fde14"
+ },
+ "round": "r144",
+ "schema": "r144-readiness-v1",
+ "target": "K4 + 200 letter-preserving shuffles (seed 144200); counts per mode and part (RQ_CA, RQ_PA, RX; phase 0 vs >=1); frozen before evaluation; GATE_SHA256SUMS committed with the freeze",
+ "type": "B (exact, crib-assisted, counts only)",
+ "verdicts": "EXCLUSION_STANDS / EXCLUSION_WEAKENED / ABOVE_CHANCE with permutation p and histogram; phase-0 E0/DROP rows are regressions of L176/L177/L181/L182; ABOVE_CHANCE authorizes only a new readiness request; nothing but counts written"
+}
