@@ -1,0 +1,42 @@
+{
+ "budget": {
+  "max_cpu_seconds": 7200,
+  "max_ram_mb": 2048,
+  "max_retries": 0,
+  "max_wall_seconds": 3600
+ },
+ "cross_implementation": "recount_k4_numpy.py recounts all 12,000,000 settings on K4 in both modes with the generic numpy pairwise check",
+ "error_model": "E0; DROP (one published letter set aside, also one wrong ciphertext letter at a mapped position). Carved-letter insertions/deletions not covered. Same for K4 and every shuffle.",
+ "family": "K3-style double rotation (strictblind routes.py rot + rot-mixed, widths 4-28; 5,000 routes x S_then_T/T_then_S) with a K1/K2-style periodic keyword substitution: KRYPTOS/PALIMPSEST/ABSCISSA key at every phase, VIG/VARB/BEAU, one free alphabet (cipher or plaintext side), the other AZ/KRY/PAL/ABS, key rank in the fixed alphabet or AZ: 12,000,000 labelled settings (~112 bits)",
+ "gate": {
+  "G1": "300/300 (E0 199, DROP 101)",
+  "G2": "0 disagreements over 12,000 items",
+  "G3": "0 feasible on 200 random ciphertexts in both modes",
+  "committed": "f2ca86f",
+  "resource": "COMPLETE 166 s wall, 324 CPU-s",
+  "verdict": "GO"
+ },
+ "pins": {
+  "audit/crib_gate.py": "a99cc6d2f7deafc603f140c92fe50350b21733b49b7d89bf921c9e9c9eeedfd3",
+  "k4kit/pinning/pinning_solver.py": "699500452fdf353a85ee9e34531a9fe1a78bb707fbb7d48133c3d3feabd76278",
+  "r143/PREREGISTRATION.md": "5a1595b283c0a6810872a18315397dc7ae6ee1c5a50873af8a63b7230b1a52ba",
+  "r143/budgets/TARGET_BUDGET.json": "8b8699a06c4cc515243dbd789bb228d40460d390332a6c76c393397ea3c7735b",
+  "r143/drk.c": "ab71535443a4935f4c7289e617fcb70e1c3609198b0d3a82b0375566910a2694",
+  "r143/evaluate143.py": "790921124ad158f3365a48f1a329598ff047b1601426d732c74ba2e729439a85",
+  "r143/exact143.py": "28826cc3a51acb677f42393eaccfe97d0352f53247fcae2247ceacf92b1198ff",
+  "r143/gate/GATE.json": "0bc35d24c0f84e28e0d059f4f055f18840576be312e4db1d5fde5b7e3cb13974",
+  "r143/gate/GATE_CONSOLE.log": "486daad049c43fb72db489aa4cb7f542d43c46ea76258c0e60f0e5be9506ce4a",
+  "r143/gate/GATE_RESOURCE_LOG.json": "011b88f2c1684d0c074f4d0b575aaacc87133885730612b77fbcce92e5cf6329",
+  "r143/gate143.py": "9eba9bee27c80f55e04c7a5bb7b262090c721631842506dc2ff10250e12bf443",
+  "r143/recount_k4_numpy.py": "9c3d934f388f672fd9ea0371982d1453a660956cc1e0b0133cb2dbb96c8aefe5",
+  "r143/run_target143.py": "f7faca0061ad9d3b018de23402e3e4864bc2269a82469a486a8e9d295c6a367c",
+  "r39/ic_gate/k4_ciphertext.txt": "2797de1451ab97118211735dcef370fc5acd70829f164aa043c47cbf40f0a5a3",
+  "r42/sealed/reveal.py": "40668b05508a6311db6f170bb000dd14cf790fc4942a7c982fac3308a2181d1a",
+  "strictblind/blind/routes.py": "1c5f098c07acfbc86b6461facf1cf5acd31337e1f94351aa17a3589b19f69454"
+ },
+ "round": "r143",
+ "schema": "r143-readiness-v1",
+ "target": "K4 + 200 letter-preserving shuffles (seed 143200); counts per mode, side and keyword only; frozen before evaluation; gate hash manifest GATE_SHA256SUMS committed with the target freeze",
+ "type": "B (exact, crib-assisted, counts only)",
+ "verdicts": "EXCLUSION_STANDS / EXCLUSION_WEAKENED / ABOVE_CHANCE per mode x side/keyword and total, with permutation p and histogram; ABOVE_CHANCE authorizes only a new readiness request; no setting, alphabet, key or plaintext written"
+}
