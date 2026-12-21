@@ -1,7 +1,7 @@
 {
  "schema": "k4-qa-v2",
  "mode": "crib_assisted",
- "stage": "gate",
+ "stage": "frozen",
  "hypothesis": "Type B, counts only: is any K3-style double rotation (5,000 routes, widths 4-28, both stage orders) combined with a K1/K2-style periodic keyword substitution (KRYPTOS / PALIMPSEST / ABSCISSA key, every phase; VIG/VARB/BEAU; one free alphabet, the other AZ/KRY/PAL/ABS; key rank in the fixed alphabet or AZ) consistent with K4's 24 published letters at E0 or with one published letter set aside?",
  "not_excluded": "Other routes, grid sizes or transpositions; other keys (running, chain, autokey); two free alphabets (R140); carved-letter insertions or deletions; further layers. No outcome registers a blind round.",
  "preregistration_path": "r143/PREREGISTRATION.md",
@@ -26,9 +26,14 @@
  "gate_resource_log": "r143/gate/GATE_RESOURCE_LOG.json",
  "gate_budget_path": "r143/budgets/GATE_BUDGET.json",
  "resource_logs": [
-  "r143/gate/GATE_RESOURCE_LOG.json"
+  "r143/gate/GATE_RESOURCE_LOG.json",
+  "r143/TARGET_RESOURCE_LOG.json"
  ],
  "gate_verdict": "GO",
  "readiness_path": "r143/READINESS.json",
- "verdict": "Gate GO. K4 not yet read; waits for Tyler's approval of r143/READINESS.json."
+ "verdict": "Gate GO (f2ca86f). Tyler approved readiness core 18be52e8 (de8255e). K4 target COMPLETE (157 s wall, 302 CPU-s) and frozen (r143/k4/FROZEN.sha256) before evaluation; counts only.",
+ "freeze_manifest_path": "r143/k4/FROZEN.sha256",
+ "gate_freeze_path": "r143/gate/GATE_SHA256SUMS",
+ "target_budget_path": "r143/budgets/TARGET_BUDGET.json",
+ "readiness_approval_path": "r143/READINESS_APPROVAL.json"
 }
