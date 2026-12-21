@@ -1,0 +1,31 @@
+{
+ "schema": "k4-qa-v2",
+ "mode": "crib_assisted",
+ "stage": "preregistered",
+ "hypothesis": "Type B, counts only: is any Alberti-style stepped alphabet with one free alphabet - R88's stepped progressive Quagmire at every phase (931,200 settings) or R87/R92/R93's single stepping rotor (148,992) - consistent with K4's 24 published letters at E0, with one published letter set aside, with one or two carving slips between the runs, or with one stepping slip?",
+ "not_excluded": "Other step schedules (irregular, keyword-driven, ciphertext-triggered), two free alphabets, other alphabets, slips outside the gap between runs or combined errors, transposition or further layers. No outcome registers a blind round.",
+ "preregistration_path": "r144/PREREGISTRATION.md",
+ "preregistration_commit": "3fd119fc3d1267c0412ab1974984088c4f0ac256",
+ "preregistration_sha256": "d72bfd0c75dae3e982857678a0ac4a7d91d645cc851f1bec86751bd4a485d556",
+ "gate_type": "EXACT_CHECKER_CORRECTNESS",
+ "blind_recovery_certified": false,
+ "solver_inputs": [
+  "r39/ic_gate/k4_ciphertext.txt"
+ ],
+ "resource_budget": {
+  "max_wall_seconds": 7200,
+  "max_cpu_seconds": 14400,
+  "max_ram_mb": 2048,
+  "max_candidates": 1,
+  "max_retries": 0
+ },
+ "resource_semantics": "audit/run_bounded_agg.py; two jobs (r144/budgets/GATE_BUDGET.json and TARGET_BUDGET.json, 3,600 s / 7,200 CPU-s / 2,048 MiB each); two worker processes; zero retries.",
+ "notes": "Exact and crib-assisted; counts only. Published letters loaded only in the target job via audit/crib_gate.published_positions. K4 contact waits for the gate's GO and Tyler's approval of a readiness core. Gate hash manifest GATE_SHA256SUMS committed with the target freeze.",
+ "independent_execution_review": "NONE",
+ "synthetic_gate_path": "r144/gate/GATE.json",
+ "gate_resource_log": "r144/gate/GATE_RESOURCE_LOG.json",
+ "gate_budget_path": "r144/budgets/GATE_BUDGET.json",
+ "resource_logs": [
+  "r144/gate/GATE_RESOURCE_LOG.json"
+ ]
+}
