@@ -1,0 +1,38 @@
+{
+ "verdict": "GO",
+ "G1": {
+  "plants": 300,
+  "main_true": 300,
+  "brute_true": 300,
+  "by_mode": {
+   "E0": [
+    199,
+    199
+   ],
+   "DROP": [
+    101,
+    101
+   ]
+  }
+ },
+ "G2": {
+  "plant_items_disagree": 0,
+  "plant_true_disagree": 0,
+  "random_items": 6000,
+  "random_disagree": 0
+ },
+ "G3": {
+  "E0": {
+   "total_feasible": 0,
+   "ciphertexts_with_any": 0,
+   "max": 0
+  },
+  "DROP": {
+   "total_feasible": 0,
+   "ciphertexts_with_any": 0,
+   "max": 0
+  }
+ },
+ "wall": 164.9
+}
+COMPLETE: 165.611 s wall, 323.789 s CPU, aggregate peak 105.7 MB
