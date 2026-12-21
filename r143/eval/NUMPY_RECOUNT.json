@@ -1,0 +1,28 @@
+{
+ "agree": true,
+ "frozen_counts": {
+  "DROP": {
+   "CA_free": 0,
+   "PA_free": 0,
+   "TOTAL": 0
+  },
+  "E0": {
+   "CA_free": 0,
+   "PA_free": 0,
+   "TOTAL": 0
+  }
+ },
+ "numpy_counts": {
+  "DROP": {
+   "CA_free": 0,
+   "PA_free": 0,
+   "TOTAL": 0
+  },
+  "E0": {
+   "CA_free": 0,
+   "PA_free": 0,
+   "TOTAL": 0
+  }
+ },
+ "schema": "r143-numpy-recount-v1"
+}

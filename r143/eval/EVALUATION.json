@@ -1,0 +1,129 @@
+{
+ "rows": {
+  "DROP/ABSCISSA": {
+   "k4": 0,
+   "perm_p": 1.0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffles_ge_k4": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "DROP/CA_free": {
+   "k4": 0,
+   "perm_p": 1.0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffles_ge_k4": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "DROP/KRYPTOS": {
+   "k4": 0,
+   "perm_p": 1.0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffles_ge_k4": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "DROP/PALIMPSEST": {
+   "k4": 0,
+   "perm_p": 1.0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffles_ge_k4": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "DROP/PA_free": {
+   "k4": 0,
+   "perm_p": 1.0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffles_ge_k4": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "DROP/TOTAL": {
+   "k4": 0,
+   "perm_p": 1.0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffles_ge_k4": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "E0/ABSCISSA": {
+   "k4": 0,
+   "perm_p": 1.0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffles_ge_k4": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "E0/CA_free": {
+   "k4": 0,
+   "perm_p": 1.0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffles_ge_k4": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "E0/KRYPTOS": {
+   "k4": 0,
+   "perm_p": 1.0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffles_ge_k4": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "E0/PALIMPSEST": {
+   "k4": 0,
+   "perm_p": 1.0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffles_ge_k4": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "E0/PA_free": {
+   "k4": 0,
+   "perm_p": 1.0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffles_ge_k4": 200,
+   "verdict": "EXCLUSION_STANDS"
+  },
+  "E0/TOTAL": {
+   "k4": 0,
+   "perm_p": 1.0,
+   "shuffle_hist": {
+    "0": 200
+   },
+   "shuffle_max": 0,
+   "shuffles_ge_k4": 200,
+   "verdict": "EXCLUSION_STANDS"
+  }
+ },
+ "schema": "r143-eval-v1",
+ "summary": {
+  "EXCLUSION_STANDS": 12
+ },
+ "target_sha256": "6d7f9540dd351bd420cf8ba63f1cf73c7b7955ce72edc12ae539ffb1c4463b41"
+}
